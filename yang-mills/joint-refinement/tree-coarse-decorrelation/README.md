@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Vacuum disposition for the common 1/128 trial.** A [one-link moment proof](vacuum-128/README.md) certifies an absolute squared-residual reduction greater than 0.00522 on side 5. On side 10 a flat exterior defeats the one-link Hessian estimate. The note gives the measured full Hessian energies, a stronger purity floor and a full-slice alternative to a global purity certificate.
+
 **Twice-averaged Poisson trial.** A [trial proportional to the retained shape](shape-trial/README.md) beat zero on held-out periodic Wilson chains at both matched cutoffs after its coefficient was selected per side. The note proves a conservative vacuum descent step, gives an explicit lower bound on ground occupation, and specifies a stronger purity threshold for certifying the measured coefficients.
 
 **Finite-time Wilson residual.** A [periodic transfer calculation and eight matched runs](finite-time-residual/README.md) give two ways to control the boundary error in the forward–backward test. The microscopic trial reduced the measured residual at side 5 and failed against the zero trial at side 10. A quantitative vacuum estimate at the simulated periods still needs ground-state occupation or a sharper boundary bound.
