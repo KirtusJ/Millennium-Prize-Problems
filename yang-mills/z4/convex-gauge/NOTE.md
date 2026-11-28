@@ -1,0 +1,94 @@
+# A lifted abelian gauge field with a non-Gaussian time-like weight: the mixing inequality uniformly
+
+Working note, 28 November 2026. **Draft, not reviewed.** Written and tested by one system (Claude, Anthropic). Not about SU(2). No mass gap is claimed.
+
+## 1. Statement
+
+**Setting.** Let `Λ` be a finite cell complex that is contractible: for example a box in `Z^d`, `d ≥ 2`, with free boundary. Its sites are `V`, its links `E` (oriented) and its plaquettes `P`. Let `d : R^V → R^E` be the lattice gradient and `C : R^E → R^P` the lattice curl. Since `Λ` is contractible, `ker C = im d`. Let `T = (im d)^⊥` be the transverse fields; on `T`, `C` is injective. A gauge-invariant function on `R^E` is a function on `T`. Data:
+
+- a time-like weight `e^{−ψ}` with `ψ : R → R` even and convex, and with `c₁ ≤ ψ'' ≤ c₂` almost everywhere, where `0 < c₁ ≤ c₂ < ∞`;
+- a spatial action `W(x) = ½⟨x, Kx⟩ + V(x)` on `T`, with `K ≥ 0` symmetric on `T` and `V : T → (−∞, ∞]` convex. `V` may take the value `+∞`, so hard caps are allowed. Suppose that `K + c₁` is positive on `T`, which always holds;
+- the transfer kernel on `T`, with the gauge integral over the time-like links:
+
+  `T(x, y) = e^{−W(x)/2} ( ∫_{im d} ∏_{ℓ∈E} e^{−ψ((y − x + u)_ℓ)} du ) e^{−W(y)/2}`;
+- a linear block map `B : T → R^m` with kernel `N ≠ {0}`.
+
+Let `λ` be the top eigenvalue of `T` and `Ω > 0` its eigenvector, and set `A = T/λ`. Let `P` be the projection onto the closure of the functions `g(Bx)Ω`. Put `ω̃ = (c₁K + K²/4)^{1/2}` on `T` and `λ_N = min{⟨n, ω̃ n⟩ : n ∈ N, |n| = 1}`.
+
+**Proposition (draft).** Under these conditions,
+
+`I − A² ≥ (1 + z)^{−1} (I − P)`, with `z = c₂ / (2 λ_N)`,
+
+and, with `H = −log A`, `I − P ≤ 2(1/γ − ½) H ≤ (1 + c₂/λ_N) H`.
+
+For `ψ(s) = c s²/2` (so `c₁ = c₂`) and `V = 0`, `z` is the bound `1/(2aλ_N)` that the proof of Proposition E.8 of the paper gives. There `a = 1/c₁`, `K_{E.8} = c₁K`, and the exact free value is somewhat larger. In general `z` is `c₂/c₁` times the bound for the Gaussian reference model, the one with time-like stiffness `c₁` and spatial form `K`.
+
+**Example: Wilson weights with a cap.** Fix `0 < δ < π/2` and `c = cos δ`. Take:
+- the spatial weight `∏_p e^{β cos F_p} 1{|F_p| ≤ δ}`, with `F = Cx`;
+- the time-like weight `e^{β cos s}` for `|s| ≤ δ`, continued by the quadratic with curvature `β c` for `|s| > δ` (C², convex).
+
+Then `−β cos F − βcF²/2` is convex on `|F| ≤ δ`, so `K = βc CᵀC` and `V` is convex. Also `c₁ = βc` and `c₂ = β`. With isotropic couplings, `ω̃ = βc (CᵀC + (CᵀC)²/4)^{1/2} ≥ βc |C|`, so
+
+`z ≤ 1 / (2 cos δ · λ_N(|C|))`.
+
+This bound is independent of `β`, of the volume and of the interaction strength. It is uniform whenever `λ_N(|C|)` is bounded below for the chosen block variable. `λ_N(|C|)` is exactly the inverse of the free continuous-time constant of statement (i) (Proposition E.7, free case, with `ω = |C|` on `T`). So the condition is uniform exactly when that free constant is uniform, which is the question settled for the twice-averaged plaquette variable by Proposition E.5. The geometry of that proposition (box, boundary) must be checked against free boundary before this is used.
+
+**What this is and is not.**
+- Space: compact U(1) with all spatial plaquettes capped at `δ < π/2` in a contractible box. In `d ≥ 3` spatial dimensions, with `6δ < 2π` the lifted plaquette field is closed and the lift is unique (section 2).
+- Time: the time-like weight is Wilson's only inside `|s| ≤ δ`. Outside it is Gaussian on the real line, so the time-like links are **not** compact. The fully compact capped model, with all plaquettes within `δ` including the time-like ones, has `ψ = +∞` outside `[−δ, δ]`, so `c₂ = ∞`, and the proof below does not apply (section 4).
+- It extends the last paragraph of Proposition E.8, which allows any log-concave function in place of `e^{−aV/2}`, in one direction. The time-like weight need not be Gaussian.
+
+## 2. Reductions
+
+1. *The gauge integral and the free kernel.* For `x, y ∈ T`, `y − x ⊥ im d`. So the reference kernel with `ψ₀(s) = c₁s²/2` is `const · e^{−c₁|y−x|²/2}`, which is the heat kernel on `T` with time `1/c₁`. Write `ψ = ψ₀ + ρ`, where `ρ` is convex. Then
+
+   `T(x, y) = T₀(x, y) L(x, y)`, with `L(x, y) = E_γ[ ∏_ℓ e^{−ρ((y − x + U)_ℓ)} ]`,
+
+   where `U` is a centred Gaussian on `im d` with covariance `c₁^{−1}·id`. The integrand is log-concave jointly in `(x, y, U)`, so `L` is log-concave on `T × T` by Prékopa's theorem.
+2. *Lift of the capped compact model in space.* Two lifts `x, x'` of the same compact configuration that both have all spatial plaquettes in `[−δ, δ]` differ by `γ ∈ P_T(2πZ^E)`. Here `Cγ ∈ 2πZ^P` and `|Cγ|_∞ ≤ 2δ < 2π`, so `Cγ = 0` and `γ = 0`. Hence the gauge-invariant wave functions of the capped compact model are functions on the convex set `{x ∈ T : |Cx|_∞ ≤ δ}`, and the spatial cap is the convex `V`. (In `d ≥ 3`, closedness of the compact field on spatial cubes needs `6δ < 2π`.)
+
+## 3. Proof
+
+The proof follows Proposition E.8, with one new step (c).
+
+*(a) Vacuum.* Let `φ = exp(−½⟨x, ω̃x⟩)`. It is the vacuum of the reference model (`ψ₀`, `V = 0`); this is Proposition E.8's computation with `a = 1/c₁` and `K_{E.8} = c₁K`. For log-concave `g`:
+
+`(Tφg)(x) = φ(x) e^{−V(x)/2} ∫ N(Rx, A₂^{−1})(dy) · const · L(x, y) e^{−V(y)/2} g(y)`.
+
+The integrand is log-concave in `(x, y)`, so this is `φ` times a log-concave function. As in Proposition E.8, `Ω = φF` with `F` log-concave.
+
+*(b) Fibre inequality.* `Ω² = e^{−⟨x, ω̃x⟩} F²`. On every fibre `x' + N` the potential is `⟨n, ω̃n⟩` plus a convex function. By Brascamp–Lieb, `Var(h) ≤ E⟨∇_N h, (2ω̃_N)^{−1} ∇_N h⟩`, so `M = (2ω̃_N)^{−1}` and `‖M‖ = 1/(2λ_N)`.
+
+*(c) Gradient step (new).* Let `g = Af` and `h(x) = E[g(Y) | X = x]`, where the pair has the symmetric law `Ω(x) T(x, y) Ω(y)`. Write `Z = Y + u ∈ R^E` with `u ∈ im d`. The map `(y, u) ↦ y + u` is a linear bijection `T × im d → R^E`. Given `X = x`, `Z` has the density
+
+`p(z | x) ∝ ∏_ℓ e^{−ψ((z − x)_ℓ)} · Ω(P_T z) e^{−W(P_T z)/2}`,
+
+and `Y = P_T Z`. The factors that depend on `x` alone cancel. So for `v ∈ T`:
+
+`⟨v, ∇h(x)⟩ = Cov( ⟨v, ψ'(Z − x)⟩, g(P_T Z) | X = x )`,
+
+because `⟨v, P_T ψ'⟩ = ⟨v, ψ'⟩`. Let `Φ = −log p(· | x)` and `D = diag ψ''((Z − x)_ℓ)`. Then `∇²Φ = D + P_T(∇²(−log Ω + W/2))P_T ≥ D ≥ c₁ > 0`, using (a) and the convexity of `V`. By Brascamp–Lieb,
+
+`Var(⟨v, ψ'(Z − x)⟩) ≤ E⟨Dv, (∇²Φ)^{−1} Dv⟩ ≤ E⟨Dv, D^{−1} Dv⟩ = E⟨v, Dv⟩ ≤ c₂|v|²`.
+
+By Cauchy–Schwarz, `⟨v, ∇h⟩² ≤ c₂|v|² Var(g(Y) | X = x)`. With `v = M^{1/2}w`, `|w| = 1`, this gives `⟨∇_N h, M ∇_N h⟩ ≤ c₂‖M‖ Var(g(Y) | X = x)`.
+
+*(d) Conclusion.* (b) and (c) give `Var(h | BX) ≤ z E[Var(g(Y) | X) | BX]` with `z = c₂‖M‖`. The rest is the proof of Proposition 3.7 from inequality (e:dir1) on, with all slices admitted. The consequence for `H` is Remark 3.6(a) in the form `‖(I−P)H^{−1}(I−P)‖ ≤ 2(1/γ − ½)`.
+
+*Regularity.* Brascamp–Lieb is applied to smooth strictly convex potentials. For non-smooth `V`, including hard caps, and for `ψ ∈ C^{1,1}`, approximate by smooth convex `V_ε ↑ V` and mollified `ψ_ε`, keeping `c₁ ≤ ψ_ε'' ≤ c₂`. The pointwise bound `∇²Φ_ε ≥ D_ε` survives, and the variances converge by dominated convergence. **Not written out in detail.**
+
+## 4. What does not work, and the open edge
+
+- *Hard time-like cap.* In the fully compact capped model `ψ = +∞` outside `[−δ, δ]`. The support of `p(· | x)` moves with `x`, the score has a boundary part, and the bound of (c) is infinite. In the 1 × 2 test the inequality still held numerically with the bound computed for `c₂ = β` (section 5). That suggests the hard wall may be harmless, but nothing is proved.
+- *SU(2).* Nothing here applies. After gauge fixing, the Wilson action is convex only in a region that shrinks with the volume (`PATHS.md` §12).
+- *Statement (ii)* of the one-step form is untouched.
+
+## 5. Test (`gaugestep.py`, result `gaugestep_result.txt`)
+
+The model is a 1 × 2 strip (7 links; `T` and `N` of dimensions 2 and 1). The kernel is computed exactly as the density of `CZ`. Predicates were fixed in the docstring before the run.
+
+- **Free control (D1).** `γ_opt` equals the exact value of Proposition E.8 to six figures (0.978714) at `β = 1` and `β = 4`, and grids `n = 41` and `n = 61` agree.
+- **Statement (D2).** Met in all six cases `β ∈ {1, 4, 16}`, `δ ∈ {π/4, π/3}`, each passing the hypothesis check. `γ_opt / bound` lies between 1.19 and 1.30.
+- **Outside the hypothesis (X).** With a hard time-like cap, `γ_opt` lies between 0.975 and 0.979, above the formal bound in every case.
+
+This is a weak test: `N` has dimension 1 and `γ` is near 1 throughout. A strip with more plaquettes, with `N` of dimension at least 2 and a block variable that averages, is the next check.
