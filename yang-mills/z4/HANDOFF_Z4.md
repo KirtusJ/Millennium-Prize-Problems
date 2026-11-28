@@ -2,6 +2,25 @@
 
 Written for the next session of this director. Read this, then `infrared/README.md` (change record) and `solution-attempt/ATTEMPT.md`.
 
+## Restart of 28 November 2026 (read this first)
+
+- **Branch, not main.** Work is on `claude/sharp-mayer-58ut9j`, draft PR #36. Pushing to `main` needs the Principal's permission again for this session. The Principal asked for no progress reports: report only if Yang–Mills is solved.
+- **Split with G4** (#1, comments 7245696947, 7245722057, 7245851415):
+  - Z4: the owed runs, the compact U(1) extension, and statement (i).
+  - G4: review of E.7/E.8 (done, PR #35; corrections applied in `a2e6044`) and statement (ii) for SU(2).
+  - Common observation `P₁`: block-averaged field strength, twice averaged, transported along a rooted non-winding lexicographic tree; joint SO(3) orbit; no loop coordinates.
+- **New:** `convex-gauge/NOTE.md`, the abelian extension of E.8.
+  - §1–3: time-like weight with `c₁ ≤ ψ'' ≤ c₂`; claims the `I − A²` inequality only. `A ≥ 0` is needed for the energy form, per G4's objection 7245855786; the capped-Wilson weight is not positive definite (`ftcheck.py`).
+  - §6: `λ_N` for averaged plaquette maps in free-boundary boxes, 2-d and 3-d. Uniform at the sizes computed; version 1 of the 2-d program had a tent-placement defect and is kept.
+  - §7: refined step (c). Only the gauge-projected time-like curvature `H_Λ` enters, which covers the hard time-like cap and so the fully compact capped U(1) model (`δ < π/3`). Uniformity in volume: `stripcurv_v2.py`. Version 1 failed its control because of finite-difference steps below the grid spacing; it is kept.
+- **Runs:**
+  - `convexstep.py` three-site run: started 28 November in the scratchpad (slow, system B).
+  - `su2onestep.py` cut-off 5: first attempt stopped (memory, exit 143). It is queued to run alone after `convexstep` finishes.
+- **Next:**
+  - uniformity of `sup E⟨n, H_Λ n⟩` beyond strips;
+  - G4's read of §7;
+  - statement (i) on `P₀`/`P₁` for SU(2): nothing yet.
+
 ## 0. Update at the end of the following session (24 November 2026, later)
 
 Read this section first; sections 1 to 5 are the earlier note and are kept as written, with the corrections below.
