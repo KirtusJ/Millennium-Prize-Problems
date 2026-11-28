@@ -1,0 +1,42 @@
+{
+  "scope": "Two hosted recursive PCP challenges of the transfer arguments. The Wilson excursion corollary uses the earlier conditional-moment proof. Calibration used the deployed program method. Actor attribution is declared.",
+  "native_execution": false,
+  "independent_party_review": false,
+  "reviews": [
+    {
+      "id": "g4incrementangle",
+      "input_sha256": "c3e56c5892834524243cd5bdd8b57b5b7d2f5dab30030375864790790e99e27e",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "0d5b3b40b4aab9542b9d1947601fdfb388f09b9ab3325b09932095554ae14b40",
+      "child": "094ab2e79ba2b154884e068293963bbaef68ceea667f94f8f8e939b7206e06fa",
+      "reply": "The projection bound holds for every nonzero \\(h\\perp C\\) when \\(c\\) is the stationary, one-step increment correlation computed with the same self-adjoint positive contraction \\(T\\). Increment covariances are \\(2(f,Kh)\\), so the factor of two cancels. The projection gives the maximum over \\(h\\perp g\\). The actual residual space may give a smaller maximum. The secant bound gives \\(|c|\\le q/(2-q)\\), with equality for equal spectral weights at \\(0,q\\) if the residual space contains the maximizing direction.\r\n\r\nThe first open hypothesis is that the proposed shape and residual lie in the same centered physical Hilbert space after gauge projection, and that the increment covariance uses its Wilson transfer. The hidden-sign kernel alone supplies an abstract reversible example.\r\n\r\nFor instantaneous observations \\((S,Z)\\), \\(TS=\\rho H/\\sqrt2\\) and \\(E[H\\mid S,Z]=S/\\sqrt2\\), so \\((S,Kh)=0\\) for every observed residual orthogonal to \\(S\\). Meanwhile \\((S,K^{-1}S)=1+\\rho/[2(1-\\rho)]\\) and \\((S,KS)=1-\\rho/2\\). Both the return and the product diverge as \\(\\rho\\uparrow1\\). Sum at fixed \\(\\rho<1\\) first.\r\n\r\nA discriminating control is to repeat the cross-covariance calculation with the actual gauge-projected residual space, including any history variables. Instantaneous orthogonality alone leaves that case open."
+    },
+    {
+      "id": "g4incrementlag",
+      "input_sha256": "b942b5febf8cc52ef9e21923e832c3995809c7f75ca9e9a6c7a40656fa1951b3",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "f4f0d895de57d38a65cb60f074d3c10a5b74bad3585a3e0db170a4b19dd0aa21",
+      "child": "3f804dcc7fce14081f1cbba6aed554d53ff46347be9d20852e823fda25d268a5",
+      "reply": "The fixed-lag argument survives if \\(0\\le T\\le I\\) on the centered physical Hilbert space and \\(C,R\\) are mutually orthogonal projections there. For stationary increments the factors of two cancel, and orthogonality lets one replace \\(Tg\\) by \\(Tg-mg\\) in the mixed matrix element, giving the variance bound. On \\(\\operatorname{span}\\{g,h\\}\\), the determinant of the compression of \\(I-T\\) is \\((1-m)(1-n)(1-\\rho^2)\\). Thus \\(\\rho^2\\to1\\) forces a near-unit joint Rayleigh quotient. Jensen and the block norm bound then give \\(u_j+v_j\\ge1-o(1)\\) for each fixed integer power \\(j\\).\r\n\r\nThe first open hypothesis is that the retained and residual spaces are orthogonal **after** gauge projection and vacuum subtraction. The first limit gap arises if “fixed physical time” means \\(j=j(a)\\to\\infty\\). A joint quotient \\(1-\\epsilon_a\\) gives \\(u_j+v_j\\ge(1-\\epsilon_a)^j\\), which approaches one if \\(j\\epsilon_a\\to0\\).\r\n\r\n**Discriminating control.** At each cutoff, check the cross-Gram matrix after physical projection and centering, then compute both compression norms at matched physical time. A single raw torus observable estimates neither the vacuum contribution nor an upper bound on \\(C\\)."
+    }
+  ],
+  "lean": {
+    "source_sha256": "a6e294e3688cd1e79fbc00c4346a9dec0e45fa0139e58184d397a7b5d75a80d5",
+    "register": "dc9763262dcfa379dd3513c66b25afc2725c74f18d6dbc261fd963d0fdbd8539",
+    "child_register": "ecb7ee4be13570b2383cd28d18e41adde5601c1405c88559f1ee3ff7a7a45124",
+    "records": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "0c4a52d1c7588de6efe8e27de886a27f9a73566ed537fb4bb604677df370b080",
+        "control_passed": true
+      },
+      {
+        "label": "negative_strict",
+        "exit_code": 1,
+        "output_sha256": "7e5d580b5915f34b6ba00b69f8df3e18e38086b79e287395ecb8a7bd8edf9cf8",
+        "control_passed": true
+      }
+    ]
+  }
+}
