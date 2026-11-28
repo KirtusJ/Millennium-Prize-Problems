@@ -41,7 +41,7 @@ def average(links, field, start, r):
     return total/r**6
 
 
-def signed_coordinate(links, r):
+def gram_coordinate(links, r):
     # Spatial xy plaquettes with the real part set to zero.
     ux, uy = links[:2]
     field = mc.qmul(mc.qmul(ux, mc.sh(uy, 0, 1)),
@@ -52,13 +52,15 @@ def signed_coordinate(links, r):
     left = average(links, field, root, r)
     local = average(links, field, anchor, r)
     right = mc.qmul(mc.qmul(connector, local), mc.qdag(connector))
-    return np.sum(left[:, 1:]*right[:, 1:], axis=-1) > 0.
+    return np.sum(left[:, 1:]*right[:, 1:], axis=-1)
 
 
-def run(n, start):
-    beta = {5: 3.196581051, 10: 3.493705679}[n]
+def signed_coordinate(links, r):
+    return gram_coordinate(links, r) > 0.
+
+
+def initialize(n, start, seed):
     assert start in ("hot", "cold")
-    seed = 2026112800+n+(100 if start == "hot" else 0)
     rng = np.random.default_rng(seed)
     shape = (4, n, n, n, n, 4)
     if start == "cold":
@@ -76,6 +78,13 @@ def run(n, start):
     palette = sum(colors[axis] for axis in np.indices((n,)*4)) % color_count
     assert all(np.all(palette != np.roll(palette, 1, axis=i)) for i in range(4))
     masks = [palette == i for i in range(color_count)]
+    return links, rng, masks
+
+
+def run(n, start):
+    beta = {5: 3.196581051, 10: 3.493705679}[n]
+    seed = 2026112800+n+(100 if start == "hot" else 0)
+    links, rng, masks = initialize(n, start, seed)
     burn, batches, width = 48, 8, 8
     for _ in range(burn):
         mc.sweep(links, beta, rng, masks, 1)
