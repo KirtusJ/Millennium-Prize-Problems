@@ -1,0 +1,34 @@
+{
+  "status": "fixed_before_first_execution",
+  "scope": "Finite Q8 triangle comparator, not continuous SU2 quadrature or a Ward-identity test.",
+  "quaternion_convention": "Hamilton multiplication: i*j=k, j*k=i, k*i=j; i^2=j^2=k^2=-1.",
+  "edges": ["01", "12", "20"],
+  "group_order": 8,
+  "state_count": 512,
+  "gauge_group_order": 512,
+  "orbit_sizes": {"+1": 64, "-1": 64, "i_pair": 128, "j_pair": 128, "k_pair": 128},
+  "weight": "2^(sum_e dot(X_e,Y_e)) * (3+Re(Y01*Y12*Y20))",
+  "cases": [
+    {"name": "central", "X": ["1", "1", "1"], "normalizer": "7383/4"},
+    {"name": "generic", "X": ["1", "i", "j"], "normalizer": "14739/8"}
+  ],
+  "predicates": [
+    "The five holonomy conjugacy classes are exactly the five gauge orbits, with the declared sizes and uniform orbit multiplicities under the gauge group.",
+    "Every weight is positive; the two exact normalizers match the separately derived targets.",
+    "Transfer-weighted orbit means agree with conditioning the requested law; the orbit-constant phi cancels from those means.",
+    "The tower mean identity holds exactly.",
+    "Raw covariance equals within-orbit plus effective covariance exactly. Each term is reconstructed from rational vectors with positive rational diagonal weights.",
+    "For all five orbit indicators, Cov(Y,g(O)) equals Cov(m_X(O),g(O)) in every quaternion coordinate.",
+    "Uniform gauge randomization of Y gives mean zero and covariance I12/4, for both X cases.",
+    "At the all-central X, the effective covariance vanishes after projection to the ambient S3 tangent coordinates; the raw tangential covariance is nonzero.",
+    "At generic X the declared third-edge tangent contraction of the effective covariance is strictly positive.",
+    "At generic X, Cov(-Y20_i, Re holonomy) equals 171956/24137569.",
+    "The incorrect unweighted orbit mean is zero and fails the nonzero generic invariant prediction test. This expected rejection is retained separately from unexpected failures.",
+    "The third-edge coordinate variation leaves the declared coarse product C=X01*X12 unchanged. This is only a finite-coordinate/ambient-extension comparison, not a derivative theorem on Q8."
+  ],
+  "generic_direction": {"edge": "20", "ambient_quaternion_direction": "-i", "coarse_map": "C=X01*X12", "invariant_test_function": "Re(Y01*Y12*Y20)", "covariance_target": "171956/24137569"},
+  "independent_target_derivation": "Under the product temporal weight, a link has mean (3/17)X and every transverse squared coordinate has mean 4/17. Generic holonomy has real mean zero and real-square mean 1228/4913. With a=-Y20_i and g=Re holonomy, E0[a*g]=36/4913 and E0[a*g^2]=0. Tilting by 3+g gives E[a]=12/4913, E[g]=1228/14739, E[a*g]=36/4913 and covariance 171956/24137569.",
+  "arithmetic": "fractions.Fraction and integer quaternion operations; no floating-point eigensolver or randomness.",
+  "failure_policy": "Record every unexpected check failure and every deliberately rejected flat-mean mutation. Write results before returning a nonzero status for unexpected failures.",
+  "output_policy": "Refuse existing output; exclusive file creation protects the final write."
+}

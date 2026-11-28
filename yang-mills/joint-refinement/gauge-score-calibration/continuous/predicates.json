@@ -1,0 +1,106 @@
+{
+  "schema": "a4-continuous-score-calibration-predicates-v1",
+  "fixed_at_utc": "2026-11-28 23:45:34 UTC",
+  "status": "FIXED_BEFORE_NUMERICAL_EXECUTION",
+  "purpose": "Bounded analytic countercontrols for deriving O(beta) from symmetry/positivity alone, and for substituting a pinned bridge for the electric vacuum next-step law. No Wilson failure claim and no Monte Carlo.",
+  "rotor": {
+    "a": "1",
+    "betas": [
+      "1",
+      "4",
+      "16",
+      "64"
+    ],
+    "coordinates": "x=(0,1,0,0), v=(1,0,0,0); phi_beta(y)=exp(beta*y0^2)",
+    "exact_mean": "0",
+    "limiting_variance": "3/4",
+    "precision_digits": [
+      80,
+      110
+    ],
+    "methods": [
+      "tanh-sinh after integrating y1 analytically",
+      "Gauss-Legendre after integrating y0 analytically with confluent hypergeometric functions"
+    ],
+    "predicates": [
+      {
+        "id": "R1",
+        "expectation": "80-digit and 110-digit primary quadrature agree in variance and relative normalizer to less than 1e-60."
+      },
+      {
+        "id": "R2",
+        "expectation": "Independent integration-order quadrature at 110 digits agrees with the primary result in variance and relative normalizer to less than 1e-60."
+      },
+      {
+        "id": "R3",
+        "expectation": "Full signed odd-moment quadrature has absolute mean below 1e-65, matching exact sign symmetry."
+      },
+      {
+        "id": "R4",
+        "expectation": "Every computed variance lies strictly between 0 and 1."
+      },
+      {
+        "id": "R5",
+        "expectation": "At beta=64, variance exceeds 1/2 and is closer to the analytically proved limit 3/4 than the beta=16 value. This is a finite calibration check, not the proof of the limit."
+      }
+    ]
+  },
+  "electric": {
+    "betas": [
+      "0",
+      "1",
+      "3.5",
+      "8"
+    ],
+    "laws": [
+      "next step (kappa=beta)",
+      "bridge z=+x (kappa=2*beta, z held fixed for the first-edge score)",
+      "bridge z=-x (kappa=0, z held fixed for the first-edge score)"
+    ],
+    "precision_digits": 110,
+    "formula": "Z(kappa)=2*I1(kappa)/kappa; rho(kappa)=I2(kappa)/I1(kappa); tangent covariance=rho(kappa)/kappa, each with its separate kappa=0 limit.",
+    "predicates": [
+      {
+        "id": "E1",
+        "expectation": "Angular quadrature agrees with Bessel formulas for relative normalizer, mean, and tangent covariance to less than 1e-60 at every nonzero kappa."
+      },
+      {
+        "id": "E2",
+        "expectation": "At kappa=0 use exactly Z=1, mean=0, radial second moment=1/4, and each tangent variance=1/4; do not evaluate a 0/0 Bessel ratio."
+      },
+      {
+        "id": "E3",
+        "expectation": "At beta=8, beta times tangent covariance equals 2 for the opposed bridge, whereas the next-step value is rho(8)<1; this intentional boundary-law distinction is preserved."
+      }
+    ]
+  },
+  "sample_rank": {
+    "spatial_sides": [
+      3,
+      5,
+      10
+    ],
+    "samples": 128,
+    "dimension": "D=9*N^3 tangent coordinates",
+    "exact_values": [
+      {
+        "N": 3,
+        "D": 243,
+        "factor": "243/127"
+      },
+      {
+        "N": 5,
+        "D": 1125,
+        "factor": "1125/127"
+      },
+      {
+        "N": 10,
+        "D": 9000,
+        "factor": "9000/127"
+      }
+    ],
+    "statement": "For IID electric-link samples and unbiased sample covariance centered by its sample mean: E[beta*lambda_max(S_hat)] >= (D/(n-1))*rho(beta), when n-1<D. This is an exact rank/trace bound, not Monte Carlo."
+  },
+  "output_policy": "The program must refuse an existing results.json or progress.jsonl and record source and predicate hashes. All predicate failures remain in results.",
+  "interpretation": "Numerical agreement checks implementation at the stated finite parameters. The asymptotic counterexample follows from the analytic compact-concentration proof. The manufactured W_beta is not the Wilson spatial half-weight."
+}

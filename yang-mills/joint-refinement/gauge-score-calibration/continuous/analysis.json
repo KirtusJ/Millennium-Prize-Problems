@@ -1,0 +1,50 @@
+{
+  "schema": "a4-continuous-score-calibration-analysis-v1",
+  "fixed_at_utc": "2026-11-28 23:45:34 UTC",
+  "rotor": {
+    "setup": "On SU(2)=S^3 with normalized Haar, c_beta(x,y)=exp(beta<x,y>), phi_beta(y)=exp(a beta y0^2), a>1/2. Gauge action is conjugation, so phi is invariant. At x=(0,1,0,0), v=(1,0,0,0) is a horizontal unit tangent.",
+    "phase": "F(y)=y1+a*y0^2 <= y1+a*(1-y1^2) = a+1/(4a)-a*(y1-1/(2a))^2.",
+    "maximizers": "Equality holds precisely at y_plus/minus=(plus/minus sqrt(1-1/(4a^2)),1/(2a),0,0).",
+    "compact_concentration_proof": [
+      "For any disjoint neighborhoods of the two maximizers, compactness gives a strict phase gap on their complement.",
+      "A smaller positive-Haar-measure neighborhood of either maximizer has phase within half that gap of the maximum. The ratio of the complement's integral to this lower bound decays exponentially in beta.",
+      "Reflection y0 -> -y0 preserves Haar and the full density. The two limiting masses are therefore exactly one half each.",
+      "Boundedness gives convergence of every continuous moment. E[y0]=0 for every beta, and E[y0^2] -> 1-1/(4a^2). For a=1 this is 3/4.",
+      "The score in v is beta*y0, so its variance divided by beta is beta*Var(y0), which diverges. Conjugation leaves y0 unchanged, so this variance survives the orbit-effective covariance."
+    ],
+    "nondegeneracy": "A Lagrange-multiplier Hessian at either maximizer is diag(2a,0,0,0)-2a I restricted to the tangent. On the y0-y1 tangent its eigenvalue is -2a*(1-1/(4a^2)); the other two are -2a. All are negative.",
+    "positive_transfer": {
+      "definitions": "Z_beta=C_beta phi_beta; W_beta=sqrt(phi_beta/Z_beta); unnormalized Omega_beta=sqrt(phi_beta*Z_beta).",
+      "algebra": "W_beta*Omega_beta=phi_beta, hence T_beta Omega_beta=W_beta C_beta(W_beta Omega_beta)=W_beta Z_beta=Omega_beta.",
+      "positivity": "C_beta is positive semidefinite because exp(beta<x,y>) is the sum over k>=0 of beta^k/k! times the positive kernel <x,y>^k. Multiplication by positive W preserves positivity. The smooth strictly positive kernel is compact and positivity improving; the displayed strictly positive eigenfunction is its top eigenfunction. Normalize Omega in Haar L2 after the identity.",
+      "ground_law": "The Doob transition is c_beta(x,y)phi_beta(y)/Z_beta(x), exactly the conditional law being integrated.",
+      "scope": "This produces a manufactured smooth gauge-invariant rotor half-weight. It is not the spatial Wilson half-weight and establishes no failure of the Wilson premise."
+    },
+    "quadrature_reductions": {
+      "haar_disk": "The joint distribution of (y0,y1) under Haar on S3 is uniform on the unit disk with density 1/pi.",
+      "first_order": "With y0=sin(theta), integrate y1 first: I_p = 4/(pi*beta) integral_0^(pi/2) sin(theta)^p cos(theta) exp(a beta sin(theta)^2) sinh(beta cos(theta)) dtheta, p=0,2.",
+      "second_order": "With y1=cos(theta), r=sin(theta), integrate y0 first: J_p(r)=2*r^(p+1)/(p+1)*1F1((p+1)/2;(p+3)/2;a beta r^2); I_p=1/pi integral_0^pi sin(theta) exp(beta cos(theta)) J_p(sin(theta)) dtheta.",
+      "stabilization": "Both routes remove exp(beta*(a+1/(4a))) from their integrands. It cancels in ratios and is restored for log normalizers.",
+      "observable": "Variance=I_2/I_0, since the exact mean is zero."
+    }
+  },
+  "electric": {
+    "normalizer": "Normalized Haar gives Z(kappa)=2*I1(kappa)/kappa for kappa>0 and Z(0)=1.",
+    "mean": "m=rho(kappa)*x for a field aligned with x, rho=I2/I1.",
+    "tangent_covariance": "Each of the three tangent variances is rho(kappa)/kappa for kappa>0. At kappa=0 each is exactly 1/4.",
+    "radial_covariance": "Var(Y_parallel)=rho'(kappa)=1-3*rho(kappa)/kappa-rho(kappa)^2 for kappa>0; its kappa=0 value is 1/4.",
+    "next_and_bridges": "Electric next step has kappa=beta. For frozen endpoints x,z=+x the middle bridge has kappa=2 beta. For z=-x it is exactly Haar. The coefficient of the score for the first edge, with z held fixed, remains beta in all three laws.",
+    "scaled_values": "beta*Cov_tangent equals rho(beta), rho(2 beta)/2, and beta/4 respectively (all zero when beta=0).",
+    "no_vacuum_transfer": "A bridge covariance is an exact but different conditional quantity. Agreement or disagreement here calibrates that distinction, not a finite-period vacuum approximation."
+  },
+  "sample_rank": {
+    "proof": [
+      "The unbiased sample covariance of n samples centered by their sample mean is positive semidefinite and has rank at most n-1.",
+      "Therefore lambda_max >= trace/(n-1). For IID samples its expected trace equals the population covariance trace.",
+      "The independent electric-link tangent covariance is (rho(beta)/beta)*I_D with D=9*N^3, so E[beta*lambda_max] >= D*rho(beta)/(n-1).",
+      "For beta=0, use the population tangent covariance I_D/4 directly, giving E[lambda_max] >= D/[4(n-1)]; the beta-scaled bound is zero.",
+      "These expectation equalities are not automatically valid for a correlated MCMC sample centered by its own mean. A pilot needs a separate dependence assessment."
+    ],
+    "fractions": "At n=128 the inflation factors are 243/127, 1125/127, and 9000/127 for N=3,5,10."
+  }
+}
