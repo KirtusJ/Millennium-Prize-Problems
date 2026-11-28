@@ -132,3 +132,17 @@ Reading:
 - For the once-averaged map, `r·λ_N` drifts down at `m = 4` (2.56 to 2.21). This matches the paper's statement that the once-averaged constant creeps up.
 
 Only 2-d space; the 3-d case (the paper's) is not computed here.
+
+**3-d space** (`lambdaN3d.py`, `lambdaN3d_result.txt`, rerun byte-identical). `L³` cubes with free boundary; block values are the plaquette field of each of the three orientations, averaged over cells of side `r`. The controls are met: `dim T = links − sites + 1`, and the smallest non-zero eigenvalues of `CᵀC` and `CCᵀ` agree. Both stipulated expectations held.
+
+| `(m, r)` | (2,2) | (2,3) | (2,4) | (2,5) | (2,6) | (3,2) | (3,3) | (3,4) |
+|---|---|---|---|---|---|---|---|---|
+| `r·λ_N`, twice | 2.389 | 3.460 | 3.457 | 3.729 | 3.722 | 2.189 | 3.334 | 3.343 |
+| `r·λ_N`, once | 2.477 | 2.778 | 2.891 | 2.932 | 2.946 | 2.277 | 2.506 | 2.538 |
+
+Reading:
+- In 3-d with free boundary, the twice-averaged plaquette variable has `r·λ_N` between 3.3 and 3.8 for `r ≥ 3`, with no downward trend in `r`. Its free constant of statement (i) is therefore about `r/3.4` fine meshes, which is 0.3 coarse meshes.
+- For `m = 3` and `L ≤ 12`, the once-averaged variable is also flat. The downward drift seen in 2-d at `m = 4` is not visible at these sizes.
+- So, for these sizes, the uniformity hypothesis of §1 holds numerically for both maps. Larger `m` was not reached: dense linear algebra, `L ≤ 12`.
+
+The docstring's description of the twice weights is garbled. The code uses the product over the three axes of `t = box_r * box_r / r²`, divided by `r`. The overall constant does not affect `N`. The text is kept as committed.
