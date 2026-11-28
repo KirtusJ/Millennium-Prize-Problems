@@ -1,0 +1,166 @@
+{
+  "schema": "research.scoped-verification.v1",
+  "date": "2026-11-28",
+  "disposition": "Passed the stated finite-cutoff transport, Gauss-projection and adjoint-order challenge. No requested correction to the pinned source.",
+  "source": {
+    "repository": "KirtusJ/Millennium-Prize-Problems",
+    "commit": "f69e3d5615ece4087805bf49731f71b1f7ff2346",
+    "directory": "yang-mills/joint-refinement/tree-coarse-decorrelation/finite-time-residual",
+    "hashes": {
+      "README.md": "4edf5cf65fa338418729c6e547371b62888520dbfecd62c00dc4fe84fd81e0df",
+      "boundary_checks.py": "087a338ad360754bb46881e48202b1f8c24e4aad201f9abbaa2a95aa05d3db24",
+      "matched_ring.py": "aa83aededd70a421538333080a6c011787b90a561b5c78514943867be369f2b0"
+    }
+  },
+  "files": {
+    "README.md": {
+      "sha256": "32f17ec91cc309db6ae0004a53753e1db1262483614fd71ea559fe8f8a3563c3",
+      "bytes": 18392
+    },
+    "checks.py": {
+      "sha256": "55cda7035fe19c83778d7c333b511c84992eff7260c373b2023cb80b1ca040ee",
+      "bytes": 9331
+    },
+    "checks.json": {
+      "sha256": "f5831df6e36771dc8a5cd333985f53351b542d87efae9c8f39ff251b8827d22a",
+      "bytes": 11811
+    },
+    "orientation_checks.py": {
+      "sha256": "d530e6ed86605d49597b7b214d24c14ede9b25f210b2cae5730c4d32f4f69759",
+      "bytes": 9652
+    },
+    "orientation_checks.json": {
+      "sha256": "2e1c0408746b4b48fcaff96e5b6d0c33ee8b3c6c1d9a88d8419e17237ffb28a6",
+      "bytes": 14210
+    },
+    "rotor_checks.py": {
+      "sha256": "1125bcd92a8da8e801a1d5f0757d9d587025e030fd251611fca058ba7778c383",
+      "bytes": 12804
+    },
+    "rotor_checks.json": {
+      "sha256": "4ee3ae895c8c36095dd34578bda07d4a38b0a8dfc46c837d8f7b435091590fd8",
+      "bytes": 51131
+    },
+    "comparators.json": {
+      "sha256": "2d68b5e8b7f2070fa686166f8692d4beb7731b4599d37e2315f72e2051d17311",
+      "bytes": 4995
+    }
+  },
+  "exact_controls": {
+    "arithmetic": "Python fractions.Fraction",
+    "assertions": 104,
+    "scripts": {
+      "checks.py": 47,
+      "orientation_checks.py": 57
+    },
+    "all_passed": true,
+    "fresh_helper_replays": 2,
+    "fresh_outputs_byte_identical": true,
+    "prespecified_orientation_guesses": 4,
+    "failed_supplied_guesses": [],
+    "negative_seam_contribution_retained": "-7/27 at n=3 before Haar averaging",
+    "output_policy": "Required fresh output paths, early refusal and exclusive creation."
+  },
+  "rotor_control": {
+    "settings": 60,
+    "all_passed": true,
+    "maximum_source_comparison_error": 1.7763568394002505e-15,
+    "maximum_independent_comparison_errors": {
+      "published_vs_mark_before_average": 2.375877272697835e-14,
+      "published_vs_independent_character_commutator": 1.7763568394002505e-15,
+      "trace_cyclic_BstarB_identity": 8.881784197001252e-16,
+      "purity_vs_direct_doubled_trace": 2.1094237467877974e-15
+    },
+    "published_readme_maximum": 1.4e-15,
+    "readme_difference_disposition": "Observed 1.7763568394002505e-15 in this environment, within published 3e-12 tolerance; retained rather than asserted identical.",
+    "method": "Unchanged AST definitions close, bessel and rotor from the pinned published checker; omitted all top-level imports and main, hence no Wilson initialization, four_dimensional check or chain.",
+    "independent_method": {
+      "class_angle_nodes": 36,
+      "relative_axis_Gauss_Legendre_nodes": 48,
+      "input_characters": 48,
+      "character_output_rows": 49,
+      "Bessel_working_decimal_digits": 70,
+      "character_operator_construction": "A=M_chi1+(alpha/3)[Delta,M_chi1] as a matrix, retaining the final raised output character",
+      "primary_comparison_tolerance": 5e-12
+    },
+    "negative_controls": [
+      {
+        "name": "BBstar substituted for BstarB next to the time factor",
+        "correct_trace": 0.30359023541055835,
+        "wrong_trace": 1.391183650805863,
+        "absolute_discrepancy": 1.0875934153953046,
+        "rejected": true
+      },
+      {
+        "name": "flat gauge average of mark instead of transfer-weighted average",
+        "correct_trace": 0.30359023541055835,
+        "wrong_trace": 0.8855194360473333,
+        "absolute_discrepancy": 0.5819292006367749,
+        "rejected": true
+      },
+      {
+        "name": "fix relative angular alignment instead of Gauss projection",
+        "kernel_max_absolute_discrepancy": 20.624170109354445,
+        "rejected": true
+      }
+    ],
+    "exact_transport": {
+      "arithmetic": "exact rational complex 2x2 SU(2) matrices",
+      "preceding_link_formula": "L^* U_previous R",
+      "correct_covariance_residual": "Matrix([[0, 0], [0, 0]])",
+      "wrong_forward_oriented_formula": "L U_previous R^*",
+      "wrong_covariance_squared_Frobenius_norm": "1645551844096/377094453125",
+      "wrong_orientation_rejected": true,
+      "scope": "Independent algebraic check of the expression inspected in matched_ring.residual_branches; no four-dimensional lattice configuration or sweep was run."
+    },
+    "public_adaptation": "Required source/output CLI, exact source-content guards, portable deterministic provenance. Root reran this public version; all scientific payload fields equal the private helper run.",
+    "limits": [
+      "The rotor series and angular integrations are finite numerical approximations, not interval-enclosed infinite-series proofs.",
+      "No error certificate for a Wilson continuum or infinite-volume limit is obtained.",
+      "No full Monte Carlo, Wilson chain, existing pilot rerun, or remote posting.",
+      "Same-model-family bounded review, not external refereeing."
+    ]
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "sympy": "1.14.0"
+  },
+  "reviews": [
+    {
+      "receipt_sha256": "183cb571d195a2838896a7d3b7903e994832991ebb0c702ce8a6987744426f77",
+      "role": "Analytic transfer/transport proof challenge",
+      "scope": "Full pinned source and analytical draft; source transport implementation inspected. No substantive defect found.",
+      "draft_sha256": "484f297fe31d364bfbee03d4de9a87816dde4c77d2c8cf207d0d277bc5df61ab",
+      "post_review_changes": "Exact C-squared table and numerical reproduction paragraphs added from separately verified records; analytical sections 1-4 unchanged."
+    },
+    {
+      "receipt_sha256": "ac36a5026b90b3c7881e548028b0ca66d0565ab86f328fa879cf62fc1a94ff0e",
+      "role": "Exact comparator code and numerical read-back",
+      "scope": "Final two rational scripts, one fresh replay each, byte-identical outputs; README sections5-6 checked.",
+      "draft_sha256": "32f17ec91cc309db6ae0004a53753e1db1262483614fd71ea559fe8f8a3563c3"
+    },
+    {
+      "receipt_sha256": "112d7e60decb0acdd555b41385fae16a0854d33c97c7e04dae7f9b9dd4e76faa",
+      "role": "Pinned-source rotor and independent marked angular integral",
+      "scope": "60 rotor settings, separate character commutator, three numerical negative controls and exact rational SU(2) transport control. No full 4D or chain run."
+    }
+  ],
+  "independence": "Same-family assistant review and separate mathematical recomputation; no external independent referee certification.",
+  "not_claimed": [
+    "A general formal proof checked by a proof assistant",
+    "Replay of source Lean receipts",
+    "Full four-dimensional sampler control or any Wilson Markov chain",
+    "Rigorous interval enclosure of rotor truncation/quadrature error",
+    "Thermal occupation certificate at matched couplings",
+    "Uniform complete-source Wilson score estimate",
+    "Continuum construction or infinite-volume Yang-Mills mass gap"
+  ],
+  "attribution": {
+    "system": "ChatGPT (GPT-6 Astra Pro)",
+    "research_direction": "Kirtus Johnson",
+    "operational_session_alias_is_not_an_additional_author": true
+  },
+  "private_development_records_retained": true
+}

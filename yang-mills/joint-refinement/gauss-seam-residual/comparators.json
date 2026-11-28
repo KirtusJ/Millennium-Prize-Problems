@@ -1,0 +1,88 @@
+{
+  "schema": "research.comparator-register.v1",
+  "date": "2026-11-28",
+  "target": "Correct transport, Gauss averaging and adjoint order for the finite-period Wilson twin residual.",
+  "reviewed_source": {
+    "repository": "KirtusJ/Millennium-Prize-Problems",
+    "commit": "f69e3d5615ece4087805bf49731f71b1f7ff2346",
+    "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/finite-time-residual/README.md",
+    "disposition": "Passes the scoped transport/seam analytic challenge; none of the deliberately false alternatives below is attributed to the reviewed source."
+  },
+  "candidates": [
+    {
+      "id": "joint_weighted_mark",
+      "statement": "Integrate the transported mark together with the raw transfer weight, then form the physical B*B trace.",
+      "status": "Derived under the finite-cutoff assumptions and reproduced in finite comparators.",
+      "evidence": ["README.md sections 1-4", "checks.json", "orientation_checks.json", "rotor_checks.json"],
+      "limits": "No uniform regulator or infinite-volume conclusion."
+    },
+    {
+      "id": "project_then_raw_mark",
+      "statement": "Multiply an already Gauss-projected kernel by the untransported raw pair mark.",
+      "status": "Rejected by an exact finite-group counterexample.",
+      "witness": "The sign-pair mark has correct vacuum and periodic value 1/4; this replacement gives 0.",
+      "evidence": ["README.md section 5", "checks.json"]
+    },
+    {
+      "id": "exchange_adjoint_order",
+      "statement": "Replace B*B beside the unmarked time factor by BB*.",
+      "status": "Rejected by exact finite-group and numerical rotor controls.",
+      "witness": "Nonsymmetric mark: vacuum values 0 versus 1; period-three values 9/14 versus 9/7.",
+      "evidence": ["README.md section 6", "orientation_checks.json", "rotor_checks.json"]
+    },
+    {
+      "id": "reverse_only_backward_arguments",
+      "statement": "Keep the forward central-first mark but reverse the backward mark's two arguments.",
+      "status": "Rejected as a different observable.",
+      "witness": "Produces M squared, rather than M* M or M M*; period-three value 9/28 instead of 9/14.",
+      "evidence": ["README.md section 6", "orientation_checks.json"]
+    },
+    {
+      "id": "flat_mark_average",
+      "statement": "Average the rotor mark over the relative angular gauge variable without the transfer weight.",
+      "status": "Rejected in the bounded numerical rotor comparison.",
+      "witness": "At beta 3.196581051, trial coefficient 1, period 5: about 0.8855194360 instead of 0.3035902354.",
+      "evidence": ["rotor_checks.json"],
+      "limits": "Floating-point quadrature is not an interval-enclosed infinite-series proof."
+    },
+    {
+      "id": "omit_relative_gauge_average",
+      "statement": "Fix the relative angular alignment in the rotor rather than performing the Gauss integral.",
+      "status": "Rejected in the bounded numerical kernel comparison.",
+      "evidence": ["rotor_checks.json"]
+    },
+    {
+      "id": "forward_transport_on_past_edge",
+      "statement": "Use L U_previous R* in place of L* U_previous R on the incoming temporal edge.",
+      "status": "Rejected by exact rational SU(2) covariance calculation.",
+      "witness": "Correct covariance residual is zero; the wrong formula has squared residual norm 1645551844096/377094453125.",
+      "evidence": ["README.md section 2", "rotor_checks.json"]
+    },
+    {
+      "id": "unbarred_complex_twin",
+      "statement": "Use the unbarred twin product as a squared residual norm for complex source and trial.",
+      "status": "Rejected analytically; the reviewed source already restricts to real fields.",
+      "witness": "For v=0 and g=i h, the unbarred product is minus h squared.",
+      "evidence": ["README.md section 6"]
+    },
+    {
+      "id": "unqualified_central_projection_removal",
+      "statement": "Remove the central Gauss projector without showing that the complete marked operator preserves the physical subspace.",
+      "status": "Not valid in general; valid for the invariant scalar residual treated here.",
+      "witness": "The missing term is Pi A* (I-Pi) A Pi, a nonnegative operator.",
+      "evidence": ["README.md section 3"]
+    },
+    {
+      "id": "matched_Wilson_mass_gap",
+      "statement": "Infer a uniform Wilson gap or controlled continuum limit from the seam identity and these finite comparators.",
+      "status": "Not established.",
+      "remaining": [
+        "Useful ground-occupation or finite-period error control at matched couplings.",
+        "Uniform estimates over the complete retained-source space.",
+        "Interacting continuum and infinite-volume obligations."
+      ]
+    }
+  ],
+  "review_independence": "Same-family delegated and separately recomputed checks; no external independent referee certification.",
+  "negative_outcomes": "Incorrect alternatives and negative individual twist contributions are retained. No failed scientific predicate was removed."
+}
