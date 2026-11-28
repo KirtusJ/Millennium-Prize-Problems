@@ -221,7 +221,7 @@ Hard cap, δ = π/4. Values are `sup_w sup_N ⟨n, H n⟩ / β` over the reachab
 | 2 | 7.29 (4.50) | 1.36 (0.983) |
 | 4 | 11.88 (4.39) | 1.96 (0.983) |
 | 6 | 21.82 (4.37) | 2.46 (0.983) |
-| 8 | 32.33 (4.37) | (not reached) |
+| 8 | 32.33 (4.37) | 2.89 (0.983) |
 
 Both stipulated expectations **failed**: below 1.2 at β = 16, and growth below a factor 2 at β = 1. The **pointwise** supremum grows with the strip length at both couplings, while the value at `w = 0` is constant. The maximum is attained at the corners, where every increment sits at the cap. There the chain of shared rungs is a single global constraint.
 
