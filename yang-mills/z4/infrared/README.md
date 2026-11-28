@@ -158,6 +158,10 @@ No statement, proof or number was changed, and no theorem, equation, figure or t
 
 Checked by calculation, then adopted: the cluster run covers cut-off 5, degree 10, beta 2 to 5 only; three rounded numbers had been stated as bounds (0.4020, 0.5110, 0.799847); the x-odd energies fall too (0.944, 0.674, 0.507 at beta 3, 4, 5); products of truncated multiplication matrices are not truncations of products, so the weights are not one-sided (the 4-dimensional counterexample was recomputed); the rate is from iterative solvers. New check `su2coarsecheck.py` (S14): generated space against exact-then-projected space, weight differs by at most 0.6 per cent in four cases, principal angles up to 0.69 rad. Remark 3.6(a) gained the sharper lower side (2a(1/gamma-1) <= ||G H^-1 G|| <= 2a(1/gamma-1/2)). Paper text, Table 10 caption and the S14 README corrected; the earlier README sentences are kept with the correction below them.
 
+## Three sites with a time step completed (28 November)
+
+`convexstep.py` was run again in full. It was stopped by the two-hour task limit after all but three cases (system B, a = 1/2): log `convexstep_run2_log_stopped.txt`. `convexstep_complete.py` computed the three missing cases with the same functions and evaluated D1, D2, D3 and X1 over both logs: all met, X1 as expected. Appendix E's item "three sites: incomplete" is replaced by the result: ratios 1.000 to 1.05 at a = 1 and 1.001 to 1.21 at a = 1/2. The status-table row now says "two and three sites". 49 pages, clean build.
+
 ## Corrections from the review of Propositions E.7 and E.8 by the other director (28 November)
 
 Review: `joint-refinement/nov28-restart/audit.md` (PR #35, OpenAI Codex). The displayed estimates of E.7 and E.8 survive it. Applied:

@@ -1444,7 +1444,7 @@ Proposition~\ref{p:onestep} & A gap in a box is equivalent to two regulator-unif
 Propositions~\ref{p:freecoarse}, \ref{p:freemix}, \ref{p:freer}, \ref{p:freeweight} & Free theory: coarse comparison; uniform mixing for factor two and for any factor; the fine detail bounded by the energy. \\
 Proposition~\ref{p:freeblock} & Free theory: a block average for which the first statement of Proposition~\ref{p:onestep} holds uniformly in the blocking factor and the side. \\
 Proposition~\ref{p:linesum} & Free theory: for sums of links along lines that statement is not uniform. \\
-Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex interaction: the first statement of Proposition~\ref{p:onestep} with the free constant, and the inequality of Hypothesis~\ref{h:mix} at the free rate. They use Pr\'ekopa's theorem, the variance inequality for log-concave measures and Kato's product formula as cited, none reread; the proofs were reviewed by a second system (Section~\ref{s:disc}). The first was tested on two and three sites, the second on two sites and incompletely on three. Not about a compact gauge group. \\
+Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex interaction: the first statement of Proposition~\ref{p:onestep} with the free constant, and the inequality of Hypothesis~\ref{h:mix} at the free rate. They use Pr\'ekopa's theorem, the variance inequality for log-concave measures and Kato's product formula as cited, none reread; the proofs were reviewed by a second system (Section~\ref{s:disc}). The first was tested on two and three sites, the second on two and three sites. Not about a compact gauge group. \\
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
 Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
@@ -2649,9 +2649,12 @@ computed value is what led to the statement about the free case in Proposition~\
 ratio of the best rate to $\gamma_0$ is $1.000000$ for $V=0$ and for $V=(\phi_1+\phi_2)^4$, between $1.01$
 and $1.06$ for the others at time step $1$ and between $1.04$ and $1.25$ at time step $\tfrac12$. For the
 double well in the fine direction it is $0.51$ and $0.39$.
-\item \emph{With a time step, three sites: incomplete.} The run was stopped early. The value for $V=0$ at
-time step $1$ agrees with $\gamma_0$ to eight figures and one quartic case gives $1.009$; the remaining
-three-site cases were not computed, and the supplement keeps the log of the interrupted run.
+\item \emph{With a time step, three sites} (on a coarser grid, tolerance $5\cdot10^{-3}$). The value for $V=0$
+agrees with $\gamma_0$ at both time steps, and for every convex $V$ the best rate is at least $\gamma_0$: the ratio
+lies between $1.000$ and $1.05$ at time step $1$ and between $1.001$ and $1.21$ at time step $\tfrac12$, the
+smallest being for $V=(\phi_1+\phi_2)^4$, a function of the block variable alone. A first run was stopped by
+a time limit before its last three cases; they were computed separately with the same functions, and both logs
+are in the supplement.
 \end{itemize}
 
 \emph{Abelian gauge fields with a convex interaction.} The two propositions apply as they stand to a
