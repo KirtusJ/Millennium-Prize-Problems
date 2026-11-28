@@ -1,0 +1,38 @@
+{
+  "reviews": [
+    {
+      "id": "g4axialshape",
+      "input_sha256": "f8da0af873d4d079c3f98d2b724dc20143b0e7c40901fb09e3edf6ad4dc85500",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "b6c8dccebd33cd336b227b05fbac0e25e1895329fc915511da7b13a33501ae48",
+      "child": "c0aa7fbc754b8d5c029aa8d2147ac718bf66b0ea3fab6717a7a7fa195e5563e8",
+      "reply": "The second-moment estimate survives for distinct time slices with the Wilson conditional law on the selected links. The \\(q-p-1\\) interior links occur only in the farther transport. No plaquette contains two of them, and \\(r\\le N/5\\) prevents wraparound from identifying them with endpoint links. Conditional independence therefore gives the stated power of \\(d\\) without any sign assumption. Adjoint transport preserves the norm, and Jensen gives the same bound for \\(A^2\\).\r\n\r\nThe one-link constant needs a check because a 4D link has six staples. At effective coupling \\(t\\le6\\beta\\), the adjoint mean has norm \\(I_3(t)/I_1(t)\\). The increasing ratios \\(R_\\nu=I_{\\nu+1}/I_\\nu\\) satisfy \\(R_\\nu'=1-(2\\nu+1)R_\\nu/t-R_\\nu^2\\), giving \\(R_\\nu\\le t/(t+\\nu+1/2)\\). Multiplying for \\(\\nu=1,2\\) gives the claimed \\(d\\).\r\n\r\nThe first open point is which set the killed operator retains. Markov and the union bound control entry into the exceedance set \\(B\\). Reversibility then bounds \\(\\|1_BP1_B\\|\\) by \\(3b^3h^3/\\tau^2\\). If the operator retains \\(B^c\\), the inference fails. Test it on \\(1_{B^c}\\): its Rayleigh quotient is at least \\(1-3b^3h^3/\\tau^2\\) whenever \\(B^c\\) has positive stationary mass."
+    },
+    {
+      "id": "g4mixshape",
+      "input_sha256": "e0e5dfed3088a4319ff80a56acbf3db721a1bc3d3f22f2a3d30c05670734efa3",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "06e3a6d18f189f81409b997c3bc6e74eb313da7cc825b323314d2d9a934796a8",
+      "child": "0297fa0ceb0d883c9a798b61ef2b5807bcd5aa6d862820671aae34249634229b",
+      "reply": "The block bounds survive for a positive self-adjoint centered transfer \\(M\\), with \\(A,D\\) the pure-sector compressions and \\(B\\) the cross block. The normalized gap matrix has identity diagonal blocks and off-diagonal blocks \\(-C,-C^*\\), so its lower spectral edge is \\(1-c\\). If the compressed gap is at least \\(g\\), then \\(I-M_W\\ge gI\\ge g\\,\\mathrm{diag}(I-A,I-D)\\), giving \\(c\\le1-g\\).\r\n\r\nThe binary example works with fair \\(H,X\\), \\(0<\\rho<1\\), and \\(Z_1\\) an independent fair sign with \\(Z_2=HZ_1\\). The centered transfer is \\(\\rho|H\\rangle\\langle H|\\). The projection onto functions of \\(X\\) and its orthogonal residual each carry half the squared norm of \\(H\\). Thus the pure norms are \\(\\rho/2\\) and the combined norm is \\(\\rho\\). For \\(k\\) iterates, replace \\(\\rho\\) by \\(\\rho^k\\).\r\n\r\nThe first open hypothesis is the \\(\\theta^2\\) loss bound. It needs a quantitative estimate connecting the discarded \\(V\\) sector to the Wilson transfer, uniform over the claimed \\(k\\) range. The parity example establishes a possibility. A discriminating Wilson control is to compare the two pure compressions and their joint compression at fixed volume and separation, after gauge projection, and separately measure the norm lost by discarding \\(V\\)."
+    }
+  ],
+  "lean": {
+    "source_sha256": "4769c317a01b8a7d4a926e689f679313f97d6309843207b96f177759ce8d3168",
+    "register": "763f83094253779ac5348b58b8eba61bda902281c610417b3581fe08914c2296",
+    "records": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "f6eea1631d1caf0914e78434646e3e0c353bed6de51ea6770efe1b1e5a006979",
+        "control_passed": true
+      },
+      {
+        "label": "negative_strict",
+        "exit_code": 1,
+        "output_sha256": "fc6958ff36d888a596dedd8bc8a1205e611fbcb07e78989d1881c997fd343669",
+        "control_passed": true
+      }
+    ]
+  }
+}
