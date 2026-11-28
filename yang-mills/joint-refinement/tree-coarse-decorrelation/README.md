@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Continuum calibration of the five-slice score.** In a massless Gaussian control, solving the Poisson equation on the retained shape alone understates the continuum score by exactly 5/37. The [simulation, figure and residual test](continuum-control/README.md) distinguish that bias from finite spacing, box size and sampling error, and give a conditional way to combine a trial current with Z4’s fine-detail bound.
+
 **Conditional temporal score.** The [exact score variance](temporal-score.md) is controlled by single-link innovations and the covariance of their conditional means. A conditioned transverse row has an explicit spatial decay bound at every coupling. The full score is uniformly bounded at strong coupling; collective fluctuations of the exterior remain open along matched refinement.
 
 **Weighted overlap under refinement.** The [scaled low-mode matrix](low-mode-overlap.md) has norm at least $cN-1$ at fixed physical scale. A local squared block field witnesses this in the interacting Wilson vacuum. The unscaled matrix is bounded at small fixed coupling and remains open along the growing-coupling trajectory.

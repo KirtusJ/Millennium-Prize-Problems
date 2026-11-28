@@ -1,0 +1,77 @@
+{
+  "scope": "Four model challenges via hosted PCP program coordinator and child supervisor with post-exit read-back. The scalar lemmas are checked in Lean. The Matched Wilson inequalities are conditional.",
+  "native_review_execution": false,
+  "independent_party_review": false,
+  "reviews": [
+    {
+      "id": "contscore",
+      "input_sha256": "b6b5aec87c6aca4f9180916d52b38d7df7bee06f32d927f1d88d744e508107b6",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "b825dfc06116246e158c943a6bc72265a6a16eb5b3a77bfd28c8a6641369cf2b",
+      "child": "afbc3f45a404ecb7849153346743a964c0bdd4f7053fecd4c0238a7132449aa1",
+      "verified": true,
+      "reply": "For each allowed lattice momentum, the stationary transfer process is \\(Q_{n+1}=rQ_n+\\epsilon_n\\), with independent innovations of variance \\(ar\\). The identity \\(r+r^{-1}=2+a^2\\omega_a^2\\) gives the stationary covariance \\(s=ar/(1-r^2)\\). The Jacobi mean has the stated signs and denominator.\r\n\r\nConditioned on the central slice, the two time branches are independent. On each branch the centered prediction is \\(((r+b)\\epsilon_1+\\epsilon_2)/d\\). Half the variance of their difference is therefore \\(arh\\). That difference is also independent of the central slice, so the gradient-weighted second moment factorizes. With the stated score normalization, \\(J/k=t^{-1}\\sum_j r_jh_j\\mathbb E[V_j^2]\\).\r\n\r\nThe inverse, including its factor of two on diagonal quadratics, and the gradient check out. The two-mode reduction is exact for the declared \\(g\\) under the free Gaussian inverse and projected score. There is no gauge projection for this scalar.\r\n\r\nThe first open point is the scope of the limit. \\(25/32\\) holds at fixed \\(m,L,j\\) as \\(a\\to0\\). It is not uniform across lattice momenta. As a discriminating control, take \\(ap\\to\\pi\\) at fixed \\(m\\). Then \\(b\\to2\\), \\(r\\to3-2\\sqrt2\\), and \\(h\\) tends to a different value.",
+      "disposition": "The antiperiodic zero-mode treatment and the signed local stencil were checked independently at all sites. The limit is only at fixed physical momentum, L and t. The quadratic source requires exactly two independent real modes."
+    },
+    {
+      "id": "contbias",
+      "input_sha256": "a9ee576f3080cc2c78274bd65287a4e9364cc56b433553775dec7803f845f59d",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "6126fc0f301cab5531c2de9b871044667a6a45cc161d122af2b4baff12a478b9",
+      "child": "c5168604abf142171c4823208966f9f7cd35eace67f878d39c381a9944e5695e",
+      "verified": true,
+      "reply": "The ratio \\(32/37\\) survives. It is the restricted-to-full **squared gradient energy** ratio, assuming \\(s_B^2=\\operatorname{Var}(B)=s_1+s_3\\) and the weighted Poisson generator has rates \\(\\lambda_i=1/s_i\\). Under these conventions, the conditional Dirichlet form on \\(B/\\sqrt{s_1+s_3}\\) is the standard Gaussian form times \\(\\sum_i p_i\\lambda_i\\). The centered quadratic source is therefore an eigenfunction of the restricted operator, even when the trial space includes all finite-energy functions of \\(B^2\\). At \\(m=0\\), the full and restricted energies are \\(37/(96\\lambda_1)\\) and \\(32/(96\\lambda_1)\\), respectively.\r\n\r\nThe first open hypothesis is the conversion \\(J/k=(25/32t)\\times\\text{energy}\\). The two-mode Gaussian calculation supplies neither that normalization nor its claimed validity on every retained field. Taking the continuum limit at fixed \\(L\\) first, the full gradient energy tends to \\(1/(4m)\\) as \\(L\\to\\infty\\) for \\(m>0\\), and grows linearly at \\(m=0\\). The centered quadratic has edge \\(2\\omega_1\\) in the free vacuum spectrum. A full-gap claim would require specifying the allowed sector, including any projection that excludes odd states.\r\n\r\nAs a control, compute \\(J/k\\) directly for the centered quadratic and quartic Hermite fields and compare each with its independently computed gradient energy.",
+      "disposition": "The five-slice transfer calculation gives 25/32 on these two low modes. A restricted test leaves an exact 5/37 score deficit after refinement at m=0. The lowest energy seen is explicitly identified as the even probe's edge."
+    },
+    {
+      "id": "contresid",
+      "input_sha256": "3e3251ec074f79df02aebe77c2ea0a4871ac6dc0dc67474b106948a59804f552",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "6b038a84a3dd23aea289f1d59fcff13965dfabd3d657e188a58a62aa3a998980",
+      "child": "dc93c8851ac24282da6e8f67fe55a231bef1057dd15c806d760696100f324cb4",
+      "verified": true,
+      "reply": "The residual signs and cross-product identity survive if the stationary chain uses the vacuum-transformed Wilson kernel and the tangent score of \\(c(X,Y)\\) is \\(\\beta\\Pi_XY\\). Differentiating the vacuum equation then gives the stated conditional mean. The weak residual gives a lower bound on squared error energy by Cauchy–Schwarz. Galerkin orthogonality alone gives no upper bound.\r\n\r\nThe first open hypothesis is the score normalization for the actual Wilson action and group metric. Check the coupling, quaternion trace convention, and tangent projection, with all gradients and norms in the same metric on the invariant sector. The upper bound requires the projected predictor covariance to have operator norm at most \\(d\\) for the stated summation, and a certified positive lower bound on the static spectrum supporting \\(r\\). The transfer eigenvalue in the vacuum equation cannot supply that gap.\r\n\r\nAt finite periodic time, the two neighbors are generally coupled by the rest of the loop. Center at the actual conditional means and the product still contains a conditional covariance. A discriminating control is to fix \\(X\\) and draw two independent neighbors from the vacuum transition, then compare with periodic estimates at increasing time extent. Use a dependence-aware upper confidence bound that includes numerical error before taking the square root.",
+      "disposition": "The tangent Wilson score and the spatial half-weight were derived from the same joint density. Gaussian quadrature checks the two-branch residual and a time-ring control detects the extra conditional covariance. No error bound is claimed for an interacting Monte Carlo point estimate."
+    },
+    {
+      "id": "absorbtrial",
+      "input_sha256": "70289008f158e430fa7d769b4fb53db4dac5f7f65d6cbd33bf35af11cc3bdcfb",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "2e2e7b17aa75b77740a447552b6a1a632d979d7b17d20f38c64986a3082fda45",
+      "child": "f07a657fd9788a11cda19abe9682d9fb6b52e34d49844b5b7844777a2869a4db",
+      "verified": true,
+      "reply": "The fixed-cutoff bound survives if \\(F\\) denotes the orthogonal projection onto the fine subspace and \\(K\\succeq\\delta F\\) is a quadratic-form inequality on the whole centered space. Conjugating by \\(K^{-1/2}\\) gives \\(\\|K^{-1/2}F\\|\\le\\delta^{-1/2}\\), even when \\(K\\) and \\(F\\) fail to commute. Taking the supremum over unit \\(g\\in\\operatorname{ran}C\\) then gives the stated bound. Uniformity would require cutoff-independent control of its right-hand side.\r\n\r\nThe first open hypothesis is the fine operator inequality if the physical estimate was checked only on fine vectors. A lower bound on the fine compression alone permits coupling to nearly null modes. Even granting the operator inequality, the trial and both residual bounds must hold for every centered coarse source. \\(CLv=g\\) gives \\(Cr=0\\), which leaves membership in \\(F\\) and the five-slice score unverified. The supplied argument gives no identity to check the sign or \\(1/k\\) normalization of the current estimate.\r\n\r\n**Discriminating control.** At fixed cutoff, on the centered gauge-projected space, check the smallest eigenvalue of \\(K-\\delta F\\) and the worst-case residual leakage outside \\(F\\) across coarse sources. Compare with the \\(Z_4\\) estimate only on matched subspaces and normalizations.",
+      "disposition": "The fine hypothesis is a whole-space operator inequality on the actual residual projection. Centering at fixed cutoff ensures finite norm before absorption; no uniform inverse is assumed. Membership, approximation quality and the implication for every retained source remain conditional."
+    }
+  ],
+  "lean": {
+    "source_sha256": "689e7273aebf22fe00316d2d932d7ad81e4b3fd40681fe35348b9e9f7041d727",
+    "mutations_sha256": "fe7023627b965560806b47857ef23346a0fd15a44192ab8716cd732b111981a5",
+    "register": "4fd3fa05db38659a1787a1c9f92efe4e9cd7fbb76c923adba3745aa18d429129",
+    "child_register": "7f50ba3e56c0714b43f901f00f437136079d4e908adafb60bf789c2496a11633",
+    "records": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "200a986d717a4afcf0bdcdf1d9354876092b0c155bd1a09fd9bc98cdb9ad3537",
+        "control_passed": true
+      },
+      {
+        "label": "negative_no_bias",
+        "exit_code": 1,
+        "output_sha256": "ec5aae2d973154d88de871422fdae9cee20322145313d2c2799b57d129283f56",
+        "control_passed": true
+      }
+    ]
+  },
+  "render": {
+    "engine": "Native PCP OS Rust Plotters host",
+    "commit": "e8d62e4b00b7bcb404b67fbba9151c50814f1d70",
+    "instrument": "visualization.ranges",
+    "svg_sha256": "697247f95c73662c5a3e41ee015557ed3c2fcbb380c484ac3f1a7e5498bc5d06",
+    "canonical_plot_sha256": "a99f3cae131d44c7742d844d26491bdeab52abfd393115c5cdb6e276b0434e4b",
+    "rendered_rows": 10,
+    "svg_bytes": 4143,
+    "match": true
+  }
+}
