@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Conditional temporal score.** The [exact score variance](temporal-score.md) is controlled by single-link innovations and the covariance of their conditional means. A conditioned transverse row has an explicit spatial decay bound at every coupling. The full score is uniformly bounded at strong coupling; collective fluctuations of the exterior remain open along matched refinement.
+
 **Weighted overlap under refinement.** The [scaled low-mode matrix](low-mode-overlap.md) has norm at least $cN-1$ at fixed physical scale. A local squared block field witnesses this in the interacting Wilson vacuum. The unscaled matrix is bounded at small fixed coupling and remains open along the growing-coupling trajectory.
 
 **Physical change in a shape prediction.** The [Wilson endpoint-current argument](one-step-current.md) gives a coefficient of one half after projecting away a specified finite-dimensional part of the shape prediction at each cutoff. It gives an explicit one-slice test for the omitted directions. A configuration with one central link rules out positive pointwise curvature of the full vacuum slice even at vanishing retained field for $\beta>1$.

@@ -1,0 +1,163 @@
+{
+  "scope": "Four bounded hosted challenges administered by the program coordinator and child supervisor with post-exit read-back. Two Lean comparison lemmas and one mutation were checked.",
+  "native_execution": false,
+  "independent_party_review": false,
+  "reviews": [
+    {
+      "id": "scorestaple",
+      "input_sha256": "5aebf1b32af706fd7c00edacb7175298163bbcfc0a6aad8daad2c6ccd38c7173",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "3929d005fe352ce097c5ae0d4a4ff431b0ec189b88f7b6a90b66b097db7c3e2b",
+      "verified": true,
+      "child": "9e167634792e0a4cf26a7664ac936786e85d64225d5225f5904131a4a517ef89",
+      "reply": "The variance split survives for the stated single-link conditionals and a spatial plaquette graph of maximum degree 12, almost surely in \\(X\\). Freezing \\(X\\) fixes \\(V(X)\\). A proper 13-coloring gives \\(R\\le13D\\) by Cauchy–Schwarz, and each color block contributes at most \\(I\\) to \\(D\\) by conditional independence and total variance. Hence\r\n\\[\r\nJ=I-2D+R,\\qquad D+J\\le I+12D\\le157I.\r\n\\]\r\n**The first error is 144.** The displayed bounds give \\(J\\le144I\\), with one additional \\(D\\) in the combined bound. Off-graph covariance equality and \\(D\\le\\beta^2\\sum_e|V_e|^2\\) both follow from conditional centering and unit-radius Haar coordinates.\r\n\r\nAt fixed \\(\\beta>0\\), the bounded tilt gives \\(D\\ge e^{-12\\beta}\\beta^2\\sum_e|V_e|^2\\) by Haar variance on the unit \\(S^3\\) and density comparison. This supplies a necessary local-cost bound at fixed coupling. No cutoff family, gauge-projection identity, or limit order is specified, and the lower bound deteriorates as \\(\\beta\\) grows.\r\n\r\n**Discriminating control:** On a small lattice, compute \\(D,I,J,R\\) from the same conditional law and test \\(D+J\\le144I\\) directly. A violation would distinguish a false bound from a missing proof.",
+      "disposition": "The combined upper constant is 157. The factor 144 bounds J alone by this argument. The local Haar variance has factor 1/4. The separate radial proof supplies the polynomial lower floor; the text does not assume an exponential tilt comparison suffices at growing beta."
+    },
+    {
+      "id": "scorecurrent",
+      "input_sha256": "ca329c962c3c3015056b0062d0c26f4506b780975a88c0aca5aadcc342b526af",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "6b9d5aaec94e90c94cf7322cb14198c9ec56ede79d3fa2e0ea2e0c4cba53ae0d",
+      "verified": true,
+      "child": "f86ea08e2dc2da08b92eda4be71c605d885f2d3399f46d11e1e5e6f575a62d35",
+      "reply": "The conditional identities survive. From \\(E[b_x\\mid Y]=0\\) and \\(E[z\\mid X]=0\\), one gets \\(E[z\\mid Y]=Sg\\) and \\(t^*z=Sg\\). For a reversible transfer operator, \\(t^*t=1-S^2\\). The projection identity follows if the displayed inverse is defined on \\(Sg\\). Centering alone does not establish that domain condition. The spectral term gives a necessary bound. Sufficiency also requires control of the residual.\r\n\r\nThe first open step is the mixed-term identity. Ambient positivity gives the claimed sign **if** \\(S\\) acts positively on every component used in that identity. The identity itself requires deriving the cross term \\(-E[b_xb_y]\\) from the reversed current. Joint gauge invariance does not justify projecting each component before contraction. Given the identity and sign, \\(1+I\\le\\mathrm{cost}\\le2(1+I)\\) for unit \\(g\\), which gives the stated boundedness equivalence for \\(k\\ge1\\).\r\n\r\nThe Poincaré bound requires the curvature estimate uniformly in the pinned future cutoff and convergence of the conditional second moments. For the unit round quaternion sphere, the squared gradient of \\(v\\cdot y\\) is at most \\(|v|^2\\).\r\n\r\n**Control.** At finite cutoff, compare \\(-E[b_xb_y]\\) with the ambient quadratic form and its componentwise gauge-projected value using a nonzero gauge-covariant \\(V\\).",
+      "disposition": "The compact positive centered inverse exists at each finite regulator. The joint integration by parts contracts the ambient unprojected kernel, which is positive by the exponential dot-product expansion. The pinned half-chain proof fixes the initial slice before taking the time limit. The electric-rotor control quantifies the loss from projecting components separately."
+    },
+    {
+      "id": "scorefloor",
+      "input_sha256": "22cec3ea7402211613c9e75be661e548c871825c63aba8697ebf15076ccb86b7",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "23915f8cb25995abd1bc58cd947eb27c4237a324fbd5d7d5ccff017f721591f1",
+      "verified": true,
+      "child": "56d30a6f01a1e0cb13db3c127f293b90d57f2d1251fffb426e8ac81fe6fdb1f8",
+      "reply": "The covariance floor survives for \\(t\\ge0\\). Haar covariance is \\(I_4/4\\), and the density comparison transfers to variance via \\(\\operatorname{Var}(X)=\\inf_a\\mathbb E(X-a)^2\\). For \\(t\\ge1\\), the normalization bound is \\(2\\sqrt\\pi<4\\), both interval probabilities are uniformly positive, and the two-copy argument gives the radial \\((1+t)^{-2}\\) floor. Axial symmetry removes mixed covariances, and the transverse floor is stronger, of order \\((1+t)^{-1}\\).\r\n\r\nThe first open hypothesis is the coefficient map in the single-site score. The covariance lemma controls the squared norms of its affine coefficients. To obtain \\(\\|V\\|^2\\), prove a uniform lower bound for that map on the gauge-projected space, including spatial shifts and the chosen norm normalization. A shift preserves norm by itself. A sum or difference of shifts can have a kernel.\r\n\r\nThe color bound also needs justification. Conditional independence within a color gives the desired variance comparison for an additive score. For independent Rademacher sites, their product has variance one and summed single-site conditional variances equal to the number of sites.\r\n\r\nAs a discriminating control, compute the smallest singular value of the projected coefficient map across volumes, including zero momentum. The claimed \\(O(k)\\) necessity requires volume-uniform constants before taking limits.",
+      "disposition": "The temporal kernel is linear in each ambient endpoint quaternion when differentiated once. Its coefficient is exactly beta times the tangent V_e(X), without shifts; for beta>0 the coefficient map divided by beta is the isometry of the product tangents into their ambient Euclidean space. Color variance is used on the additive score with X fixed."
+    },
+    {
+      "id": "scorerow",
+      "input_sha256": "f92fb932307c444c1205eb1ae8a1a04324a70354aefbe649fbf9542b495f4cb4",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "c0ffed50877dfeca09bc5426ea99ddff09995dbc58b0478cd9de063d7e48a769",
+      "verified": true,
+      "child": "5305e2d3bbda6635280e3b39e8372affe50f493b4cd3f6572de3ff43f8fbcdea",
+      "reply": "The conditional row estimate survives for \\(\\beta\\ge0\\) if the conditioning leaves exactly one Wilson bond per adjacent pair and the linear-test coefficients are fixed by the conditioned data. For unit spins, comparing two transition inputs gives log likelihood-ratio oscillation at most \\(4\\beta\\). The common positive message cancels, and the resulting TV bound is \\(\\tanh\\beta\\). Oscillation contraction and Grüss give the stated covariance constant. The two-sided row sum is \\((1+q)/(1-q)=e^{2\\beta}\\).\r\n\r\nThe first open hypothesis is the conditioned geometry and observable. A proper \\(k\\)-cycle coloring must separate neighbors across the seam, and both \\(j\\)-cycle cuts must leave only one-site boundary factors. Verify this with the actual time-endpoint identifications and plaquette multiplicities. Also verify that any gauge projection leaves the test coefficients fixed under row resampling.\r\n\r\nFor positive \\(\\beta_N\\) in the stated window, \\(q^m\\le \\exp(-\\alpha N^{2\\epsilon})\\) dominates the prefactors. At \\(\\beta=0\\) the unnormalized tail vanishes, while the ratio needs a convention. The estimate also gives uniform conditional exponential decay on bounded coupling intervals. Prediction variance remains open.\r\n\r\nA discriminating control is to condition a small lattice explicitly and enumerate the surviving factors at both cuts, the periodic seam, and the time endpoints.",
+      "disposition": "The independent directions are transverse rows of parallel links. Adjacent selected variables share exactly one face, and the two time-endpoint terms are one-site weights. The cuts remove both periodic bonds between halves. The tests enumerate odd and even seams and exercise nonuniform messages. The paper makes the logarithmic rate an explicit hypothesis."
+    }
+  ],
+  "lean": {
+    "source_sha256": "5bb40f3dc53b63092e91d53904b8980220da0fcf0c9b730d9831874bec8dcabe",
+    "mutations_sha256": "c289f39e4fbc1d961b306f183a44b3d9ba14ef5e251798837a1b0a60e7d3b16d",
+    "register": "f37803601e55b617898fc0b2c3207f4579ac894ec2446b58289ec32f6ed41a8e",
+    "child_register": "cca23ee5b2b7c22716ee9582f9b64e03f830a6b8a5c7280c61f13d18d0715dc6",
+    "records": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "af6eca80ff1c6f8bfe0f65f1bd907e0a0cbd17c3fcf08e4aec0495477ba5ab71",
+        "control_passed": true
+      },
+      {
+        "label": "negative_smaller_color_bound",
+        "exit_code": 1,
+        "output_sha256": "6c1829de3b446f2cf13172f084cdfbfdbec7b1114122b0e1b7dc4963a6041e35",
+        "control_passed": true
+      }
+    ]
+  },
+  "controls": {
+    "three_link_wilson": [
+      {
+        "beta": 0.3,
+        "leaf_covariance": 0.0010764166269565361,
+        "equal_opposite_variances": [
+          0.45661587237009355,
+          0.45231020580195463
+        ]
+      },
+      {
+        "beta": 3.49,
+        "leaf_covariance": 0.0011770017064295008,
+        "equal_opposite_variances": [
+          0.09423879697999803,
+          0.08953079160349901
+        ]
+      },
+      {
+        "beta": 8,
+        "leaf_covariance": 0.0005685070063948028,
+        "equal_opposite_variances": [
+          0.042803597045382995,
+          0.04052956581046129
+        ]
+      }
+    ],
+    "electric_rotor": [
+      {
+        "beta": 0.1,
+        "score": 0.00020824658199510552,
+        "physical_part": 0.00015621745469919626,
+        "mixed": 0.006250867513382279,
+        "component_projection_loss": 5.783422548522749e-7
+      },
+      {
+        "beta": 3.49,
+        "score": 0.1793246775117463,
+        "physical_part": 0.1533443237885857,
+        "mixed": 0.2394509042468731,
+        "component_projection_loss": 0.014217269497915387
+      },
+      {
+        "beta": 32,
+        "score": 2.542675070541939,
+        "physical_part": 2.502341852479137,
+        "mixed": 2.5872080707122307,
+        "component_projection_loss": 0.3914720471414873
+      }
+    ],
+    "scaled_link_floors": [
+      0.25,
+      0.8869032136125994,
+      1.807408879384469,
+      1.569052675106224,
+      1.5087715980209575,
+      1.5021961881054446
+    ],
+    "conditional_graph": {
+      "variance": 0.32275824213726007,
+      "local": 0.23734184075064818,
+      "predicted": 0.14855741633195343,
+      "nonneighbor_covariance": 0.13400490915572075
+    },
+    "row_geometry": [
+      {
+        "side": 5,
+        "classes": 18,
+        "row_bonds": 225
+      },
+      {
+        "side": 6,
+        "classes": 12,
+        "row_bonds": 432
+      },
+      {
+        "side": 9,
+        "classes": 18,
+        "row_bonds": 1701
+      }
+    ],
+    "tilted_rows": [
+      {
+        "beta": 0.3,
+        "smallest_tv_margin": 0.0006105993768004654
+      },
+      {
+        "beta": 2,
+        "smallest_tv_margin": 0.265603619576386
+      },
+      {
+        "beta": 6,
+        "smallest_tv_margin": 0.09718421288657797
+      }
+    ]
+  }
+}
