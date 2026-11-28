@@ -209,3 +209,25 @@ At weak coupling the wall is invisible. At strong coupling it costs a bounded fa
   5. Knots are then jumps of the second derivative only. Brascamp–Lieb applies almost everywhere after mollification, with `∇²Φ_ε ≥ H_Λ * ρ_ε`.
 
   This would settle the regularity hypothesis for strips. For general 2-d and 3-d graphs it would need the same "one private smoothing integral per plaquette direction" structure, which is not established here.
+
+## 8. Volume dependence of the refined constant (1 × n strips; 28 November)
+
+**`stripcurv_v2.py`** (log `stripcurv_v2_log_stopped.txt`). Stopped by the two-hour task limit before its smooth-Wilson cases at `n = 8` and at β = 16, so no result file was written. Theory already bounds the curvature of those cases by β. The controls S1 (free: 4.000000 at `n = 2, 4`) and S2 (agreement with `gaugestep2.py` to five figures at `w = 0`) are met.
+
+Hard cap, δ = π/4. Values are `sup_w sup_N ⟨n, H n⟩ / β` over the reachable cube `|w_i| ≤ 2δ` (corners, centre and 200 random points), with the value at `w = 0` in brackets:
+
+| n | β = 1 | β = 16 |
+|---|---|---|
+| 2 | 7.29 (4.50) | 1.36 (0.983) |
+| 4 | 11.88 (4.39) | 1.96 (0.983) |
+| 6 | 21.82 (4.37) | 2.46 (0.983) |
+| 8 | 32.33 (4.37) | (not reached) |
+
+Both stipulated expectations **failed**: below 1.2 at β = 16, and growth below a factor 2 at β = 1. The **pointwise** supremum grows with the strip length at both couplings, while the value at `w = 0` is constant. The maximum is attained at the corners, where every increment sits at the cap. There the chain of shared rungs is a single global constraint.
+
+**`stripbulk.py`** (running). It allows at most `k` increments at the cap, with the rest in `[−3/√β, 3/√β]`. At β = 16:
+- `k = 0`: 1.002, 1.020, 1.022, 1.022 for `n = 2, 4, 6, 8`, i.e. uniform;
+- `k = 1`: 1.16 to 1.32;
+- `k = 2`: 1.36, 1.54, …
+
+**Reading.** Uniformity fails for the crude pointwise bound but holds where the increments are typical. The ess sup in §7 is taken over the slice `x`, against the conditional law of `Y`, not over all increments. What would settle it is a bound on `E[⟨n, H_Λ(Y−x) n⟩ | X = x]` that is uniform over `x` in a bulk of bounded action. G4's large-field killing (`outer-return.md`) is the natural way to dispose of the rest. Not done.
