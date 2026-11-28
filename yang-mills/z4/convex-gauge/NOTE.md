@@ -146,3 +146,46 @@ Reading:
 - So, for these sizes, the uniformity hypothesis of §1 holds numerically for both maps. Larger `m` was not reached: dense linear algebra, `L ≤ 12`.
 
 The docstring's description of the twice weights is garbled. The code uses the product over the three axes of `t = box_r * box_r / r²`, divided by `r`. The overall constant does not affect `N`. The text is kept as committed.
+
+## 7. Refined step (c): only the gauge-projected time-like curvature matters; the hard time-like cap
+
+**Statement.** Keep the setting of §1, but drop the upper bound `ψ'' ≤ c₂`. Keep the lower bound in the form "`e^{−ψ}` is `e^{−c₁s²/2}` times a log-concave function". A hard cap `ψ = +∞` outside `[−δ, δ]` is now allowed. Let
+
+`Λ(w) = ∫_{im d} ∏_ℓ e^{−ψ((w + u)_ℓ)} du`, for `w ∈ T`,
+
+the density on `T` of the gauge-projected time-like increment. `Λ` is log-concave by Prékopa. Suppose `−log Λ` is C² on the interior of its support, and write `H_Λ = −∇² log Λ ≥ 0`. Then
+
+`I − A² ≥ (1 + z')^{−1} (I − P)`, with `z' = ‖M‖ · ess sup_x sup_{n ∈ N, |n| = 1} E[⟨n, H_Λ(Y − x) n⟩ | X = x]`,
+
+and `M = (2ω̃_N)^{−1}` as in §1.
+
+**Proof of (c').** For `x, y ∈ T`, `T(x, y)Ω(y) = e^{−W(x)/2} Λ(y − x) G(y)`, with `G = e^{−W/2}Ω`. So `p(y | x) ∝ Λ(y − x) G(y)` on `T`, and `−log G` is convex, with Hessian at least `ω̃ + K/2 > 0` by (a). Differentiating under the integral sign,
+
+`⟨v, ∇h(x)⟩ = −Cov( ⟨v, ∇log Λ(Y − x)⟩, g(Y) | X = x )`.
+
+Let `Φ = −log p(· | x)`, so that `∇²Φ = H_Λ(y − x) + ∇²(−log G) ≥ H_Λ(y − x)`, and `∇²Φ > 0`. Brascamp–Lieb gives
+
+`Var⟨v, ∇log Λ(Y − x)⟩ ≤ E⟨H_Λ v, (∇²Φ)^{−1} H_Λ v⟩ ≤ E⟨v, H_Λ v⟩`.
+
+The last step holds because `∇²Φ ≥ H_Λ ≥ 0` implies `H_Λ^{1/2} (∇²Φ)^{−1} H_Λ^{1/2} ≤ I`. Only `v = M^{1/2}w` with `w ∈ N` enters. Then (d) as before.
+
+The refinement is never worse than §1. If `ψ'' ≤ c₂`, then `H_Λ = E[∇²Ψ] − Cov(∇Ψ) ≤ c₂` on `T`, where `Ψ` is the integrand's potential.
+
+**Consequence: the fully compact capped U(1) model.** Take all plaquettes, spatial and time-like, capped at `δ < π/3`, with Wilson weights inside the cap. By the lift argument of §2 this compact model is exactly the lifted model with hard caps: two lifts of `y` differing by `γ ∈ Γ` cannot both be compatible with time-like plaquettes in `[−δ, δ]`, because `|Cγ| ≤ 6δ < 2π` forces `Cγ = 0`. So it satisfies the `I − A²` inequality with `z'`, whenever `−log Λ` is C² and `z'` is finite. The energy form still needs `A ≥ 0`.
+
+**Uniformity: not proved.** Whether `sup_x E[⟨n, H_Λ n⟩]` is bounded uniformly in volume is not proved. Heuristically, at weak coupling the walls lie many standard deviations out, and `H_Λ ≈ β`. The test agrees.
+
+**Test** (`gaugestep2.py`, `gaugestep2_result.txt`, rerun byte-identical; predicates fixed first).
+
+- **G1, free control.** `z' = c₁‖M‖` to relative 5·10⁻⁵.
+- **G2, log-concavity check.** `Λ` is log-concave in all 12 cases (smallest eigenvalue of `H_F` positive).
+- **G3, the statement.** Met in all 12 cases (capped Wilson and hard cap; β = 1, 4, 16; δ = π/4, π/3).
+
+| case | `sup_x E⟨n, H_Λ n⟩ / β` | `γ_opt · (1 + z')` |
+|---|---|---|
+| capped Wilson, all six cases | 0.75 to 0.98 (better than `c₂ = β`) | 1.17 to 1.26 |
+| hard cap, β = 1 | 5.1 (π/4), 3.1 (π/3) | 2.03, 1.87 |
+| hard cap, β = 4 | 1.68 (π/4), 1.22 (π/3) | 1.32, 1.33 |
+| hard cap, β = 16 | 1.005 (π/4), 0.977 (π/3) | 1.19, 1.26 |
+
+At weak coupling the wall is invisible. At strong coupling it costs a bounded factor in this model.
