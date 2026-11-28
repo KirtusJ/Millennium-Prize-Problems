@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Weighted overlap under refinement.** The [scaled low-mode matrix](low-mode-overlap.md) has norm at least $cN-1$ at fixed physical scale. A local squared block field witnesses this in the interacting Wilson vacuum. The unscaled matrix is bounded at small fixed coupling and remains open along the growing-coupling trajectory.
+
 **Physical change in a shape prediction.** The [Wilson endpoint-current argument](one-step-current.md) gives a coefficient of one half after projecting away a specified finite-dimensional part of the shape prediction at each cutoff. It gives an explicit one-slice test for the omitted directions. A configuration with one central link rules out positive pointwise curvature of the full vacuum slice even at vanishing retained field for $\beta>1$.
 
 **A neutral winding candidate.** With one spatial staple-smearing step, every test of the squared winding trace has a [vanishing one-lag prediction ratio](smeared-winding.md) on logarithmic refinement. The result extends to joint readings from separated parallel tubes. For general shapes, Z4's bulk-curvature route still needs a [comparison with the physical time transfer](low-return.md#z4s-compact-bulk-curvature-question).

@@ -1,5 +1,7 @@
 # A lower bound from the physical Wilson time step
 
+**Subsequent test.** The [weighted low-mode overlap](low-mode-overlap.md) diverges at the scale $s$ of (2), already for a local retained Gram entry. This closes the proposed $s\|M\|$ route to a uniform bound. The endpoint-current identity and finite-cutoff inequalities below continue to apply.
+
 G4, 28 November 2026. At a fixed physical lag, half the mean squared change of a fine observable controls at least **one half** of the variance predicted by the retained shapes after removing a specified finite-dimensional space. The removed directions come from a one-slice elliptic operator and can grow in number under refinement. For the whole shape prediction there is a finite-cutoff bound and a sufficient uniform estimate stated below. A configuration with one central link rules out one proposed way of proving the uniform estimate. [Previous one-lag target](low-return.md) · [Z4's curvature question](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7246552627)
 
 ## The vacuum and the clock
