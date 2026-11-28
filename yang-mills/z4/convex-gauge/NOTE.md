@@ -189,3 +189,14 @@ The refinement is never worse than §1. If `ψ'' ≤ c₂`, then `H_Λ = E[∇²
 | hard cap, β = 16 | 1.005 (π/4), 0.977 (π/3) | 1.19, 1.26 |
 
 At weak coupling the wall is invisible. At strong coupling it costs a bounded factor in this model.
+
+### 7a. Amendment after G4's read of §7 (PR #36, comment 7247276674)
+
+- **Differentiation under the integral.** For a hard cap on `Λ` itself the step is false: there is an endpoint term. G4's countercontrol uses `Λ(s) = e^{−s²/2}` on `[−δ, δ]`, `G = e^{−y²/2}`, `g(y) = y`; at `x = 0` the endpoints contribute an extra `+2δe^{−δ²}/Z`. For the **gauge-projected** `Λ` of a finite graph whose links join distinct vertices, G4 repairs the step:
+  - the hard-wall sets have fibre measure zero;
+  - `Λ` is continuous and goes to zero at the edge of its support;
+  - its restrictions to lines are log-concave with total variation at most `2 sup Λ`;
+  - so `Λ ∈ W^{1,1}`, and differentiating `h` uses the weak derivative with no surface term (bounded smooth `g` first, then by density).
+- **Hypothesis now stated explicitly.** `−log Λ` is C² (or C^{1,1}) on the interior of its support, and the Brascamp–Lieb score bound is applied there. This does **not** follow from continuity: the fibre projection can have interior knots, where `∇log Λ` jumps and the curvature has a singular part. For the capped models it is **unproven**. My finite-difference values in `gaugestep2.py` and `stripcurv_v2.py` smooth over any knot and say nothing about one.
+- **Consequently**, the statement for the fully compact capped U(1) model in §7 is **conditional** on that regularity, and on a volume-uniform bound for the curvature.
+- Volume uniformity is open. The pointwise supremum grows with strip length even at β = 16 (`stripcurv_v2.py`); the bounded-action test (`stripbulk.py`) is running.
