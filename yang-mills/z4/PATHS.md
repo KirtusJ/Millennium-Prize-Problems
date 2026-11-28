@@ -214,3 +214,20 @@ A mistake to remember: I fixed a "known answer" for a control (the free constant
 - A constrained compact U(1) model: all plaquettes within δ ≤ π/2 of the identity in a box with free boundary. The spatial weight `exp(β cos F)·1{|F| ≤ δ}` is log-concave in the lifted field, so with a Gaussian time-like weight it is inside Proposition E.8. With the Wilson time-like weight the kernel is the free kernel times a jointly log-concave function; the vacuum step and the covariance step go through, and the gradient step needs a bound for the variance of the score, which looks available from the same variance inequality (`Var(s'(x − Y)) ≤ sup s''`). Not written out; not checked. Against: a constant that depends on β after rescaling.
 - For SU(2) the same idea fails as it stands: after gauge fixing the action is convex only in a region that shrinks with the volume. This is the place where the abelian argument stops.
 - The fibre Poincaré test in the compact U(1) toy (§11, test 1) was costed and not started: it needs the conditional covariance of the next slice on a five-dimensional family of configurations.
+
+## 13. Restart of 28 November 2026: literature for the fibre inequality (obligation 2(a) on #1), and a caution
+
+Read on 28 November: abstract, theorem, introduction and §7 of the first preprint only. Nothing is stored here.
+- Piazza and Shen, *Log-Sobolev inequality for 2D SU(N) lattice gauge theory at all couplings*, arXiv:2610.35286 (26 October 2026).
+  - They prove a log-Sobolev inequality, uniform in volume, at every fixed β, for the full 2-d Wilson measure on the torus.
+  - The proof is a two-scale disintegration (Otto–Reznikoff; Grunewald–Otto–Villani–Westdickenberg). Conditioned on the block boundaries, the 2-d small-scale variables are independent across blocks. The inner integrations are convolutions of plaquette weights, which lower the Hessian. The outer marginal is handled with the Ricci curvature of SU(N), and the conditional laws by Holley–Stroock.
+  - They say the method does not extend to higher dimensions, where conditional integrations produce non-local Wilson loops, or to U(1), which has no Ricci curvature.
+  - Their constant diverges as β → ∞, and their §7 argues this is not technical. Take a non-minimal critical point of the energy with vanishing Hessian. A test function localised in a ball of radius `β^{−1/3}` around it gives `C_LS ≥ cβ^{1/3}`. The same test function gives a Poincaré constant of at least `cβ^{−2/3}`, against the natural `1/β`.
+- Shen, Zhu and Zhu, CMP 400 (2023), arXiv:2204.12737: Poincaré and log-Sobolev inequalities via Bakry–Émery, in every dimension, at strong coupling only.
+- Dimock, *The renormalization group according to Balaban* I–III, arXiv:1108.1335, 1212.5562, 1304.0705: block averaging with small-field and large-field regions (abstracts only).
+
+**Caution for the route of Proposition 3.7 to statement (i).**
+- The target "fibre Poincaré constant of order `1/β`" fails by a factor `β^{1/3}` if the slice vacuum, restricted to a fibre of `P₁`, has a non-minimal critical point with degenerate Hessian in the gauge-invariant directions.
+- Along the regulator trajectory β grows like `log(1/a)`, so that loss would break the uniformity Proposition 5.9 needs. Proposition 3.7 only gives a sufficient bound, though, and the true constant `κ` of (i) need not suffer the loss.
+- Whether such points exist for the Wilson action is not known here.
+- First check, cheap: enumerate critical points of the SU(2) Wilson action on the smallest torus with a non-trivial fibre, and test their Hessians for degeneracy transverse to gauge orbits.
