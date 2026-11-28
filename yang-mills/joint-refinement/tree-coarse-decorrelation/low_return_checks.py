@@ -99,8 +99,25 @@ def rare_event():
     print("Rare event: uniform endpoint entry bound with a divergent deep-infrared return.")
 
 
+def fixed_curvature_control():
+    # Reflecting heat in the CDF coordinates of a fixed truncated Gaussian.
+    x, weights = np.polynomial.legendre.leggauss(40)
+    density = np.exp(-x**2 / 2)
+    weights = weights * density / (weights @ density)
+    endpoint = math.erf(1 / math.sqrt(2))
+    cdf = np.array([(1 + math.erf(v / math.sqrt(2)) / endpoint) / 2 for v in x])
+    modes = np.sqrt(2) * np.cos(np.pi * cdf[:, None] * np.arange(1, 4))
+    np.testing.assert_allclose(weights @ modes, 0., atol=1e-13)
+    np.testing.assert_allclose(modes.T @ (weights[:, None] * modes), np.eye(3), atol=1e-13)
+    deficits = [-math.expm1(-speed * math.pi**2) for speed in (1e-2, 1e-4, 1e-6)]
+    assert deficits[-1] < 1e-5 and deficits[0] > .09
+    print("Fixed slice curvature and fine-detail gap; retained deficits at unit lag:",
+          ", ".join(f"{d:.7g}" for d in deficits))
+
+
 if __name__ == "__main__":
     homogeneous_and_twists()
     dyadic_weights()
     event_and_mixture()
     rare_event()
+    fixed_curvature_control()

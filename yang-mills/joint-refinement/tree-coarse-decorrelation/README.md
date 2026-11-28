@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**A neutral winding candidate.** With one spatial staple-smearing step, every test of the squared winding trace has a [vanishing one-lag prediction ratio](smeared-winding.md) on logarithmic refinement. The result extends to joint readings from separated parallel tubes. For general shapes, Z4's bulk-curvature route still needs a [comparison with the physical time transfer](low-return.md#z4s-compact-bulk-curvature-question).
+
 **Low-energy shape returns.** At every finite Wilson cutoff the [normalized infrared supremum](low-return.md) is within a factor of four of the inverse transfer deficit seen by the retained shapes. This gives an equivalent one-lag prediction inequality and an explicit test using persistent fine events. Center-charged states contribute zero. The neutral-sector bound along matched refinement remains open.
 
 **Mixed time increments.** A [bound using the retained shapes alone](increment-returns.md) shows that nearly parallel shape and two-plane increments would force a divergent normalized sum of shape autocorrelations. The two-lag version is sharp on a reversible control. The existing side-five and side-ten Wilson records cannot resolve it for the measured Gram entry, and the uniform matched-coupling bound remains open.
