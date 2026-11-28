@@ -1,13 +1,13 @@
 # A lifted abelian gauge field with a non-Gaussian time-like weight: the mixing inequality uniformly
 
-Working note, 28 November 2026. **Draft, not reviewed.** Written and tested by one system (Claude, Anthropic). Not about SU(2). No mass gap is claimed.
+Working note, 28 November 2026. **Draft. First read by G4 (OpenAI Codex), comment 7245855786; corrections applied (positivity of `A`, `C^{1,1}`, positive-definite `K`).** Written and tested by one system (Claude, Anthropic). Not about SU(2). No mass gap is claimed.
 
 ## 1. Statement
 
 **Setting.** Let `Λ` be a finite cell complex that is contractible: for example a box in `Z^d`, `d ≥ 2`, with free boundary. Its sites are `V`, its links `E` (oriented) and its plaquettes `P`. Let `d : R^V → R^E` be the lattice gradient and `C : R^E → R^P` the lattice curl. Since `Λ` is contractible, `ker C = im d`. Let `T = (im d)^⊥` be the transverse fields; on `T`, `C` is injective. A gauge-invariant function on `R^E` is a function on `T`. Data:
 
-- a time-like weight `e^{−ψ}` with `ψ : R → R` even and convex, and with `c₁ ≤ ψ'' ≤ c₂` almost everywhere, where `0 < c₁ ≤ c₂ < ∞`;
-- a spatial action `W(x) = ½⟨x, Kx⟩ + V(x)` on `T`, with `K ≥ 0` symmetric on `T` and `V : T → (−∞, ∞]` convex. `V` may take the value `+∞`, so hard caps are allowed. Suppose that `K + c₁` is positive on `T`, which always holds;
+- a time-like weight `e^{−ψ}` with `ψ : R → R` even, `ψ ∈ C^{1,1}`, and `c₁ ≤ ψ'' ≤ c₂` in the sense of distributions, where `0 < c₁ ≤ c₂ < ∞`. (Bounds on the classical second derivative almost everywhere are not enough: `s²/2 + L|s|` would pass them.);
+- a spatial action `W(x) = ½⟨x, Kx⟩ + V(x)` on `T`, with `K` symmetric and **positive definite** on `T` (without this, for example `K = V = 0`, there is no vacuum in L²), and `V : T → (−∞, ∞]` convex and finite on a set of positive volume. `V` may take the value `+∞`, so hard caps are allowed;
 - the transfer kernel on `T`, with the gauge integral over the time-like links:
 
   `T(x, y) = e^{−W(x)/2} ( ∫_{im d} ∏_{ℓ∈E} e^{−ψ((y − x + u)_ℓ)} du ) e^{−W(y)/2}`;
@@ -19,7 +19,7 @@ Let `λ` be the top eigenvalue of `T` and `Ω > 0` its eigenvector, and set `A =
 
 `I − A² ≥ (1 + z)^{−1} (I − P)`, with `z = c₂ / (2 λ_N)`,
 
-and, with `H = −log A`, `I − P ≤ 2(1/γ − ½) H ≤ (1 + c₂/λ_N) H`.
+If moreover `A ≥ 0` as an operator, which holds for instance when `e^{−ψ}` is a positive-definite function, then with `H = −log A`, `I − P ≤ 2(1/γ − ½) H ≤ (1 + c₂/λ_N) H`. Without `A ≥ 0` the transfer operator can have negative spectrum, `−log A` does not exist, and only the inequality for `I − A²` is claimed. That inequality uses only the identity `⟨f,(I−A²)f⟩ = E|f(X) − (Af)(Y)|²` for a symmetric Markov kernel with a positive pointwise kernel. An energy statement then needs `−log|A|`, or reflection positivity as an explicit hypothesis. (Correction by G4, comment 7245855786: `e^{−ψ(s)} = e^{−s²/2}(1 − 0.01 cos 4s)` has curvature in [0.83, 1.17] and a Fourier transform that is negative at frequency 4, and on two adjacent plaquettes it gives a negative transverse direction of `A`.)
 
 For `ψ(s) = c s²/2` (so `c₁ = c₂`) and `V = 0`, `z` is the bound `1/(2aλ_N)` that the proof of Proposition E.8 of the paper gives. There `a = 1/c₁`, `K_{E.8} = c₁K`, and the exact free value is somewhat larger. In general `z` is `c₂/c₁` times the bound for the Gaussian reference model, the one with time-like stiffness `c₁` and spatial form `K`.
 
@@ -27,7 +27,7 @@ For `ψ(s) = c s²/2` (so `c₁ = c₂`) and `V = 0`, `z` is the bound `1/(2aλ_
 - the spatial weight `∏_p e^{β cos F_p} 1{|F_p| ≤ δ}`, with `F = Cx`;
 - the time-like weight `e^{β cos s}` for `|s| ≤ δ`, continued by the quadratic with curvature `β c` for `|s| > δ` (C², convex).
 
-Then `−β cos F − βcF²/2` is convex on `|F| ≤ δ`, so `K = βc CᵀC` and `V` is convex. Also `c₁ = βc` and `c₂ = β`. With isotropic couplings, `ω̃ = βc (CᵀC + (CᵀC)²/4)^{1/2} ≥ βc |C|`, so
+Then `−β cos F − βcF²/2` is convex on `|F| ≤ δ`, so `K = βc CᵀC` and `V` is convex. Also `c₁ = βc` and `c₂ = β`, and this `ψ` is C² at `±δ`. Whether this `e^{−ψ}` is positive definite has not been checked, so for this example only the inequality for `I − A²` is claimed. With isotropic couplings, `ω̃ = βc (CᵀC + (CᵀC)²/4)^{1/2} ≥ βc |C|`, so
 
 `z ≤ 1 / (2 cos δ · λ_N(|C|))`.
 
@@ -73,7 +73,7 @@ because `⟨v, P_T ψ'⟩ = ⟨v, ψ'⟩`. Let `Φ = −log p(· | x)` and `D = 
 
 By Cauchy–Schwarz, `⟨v, ∇h⟩² ≤ c₂|v|² Var(g(Y) | X = x)`. With `v = M^{1/2}w`, `|w| = 1`, this gives `⟨∇_N h, M ∇_N h⟩ ≤ c₂‖M‖ Var(g(Y) | X = x)`.
 
-*(d) Conclusion.* (b) and (c) give `Var(h | BX) ≤ z E[Var(g(Y) | X) | BX]` with `z = c₂‖M‖`. The rest is the proof of Proposition 3.7 from inequality (e:dir1) on, with all slices admitted. The consequence for `H` is Remark 3.6(a) in the form `‖(I−P)H^{−1}(I−P)‖ ≤ 2(1/γ − ½)`.
+*(d) Conclusion.* (b) and (c) give `Var(h | BX) ≤ z E[Var(g(Y) | X) | BX]` with `z = c₂‖M‖`. The rest is the proof of Proposition 3.7 from inequality (e:dir1) on, with all slices admitted. That proof uses only the Markov identity above, not `A ≥ 0`. The consequence for `H`, when `A ≥ 0`, is Remark 3.6(a) in the form `‖(I−P)H^{−1}(I−P)‖ ≤ 2(1/γ − ½)`.
 
 *Regularity.* Brascamp–Lieb is applied to smooth strictly convex potentials. For non-smooth `V`, including hard caps, and for `ψ ∈ C^{1,1}`, approximate by smooth convex `V_ε ↑ V` and mollified `ψ_ε`, keeping `c₁ ≤ ψ_ε'' ≤ c₂`. The pointwise bound `∇²Φ_ε ≥ D_ε` survives, and the variances converge by dominated convergence. **Not written out in detail.**
 
