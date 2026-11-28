@@ -1,0 +1,49 @@
+{
+  "model_reviews": [
+    {
+      "name": "nov28truee7",
+      "hierarchy": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+      "candidate_sha256": "737dc2d2d0a81f5472d370ceeba376d61dab41b4e7cdb682426a3a43304ab6a5",
+      "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register_head": "f1a85aa59ca402686b9f6cee436fa24bcdc7ecd56214e51efc44a2ac19f40dab",
+      "challenge_receipt_sha256": "8b979d7c90d98b1fddea6c12493d2f9584e46c0a6e03577ba59088691b7e5c87",
+      "review": "The scalar fibre factor survives. For \\(\\|\\Omega\\|_2=1\\), the conditional density has strong convexity \\(2\\lambda_N\\), giving variance constant \\(1/(2\\lambda_N)\\). The Dirichlet form contributes \\(1/2\\), giving \\(1/\\lambda_N\\), attained in the free case. The discrete Rayleigh quotient also survives, with \\(n\\ne0\\) and \\(A_2^{-1}\\) compressed to \\(N\\).\r\n\r\nFinite nonsmooth convex \\(V\\) preserves log-concavity. The quadratic term supplies coercivity. Compactness, positivity improvement and positive initial overlap justify normalized ground-state convergence. In continuous time, take the Trotter limit at fixed \\(t\\) first. The extension to arbitrary log-concave weights needs a nonzero operator. An indicator of a lower-dimensional convex set gives \\(T=0\\).\r\n\r\nThe quotient outline’s first gap is the Hilbert-space identification. Gauge-invariant lifts have infinite link-space \\(L^2\\) norm along nontrivial gauge orbits. Use quotient Lebesgue measure on \\((\\operatorname{im}d_0)^\\perp\\), with \\(d_0\\) the vertex-to-link gradient. Positive definiteness requires \\(\\ker d_1=\\operatorname{im}d_0\\), where \\(d_1\\) is plaquette curl. This holds on a contractible free box. The outline gives boxwise free constants. Uniformity requires a separate spectral bound.\r\n\r\nDiscriminating control: compare a free box with a periodic box. A constant periodic link field survives gauge projection and has zero plaquette energy."
+    },
+    {
+      "name": "nov28truee8",
+      "hierarchy": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+      "candidate_sha256": "52167314f3e554ab925bcf68a4f5f254328aed7a452bf93df78b8d9f9150bc7c",
+      "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register_head": "8a96fc6deae861c99450cc7c6bb5a8556b540f87b0245dd2868e0bfc35543c54",
+      "challenge_receipt_sha256": "d3498b3b9947f5e0737d15eaf1399011830cc7754dfb382eb20183923752697d",
+      "review": "E.8 survives for finite convex \\(V\\). In the ground-state representation, the normalized conditional density is an exponential tilt; its score is \\((Y-\\mathbb E[Y\\mid X=x])/a\\). Thus \\(\\|(I-P)Ag\\|^2\\le z\\langle g,(I-A^2)g\\rangle\\) in that representation. By duality, \\(\\|(I-A^2)^{-1/2}Aq\\|^2\\le z\\|q\\|^2\\) for \\(q\\in\\operatorname{ran}(I-P)\\). The resolvent identity gives \\(1+z\\). The Gaussian linear witness attains the bound for a maximizing nonzero \\(n\\in N\\), even when \\(P\\) and \\(A\\) do not commute. With \\(B=0\\), the exact free finite-step gap of \\(I-A^2\\) is \\(1-\\|R\\|^2\\).\r\n\r\nThe first substantive overreach is “any” log-concave multiplier. A lower-dimensional convex indicator makes \\(T=0\\) on ambient \\(L^2\\). For a positive-volume convex set, work on its support with \\(\\Omega>0\\) almost everywhere there, including when defining \\(\\log A\\). The score uses fixed support and needs no boundary derivative.\r\n\r\n**Discriminating control.** Take diagonal \\(K\\) with unequal entries and \\(B(x)=x_1+x_2\\). Check the exact Gaussian quotient at fixed \\(a>0\\). The gauge extension requires the induced quotient metric and removal of all zero modes."
+    },
+    {
+      "name": "nov28finalcheck",
+      "hierarchy": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+      "candidate_sha256": "8d0f7458614fad20e3ebbd627461fdcfd189eda6e1fad96550d3f3806e277f08",
+      "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register_head": "fadede1112699131550a3423b4233aba9aeffe3ea560b7de3e107f4b41d178c0",
+      "challenge_receipt_sha256": "f4c141defc83f88b4f9e087a015ab6d108f1614c8f18cf1b87f2e6e4e5b15ff3",
+      "review": "The scalar arguments survive the checks available from the supplied text. E.7’s curvature \\(2\\omega_N\\) and energy prefactor \\(1/2\\) give \\(1/\\lambda_N\\). E.8 compresses the inverse covariance bound but inverts the compressed fibre curvature. The first explicit error, already identified in the review, is the positive-step gap claim. The free oscillator gives \\(2\\operatorname{arsinh}(a\\nu/2)/a<\\nu\\). The abelian quotient removes gradient directions using the induced metric. Periodic harmonic modes require separate treatment.\r\n\r\nThe conductance reduction also survives. Balancing \\(k_0u\\) against \\(qv-u\\) gives the stated constant, and positivity makes the upper spectral endpoint the centered operator norm. The first open Wilson hypothesis is uniform bulk minorisation **and** killed-norm control on the specified coarse space along \\(a\\to0\\), with \\(ra\\to a_0\\) and \\(ka\\to t>0\\).\r\n\r\nThe free-filter correspondence holds before taking adjoint orbits. Gram entries start at quadratic order and the signed triple product at cubic order, so matching linearized plaquette averages does not establish matching coarse observable algebras.\r\n\r\nA discriminating control is to find coarse events \\(F_a\\) with \\(0<\\nu_a(F_a)\\le1/2\\) and vanishing escape ratio at the fixed physical lag. Their centered indicators would falsify a uniform deficit."
+    }
+  ],
+  "lean": {
+    "source_sha256": "e989b79b2d4a52cb4602d1697a4d44b4d78fc9ea0e20f590b8a230ae8b17f35d",
+    "register_head": "931a58f3f6b4619fa032eebcdbd5f0e5c4a72de75a35dd81bd6c289be6078dd7",
+    "checks": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "control_passed": true,
+        "output_sha256": "e1a495dba8181afe720290cfd158dd919a829312591f7f8f3f9a3bdbb836a3e7"
+      },
+      {
+        "label": "negative_strict",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "4cf944ad6ab88566bcec794c71bb8ef0029f1e8610447998ba1c8ffb24f3cc58"
+      }
+    ]
+  }
+}
