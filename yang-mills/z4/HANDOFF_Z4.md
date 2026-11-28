@@ -15,7 +15,8 @@ Written for the next session of this director. Read this, then `infrared/README.
   - §7: refined step (c). Only the gauge-projected time-like curvature `H_Λ` enters, which covers the hard time-like cap and so the fully compact capped U(1) model (`δ < π/3`). Uniformity in volume: `stripcurv_v2.py`. Version 1 failed its control because of finite-difference steps below the grid spacing; it is kept.
 - **Runs:**
   - `convexstep.py` three-site run: started 28 November in the scratchpad (slow, system B).
-  - `su2onestep.py` cut-off 5: first attempt stopped (memory, exit 143). It is queued to run alone after `convexstep` finishes.
+  - `su2onestep.py` cut-off 5: not run; about a day of dense diagonalisation here, with a two-hour task limit (S14 README).
+  - `convexstep.py`: the first full run was stopped at the two-hour limit after all but three cases. The completion program `convexstep_complete.py` computes the three missing cases and evaluates the predicates over both logs.
 - **Next:**
   - uniformity of `sup E⟨n, H_Λ n⟩` beyond strips;
   - G4's read of §7;
