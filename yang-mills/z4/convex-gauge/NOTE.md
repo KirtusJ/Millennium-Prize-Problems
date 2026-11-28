@@ -92,3 +92,9 @@ The model is a 1 × 2 strip (7 links; `T` and `N` of dimensions 2 and 1). The ke
 - **Outside the hypothesis (X).** With a hard time-like cap, `γ_opt` lies between 0.975 and 0.979, above the formal bound in every case.
 
 This is a weak test: `N` has dimension 1 and `γ` is near 1 throughout. A strip with more plaquettes, with `N` of dimension at least 2 and a block variable that averages, is the next check.
+
+**Check after G4's positivity objection (28 November).** `gaugestep.py` clips negative eigenvalues of `A` to zero, which would bias `γ_opt` upward if any were significant. A copy that prints the smallest eigenvalue ratio (not deposited; one-line change at the `np.clip` call) gives:
+- free and capped-Wilson cases: at least −5.3·10⁻¹⁶, i.e. rounding;
+- hard time-like cap: −3.4·10⁻⁹ to −6.8·10⁻⁶.
+
+The effect of the clipping on `γ_opt` is therefore below 10⁻¹⁰ in every case, and the numbers above stand. This says nothing about positivity of `A` in general, which is not claimed for these weights.
