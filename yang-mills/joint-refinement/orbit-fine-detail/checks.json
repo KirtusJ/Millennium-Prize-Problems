@@ -1,0 +1,1396 @@
+{
+  "schema": "exact-orbit-fine-detail-controls-v1",
+  "arithmetic": "SymPy exact integers, rationals and polynomial symbolic expressions",
+  "sympy_version": "1.14.0",
+  "random_sampling": false,
+  "source_repository_commit": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+  "source_path": "yang-mills/papers/spectral-criteria/source/main.tex",
+  "source_sha256": "6d650fd13b3ccc67dbbefeebf2e3bbfcb19e66b9778d2258ab77ff88ce8a362a",
+  "program_path": "checks.py",
+  "program_sha256": "783777793dd94cd6ccd631511dbaf47d4a3518b9d00f3d1834e95a9cadba864a",
+  "model": "Independent standard real Gaussian coordinates, positive OU generator sum_i rate_i*(-d_i^2 + x_i*d_i), simultaneous SO(3) action on all 3-vector columns",
+  "base_two_vectors": {
+    "polynomial": "x0*y0 + x1*y1 + x2*y2",
+    "eigenvalue": "2*epsilon",
+    "mean": "0",
+    "variance": "3",
+    "energy": "6*epsilon",
+    "variance_over_energy": "1/(2*epsilon)"
+  },
+  "full_rank_anchors": {
+    "polynomial": "a0*b0 + a1*b1 + a2*b2 + a3*b3 + a4*b4 + a5*b5 + a6*b6 + a7*b7 + a8*b8",
+    "eigenvalue": "2*epsilon",
+    "mean": "0",
+    "variance": "9",
+    "energy": "18*epsilon",
+    "variance_over_energy": "1/(2*epsilon)"
+  },
+  "genuine_fine_contraction": {
+    "polynomial": "a0*z0 + a3*z1 + a6*z2",
+    "eigenvalue": "epsilon + lambda",
+    "mean": "0",
+    "variance": "3",
+    "energy": "3*epsilon + 3*lambda",
+    "variance_over_energy": "1/(epsilon + lambda)"
+  },
+  "genuine_fine_radial": {
+    "polynomial": "z0**2 + z1**2 + z2**2 - 3",
+    "eigenvalue": "2*lambda",
+    "mean": "0",
+    "variance": "6",
+    "energy": "12*lambda",
+    "variance_over_energy": "1/(2*lambda)"
+  },
+  "nontrivial_fine_detail_constants": {
+    "correct_joint_orbit": "1/min(epsilon+lambda,2*lambda)",
+    "incorrect_separate_anchors": "1/(2*min(epsilon,lambda))",
+    "proof_location": "README.md section 4, separate-chaos lower thresholds and attaining polynomials",
+    "scope": "Analytic optimality, with exact polynomial witness checks; not inferred from finite numerical spectra."
+  },
+  "unequal_rates": {
+    "polynomial": "x0*y0 + x1*y1 + x2*y2",
+    "eigenvalue": "alpha + beta",
+    "mean": "0",
+    "variance": "3",
+    "energy": "3*alpha + 3*beta",
+    "variance_over_energy": "1/(alpha + beta)"
+  },
+  "orientation_control": {
+    "polynomial": "x0*y1*z2 - x0*y2*z1 - x1*y0*z2 + x1*y2*z0 + x2*y0*z1 - x2*y1*z0",
+    "eigenvalue": "alpha + beta + gamma",
+    "mean": "0",
+    "variance": "6",
+    "energy": "6*alpha + 6*beta + 6*gamma",
+    "variance_over_energy": "1/(alpha + beta + gamma)"
+  },
+  "finite_chaos_control": {
+    "spatial_omega": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "observation": "(2x+y)/sqrt(5)",
+    "kappa": "2/5",
+    "sectors": [
+      {
+        "degree": 1,
+        "dimension": 2,
+        "principal_minors_checked": 3,
+        "minimum_minor": "0",
+        "all_nonnegative": true
+      },
+      {
+        "degree": 2,
+        "dimension": 3,
+        "principal_minors_checked": 7,
+        "minimum_minor": "94/125",
+        "all_nonnegative": true
+      },
+      {
+        "degree": 3,
+        "dimension": 4,
+        "principal_minors_checked": 15,
+        "minimum_minor": "446/125",
+        "all_nonnegative": true
+      },
+      {
+        "degree": 4,
+        "dimension": 5,
+        "principal_minors_checked": 31,
+        "minimum_minor": "7884/625",
+        "all_nonnegative": true
+      },
+      {
+        "degree": 5,
+        "dimension": 6,
+        "principal_minors_checked": 63,
+        "minimum_minor": "27036/625",
+        "all_nonnegative": true
+      },
+      {
+        "degree": 6,
+        "dimension": 7,
+        "principal_minors_checked": 127,
+        "minimum_minor": "571716/3125",
+        "all_nonnegative": true
+      }
+    ],
+    "scope": "One-color symmetric sectors 1 through 6; the analytic proof covers every sector and all color replicas."
+  },
+  "whitening_control": {
+    "covariance": "Matrix([[1, 0], [0, 9]])",
+    "raw_observation": "x+y",
+    "whitened_observation": "xi_1+3xi_2",
+    "correct_constant": "901/1000",
+    "incorrect_constant": "101/200",
+    "incorrect_quadratic_margin": "-178398/5"
+  },
+  "rotation_group": {
+    "number": 24,
+    "group": "orientation-preserving signed permutation matrices",
+    "use": "Exact first/second rotation moments and invariance controls, not a claim that the finite group equals Haar measure for arbitrary functions"
+  },
+  "full_rank_witness": {
+    "A": "I_3",
+    "B": "diag(2,3,5)",
+    "B_prime": "diag(-2,-3,5)",
+    "A_determinant": "1",
+    "both_B_determinants": "30",
+    "both_B_Grams": "diag(4,9,25)",
+    "cross_traces": [
+      10,
+      0
+    ]
+  },
+  "rate_table": [
+    {
+      "epsilon": "1",
+      "variance": "3",
+      "energy": "6",
+      "required_constant": "1/2"
+    },
+    {
+      "epsilon": "1/2",
+      "variance": "3",
+      "energy": "3",
+      "required_constant": "1"
+    },
+    {
+      "epsilon": "1/4",
+      "variance": "3",
+      "energy": "3/2",
+      "required_constant": "2"
+    },
+    {
+      "epsilon": "1/16",
+      "variance": "3",
+      "energy": "3/8",
+      "required_constant": "8"
+    },
+    {
+      "epsilon": "1/256",
+      "variance": "3",
+      "energy": "3/128",
+      "required_constant": "128"
+    },
+    {
+      "epsilon": "1/4096",
+      "variance": "3",
+      "energy": "3/2048",
+      "required_constant": "2048"
+    }
+  ],
+  "number_of_exact_checks": 194,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "name": "proper cube rotations: average first moment",
+      "observed": "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])",
+      "expected": "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 0: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 0: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 1: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 1: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 2: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 2: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 3: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 3: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 4: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 4: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 5: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 5: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 6: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 6: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 7: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 7: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 8: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 8: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 9: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 9: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 10: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 10: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 11: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 11: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 12: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 12: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 13: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 13: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 14: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 14: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 15: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 15: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 16: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 16: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 17: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 17: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 18: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 18: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 19: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 19: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 20: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 20: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 21: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 21: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 22: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 22: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 23: orthogonality",
+      "observed": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "expected": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "exact_pass": true
+    },
+    {
+      "name": "proper rotation 23: determinant",
+      "observed": "1",
+      "expected": "1",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0000",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0001",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0002",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0010",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0011",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0012",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0020",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0021",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0022",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0100",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0101",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0102",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0110",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0111",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0112",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0120",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0121",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0122",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0200",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0201",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0202",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0210",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0211",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0212",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0220",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0221",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 0222",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1000",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1001",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1002",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1010",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1011",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1012",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1020",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1021",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1022",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1100",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1101",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1102",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1110",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1111",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1112",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1120",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1121",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1122",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1200",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1201",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1202",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1210",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1211",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1212",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1220",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1221",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 1222",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2000",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2001",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2002",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2010",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2011",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2012",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2020",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2021",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2022",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2100",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2101",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2102",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2110",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2111",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2112",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2120",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2121",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2122",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2200",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2201",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2202",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2210",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2211",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2212",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2220",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2221",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "rotation second moment 2222",
+      "observed": "1/3",
+      "expected": "1/3",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector invariant: mean",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector invariant: variance",
+      "observed": "3",
+      "expected": "3",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector invariant: OU eigenfunction",
+      "observed": "2*epsilon*x0*y0 + 2*epsilon*x1*y1 + 2*epsilon*x2*y2",
+      "expected": "2*epsilon*(x0*y0 + x1*y1 + x2*y2)",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector invariant: generator energy",
+      "observed": "6*epsilon",
+      "expected": "6*epsilon",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector invariant: independent gradient energy",
+      "observed": "6*epsilon",
+      "expected": "6*epsilon",
+      "exact_pass": true
+    },
+    {
+      "name": "two vectors: common rotation average retains F",
+      "observed": "x0*y0 + x1*y1 + x2*y2",
+      "expected": "x0*y0 + x1*y1 + x2*y2",
+      "exact_pass": true
+    },
+    {
+      "name": "two vectors: independent rotation average removes F",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "degree-one coordinate is removed by common rotation average",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "two full-rank anchors: mean",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "two full-rank anchors: variance",
+      "observed": "9",
+      "expected": "9",
+      "exact_pass": true
+    },
+    {
+      "name": "two full-rank anchors: OU eigenfunction",
+      "observed": "2*a0*b0*epsilon + 2*a1*b1*epsilon + 2*a2*b2*epsilon + 2*a3*b3*epsilon + 2*a4*b4*epsilon + 2*a5*b5*epsilon + 2*a6*b6*epsilon + 2*a7*b7*epsilon + 2*a8*b8*epsilon",
+      "expected": "2*epsilon*(a0*b0 + a1*b1 + a2*b2 + a3*b3 + a4*b4 + a5*b5 + a6*b6 + a7*b7 + a8*b8)",
+      "exact_pass": true
+    },
+    {
+      "name": "two full-rank anchors: generator energy",
+      "observed": "18*epsilon",
+      "expected": "18*epsilon",
+      "exact_pass": true
+    },
+    {
+      "name": "two full-rank anchors: independent gradient energy",
+      "observed": "18*epsilon",
+      "expected": "18*epsilon",
+      "exact_pass": true
+    },
+    {
+      "name": "anchors: common rotation average retains cross trace",
+      "observed": "a0*b0 + a1*b1 + a2*b2 + a3*b3 + a4*b4 + a5*b5 + a6*b6 + a7*b7 + a8*b8",
+      "expected": "a0*b0 + a1*b1 + a2*b2 + a3*b3 + a4*b4 + a5*b5 + a6*b6 + a7*b7 + a8*b8",
+      "exact_pass": true
+    },
+    {
+      "name": "anchors: separate rotation average removes cross trace",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "full-rank witness: B Gram unchanged",
+      "observed": "Matrix([[4, 0, 0], [0, 9, 0], [0, 0, 25]])",
+      "expected": "Matrix([[4, 0, 0], [0, 9, 0], [0, 0, 25]])",
+      "exact_pass": true
+    },
+    {
+      "name": "full-rank witness: B determinant unchanged",
+      "observed": "30",
+      "expected": "30",
+      "exact_pass": true
+    },
+    {
+      "name": "full-rank witness: original cross trace",
+      "observed": "10",
+      "expected": "10",
+      "exact_pass": true
+    },
+    {
+      "name": "full-rank witness: rotated cross trace",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine retained-fine contraction: mean",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine retained-fine contraction: variance",
+      "observed": "3",
+      "expected": "3",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine retained-fine contraction: OU eigenfunction",
+      "observed": "a0*epsilon*z0 + a0*lambda*z0 + a3*epsilon*z1 + a3*lambda*z1 + a6*epsilon*z2 + a6*lambda*z2",
+      "expected": "(epsilon + lambda)*(a0*z0 + a3*z1 + a6*z2)",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine retained-fine contraction: generator energy",
+      "observed": "3*epsilon + 3*lambda",
+      "expected": "3*epsilon + 3*lambda",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine retained-fine contraction: independent gradient energy",
+      "observed": "3*epsilon + 3*lambda",
+      "expected": "3*epsilon + 3*lambda",
+      "exact_pass": true
+    },
+    {
+      "name": "correct retained projection keeps F_anchor",
+      "observed": "a0*b0 + a1*b1 + a2*b2 + a3*b3 + a4*b4 + a5*b5 + a6*b6 + a7*b7 + a8*b8",
+      "expected": "a0*b0 + a1*b1 + a2*b2 + a3*b3 + a4*b4 + a5*b5 + a6*b6 + a7*b7 + a8*b8",
+      "exact_pass": true
+    },
+    {
+      "name": "correct retained projection removes G",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine fine radial invariant: mean",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine fine radial invariant: variance",
+      "observed": "6",
+      "expected": "6",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine fine radial invariant: OU eigenfunction",
+      "observed": "2*lambda*z0**2 + 2*lambda*z1**2 + 2*lambda*z2**2 - 6*lambda",
+      "expected": "2*lambda*(z0**2 + z1**2 + z2**2 - 3)",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine fine radial invariant: generator energy",
+      "observed": "12*lambda",
+      "expected": "12*lambda",
+      "exact_pass": true
+    },
+    {
+      "name": "genuine fine radial invariant: independent gradient energy",
+      "observed": "12*lambda",
+      "expected": "12*lambda",
+      "exact_pass": true
+    },
+    {
+      "name": "correct retained projection removes fine radial invariant",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector unequal rates: mean",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector unequal rates: variance",
+      "observed": "3",
+      "expected": "3",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector unequal rates: OU eigenfunction",
+      "observed": "alpha*x0*y0 + alpha*x1*y1 + alpha*x2*y2 + beta*x0*y0 + beta*x1*y1 + beta*x2*y2",
+      "expected": "(alpha + beta)*(x0*y0 + x1*y1 + x2*y2)",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector unequal rates: generator energy",
+      "observed": "3*alpha + 3*beta",
+      "expected": "3*alpha + 3*beta",
+      "exact_pass": true
+    },
+    {
+      "name": "two-vector unequal rates: independent gradient energy",
+      "observed": "3*alpha + 3*beta",
+      "expected": "3*alpha + 3*beta",
+      "exact_pass": true
+    },
+    {
+      "name": "oriented triple: mean",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "oriented triple: variance",
+      "observed": "6",
+      "expected": "6",
+      "exact_pass": true
+    },
+    {
+      "name": "oriented triple: OU eigenfunction",
+      "observed": "alpha*x0*y1*z2 - alpha*x0*y2*z1 - alpha*x1*y0*z2 + alpha*x1*y2*z0 + alpha*x2*y0*z1 - alpha*x2*y1*z0 + beta*x0*y1*z2 - beta*x0*y2*z1 - beta*x1*y0*z2 + beta*x1*y2*z0 + beta*x2*y0*z1 - beta*x2*y1*z0 + gamma*x0*y1*z2 - gamma*x0*y2*z1 - gamma*x1*y0*z2 + gamma*x1*y2*z0 + gamma*x2*y0*z1 - gamma*x2*y1*z0",
+      "expected": "(alpha + beta + gamma)*(x0*y1*z2 - x0*y2*z1 - x1*y0*z2 + x1*y2*z0 + x2*y0*z1 - x2*y1*z0)",
+      "exact_pass": true
+    },
+    {
+      "name": "oriented triple: generator energy",
+      "observed": "6*alpha + 6*beta + 6*gamma",
+      "expected": "6*alpha + 6*beta + 6*gamma",
+      "exact_pass": true
+    },
+    {
+      "name": "oriented triple: independent gradient energy",
+      "observed": "6*alpha + 6*beta + 6*gamma",
+      "expected": "6*alpha + 6*beta + 6*gamma",
+      "exact_pass": true
+    },
+    {
+      "name": "improper rotation: joint Gram unchanged",
+      "observed": "Matrix([[x0**2 + x1**2 + x2**2, x0*y0 + x1*y1 + x2*y2, x0*z0 + x1*z1 + x2*z2], [x0*y0 + x1*y1 + x2*y2, y0**2 + y1**2 + y2**2, y0*z0 + y1*z1 + y2*z2], [x0*z0 + x1*z1 + x2*z2, y0*z0 + y1*z1 + y2*z2, z0**2 + z1**2 + z2**2]])",
+      "expected": "Matrix([[x0**2 + x1**2 + x2**2, x0*y0 + x1*y1 + x2*y2, x0*z0 + x1*z1 + x2*z2], [x0*y0 + x1*y1 + x2*y2, y0**2 + y1**2 + y2**2, y0*z0 + y1*z1 + y2*z2], [x0*z0 + x1*z1 + x2*z2, y0*z0 + y1*z1 + y2*z2, z0**2 + z1**2 + z2**2]])",
+      "exact_pass": true
+    },
+    {
+      "name": "improper rotation: oriented triple sign reversed",
+      "observed": "-x0*y1*z2 + x0*y2*z1 + x1*y0*z2 - x1*y2*z0 - x2*y0*z1 + x2*y1*z0",
+      "expected": "-x0*y1*z2 + x0*y2*z1 + x1*y0*z2 - x1*y2*z0 - x2*y0*z1 + x2*y1*z0",
+      "exact_pass": true
+    },
+    {
+      "name": "Gram-only two-element symmetry average removes orientation",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    },
+    {
+      "name": "one-particle p is an orthogonal projection",
+      "observed": "Matrix([[4/5, 2/5], [2/5, 1/5]])",
+      "expected": "Matrix([[4/5, 2/5], [2/5, 1/5]])",
+      "exact_pass": true
+    },
+    {
+      "name": "one-particle exact constant",
+      "observed": "2/5",
+      "expected": "2/5",
+      "exact_pass": true
+    },
+    {
+      "name": "noncommuting witness",
+      "observed": "Matrix([[0, 6/5], [-6/5, 0]])",
+      "expected": "Matrix([[0, 6/5], [-6/5, 0]])",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 1: all principal minors",
+      "observed": "3 exact rational principal minors",
+      "expected": "all nonnegative",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 1: projection quadratic form is idempotent",
+      "observed": "Matrix([[1/5, 2/5], [2/5, 4/5]])",
+      "expected": "Matrix([[1/5, 2/5], [2/5, 4/5]])",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 2: all principal minors",
+      "observed": "7 exact rational principal minors",
+      "expected": "all nonnegative",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 2: projection quadratic form is idempotent",
+      "observed": "Matrix([[2/25, 4/25, 8/25], [4/25, 8/25, 16/25], [8/25, 16/25, 32/25]])",
+      "expected": "Matrix([[2/25, 4/25, 8/25], [4/25, 8/25, 16/25], [8/25, 16/25, 32/25]])",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 3: all principal minors",
+      "observed": "15 exact rational principal minors",
+      "expected": "all nonnegative",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 3: projection quadratic form is idempotent",
+      "observed": "Matrix([[6/125, 12/125, 24/125, 48/125], [12/125, 24/125, 48/125, 96/125], [24/125, 48/125, 96/125, 192/125], [48/125, 96/125, 192/125, 384/125]])",
+      "expected": "Matrix([[6/125, 12/125, 24/125, 48/125], [12/125, 24/125, 48/125, 96/125], [24/125, 48/125, 96/125, 192/125], [48/125, 96/125, 192/125, 384/125]])",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 4: all principal minors",
+      "observed": "31 exact rational principal minors",
+      "expected": "all nonnegative",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 4: projection quadratic form is idempotent",
+      "observed": "Matrix([[24/625, 48/625, 96/625, 192/625, 384/625], [48/625, 96/625, 192/625, 384/625, 768/625], [96/625, 192/625, 384/625, 768/625, 1536/625], [192/625, 384/625, 768/625, 1536/625, 3072/625], [384/625, 768/625, 1536/625, 3072/625, 6144/625]])",
+      "expected": "Matrix([[24/625, 48/625, 96/625, 192/625, 384/625], [48/625, 96/625, 192/625, 384/625, 768/625], [96/625, 192/625, 384/625, 768/625, 1536/625], [192/625, 384/625, 768/625, 1536/625, 3072/625], [384/625, 768/625, 1536/625, 3072/625, 6144/625]])",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 5: all principal minors",
+      "observed": "63 exact rational principal minors",
+      "expected": "all nonnegative",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 5: projection quadratic form is idempotent",
+      "observed": "Matrix([[24/625, 48/625, 96/625, 192/625, 384/625, 768/625], [48/625, 96/625, 192/625, 384/625, 768/625, 1536/625], [96/625, 192/625, 384/625, 768/625, 1536/625, 3072/625], [192/625, 384/625, 768/625, 1536/625, 3072/625, 6144/625], [384/625, 768/625, 1536/625, 3072/625, 6144/625, 12288/625], [768/625, 1536/625, 3072/625, 6144/625, 12288/625, 24576/625]])",
+      "expected": "Matrix([[24/625, 48/625, 96/625, 192/625, 384/625, 768/625], [48/625, 96/625, 192/625, 384/625, 768/625, 1536/625], [96/625, 192/625, 384/625, 768/625, 1536/625, 3072/625], [192/625, 384/625, 768/625, 1536/625, 3072/625, 6144/625], [384/625, 768/625, 1536/625, 3072/625, 6144/625, 12288/625], [768/625, 1536/625, 3072/625, 6144/625, 12288/625, 24576/625]])",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 6: all principal minors",
+      "observed": "127 exact rational principal minors",
+      "expected": "all nonnegative",
+      "exact_pass": true
+    },
+    {
+      "name": "chaos 6: projection quadratic form is idempotent",
+      "observed": "Matrix([[144/3125, 288/3125, 576/3125, 1152/3125, 2304/3125, 4608/3125, 9216/3125], [288/3125, 576/3125, 1152/3125, 2304/3125, 4608/3125, 9216/3125, 18432/3125], [576/3125, 1152/3125, 2304/3125, 4608/3125, 9216/3125, 18432/3125, 36864/3125], [1152/3125, 2304/3125, 4608/3125, 9216/3125, 18432/3125, 36864/3125, 73728/3125], [2304/3125, 4608/3125, 9216/3125, 18432/3125, 36864/3125, 73728/3125, 147456/3125], [4608/3125, 9216/3125, 18432/3125, 36864/3125, 73728/3125, 147456/3125, 294912/3125], [9216/3125, 18432/3125, 36864/3125, 73728/3125, 147456/3125, 294912/3125, 589824/3125]])",
+      "expected": "Matrix([[144/3125, 288/3125, 576/3125, 1152/3125, 2304/3125, 4608/3125, 9216/3125], [288/3125, 576/3125, 1152/3125, 2304/3125, 4608/3125, 9216/3125, 18432/3125], [576/3125, 1152/3125, 2304/3125, 4608/3125, 9216/3125, 18432/3125, 36864/3125], [1152/3125, 2304/3125, 4608/3125, 9216/3125, 18432/3125, 36864/3125, 73728/3125], [2304/3125, 4608/3125, 9216/3125, 18432/3125, 36864/3125, 73728/3125, 147456/3125], [4608/3125, 9216/3125, 18432/3125, 36864/3125, 73728/3125, 147456/3125, 294912/3125], [9216/3125, 18432/3125, 36864/3125, 73728/3125, 147456/3125, 294912/3125, 589824/3125]])",
+      "exact_pass": true
+    },
+    {
+      "name": "whitened covariance projection",
+      "observed": "Matrix([[1/10, 3/10], [3/10, 9/10]])",
+      "expected": "Matrix([[1/10, 3/10], [3/10, 9/10]])",
+      "exact_pass": true
+    },
+    {
+      "name": "correct whitening constant",
+      "observed": "901/1000",
+      "expected": "901/1000",
+      "exact_pass": true
+    },
+    {
+      "name": "incorrect Euclidean constant",
+      "observed": "101/200",
+      "expected": "101/200",
+      "exact_pass": true
+    },
+    {
+      "name": "correct whitening boundary witness",
+      "observed": "0",
+      "expected": "0",
+      "exact_pass": true
+    }
+  ],
+  "deliberately_false_alternatives": [
+    {
+      "name": "independent anchor orbits substituted for joint orbit",
+      "claim": "the globally invariant scalar product is retained",
+      "witness": "F=X dot Y, variance 3, separate orbit average 0",
+      "rejected": true
+    },
+    {
+      "name": "joint Gram record substituted for SO(3) orbit",
+      "claim": "the oriented scalar triple product is retained",
+      "witness": "common reflection preserves Gram and reverses determinant",
+      "rejected": true
+    },
+    {
+      "name": "raw-conditioning identity applied to a noninvariant fine function",
+      "claim": "the common orbit retains the coordinate X_1",
+      "witness": "proper-rotation average of X_1 is 0",
+      "rejected": true
+    },
+    {
+      "name": "Euclidean raw-coordinate projection used before whitening",
+      "claim": "kappa=101/200 controls the actual whitened residual",
+      "witness": "vector (300,-1) has negative quadratic margin",
+      "exact_margin": "-178398/5",
+      "rejected": true
+    },
+    {
+      "name": "small separate-orbit constant imposed on slow color vectors",
+      "claim": "kappa=1 works at alpha=beta=1/4",
+      "witness": "variance 3 exceeds kappa times energy 3/2",
+      "exact_margin": "-3/2",
+      "rejected": true
+    }
+  ],
+  "all_false_alternatives_rejected": true,
+  "limits": [
+    "Finite polynomial and rotation calculations do not instantiate the spatial lattice block map.",
+    "Gaussian conditional-expectation and full-rank-almost-sure statements are analytic arguments accompanying these calculations.",
+    "No Monte Carlo, numerical spectral truncation or Yang-Mills mass-gap conclusion."
+  ]
+}
