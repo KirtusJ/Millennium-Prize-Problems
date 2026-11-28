@@ -200,3 +200,12 @@ At weak coupling the wall is invisible. At strong coupling it costs a bounded fa
 - **Hypothesis now stated explicitly.** `−log Λ` is C² (or C^{1,1}) on the interior of its support, and the Brascamp–Lieb score bound is applied there. This does **not** follow from continuity: the fibre projection can have interior knots, where `∇log Λ` jumps and the curvature has a singular part. For the capped models it is **unproven**. My finite-difference values in `gaugestep2.py` and `stripcurv_v2.py` smooth over any knot and say nothing about one.
 - **Consequently**, the statement for the fully compact capped U(1) model in §7 is **conditional** on that regularity, and on a volume-uniform bound for the curvature.
 - Volume uniformity is open. The pointwise supremum grows with strip length even at β = 16 (`stripcurv_v2.py`); the bounded-action test (`stripbulk.py`) is running.
+- **Sketch for the 1 × n strip (unchecked hand argument).** In plaquette coordinates
+  `Λ(F) = ∫ ∏_i p₂(F_i − m_i + m_{i−1}) ∏_j p(m_j) dm`, with `p₂ = k * k`.
+  1. With a capped `k` (a jump at `±δ`, smooth inside), `p₂` is continuous and `p₂'` has jumps only at `0` and `±2δ`.
+  2. Differentiating in `F_i` once puts `p₂'` under an integral over `m_i` against the density `p`. That integral is continuous, so `Λ ∈ C¹`.
+  3. Differentiating twice turns the jumps of `p₂'` into point evaluations of the remaining integrand, which are bounded. So `∂²Λ` is bounded and possibly discontinuous: `Λ ∈ C^{1,1}`.
+  4. On the reachable set `|w_i| ≤ 2δ`, which lies inside the support `|w_i| < 4δ`, `Λ` is bounded below. So `−log Λ ∈ C^{1,1}` there.
+  5. Knots are then jumps of the second derivative only. Brascamp–Lieb applies almost everywhere after mollification, with `∇²Φ_ε ≥ H_Λ * ρ_ε`.
+
+  This would settle the regularity hypothesis for strips. For general 2-d and 3-d graphs it would need the same "one private smoothing integral per plaquette direction" structure, which is not established here.
