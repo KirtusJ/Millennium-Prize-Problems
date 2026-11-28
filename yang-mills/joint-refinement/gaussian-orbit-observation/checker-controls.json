@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-11-28T23:07:55.680502+00:00",
+  "checker_sha256": "84baa43dde812e4c58ff078e393b4ff8461aead8650a3cc7bbea61241767f89c",
+  "optimized_run": {
+    "exit_code": 0,
+    "result_matches_normal": true,
+    "predicate_checks": 81
+  },
+  "adverse_control": {
+    "change": "replace exact local norm 5/32 by global norm 1/4 in one expected equality",
+    "mutant_sha256": "b7a3086a2e4dea77052a8c75b070c067fd1dae250a08ddabdefe47372a8af5a6",
+    "exit_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/b4_orbit_adverse_kdcunn3_/check_corrupt_target.py\", line 187, in <module>\n    main()\n  File \"/tmp/b4_orbit_adverse_kdcunn3_/check_corrupt_target.py\", line 136, in main\n    require(radial_eigenvalue == F(1, 4), 'control at source line 123')\n  File \"/tmp/b4_orbit_adverse_kdcunn3_/check_corrupt_target.py\", line 23, in require\n    raise RuntimeError(label)\nRuntimeError: control at source line 123\n"
+  },
+  "scope": "checks execute under Python -O and reject the named false equality; not proof verification"
+}

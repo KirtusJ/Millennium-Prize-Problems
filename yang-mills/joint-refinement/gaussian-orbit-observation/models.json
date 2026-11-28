@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "scope": "Stipulated mathematical benchmarks and countermodels; none identified with the interacting Wilson theory or physical evidence.",
+  "models": [
+    {
+      "id": "GAUSSIAN-ORBIT-01",
+      "kind": "benchmark family",
+      "definition": "Jointly Gaussian color-isotropic endpoints with whitened symmetric canonical correlation 0<=R<=I and a specified compact color representation; complete orbit observation.",
+      "status": "DERIVED_IN_STATED_MODEL",
+      "result": "Centered norm rho^2 when the color representation has no fixed vector, rho when it has one; complete proof in note.",
+      "variants": [
+        "SO(3) standard color representation",
+        "Gram-only O(3) observation",
+        "Adjoint representation of a connected compact group with semisimple Lie algebra"
+      ],
+      "evidence": [
+        "README.md#2-a-sharp-gaussian-orbit-norm",
+        "check-results.json"
+      ]
+    },
+    {
+      "id": "LOCAL-ORBIT-01",
+      "kind": "counterexample within GAUSSIAN-ORBIT-01",
+      "definition": "Two independent standard Gaussian color vectors per slice; R=[[3/8,1/8],[1/8,3/8]]; replace simultaneous orbit by separate radii.",
+      "status": "DERIVED_IN_STATED_MODEL",
+      "result": "Global norm 1/4, local norm 5/32; higher local chaoses bounded by 1/16.",
+      "challenge_variant": {
+        "R": [
+          [
+            "1/4",
+            "1/8"
+          ],
+          [
+            "1/8",
+            "1/4"
+          ]
+        ],
+        "global_norm": "9/64",
+        "local_norm": "5/64",
+        "higher_chaos_bound": "81/4096"
+      },
+      "evidence": [
+        "README.md#4-separate-anchor-orbits-can-lose-more-information",
+        "review.md",
+        "check-results.json"
+      ]
+    },
+    {
+      "id": "COARSE-CLOCK-01",
+      "kind": "counterexample within Gaussian benchmark",
+      "definition": "Fine propagator diag(9/10,3/10) in each of three colors; observe the sum and its rotation orbit.",
+      "status": "DERIVED_IN_STATED_MODEL",
+      "result": "Physical two-lag norm 81/400 differs from squared one-lag compression 81/625.",
+      "evidence": [
+        "README.md#5-a-coarse-compression-need-not-be-a-physical-semigroup",
+        "check-results.json"
+      ]
+    },
+    {
+      "id": "RADIUS-REFRESH-INITIAL-01",
+      "kind": "initial countermodel preserved",
+      "definition": "At each discrete time step, retain the radius of a standard Gaussian vector in R3 and independently resample a uniform direction. Transition P_radius.",
+      "status": "DERIVED_IN_STATED_MODEL_WITH_NONERGODICITY",
+      "result": "Gaussian one-time law and zero linear correlation at all positive integer lags coexist with centered orbit norm 1.",
+      "limitation": "Radius is conserved; stationary law is not unique. This is not used to claim failure under an ergodicity premise.",
+      "successor": "RADIUS-REFRESH-ERGODIC-01",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "RADIUS-REFRESH-ERGODIC-01",
+      "initial_working_identifier": "B4-REFRESH-STIP-01",
+      "kind": "ergodic successor countermodel",
+      "definition": "S_t=P0+exp(-epsilon*t)(P_radius-P0)+exp(-t)(I-P_radius), 0<epsilon<=1, under standard Gaussian marginal on R3.",
+      "status": "DERIVED_IN_STATED_MODEL",
+      "result": "Unique stationary Gaussian law; every linear time covariance is exp(-abs(t-s))*I, yet centered orbit gap is epsilon and can be arbitrarily small. Covariance-matched OU orbit gap is 2.",
+      "path_scope": "Reversible jump process; not a diffusion and not a Wilson gauge theory.",
+      "smooth_successor": "RADIUS-DIFFUSION-01",
+      "rational_variant": {
+        "linear_eigenvalue": "1/2",
+        "radial_eigenvalue": "3/4",
+        "mixture_weights": [
+          "1/2",
+          "1/4",
+          "1/4"
+        ],
+        "centered_radius_cross": "9/2",
+        "Gaussian_comparator_centered_radius_cross": "3/2"
+      },
+      "evidence": [
+        "README.md#6-matching-every-linear-time-correlation-still-permits-slow-orbits",
+        "review.md",
+        "check-results.json"
+      ]
+    },
+    {
+      "id": "RADIUS-DIFFUSION-01",
+      "kind": "continuous diffusion successor countermodel",
+      "definition": "L_alpha=alpha*(-Delta+x dot grad)+(1-alpha)*C, with C=-(1/2)*sum_{i<j}(x_i*d_j-x_j*d_i)^2 and 0<alpha<=1, in standard Gaussian L2 on R3.",
+      "status": "DERIVED_IN_STATED_MODEL",
+      "result": "Unique stationary Gaussian law, continuous reversible paths and smooth strictly positive transition density. All linear time covariances are exp(-abs(t-s))*I, while the complete centered orbit norm is exp(-2*alpha*t).",
+      "scope": "Ellipticity is bounded below by alpha at fixed positive alpha, not uniformly as alpha tends to zero. This is not a Wilson theory or a quantum-field construction.",
+      "controls": {
+        "alpha_one": "ordinary Ornstein-Uhlenbeck process",
+        "alpha_zero_excluded": "radius conserved; nonergodic",
+        "rational_lag": "t=log(2), alpha=log(4/3)/(2*log(2)) gives linear correlation 1/2 and orbit norm 3/4"
+      },
+      "evidence": [
+        "README.md#61-the-same-obstruction-with-a-smooth-diffusion",
+        "diffusion-check-results.json",
+        "review.md"
+      ]
+    }
+  ]
+}

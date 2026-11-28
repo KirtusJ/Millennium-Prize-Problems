@@ -1,0 +1,65 @@
+{
+  "command": [
+    "python3",
+    "yang-mills/joint-refinement/gaussian-orbit-observation/check.py"
+  ],
+  "observed_utc": "2026-11-28T23:07:40.902997+00:00",
+  "exit_code": 0,
+  "stderr": "",
+  "result": {
+    "scope": "exact finite controls; manuscript proves the infinite L2 bounds",
+    "checks": {
+      "global_radial_witness": {
+        "rho": "4/5",
+        "orbit_norm": "16/25",
+        "unnormalized_variance": "6",
+        "quadratic_cross_entries_checked": 36
+      },
+      "oriented_triple": {
+        "cross_moment": "8/25",
+        "normalized_eigenvalue": "4/75",
+        "degree": 3
+      },
+      "orbit_distinction": {
+        "proper_rotations_checked": 24,
+        "gram_preserved_by_reflection": true,
+        "oriented_triple_changes_sign": true
+      },
+      "separate_anchor_orbits": {
+        "global_norm": "1/4",
+        "local_norm": "5/32",
+        "remaining_radial_chaos_bound": "1/16"
+      },
+      "physical_clock": {
+        "orbit_norm_at_one_lag": "9/25",
+        "orbit_norm_at_two_lags": "81/400",
+        "incorrect_squared_compression": "81/625"
+      },
+      "rejected_inferences": {
+        "linear_mode_exceeds_orbit_norm": true,
+        "fine_detail_cross_mode_lower_bound": "10/11",
+        "incorrect_half_constant": "1/2"
+      },
+      "gaussian_marginals_are_insufficient": {
+        "mixture_weights": [
+          "1/2",
+          "1/4",
+          "1/4"
+        ],
+        "linear_canonical_correlation": "1/2",
+        "refresh_orbit_norm": "3/4",
+        "jointly_gaussian_orbit_norm": "1/4",
+        "refresh_radial_cross_moment": "9/2",
+        "gaussian_radial_cross_moment": "3/2",
+        "scope": "finite mixture identities; the note proves the all-lag semigroup"
+      },
+      "centering_required": {
+        "constant_eigenvalue": "1"
+      }
+    },
+    "predicate_checks": 81,
+    "python_version": "3.12.14",
+    "checker_sha256": "84baa43dde812e4c58ff078e393b4ff8461aead8650a3cc7bbea61241767f89c",
+    "result": "PASS"
+  }
+}

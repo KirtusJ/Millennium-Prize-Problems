@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-11-28T23:09:34.193094+00:00",
+  "instrument": "mathematics.exact",
+  "host_version": "1.0.22",
+  "host_source": "https://github.com/KirtusJ/pcp-os/tree/18b35b4f7101e9402a93dbd86356c970c4b62eea",
+  "host_binary_sha256": "10bac76ac196addb03537e7750c4235a53f5c0bcc4d05c4a44278f9be6271039",
+  "arithmetic": "exact integers and fractions",
+  "results": [
+    {
+      "expression": "(3/8)^2+(1/8)^2 = 5/32",
+      "output": "mathematics.exact\n(3/8)^2+(1/8)^2 = 5/32\nTRUE: the left side is 5/32 (exactly 0.15625), the right side is 5/32 (exactly 0.15625)\n"
+    },
+    {
+      "expression": "(3/8)^2+(1/8)^2 = 1/4",
+      "output": "mathematics.exact\n(3/8)^2+(1/8)^2 = 1/4\nFALSE: the left side is 5/32 (exactly 0.15625), the right side is 1/4 (exactly 0.25)\n"
+    },
+    {
+      "expression": "((9/10)^2+(3/10)^2)^2/4 = 81/400",
+      "output": "mathematics.exact\n((9/10)^2+(3/10)^2)^2/4 = 81/400\nTRUE: the left side is 81/400 (exactly 0.2025), the right side is 81/400 (exactly 0.2025)\n"
+    }
+  ],
+  "scope": "Arithmetic for the written expressions only; no proof or Wilson-application validation."
+}

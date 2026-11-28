@@ -1,0 +1,37 @@
+{
+  "result": "PASS",
+  "scope": "exact finite spectral and marked-matrix controls; no Wilson sampling or universal proof",
+  "source_sha256": "2ac7878d1aed08d59878d35f7118571890c155536a296ad0ea3e99ca8d271481",
+  "python_version": "3.12.14",
+  "predicate_checks": 24,
+  "bounded_mark_control": {
+    "bound_squared": "1",
+    "ground_weight": "1000/1001",
+    "vacuum_residual": "0",
+    "thermal_residual": "81/1001",
+    "incorrect_vacancy_bound": "1/1001"
+  },
+  "equal_period_means": {
+    "purity": "69/200",
+    "means": [
+      "1",
+      "1"
+    ],
+    "compatible_vacuum_residuals": [
+      "0",
+      "1"
+    ]
+  },
+  "strict_improvement": {
+    "old_lower": "36/41",
+    "new_lower": "72/73",
+    "actual": "1",
+    "upper": "82/81"
+  },
+  "simultaneous_enclosure": {
+    "lower": "1777/1900",
+    "actual": "1",
+    "upper": "1717/1620"
+  },
+  "execution_exit_code": 0
+}

@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "execution_exit_code": 0,
+  "scope": "finite exact polynomial generator controls; no diffusion simulation or universal proof",
+  "source_sha256": "d3cc9d347c1904b16d830c1608132c87df70fdfba88be017500234d1053e7cf9",
+  "python_version": "3.12.14",
+  "predicate_checks": 206,
+  "monomials_through_total_degree_four": 35,
+  "alpha_controls": ["0", "1/7", "1/2", "1"],
+  "linear_rate": "1",
+  "radial_rate": "2*alpha",
+  "angular_traceless_quadratic_rate": "3",
+  "rejected_alternatives": ["doubled angular generator", "alpha-independent radial rate"],
+  "excluded_endpoint": "alpha=0 conserves radius and is not ergodic"
+}
