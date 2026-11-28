@@ -1,0 +1,8 @@
+[
+  {
+    "label": "negative_double_clock_gain",
+    "find": "1 + (n : ℝ) * z ≤ (1 + z) ^ n := by",
+    "replace": "1 + 2 * (n : ℝ) * z ≤ (1 + z) ^ n := by",
+    "diagnostic": "error:"
+  }
+]
