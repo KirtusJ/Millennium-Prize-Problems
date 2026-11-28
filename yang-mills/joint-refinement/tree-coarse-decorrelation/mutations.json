@@ -1,0 +1,14 @@
+[
+  {
+    "label": "negative_cross",
+    "find": "(a*x + b*y)^2 ≤",
+    "replace": "(a*x + b*y)^2 <",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_row",
+    "find": "weight < 18*m := by",
+    "replace": "weight < 12*m := by",
+    "diagnostic": "error:"
+  }
+]
