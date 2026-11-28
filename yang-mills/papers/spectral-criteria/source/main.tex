@@ -3,7 +3,7 @@
 \usetikzlibrary{positioning,arrows.meta}
 \title[Spectral criteria and conditional infrared estimates]{Spectral criteria and conditional infrared estimates\\ for four-dimensional lattice Yang--Mills theory}
 \author{Kirtus Justus}
-\date{24 November 2026}
+\date{28 November 2026}
 \thanks{This paper belongs to the research program \emph{From Prephysical Hypotheses to Physical
 Models}~\cite{Prog}, as part of its study of the Millennium Prize problems. It has not been peer reviewed.}
 \subjclass[2020]{Primary 81T13; Secondary 81T25, 47A10, 60J05}
@@ -1444,7 +1444,7 @@ Proposition~\ref{p:onestep} & A gap in a box is equivalent to two regulator-unif
 Propositions~\ref{p:freecoarse}, \ref{p:freemix}, \ref{p:freer}, \ref{p:freeweight} & Free theory: coarse comparison; uniform mixing for factor two and for any factor; the fine detail bounded by the energy. \\
 Proposition~\ref{p:freeblock} & Free theory: a block average for which the first statement of Proposition~\ref{p:onestep} holds uniformly in the blocking factor and the side. \\
 Proposition~\ref{p:linesum} & Free theory: for sums of links along lines that statement is not uniform. \\
-Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex interaction: the first statement of Proposition~\ref{p:onestep} with the free constant, and the inequality of Hypothesis~\ref{h:mix} at the free rate. They use Pr\'ekopa's theorem, the variance inequality for log-concave measures and Kato's product formula as cited, none reread. The first was tested on two and three sites, the second on two sites and incompletely on three. Not about a compact gauge group. \\
+Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex interaction: the first statement of Proposition~\ref{p:onestep} with the free constant, and the inequality of Hypothesis~\ref{h:mix} at the free rate. They use Pr\'ekopa's theorem, the variance inequality for log-concave measures and Kato's product formula as cited, none reread; the proofs were reviewed by a second system (Section~\ref{s:disc}). The first was tested on two and three sites, the second on two sites and incompletely on three. Not about a compact gauge group. \\
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
 Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
@@ -1487,7 +1487,9 @@ Propositions~\ref{p:wstep} and~\ref{p:onestep}, Remark~\ref{r:where}, Propositio
 and~\ref{p:freeblock} and the lower inequality of Remark~\ref{r:weight}, wrote the formal proofs of
 Appendix~\ref{s:lean}, and designed, ran and reported the computations of Appendix~\ref{app:free}, including
 those whose predicates failed. It proposed and proved Propositions~\ref{p:convex} and~\ref{p:convexstep};
-these two have been read by no other system and by no person other than the author. The present forms and proofs of Propositions~\ref{p:wstep}
+these two were then reviewed by OpenAI Codex, which found the displayed estimates sound and corrected the
+statement about the gap with a time step and the scope of the indicator and quotient extensions; no person
+other than the author has read them. The present forms and proofs of Propositions~\ref{p:wstep}
 and~\ref{p:onestep}, and Proposition~\ref{p:linesum}, are due to a reviewing GPT model, as stated where they
 appear.
 \end{itemize}
@@ -2607,8 +2609,13 @@ $\|(I-P)H^{-1}(I-P)\|\le2a(1/\gamma_0-\tfrac12)$.
 every lattice with the rate of the free field, whatever the convex interaction, the volume and the mass;
 with blocks of side two and the time step equal to the mesh,
 $\gamma_0\ge4\sin(\pi/4)/(1+4\sin(\pi/4))>0.73$. Nothing new is learned about the gap: in this class the gap
-is at least the lowest eigenvalue of $\omega$, by Proposition~\ref{p:convex} applied without block
-variables. What is new is that the constant of the first statement of Proposition~\ref{p:onestep} does not
+of $H$ in continuous time is at least the lowest eigenvalue $\nu$ of $\omega$, by Proposition~\ref{p:convex}
+applied without block variables. With a time step $a>0$ the bound is smaller: Proposition~\ref{p:convexstep}
+without block variables gives the lower bound $(2/a)\operatorname{arsinh}(a\nu/2)$, which is less than $\nu$,
+for the gap of $-a^{-1}\log A$, with
+equality for the free field, whose normalised transfer operator has largest eigenvalue on the centred
+functions $(1+a^2\nu^2/2+a\nu(1+a^2\nu^2/4)^{1/2})^{-1}=e^{-2\operatorname{arsinh}(a\nu/2)}$.
+What is new is that the constant of the first statement of Proposition~\ref{p:onestep} does not
 depend on the mass, on the interaction or on the volume, so that for these fields the whole dependence on
 the infrared is in the second statement.
 
@@ -2617,7 +2624,9 @@ block map the vacuum measure is at least as log-concave as the free one. The sec
 Proposition~\ref{p:dir} applied with the weight that this provides, and it is the first instance in this
 paper in which the weighted inequality~\eqref{e:wpi} holds with useful constants for a measure that is not
 Gaussian. Its proof uses of $e^{-aV/2}$ only that it is log-concave, so it holds as well with any
-log-concave function in its place, for instance the indicator of a convex set.
+log-concave function in its place whose support has positive volume, for instance the indicator of a
+convex set with non-empty interior, the ground-state transform being taken on that support (the indicator
+of a lower-dimensional set gives the zero operator).
 
 \emph{Numerical tests} (Supplement~S15). Convexity is not necessary for the conclusion, and its failure
 along the fibres is fatal to it. The best constants were computed on a grid.
@@ -2648,7 +2657,10 @@ three-site cases were not computed, and the supplement keeps the log of the inte
 \emph{Abelian gauge fields with a convex interaction.} The two propositions apply as they stand to a
 non-compact abelian gauge field in a finite box with free boundary conditions, restricted to gauge-invariant
 functions. These are the functions on the quotient of the space of link variables by the gauge
-transformations. The quotient is a Euclidean space on which the form $\langle A,KA\rangle$ of the squared
+transformations, with Lebesgue measure on the orthogonal complement of the gradients and its induced metric
+(a gauge-invariant function has infinite norm in the link variables). Because the box is contractible, the
+kernel of the curl is exactly the gradients; on a periodic box the harmonic modes need separate treatment.
+The quotient is a Euclidean space on which the form $\langle A,KA\rangle$ of the squared
 plaquette field is positive definite; the heat kernel in the link variables acts on these functions as the
 heat kernel of the quotient; and block averages of the plaquette field are linear maps on it. So if a
 convex function of the plaquette field of each slice is added to the free action, the inequality of

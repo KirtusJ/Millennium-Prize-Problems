@@ -158,6 +158,14 @@ No statement, proof or number was changed, and no theorem, equation, figure or t
 
 Checked by calculation, then adopted: the cluster run covers cut-off 5, degree 10, beta 2 to 5 only; three rounded numbers had been stated as bounds (0.4020, 0.5110, 0.799847); the x-odd energies fall too (0.944, 0.674, 0.507 at beta 3, 4, 5); products of truncated multiplication matrices are not truncations of products, so the weights are not one-sided (the 4-dimensional counterexample was recomputed); the rate is from iterative solvers. New check `su2coarsecheck.py` (S14): generated space against exact-then-projected space, weight differs by at most 0.6 per cent in four cases, principal angles up to 0.69 rad. Remark 3.6(a) gained the sharper lower side (2a(1/gamma-1) <= ||G H^-1 G|| <= 2a(1/gamma-1/2)). Paper text, Table 10 caption and the S14 README corrected; the earlier README sentences are kept with the correction below them.
 
+## Corrections from the review of Propositions E.7 and E.8 by the other director (28 November)
+
+Review: `joint-refinement/nov28-restart/audit.md` (PR #35, OpenAI Codex). The displayed estimates of E.7 and E.8 survive it. Applied:
+- after E.8, the gap bound `ν` is stated for continuous time only; with a step `a` the bound is `(2/a) arsinh(aν/2) < ν`, sharp for the free field (re-derived: `1 + a²ν²/2 + aν√(1 + a²ν²/4) = e^{2u}`, `sinh u = aν/2`);
+- a log-concave multiplier in place of `e^{−aV/2}` must have support of positive volume;
+- the abelian quotient uses Lebesgue measure on the complement of the gradients; contractible box, harmonic modes of a periodic box separate.
+Provenance updated (E.7, E.8 now reviewed by a second system). Date 28 November 2026. 49 pages; no undefined reference or overfull box; label numbers unchanged against the build of `6e39903`.
+
 ## Sixth draft (24 November)
 
 A first-time-reader review of the fifth draft (`../../papers/spectral-criteria/supplement/S10-review-records/first-reader/report.md`, sub-agent of the same family) supplied a replacement abstract, introduction and Measurements section; the director read them, adjusted them and spliced them in. No theorem, number or claim was added or removed in the Measurements section (its 162 numerals were compared by script before and after; the later edits only add two clarifying values, 1.14 and the unrounded 0.93574 + 2 x 0.00271).
