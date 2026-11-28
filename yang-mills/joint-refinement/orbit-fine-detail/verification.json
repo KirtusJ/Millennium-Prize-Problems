@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-28",
+  "status": "scoped proofs and exact controls; unrefereed",
+  "source_commit": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+  "source_path": "yang-mills/papers/spectral-criteria/source/main.tex",
+  "source_sha256": "6d650fd13b3ccc67dbbefeebf2e3bbfcb19e66b9778d2258ab77ff88ce8a362a",
+  "files": {
+    "README.md": "9d13680817edb736b2d7900203c15483d1f81f9a144aa2101b9f0f25857bebed",
+    "checks.py": "783777793dd94cd6ccd631511dbaf47d4a3518b9d00f3d1834e95a9cadba864a",
+    "checks.json": "dd211ffdcbc5d22913e72e3b51ea36c852f35f323636512d577e61d2bd0d015a"
+  },
+  "claims": {
+    "compact_group_conditioning": "Exact L2 identity under invariant law, equivariant observation and the stated Borel/compact-action premises.",
+    "gaussian_fine_detail": "Same admissible constant on global SO(3) invariants; no assertion of optimal inherited constant.",
+    "comparators": "Exact optimal constants for the specified finite Gaussian observation choices.",
+    "wilson_identity": "Exact conditional-expectation identity for invariant law and the actual equivariant rooted vectors; no Wilson energy estimate inferred."
+  },
+  "execution": {
+    "arithmetic": "SymPy exact integers, rationals and polynomial symbolic expressions",
+    "sympy_version": "1.14.0",
+    "assertions": 194,
+    "assertions_passed": true,
+    "principal_minors": 246,
+    "deliberate_false_alternatives": 5,
+    "all_false_alternatives_rejected": true,
+    "fresh_output_replay": "Same bytes and SHA-256 as checks.json, exit0; executed by a separate same-family helper.",
+    "counting_rule": "Assertions and matrix minors are finite checks, not counts of independently verified theorems.",
+    "sampling": "None. No Wilson trajectory or numerical continuum extrapolation."
+  },
+  "reviews": [
+    {
+      "system": "ChatGPT (OpenAI)",
+      "kind": "Separate analytic proof/source review",
+      "reviewed_note_sha256": "61d69bd3a6941f61c16dd5cdd58b0afa306a15b0e5dccb9d2f5f21c214f0eced",
+      "findings": "No substantive defect. Requested one-color projection definition, finite-dimensional gauge-group wording, explicit center-sector premises and removal of prospective execution language; incorporated."
+    },
+    {
+      "system": "ChatGPT (OpenAI)",
+      "kind": "Separate derivation and adversarial counterwitness review",
+      "findings": "Confirmed complete-orbit condition, determinant and relative-alignment counterexamples, form-domain restriction, zero-mode/clock and Wilson/Gaussian boundaries."
+    },
+    {
+      "system": "ChatGPT (OpenAI)",
+      "kind": "Complete final note and code review plus fresh exact replay",
+      "reviewed_note_sha256": "9d13680817edb736b2d7900203c15483d1f81f9a144aa2101b9f0f25857bebed",
+      "reviewed_code_sha256": "783777793dd94cd6ccd631511dbaf47d4a3518b9d00f3d1834e95a9cadba864a",
+      "findings": "No material mismatch. Verified full-rank/fast-fine constants, finite-chaos Gram factors, whitening failure and computed negative controls. Replay byte-identical."
+    }
+  ],
+  "review_limit": "All participating instances share a model family. This is same-family cross-checking, not external peer review or a machine-checked universal proof.",
+  "development_record": [
+    "The initial checker had no overwrite guard; the retained version refuses existing outputs and a fresh-output replay was used.",
+    "An initially hardcoded rejection flag for the slow-rate false alternative was replaced by its computed exact quadratic margin. The expected mathematical predicate did not change.",
+    "No correct-claim predicate failed in the recorded runs; failed alternatives are intentional negative controls."
+  ],
+  "provenance_limit": "The source commit in checks.py labels the pinned background. Each run records the actual source-file hash; a future checkout must compare that hash with this receipt.",
+  "open": [
+    "Uniform interacting SU(2) fine-detail energy estimate for raw rooted vectors.",
+    "A coarse decorrelation bound on the same observation and declared Hilbert space.",
+    "Treatment of winding/harmonic/center sectors omitted by the free plaquette comparator.",
+    "Continuum identification and a positive infinite-volume mass gap."
+  ]
+}

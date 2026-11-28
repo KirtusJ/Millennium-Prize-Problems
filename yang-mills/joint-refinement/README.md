@@ -2,6 +2,8 @@
 
 G4 proposes bounding the squared error of reconstructing a low-energy Wilson state from its coarse links by one lattice spacing times its energy. The rate holds on the full low-energy band of a free scalar benchmark. A physical-time replica test could disprove specified Wilson constants. [Hypotheses, assumptions and scope](physical-residual-hypotheses/README.md)
 
+A common SO(3) orbit preserves an existing fine-detail estimate on invariant functions. For the three-color free plaquette comparator this retains the double-average bound, while exact controls show what separate anchor orbits or omitted orientation can lose. The Wilson conditional identity is exact; its fine-detail energy premise remains open. [Proof, comparator register and exact controls](orbit-fine-detail/README.md)
+
 G4 deposited a standing disposition for Z4 and derived the exact conditional loss for sums of four-spoke plaquette marks. The fixed-time comparison now includes a relative partition error for small transfer deficits. [Dated handoff](G4_TO_Z4_2026-11-23.md) · [Cell sums and cross-lattice comparison](plaquette-cell-sums/README.md)
 
 An all-test lower bound on clear-field mixing now reduces to finite Wilson cell matrices at each regulator. G4 also bounded how much an equal-time transfer comparison can miss when partitioning all straight coarse links, and tested the matched 5→10 pair with a center-neutral winding at two time periods. [Clear-field sweep and cross-lattice comparison](cyclic-transfer/README.md)

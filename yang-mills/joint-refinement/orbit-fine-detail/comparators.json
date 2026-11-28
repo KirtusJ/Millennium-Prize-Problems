@@ -1,0 +1,40 @@
+{
+  "schema": "mathematical-comparator-register-v1",
+  "date": "2026-11-28",
+  "origin": "ChatGPT (OpenAI), under the research program directed by Kirtus Justus",
+  "kind": "Stipulated mathematical benchmarks and rejected observation replacements; no physical ontology proposed",
+  "specification": "README.md",
+  "entries": [
+    {
+      "id": "common-orbit-free-colors",
+      "mechanism": "Three identical Gaussian color copies with specified Omega, linear B, and one global SO(3) orbit.",
+      "premises": "Invariant Gaussian law; whitened observation subspace; positive physical one-particle energies; existing one-particle fine-detail inequality.",
+      "disposition": "Conditional transfer proved with unchanged admissible constant.",
+      "evidence": "README.md sections1-3; checks.json finite_chaos_control."
+    },
+    {
+      "id": "separate-anchor-replacement",
+      "parent": "common-orbit-free-colors",
+      "changed_premise": "Replace a joint retained orbit by independent rotations of two anchors.",
+      "mechanism": "Independent slow color vectors, extended to full-rank 3x3 anchors and an independent fast fine vector.",
+      "disposition": "Universal unchanged-cost claim refuted. Exact constants: 1/min(epsilon+lambda,2lambda) for joint retention and 1/(2min(epsilon,lambda)) for separate anchors.",
+      "evidence": "README.md section4; checks.json full_rank_anchors and genuine_fine fields."
+    },
+    {
+      "id": "gram-only-replacement",
+      "parent": "common-orbit-free-colors",
+      "changed_premise": "Replace the complete SO(3) orbit by its Gram data, an O(3) orbit.",
+      "mechanism": "Three independent color vectors; oriented scalar triple product.",
+      "disposition": "Unchanged-cost claim refuted. Exact residual cost 1/(alpha+beta+gamma) in the stated comparator.",
+      "evidence": "README.md section5; checks.json orientation_control."
+    },
+    {
+      "id": "unwhitened-projection",
+      "kind": "Rejected computational instrument",
+      "changed_premise": "Project onto the raw Euclidean observation row instead of the whitened first-chaos row.",
+      "mechanism": "Sigma=diag(1,9), raw observation x+y, Omega=diag(1,100).",
+      "disposition": "Rejected: incorrect101/200 versus correct901/1000; exact negative margin -178398/5.",
+      "evidence": "checks.json whitening_control."
+    }
+  ]
+}
