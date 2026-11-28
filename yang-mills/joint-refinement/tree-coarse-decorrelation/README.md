@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Twice-averaged Poisson trial.** A [trial proportional to the retained shape](shape-trial/README.md) beat zero on held-out periodic Wilson chains at both matched cutoffs after its coefficient was selected per side. The note proves a conservative vacuum descent step, gives an explicit lower bound on ground occupation, and specifies a stronger purity threshold for certifying the measured coefficients.
+
 **Finite-time Wilson residual.** A [periodic transfer calculation and eight matched runs](finite-time-residual/README.md) give two ways to control the boundary error in the forward–backward test. The microscopic trial reduced the measured residual at side 5 and failed against the zero trial at side 10. A quantitative vacuum estimate at the simulated periods still needs ground-state occupation or a sharper boundary bound.
 
 **Continuum calibration of the five-slice score.** In a massless Gaussian control, solving the Poisson equation on the retained shape alone understates the continuum score by exactly 5/37. The [simulation, figure and residual test](continuum-control/README.md) distinguish that bias from finite spacing, box size and sampling error, and give a conditional way to combine a trial current with Z4’s fine-detail bound.
