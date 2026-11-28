@@ -98,3 +98,16 @@ This is a weak test: `N` has dimension 1 and `γ` is near 1 throughout. A strip 
 - hard time-like cap: −3.4·10⁻⁹ to −6.8·10⁻⁶.
 
 The effect of the clipping on `γ_opt` is therefore below 10⁻¹⁰ in every case, and the numbers above stand. This says nothing about positivity of `A` in general, which is not claimed for these weights.
+
+**Is the capped-Wilson time-like weight positive definite? No (`ftcheck.py`, `ftcheck_result.txt`; 28 November).** The Fourier transform of `e^{−ψ}` (Wilson inside `|s| ≤ δ`, C² Gaussian continuation outside) was computed by quadrature. Quadrature error is below 10⁻¹⁵ relative, and the Gaussian control is met to rounding.
+
+The transform changes sign:
+
+| β | `min k̂/k̂(0)`, δ = π/4 | `min k̂/k̂(0)`, δ = π/3 |
+|---|---|---|
+| 1 | −1.1·10⁻⁴ | −2.6·10⁻⁴ |
+| 4 | −1.1·10⁻⁴ | −2.5·10⁻⁵ |
+| 16 | −5.5·10⁻⁷ | −1.3·10⁻⁸ |
+| 64 | at rounding, unresolved | at rounding, unresolved |
+
+The stipulated expectation (positive in all eight cases) **did not hold**. So positive definiteness cannot be used to supply `A ≥ 0` for this example, and only the inequality for `I − A²` is claimed for it. A time-like weight that is a convolution of positive-definite factors would give `A ≥ 0`, but it is not the Wilson weight. The docstring's description of the control F0 is garbled ("e^{−β}-normalised"). The code compares with `√(2π/β) e^{−w²/(2β)}` after removing the constant `β` from `ψ`. The text is kept as committed. Rerun in a fresh directory: byte-identical.
