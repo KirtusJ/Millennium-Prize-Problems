@@ -111,3 +111,24 @@ The transform changes sign:
 | 64 | at rounding, unresolved | at rounding, unresolved |
 
 The stipulated expectation (positive in all eight cases) **did not hold**. So positive definiteness cannot be used to supply `A ≥ 0` for this example, and only the inequality for `I − A²` is claimed for it. A time-like weight that is a convolution of positive-definite factors would give `A ≥ 0`, but it is not the Wilson weight. The docstring's description of the control F0 is garbled ("e^{−β}-normalised"). The code compares with `√(2π/β) e^{−w²/(2β)}` after removing the constant `β` from `ψ`. The text is kept as committed. Rerun in a fresh directory: byte-identical.
+
+## 6. Is `λ_N` uniform for an averaged plaquette block map in a free-boundary box? (2-d space; 28 November)
+
+The bound of §1 is uniform only if `λ_N(|C|)` is bounded below by a multiple of `1/r`. Computed by dense linear algebra in an `L × L` box of plaquettes with free boundary, `L = m r`. The control (no block map: `λ = √8 sin(π/(2(L+1)))`) is met to 10⁻¹⁰.
+
+- **Version 1** (`lambdaN2d.py`, `lambdaN2d_result.txt`, kept). Its twice-averaged map placed tents with Python's `round()` on half-integers. For even `r` this rounds to even and shifts alternate tents, so the even-`r` rows of that map describe a different, irregular block map. They showed `r·λ_N ≈ 2.1` at `m = 2` against `1.1` at `m = 4`, an apparent box-scale soft mode. The once-averaged expectation ("decreasing in r") did not hold at `m = 2`. Diagnosis: with consistent placement, the minimising mode oscillates on the coarse scale and puts no excess weight at the edges.
+- **Version 2** (`lambdaN2d_v2.py`, `lambdaN2d_v2_result.txt`, rerun byte-identical). Every tent is `box_r * box_r`, truncated at the box edge. The expectation was stipulated after the diagnosis and held.
+
+| `r` | 2 | 3 | 4 | 5 | 6 | 8 |
+|---|---|---|---|---|---|---|
+| `r·λ_N`, twice, `m = 2` | 3.201 | 3.634 | 3.755 | 3.790 | 3.820 | 3.827 |
+| `r·λ_N`, twice, `m = 4` | 2.946 | 3.243 | 3.322 | 3.359 | 3.378 | 3.391 |
+| `r·λ_N`, once, `m = 2` | 2.936 | 3.026 | 3.036 | 3.028 | 3.015 | 2.988 |
+| `r·λ_N`, once, `m = 4` | 2.562 | 2.496 | 2.416 | 2.348 | 2.293 | 2.209 |
+
+Reading:
+- For the twice-averaged map, `r·λ_N` *increases* with `r` and settles (to 0.4 per cent from `r = 6` to 8). The free constant of statement (i) is then at most about `0.3 r` fine meshes, uniformly in the fine mesh in a fixed box.
+- Dependence on the number of coarse cells is mild: about 12 per cent from `m = 2` to `m = 4`. Its limit as `m → ∞` is not computed.
+- For the once-averaged map, `r·λ_N` drifts down at `m = 4` (2.56 to 2.21). This matches the paper's statement that the once-averaged constant creeps up.
+
+Only 2-d space; the 3-d case (the paper's) is not computed here.
