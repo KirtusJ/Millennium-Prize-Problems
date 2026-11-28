@@ -1,0 +1,42 @@
+{
+  "scope": "Two hosted recursive PCP challenges of the sector comparison, one-lag witness, dyadic control and excision of an energy range for excursion tests. The extra rare-event example was checked separately by the director and deterministic control.",
+  "native_execution": false,
+  "independent_party_review": false,
+  "reviews": [
+    {
+      "id": "g4lowmix",
+      "input_sha256": "70edd4620b30b9ecd23e0782a6e31c7b8c230bc86e5f90ca8d132280d6286048",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "7602c44b25ee1fd9c19637ebab75ef46489a2ef31cf8f1e077c9102345f19a0b",
+      "child": "b553305c2a18827707b0a8435243886a3e6de9fa88824f66832009d4adfb70c5",
+      "reply": "The factor-four bound survives at each finite cutoff for \\(t>0\\) and finite \\(\\Lambda\\), provided \\(C\\) is an orthogonal conditional expectation in the vacuum-weighted physical space. The low-energy window corresponds to \\(T\\ge e^{-t\\Lambda}\\) after vacuum removal. Compactness makes the excluded spectral subspace finite-dimensional. The two orthogonality conditions eliminate the \\(K\\) cross term and \\(Bv=0\\) eliminates the \\(B\\) cross term. Taking the supremum before \\(\\eta\\downarrow0\\) gives the stated lower bound. The upper bound follows from \\(K\\le I\\). Both bounds allow \\(P=0\\).\r\n\r\nThe first open hypothesis is that the actual retained, gauge-invariant Gram has a nonzero leading coefficient. Near-identity transports preserve the leading plaquette vector, but the averaging weights and orientations can cancel it. A nonconstant continuous Gram on the connected configuration space, with full vacuum support, suffices for infinite rank.\r\n\r\n**Discriminating control.** Evaluate the implemented Gram along the homogeneous family after gauge projection, then apply each periodic center twist to the retained observables. If all are invariant, center-charged low modes are invisible. Winding observables can invalidate that inference. The constant four is uniform in refinement. The argument alone gives no uniform lower bound on the compression."
+    },
+    {
+      "id": "g4lowwitness",
+      "input_sha256": "7baec82c8071b58034907b307f92ae9104910bfbf747abeb9f92622a58a3a245",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "9f514228c29a6efcab5164b2c536795a26d6748402e3ba78909d7ea6dcc3812b",
+      "child": "a999aa302d805a4c05117551446e530526d79e139899e3317df2e3027f0ae962",
+      "reply": "The variational identity survives on the centered space if \\(C\\) is the orthogonal projection onto the centered observation space. For \\(v\\) of positive variance, testing with \\(1_A-\\Pr(A)\\) gives the stated bound when the exit probability is positive. The Dirichlet denominator is the one-way exit probability. At fixed \\(\\delta>0\\), the omitted inverse compression has norm at most \\(1/\\delta\\), uniformly in cutoff. A variance bound for a different observation needs a comparison of the relevant subspaces.\r\n\r\nThe first open hypothesis is that mixing in a fast shape preserves the witness for the **retained** observation. The ratio must diverge for a statistic measurable in the resulting observation. A fast component alone gives no such guarantee.\r\n\r\nThe hidden-sign example survives. The binary observation has a one-dimensional centered space, \\(X\\) has unit variance, and each level contributes \\(1/16\\) to the inverse. The dyadic tail gives \\(F_X(x)\\le x/8\\).\r\n\r\nThe excursion step requires \\(m_1=\\langle g,(I-K)g\\rangle\\) for unit \\(g\\). A first moment of \\(K\\) gives the opposite tail bound. For \\(0<p\\le\\delta<1\\), the middle band contributes at most \\(1/(1-\\delta)\\).\r\n\r\nControl: hold \\(\\delta\\) fixed and track the normalized witness ratio after mixing as cutoff increases."
+    }
+  ],
+  "lean": {
+    "source_sha256": "9e79a049aee053cbe40247c13bc1d9d63d3aab37d83fdeca02de5cd25e0820fd",
+    "register": "96c422ab8f0db0a662ed40ad28def0987912b56ed409327be4eaf5b68eaea8cc",
+    "child_register": "63ecaf7dfbfe1696fa9d9c11c5a4e71739993a40026eb34fca2b37cfbe9acae3",
+    "records": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "62353f82326e9f590db322dd87a7c0f067bd32945a9f4f43d253a7305a12ad61",
+        "control_passed": true
+      },
+      {
+        "label": "negative_doubled_lower",
+        "exit_code": 1,
+        "output_sha256": "0ee737da811c11c55b96882af828e316c3ff7ee9731f328f9b69954f0769afd3",
+        "control_passed": true
+      }
+    ]
+  }
+}

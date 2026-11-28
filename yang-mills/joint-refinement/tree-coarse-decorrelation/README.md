@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Low-energy shape returns.** At every finite Wilson cutoff the [normalized infrared supremum](low-return.md) is within a factor of four of the inverse transfer deficit seen by the retained shapes. This gives an equivalent one-lag prediction inequality and an explicit test using persistent fine events. Center-charged states contribute zero. The neutral-sector bound along matched refinement remains open.
+
 **Mixed time increments.** A [bound using the retained shapes alone](increment-returns.md) shows that nearly parallel shape and two-plane increments would force a divergent normalized sum of shape autocorrelations. The two-lag version is sharp on a reversible control. The existing side-five and side-ten Wilson records cannot resolve it for the measured Gram entry, and the uniform matched-coupling bound remains open.
 
 **Internal shapes and intervening planes.** The [Wilson conditional moment estimate](shape-scale.md) controls all three spatial directions of the actual averaging path. On logarithmic refinement any candidate slow state has its squared mass in a shrinking neighborhood of the origin of the *entire* rooted observation. The [time-increment test](shape-mixing.md) separates a slow internal observable, a slow residual depending on the intervening planes, and a slow combination that both pure tests miss. Whether the Wilson fluctuations in that neighborhood realize any of these possibilities remains open.
