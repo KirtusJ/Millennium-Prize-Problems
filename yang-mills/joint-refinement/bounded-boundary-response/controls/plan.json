@@ -1,0 +1,33 @@
+{
+  "schema": "director-a4-exact-control-plan-v1",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance",
+  "session_role": "Director A4",
+  "model": "ChatGPT GPT-6 Astra Pro",
+  "scope": "Finite exact probability control for the distinction between bounded boundary responses and a squared conditional norm; not Wilson data, a continuum construction, or a finite periodic seam calculation.",
+  "frozen_before_execution": true,
+  "n_values": [2, 4, 8, 16, 32],
+  "state_values": [-1, 0, 1],
+  "lambda": "1/2",
+  "density_cap": "3/2",
+  "stationary_probabilities": ["1/(2*n^2)", "1-1/n^2", "1/(2*n^2)"],
+  "transition": "P(i,j)=lambda*1_{i=j}+(1-lambda)*pi(j)",
+  "normalization": "kappa=lambda/n",
+  "joint_law": "pi(s)*P(s,x_minus)*P(s,x_plus), all 27 triples",
+  "checks": [
+    "Positive entries, stochastic rows, stationarity, detailed balance and the exact operator identity P=lambda*I+(1-lambda)*Pi",
+    "Conditional mean computed from all 27 joint probabilities agrees with lambda*Q(s)",
+    "Reflected covariance computed from triples agrees with the squared conditional mean",
+    "Normalized conditional variance is 1, L1 is 1/n, fourth moment is n^2",
+    "All vertices of the three-dimensional bounded-density polytope are enumerated independently of the threshold rule",
+    "Vertex maximum, threshold dual minimum at support breakpoints and zero-atom-fill candidate all give 3/(4*n)",
+    "Every enumerated vertex satisfies response^2 <= (M-1)*H",
+    "A separate two-state example attains the coefficient M-1"
+  ],
+  "negative_controls": [
+    "The threshold density M*1_{phi>0} without atom fill fails EL=1",
+    "The normalized density concentrated entirely on the positive rare state violates the fixed cap M",
+    "Replacing M-1 by (M-1)/2 fails on the sharp two-state example"
+  ],
+  "execution_policy": "One deterministic exact-rational run after writing and static review. Record failure if any; changes and any rerun require an explicit recorded reason. No random sampling, Wilson production reads, pilot extension, or external proof build.",
+  "interpretation": "The analytic sequence, not a finite table alone, disproves a uniform response lower bound inferred only from H=1 and a uniform transfer gap."
+}
