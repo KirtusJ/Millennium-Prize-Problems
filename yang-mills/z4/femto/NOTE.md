@@ -638,3 +638,31 @@ So `b ≤ C β^{9/2} e^{−βη/2}`, with `C = e^{4.5}(3π/2)³ c^{−9/2}(1 −
 - The bounds, `c = 3/16`, the constant `C`, the table entry `N = 170` and the 3+1 claim were recomputed independently, the 3+1 claim more strongly than stated.
 - The other gaps it found are listed: the double-plane split, the undefined `R`, and the reality of the action.
 - Its programs were rerun by the director in a fresh directory (see the deposit record).
+
+## 15. The rotor comparison model of #59/#63: the closing gap comes from the chart (29 November 2026)
+
+**Source.** G4's rotor model (#59 at `4d310e95`, `rotor.md`) and B4's spectral result (#63 at `70b8fda8`). In that model the rotor has kinetic energy `−∂_θ²/(2I)`, and the Cartan background in the charged oscillators is `a = f(θ) = (1+sin θ)/4`. B4 proves `E₀, E₁ = √λ_N/(8I) − 1/(8I) + o(1)` with `λ_N = (π/2) log N`, so the gap closes. B4 then shows `liminf Γ_N(T) > 2`.
+
+**G.20 (proved).** Take the charged oscillators of that model: an `N × N` lattice, `w_n(a)² = Σ_i 4 sin²(p_i/2)` with `p_i = 2π(n_i + a δ_{i1})/N`, soft modes `|n|_∞ ≤ 1` excluded, multiplicity 4. Their diagonal Born–Oppenheimer (Fubini–Study) metric is
+`g_N(a) = 4 Σ_n (∂_a w_n)²/(8 w_n²)`.
+It splits as `g_N(a) = g_N(1/4) + h_N(a)`, where `g_N(1/4) = (π/2) log N + O(1)` does not depend on `a`. The remainder `h_N` converges uniformly on `[0, 1/2]` (and by the symmetries `a ↦ −a` and `a ↦ a+1`, on the whole circle) to a bounded continuous `h`.
+
+*Proof.* The summand is `s_n(a) = (2π/N)² sin² p₁ /(8 w⁴)`. Use `w² ≥ (4/π²)|p|²` for reduced momenta, `|sin p₁| ≤ |p₁|` and `|∂_a w²| ≤ (4π/N)|sin p₁|`. These give `|∂_a s_n| ≤ C (2π/N)³/|p|³ ≤ C′/|n|³` for `|n|_∞ ≥ 2`, uniformly in `N` and `a`. So `|s_n(a) − s_n(1/4)| ≤ C′|a − 1/4|/|n|³`, which is summable over `ℤ²`. Each summand converges to its continuum value `(n₁+a)²/(8|n+a e₁|⁴)`. Dominated convergence gives uniform convergence of `h_N`. The `a`-independent log comes from the average of `(n₁+a)²/|n+a|⁴` over directions, which is `1/(2|n|²)`. ∎
+
+**Consequence.** The potential the charged oscillators induce on the rotor is `f′(θ)² g_N(f(θ))/(2I)`.
+- *Chart of #59.* `f′² = cos²θ/16`. The potential is `(π/2) log N · cos²θ/(32I) + O(1)`, with wells at `θ = ±π/2`. In each harmonic well the ground energy is `√λ_N/(8I)`, exactly B4's leading term. Tunnelling between the two wells vanishes, so the gap closes.
+- *Flat chart* `a = θ/(2π)`. The log term is `θ`-independent: an additive constant, which cancels from `Z(T)²/Z(2T)`. The rest, `h_N(θ/2π)/(8π² I)`, converges.
+
+In the gauge theory the Cartan holonomy angle is the flat coordinate: the zero-mode kinetic energy of constant abelian connections is flat. So the closing gap and `Γ > 2` found in #63 are properties of the chart chosen in #59, not of a toron coupled as in Yang–Mills.
+
+**What is not shown.**
+- G.20 is at the level of the diagonal Born–Oppenheimer potential. It does not prove that the full flat-chart operator has a gap bounded below, or `Γ < 2`. That needs B4's lower comparison (#63, step 2: high shells projected, off-diagonal kinetic form absorbed) redone with `f′` constant. On the face of it that comparison goes through. That is a conjecture, not a result.
+- Near `a = 0` the excluded soft modes are the non-abelian zero modes. That region is the Lüscher–van Baal problem and is not addressed.
+
+**Program** `bometric.py` (predicates B0–B3 fixed first; `bometric_result.txt`):
+- B0 PASS: the increment `g_{2N} − g_N` approaches `(π/2) log 2`, with error 3.0e-5 at `N = 512`.
+- B1 PASS: the flat-chart Cauchy differences `c_N` fall by a factor of 4 per doubling, from 4.2e-4 to 1.7e-6.
+- B2 PASS: in the curved chart the spread grows by 0.068046 per doubling, against a predicted `(1/16)(π/2) log 2 = 0.068050`.
+- **B3 FAIL** (kept): the threshold `c_512` had no basis, since a change of max minus min is bounded only by `2c`. The observed difference was 2.2e-6, against 1.66e-6.
+
+`bometric_v2.py` changes only B3, to `2c_512`, and passes all four. A rerun in a fresh directory is byte-identical. Command: `python3 bometric_v2.py` (numpy 2.5.3, about 1 minute).

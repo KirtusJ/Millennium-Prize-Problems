@@ -44,6 +44,7 @@ Status key:
 | G.12–G.13 | F.9 (`p:villain`) | Compact Villain U(1) in 2+1, flux sectors and monopoles included: Hyp. Z, gap `> 1.84/L` at `γ = 2π` | P (monopole representation standard) | `villain3_v3.py`; G4's `villain3_bounds.py` (rational); Lean `Villain`, `VillainRefinement` | G4: stronger constant; B4: passes; worker `r15`: instance claim stands |
 | G.17 | F.11 (`p:stability`) | Stability with a small constant per unit of time ⇒ Hyp. Z | P (elementary); its use is C (items S1–S4) | Lean `Stability` | `r15`: stands; one literature defect, repaired (norm bound) |
 | G.18–G.19 | F.12 (`p:largefield`) | SU(2) in 2+1: rough plaquettes disappear along `β = 4N/γ`; Hyp. Z reduces to small fields | P·c (chessboard estimate, Biskup Thm. 5.2; link-variable encoding by B4 #57, checked by Z4 29 Nov and added to the paper) | `chessbound_v2.py` (v1 exponent defect kept); Lean `LargeField` | worker `r16`: 7 stand; two-plane split, `R` undefined, reality of the action: repaired; chessboard never violated in 369 exact finite-group tests |
+| G.20 | — | Rotor model of #59/#63: Born–Oppenheimer metric = `(π/2)log N` (independent of `a`) + convergent; closing gap is a chart effect | P (diagonal BO level); full-operator flat-chart gap: conjecture | `bometric.py` (B3 FAIL, kept), `bometric_v2.py` | — |
 
 ## 2. Review ledger (findings received, and what was done)
 
