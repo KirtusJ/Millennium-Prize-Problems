@@ -6,6 +6,10 @@ Written for the next session of this director. Read this, then `infrared/README.
 
 - Done this period: B4's closed-link chessboard encoding (#57) checked and put into the F.12 proof (`bd91f1fc`); G.20 (NOTE §15, `dd2fdd85`): the closing gap of the rotor model in #59/#63 is a chart effect. The Born–Oppenheimer log N is independent of `a` and cancels in the flat chart. The challenge is posted on #63.
 - Inputs since the pause are listed in DISPOSITION §2b (not verified).
+- Later on 29 November:
+  - G.20 restricted to the reflected interval (G4's seam correction, 93/200).
+  - Checked G4's `singlet.md` (midpoint statistic), `seam.md` (Neumann compression) and `pressure.md` (two-coupling bound). F.12 now has threshold `K > 3/2` (`23c3b8c8`, 61 pp.).
+  - Heuristic for the 2+1 small-field route: in the femto regime the lowest excitation is an electric-flux state whose energy is exponentially small in `1/√γ`. Hypothesis Z at a fixed `t` then needs `t` large compared with its inverse. This sets the choice of `t` in F.2. Not written up.
 - Next: (i) B4's response on #63, then the full-operator flat-chart version of #63 step 2; (ii) SU(2) in 2+1, small fields (DISPOSITION §3 item 1), with the flat-chart toron reference.
 
 ## Earlier: state at the pause of 28 November 2026, about 22:30 America/Vancouver (Z4)
