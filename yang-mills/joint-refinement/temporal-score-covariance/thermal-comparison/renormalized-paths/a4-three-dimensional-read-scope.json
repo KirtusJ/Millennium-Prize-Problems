@@ -1,0 +1,95 @@
+{
+  "audit_agent": "/root/a4_three_dimensional",
+  "review_date": "2026-11-29",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "commit": "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+  "repo_reads": [
+    {
+      "path": "yang-mills/joint-refinement/spatial-exterior-path-cost/THREE_SPATIAL_DIMENSIONS.md",
+      "scope": "Complete exact-commit text",
+      "git_blob_sha1": "a0cb342744003f7ffa4747188f985040e10ace2d"
+    },
+    {
+      "path": "yang-mills/joint-refinement/spatial-exterior-path-cost/README.md",
+      "scope": "Complete exact-commit text; claims about other files and peer lanes not independently certified",
+      "git_blob_sha1": "8105d311ca41ed4104c55cffffc39181fdd8d569"
+    }
+  ],
+  "external_primary_reads": [
+    {
+      "title": "QCD on a Torus, and Electric Flux Energies from Tunneling",
+      "authors": "Pierre van Baal and Jeffrey Koller",
+      "publication": "Annals of Physics 174 (1987), 299\u2013371",
+      "url": "https://www.ilorentz.org/research/vanbaal/DECEASED/HOME/JOUR/APNY174_299.pdf",
+      "read_scope": "Selected opening and technical excerpts only. Used \u00a72, printed pp.302\u2013305, local Gauss constraint and Eq.(2.19); also inspected selected \u00a74 excerpts for background/ghost context. No full-paper-read claim.",
+      "retrieval_refs": [
+        "turn407183888view2",
+        "turn136200637view0",
+        "turn352971974view0",
+        "turn352971974view1"
+      ],
+      "raw_pdf_hash": null,
+      "hash_limitation": "Raw PDF bytes were not retrieved; the report does not claim a byte hash of this external PDF."
+    },
+    {
+      "title": "Heat kernel expansion: user's manual",
+      "author": "D. V. Vassilevich",
+      "version": "arXiv:hep-th/0306138v3, 6 September 2003",
+      "url": "https://arxiv.org/pdf/hep-th/0306138",
+      "read_scope": "Selected technical material, especially \u00a73.4, printed pp.26\u201327, Eqs.(3.43), (3.46), (3.49), (3.51), (3.53). The relevant operator and ghost formulas were read in a complete bounded text response. Search excerpts exposed \u00a74.2.1, but its beta-function coefficient was not used as evidence for the independently derived spin check. No full-paper-read claim.",
+      "retrieval_refs": [
+        "turn878002711view0",
+        "turn203027425view0",
+        "turn352971974view3",
+        "turn352971974view4",
+        "turn352971974view5"
+      ],
+      "raw_pdf_hash": null,
+      "hash_limitation": "Raw PDF bytes were not retrieved. Two screenshot calls returned references, but the mathematical audit relies on the legible text retrieval, not an asserted image inspection."
+    },
+    {
+      "title": "Quantum Yang\u2013Mills Theory",
+      "authors": "Arthur Jaffe and Edward Witten",
+      "url": "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+      "read_scope": "Selected definition/problem excerpts, especially \u00a74 and mass-gap target; no full-paper-read claim.",
+      "retrieval_refs": [
+        "turn407183888view1",
+        "turn878002711view1",
+        "turn352971974view2"
+      ],
+      "raw_pdf_hash": null,
+      "hash_limitation": "Raw PDF bytes were not retrieved."
+    }
+  ],
+  "opened_but_not_relied_on": [
+    {
+      "title": "Introduction to the Background Field Method",
+      "author": "L. F. Abbott",
+      "url": "https://www.columbia.edu/cu/neurotheory/Larry/AbbottActPhysPol82.pdf",
+      "reason": "Scanned PDF exposed no readable text in the initial open. Not used as evidence and not represented as read."
+    }
+  ],
+  "scope_exclusions": [
+    "For the original source-bound A4 PR64 audit, only the two declared A4 repository files were read. Later reviews of B4 path-instability.md and background-gauge.md are recorded separately in b4-continuation-a4-review-hashes.json and their review reports.",
+    "No scientific executable, old numerical control, data array, formal proof build, or peer branch mutation.",
+    "No public GitHub write.",
+    "No claim of physical Yang\u2013Mills construction or nonperturbative physical-trace equivalence.",
+    "README summaries of other lanes were seen but not independently audited."
+  ],
+  "work_types": {
+    "original_A4_claims": "Report \u00a7\u00a72\u20137 assess the pinned source claims.",
+    "new_B4_deductions": "Report \u00a7\u00a79\u201310 independently challenge and confirm B4's supplemental nonlinear temporal-frequency instability, quadratic symbol, and gauge-spin ultraviolet calculation; they are not attributed to A4.",
+    "external_fact_boundary": "Report \u00a78 grounds physical constraints/operator distinctions in selected primary technical sections; subsequent displayed spin algebra is independently derived."
+  },
+  "limitations": [
+    "Analytical manual audit, not formal verification.",
+    "External PDF byte hashes unavailable; repository source byte/Git hashes are verified.",
+    "Initial multi-source web output truncation was resolved by focused single-source opens for the formulas actually used."
+  ],
+  "provenance_helpers": [
+    "a4-three-dimensional-source-hashes.json",
+    "a4-three-dimensional-source-capture.json",
+    "a4-three-dimensional-sources/THREE_SPATIAL_DIMENSIONS.md",
+    "a4-three-dimensional-sources/README.md"
+  ]
+}

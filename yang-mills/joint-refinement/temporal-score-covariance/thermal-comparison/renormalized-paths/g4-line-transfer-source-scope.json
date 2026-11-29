@@ -1,0 +1,267 @@
+{
+  "audit_date_utc": "2026-11-29",
+  "director": "B4",
+  "child_lane": "g4_line_transfer",
+  "source_head": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+  "external_references": [
+    {
+      "id": "NIST-REC",
+      "url": "https://dlmf.nist.gov/10.29",
+      "scope": "Modified Bessel recurrence and derivative identities, equations 10.29.1–2",
+      "retrieval_ref": "turn438312616view0"
+    },
+    {
+      "id": "NIST-INT",
+      "url": "https://dlmf.nist.gov/10.32",
+      "scope": "Modified Bessel integral representation, equation 10.32.2; nearby 10.32.3 also inspected",
+      "retrieval_ref": "turn438312616view1"
+    }
+  ],
+  "restrictions": {
+    "scientific_code_runs": 0,
+    "scientific_script_contents_opened": 0,
+    "measurement_or_raw_array_files_opened": 0,
+    "lean_or_control_files_opened": 0,
+    "public_writes": 0,
+    "peer_branch_edits": 0
+  },
+  "sources": [
+    {
+      "id": "G4-MAX-KERNEL",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/maxwell.md",
+      "github_blob_sha1": "509d9ed2a28d35acc30a580e6da82b857da3d2a0",
+      "read_scope": "full; scalar periodic Green kernel, source and Fourier conventions used for the diagnostic; the full reflection-ratio derivation and linked controls are not separately certified",
+      "reviewed_line_ranges": null,
+      "source_bytes": 5420,
+      "source_sha256": "e3b0cebbf9c54e2b7036317979acaae46f8f59607b67bcaae37897837b1a384f",
+      "source_line_count": 31,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 5420,
+      "reviewed_scope_sha256": "e3b0cebbf9c54e2b7036317979acaae46f8f59607b67bcaae37897837b1a384f"
+    },
+    {
+      "id": "G4-L1",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/wilson.md",
+      "github_blob_sha1": "eaaede7196ccd86080e6557c4e78427cf150c266",
+      "read_scope": "full",
+      "reviewed_line_ranges": null,
+      "source_bytes": 8396,
+      "source_sha256": "eeb43b486fae0d1d470704f6b17e28b74f084e9580ffdbadb7a5982238f920d5",
+      "source_line_count": 54,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 8396,
+      "reviewed_scope_sha256": "eeb43b486fae0d1d470704f6b17e28b74f084e9580ffdbadb7a5982238f920d5"
+    },
+    {
+      "id": "G4-L0",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/README.md",
+      "github_blob_sha1": "8613c6ec7cf4e946ced8723b27a013528d089c2f",
+      "read_scope": "full; prose claims only, empirical and auxiliary-control claims not certified",
+      "reviewed_line_ranges": null,
+      "source_bytes": 2755,
+      "source_sha256": "8dc104102bdda88922fdbea455d8dc60097fcd698d096c5c7959a3cc284d0aed",
+      "source_line_count": 11,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 2755,
+      "reviewed_scope_sha256": "8dc104102bdda88922fdbea455d8dc60097fcd698d096c5c7959a3cc284d0aed"
+    },
+    {
+      "id": "G4-WIND",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/winding.md",
+      "github_blob_sha1": "166030e1ed8707c3264c8d982fdec396454ded74",
+      "read_scope": "full; printed empirical readings seen but unverified",
+      "reviewed_line_ranges": null,
+      "source_bytes": 2438,
+      "source_sha256": "c57bfbe095d9d18a8183937e4efad87aad37f90caf9ea43c24c281564e84b8a0",
+      "source_line_count": 19,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 2438,
+      "reviewed_scope_sha256": "c57bfbe095d9d18a8183937e4efad87aad37f90caf9ea43c24c281564e84b8a0"
+    },
+    {
+      "id": "G4-VAR",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/wilson.md",
+      "github_blob_sha1": "69b66a7c126a25aa74fc7a802c6989ba3d0f3b0a",
+      "read_scope": "full; proof and geometry audited, numerical-estimator claims not replicated",
+      "reviewed_line_ranges": null,
+      "source_bytes": 8902,
+      "source_sha256": "21bcb876d55c6dbe293378267f19d3f7d0a00895bdf696aa5dfe5249226109c0",
+      "source_line_count": 53,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 8902,
+      "reviewed_scope_sha256": "21bcb876d55c6dbe293378267f19d3f7d0a00895bdf696aa5dfe5249226109c0"
+    },
+    {
+      "id": "G4-MAX",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/witness.md",
+      "github_blob_sha1": "fad545f847f3331d6b484ea275b323c21cdc605b",
+      "read_scope": "full",
+      "reviewed_line_ranges": null,
+      "source_bytes": 4673,
+      "source_sha256": "7740f634162085ad2c5bcb666eea2e8a177246de9dafc050273f48dbedcdc552",
+      "source_line_count": 34,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 4673,
+      "reviewed_scope_sha256": "7740f634162085ad2c5bcb666eea2e8a177246de9dafc050273f48dbedcdc552"
+    },
+    {
+      "id": "G4-PER",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/periodic.md",
+      "github_blob_sha1": "3561f7381163cfe0718218d80d75815ed3665b1b",
+      "read_scope": "full; printed empirical readings seen but unverified",
+      "reviewed_line_ranges": null,
+      "source_bytes": 8712,
+      "source_sha256": "4d7be92529316ab3d6844d37f0da883d501ff11c630e2107b220e1da12d58c4a",
+      "source_line_count": 57,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 8712,
+      "reviewed_scope_sha256": "4d7be92529316ab3d6844d37f0da883d501ff11c630e2107b220e1da12d58c4a"
+    },
+    {
+      "id": "A4-LATE-1",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+      "path": "yang-mills/joint-refinement/spatial-exterior-path-cost/LATE_COORDINATION_AUDIT.md",
+      "github_blob_sha1": "4dcc35187c54566522c43d867459f9a09f0771f6",
+      "read_scope": "lines 1–75 only: introduction and section 1 on the Wilson line, read after independent derivation. Sections 2–3 outside this lane.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          75
+        ]
+      ],
+      "source_bytes": 9959,
+      "source_sha256": "cca30fd39e37278cd3c30148cb5d55f5990c8cc43a0054fb5785d020b228e914",
+      "source_line_count": 105,
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 6063,
+      "reviewed_scope_sha256": "54a9c40a0f6aefdacfda8a6731cc5d6733275f75f8cffd28a51eb72346a858db"
+    }
+  ],
+  "directory_metadata": [
+    {
+      "name": "README.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/README.md",
+      "sha": "8613c6ec7cf4e946ced8723b27a013528d089c2f",
+      "size": 2755,
+      "type": "file"
+    },
+    {
+      "name": "Transfer.lean",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/Transfer.lean",
+      "sha": "0dad5e784d59efce6cef9e75513863214ec7124f",
+      "size": 871,
+      "type": "file"
+    },
+    {
+      "name": "checks.json",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/checks.json",
+      "sha": "892b6b50225be392a45756619843e8e3a8ba839d",
+      "size": 36857,
+      "type": "file"
+    },
+    {
+      "name": "integrate.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/integrate.py",
+      "sha": "a4d38815fe5e2e6d96a81553f288da754641d2a4",
+      "size": 5992,
+      "type": "file"
+    },
+    {
+      "name": "line_checks.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/line_checks.py",
+      "sha": "313010794a0d87c64749a42ea007518075f89811",
+      "size": 3091,
+      "type": "file"
+    },
+    {
+      "name": "measurements.json",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/measurements.json",
+      "sha": "e62db5cc519cd7c267ad72ccc5a9e4e61326bd70",
+      "size": 374602,
+      "type": "file"
+    },
+    {
+      "name": "mutations.json",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/mutations.json",
+      "sha": "703cb060eeab404a6391fc3408c1ab387bd454db",
+      "size": 208,
+      "type": "file"
+    },
+    {
+      "name": "readings.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/readings.md",
+      "sha": "97717f0ebaa1c6098ea6c93cb14ecbaece12e0c6",
+      "size": 4230,
+      "type": "file"
+    },
+    {
+      "name": "rotor.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md",
+      "sha": "ac7e9b95a493fc7049b39c4571dc8ed495062620",
+      "size": 13077,
+      "type": "file"
+    },
+    {
+      "name": "rotor_checks.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor_checks.py",
+      "sha": "9017f3724bbec06b815dd6754a2bb7d75f278144",
+      "size": 4309,
+      "type": "file"
+    },
+    {
+      "name": "summarize.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/summarize.py",
+      "sha": "ab9388d80f71a826b8cafd72d57be16f48de6e8e",
+      "size": 1374,
+      "type": "file"
+    },
+    {
+      "name": "two-wells.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/two-wells.md",
+      "sha": "44c41e7ceea348cf631697debb23f1f43c188e99",
+      "size": 3935,
+      "type": "file"
+    },
+    {
+      "name": "wilson.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/wilson.md",
+      "sha": "eaaede7196ccd86080e6557c4e78427cf150c266",
+      "size": 8396,
+      "type": "file"
+    }
+  ],
+  "directory_metadata_sha256": "629e13eb7c912b35be23a0840c7180ebe1d3659d0371705b2c17520a5705c6b8",
+  "mechanical_operations": [
+    "Fetched-content UTF-8 SHA-256",
+    "Git blob SHA-1 identity check",
+    "Reviewed-line-scope SHA-256",
+    "Report and source-bundle SHA-256"
+  ],
+  "artifacts": [
+    {
+      "name": "g4-line-transfer-audit.md",
+      "bytes": 23900,
+      "sha256": "7dfae25a2600bf0caa1cb966f8bfeeb6bd95eda1375f392db505bd43d56d7db0"
+    },
+    {
+      "name": "g4-line-transfer-source-bundle.json",
+      "bytes": 60588,
+      "sha256": "3c6b03f17c1b27150e9637602b62cb511fe5736b572d5ee93c8129609c40bc9f"
+    }
+  ]
+}

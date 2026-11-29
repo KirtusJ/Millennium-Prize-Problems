@@ -1,0 +1,217 @@
+{
+  "audit_date_utc": "2026-11-29",
+  "director": "B4",
+  "child_lane": "g4_line_transfer",
+  "source_head": "cd04294c0ba1143093df8ac24147e5aef044acfe",
+  "prior_dependencies": {
+    "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+    "audit": "g4-line-transfer-audit.md",
+    "source_manifest": "g4-line-transfer-source-scope.json",
+    "scope": "Previously inspected one-link contraction, original Wilson variance floor, original Maxwell witness and scalar periodic Green kernel; not fetched again or represented as a fresh audit at the new head"
+  },
+  "restrictions": {
+    "scientific_code_runs": 0,
+    "scientific_script_contents_opened": 0,
+    "measurement_or_raw_array_files_opened": 0,
+    "lean_or_control_files_opened": 0,
+    "rotor_review_opened": false,
+    "public_writes": 0,
+    "peer_branch_edits": 0,
+    "prior_reports_edited": false
+  },
+  "sources": [
+    {
+      "id": "G4-LOCAL-WILSON",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "cd04294c0ba1143093df8ac24147e5aef044acfe",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/wilson.md",
+      "github_blob_sha1": "02d20e8253176b7cab935a9db0aa91699791be0a",
+      "read_scope": "full mathematical text",
+      "reviewed_line_ranges": null,
+      "source_bytes": 8031,
+      "source_line_count": 55,
+      "source_sha256": "c435ae232320ab4e7be231e15675c72677ab3dca6a00bd97492928a22d7549cc",
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 8031,
+      "reviewed_scope_sha256": "c435ae232320ab4e7be231e15675c72677ab3dca6a00bd97492928a22d7549cc"
+    },
+    {
+      "id": "G4-LOCAL-MAXWELL",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "cd04294c0ba1143093df8ac24147e5aef044acfe",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/maxwell.md",
+      "github_blob_sha1": "5a87c1a13612bc1c74b0bae1b605de4d6ecb8bcf",
+      "read_scope": "full mathematical text",
+      "reviewed_line_ranges": null,
+      "source_bytes": 6892,
+      "source_line_count": 41,
+      "source_sha256": "138841dfa7c2520c9e6b017ec6025cd0b012043941bc3086cf4c7b57971ad10d",
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 6892,
+      "reviewed_scope_sha256": "138841dfa7c2520c9e6b017ec6025cd0b012043941bc3086cf4c7b57971ad10d"
+    },
+    {
+      "id": "G4-LOCAL-RESPONSE",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "cd04294c0ba1143093df8ac24147e5aef044acfe",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/response.md",
+      "github_blob_sha1": "cd2916472c19f968048a6da7246664818f318f63",
+      "read_scope": "full; exact identities and isotropic comparison audited; printed empirical readings and replay claims seen but not verified",
+      "reviewed_line_ranges": null,
+      "source_bytes": 5857,
+      "source_line_count": 38,
+      "source_sha256": "937e760c6a564a68bacb566fe65eceaddd32676a1d5d730fa647fd056d3e3bbe",
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 5857,
+      "reviewed_scope_sha256": "937e760c6a564a68bacb566fe65eceaddd32676a1d5d730fa647fd056d3e3bbe"
+    },
+    {
+      "id": "G4-LOCAL-README",
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "cd04294c0ba1143093df8ac24147e5aef044acfe",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/README.md",
+      "github_blob_sha1": "01b6554e309dca1d5a2de2bc78e319733109087c",
+      "read_scope": "full; local-square theorem summaries compared; rotor, numerical, Lean and hosted-control claims outside scope",
+      "reviewed_line_ranges": null,
+      "source_bytes": 2743,
+      "source_line_count": 11,
+      "source_sha256": "9154f8626e6da5f407f218fbf70cadcd0274a82f4384a8d598240ad10bc47b66",
+      "git_blob_sha1_verified": true,
+      "reviewed_scope_bytes": 2743,
+      "reviewed_scope_sha256": "9154f8626e6da5f407f218fbf70cadcd0274a82f4384a8d598240ad10bc47b66"
+    }
+  ],
+  "directory_metadata": [
+    {
+      "name": "README.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/README.md",
+      "sha": "01b6554e309dca1d5a2de2bc78e319733109087c",
+      "size": 2743,
+      "type": "file"
+    },
+    {
+      "name": "Squares.lean",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/Squares.lean",
+      "sha": "fe7ef3a7b8248ffdbdeae0d61c88f2afb98beca9",
+      "size": 1790,
+      "type": "file"
+    },
+    {
+      "name": "checks.json",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/checks.json",
+      "sha": "9b92e815635c76839b631b5f12cd461199a2320e",
+      "size": 70044,
+      "type": "file"
+    },
+    {
+      "name": "groups.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/groups.py",
+      "sha": "75097b12e4248a8dba9b4b897a9e863cd152b1ff",
+      "size": 4067,
+      "type": "file"
+    },
+    {
+      "name": "maxwell.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/maxwell.md",
+      "sha": "5a87c1a13612bc1c74b0bae1b605de4d6ecb8bcf",
+      "size": 6892,
+      "type": "file"
+    },
+    {
+      "name": "maxwell_check.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/maxwell_check.py",
+      "sha": "d61a11d54e4cc9308c483d68f78931e82587c43d",
+      "size": 3718,
+      "type": "file"
+    },
+    {
+      "name": "measurements.json",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/measurements.json",
+      "sha": "383b968a8bc5be3c328e7fdcbefc14e6570ba467",
+      "size": 304011,
+      "type": "file"
+    },
+    {
+      "name": "mutations.json",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/mutations.json",
+      "sha": "8484f6d0b4fae69e923fc21cc0d45f187991b331",
+      "size": 261,
+      "type": "file"
+    },
+    {
+      "name": "paired.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/paired.py",
+      "sha": "2456c4631f4144a6d7d519efb86774754a6c5a68",
+      "size": 1119,
+      "type": "file"
+    },
+    {
+      "name": "replay.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/replay.py",
+      "sha": "c871e3cbd1f2b1ee963bc5f519ac75cf6e8e12a3",
+      "size": 4704,
+      "type": "file"
+    },
+    {
+      "name": "response.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/response.md",
+      "sha": "cd2916472c19f968048a6da7246664818f318f63",
+      "size": 5857,
+      "type": "file"
+    },
+    {
+      "name": "response.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/response.py",
+      "sha": "f3fb47df928fa343a6f442a72b649c8d5fd814de",
+      "size": 1932,
+      "type": "file"
+    },
+    {
+      "name": "rotor-review.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/rotor-review.md",
+      "sha": "49bab0bc022a72a8146455bc351c5b64c477650d",
+      "size": 4480,
+      "type": "file"
+    },
+    {
+      "name": "rotor_levels.py",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/rotor_levels.py",
+      "sha": "223146f3bb1633e4e270c59c72df28fee3665e01",
+      "size": 882,
+      "type": "file"
+    },
+    {
+      "name": "wilson.md",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/wilson.md",
+      "sha": "02d20e8253176b7cab935a9db0aa91699791be0a",
+      "size": 8031,
+      "type": "file"
+    }
+  ],
+  "directory_metadata_sha256": "9fa74e96f92668409682afdafdb9b148fcbb32a72abf82d403513778a3fe368a",
+  "supplemental_root_review": {
+    "path": "/workspace/scratch/eb2486a1f4c4/millennium-b4/yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/renormalized-paths/maxwell-physical-time.md",
+    "bytes": 7572,
+    "source_sha256": "c2229b40d326640ee8174dbfaad23f2a2cbe754c0a9188d20fa1309bb1ea9929",
+    "reviewed_scope": "full manuscript, equations (1)–(10), all five sections",
+    "reviewed_scope_sha256": "c2229b40d326640ee8174dbfaad23f2a2cbe754c0a9188d20fa1309bb1ea9929",
+    "disposition": "verified within stated Maxwell scope; no required correction"
+  },
+  "artifacts": [
+    {
+      "name": "g4-local-squares-delta-audit.md",
+      "bytes": 21303,
+      "sha256": "a99a29eeb7e5f7214d12814cc047bb60900f22264e3c054eaff344e8d4e4bb5a"
+    },
+    {
+      "name": "g4-local-squares-source-bundle.json",
+      "bytes": 31126,
+      "sha256": "5bd6f646164415c0195316d0495fa1cafb247b109528058a047be56ec52ac900"
+    }
+  ],
+  "mechanical_operations": [
+    "Git blob identity checks",
+    "Source and reviewed-scope SHA-256",
+    "Artifact SHA-256"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "review": "g4-local-maxwell-second-review.md",
+  "review_sha256": "392be363e12eba1cf0e5cf035c58e2ebcaa9675cc334f48b0c4eaf8eba1ae3bd",
+  "review_bytes": 18031,
+  "reviewer": "/root/a4_three_dimensional",
+  "date": "2026-11-29",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "commit": "cd04294c0ba1143093df8ac24147e5aef044acfe",
+  "repository_sources": [
+    {
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/maxwell.md",
+      "scope": "Complete text; primary analytical target.",
+      "git_blob_sha1": "5a87c1a13612bc1c74b0bae1b605de4d6ecb8bcf",
+      "sha256": "138841dfa7c2520c9e6b017ec6025cd0b012043941bc3086cf4c7b57971ad10d",
+      "local_copy": "g4-local-maxwell-second-sources/maxwell.md"
+    },
+    {
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/local-squares/wilson.md",
+      "scope": "Complete text read; independent audit restricted to Fourier-tail bounds and deterministic group definitions. Broader interacting proof belongs to another audit lane.",
+      "git_blob_sha1": "02d20e8253176b7cab935a9db0aa91699791be0a",
+      "sha256": "c435ae232320ab4e7be231e15675c72677ab3dca6a00bd97492928a22d7549cc",
+      "local_copy": "g4-local-maxwell-second-sources/wilson.md"
+    },
+    {
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/witness.md",
+      "scope": "Complete text; needed to fix Gaussian source, original b/v/denominator and exact periodic Green difference.",
+      "git_blob_sha1": "fad545f847f3331d6b484ea275b323c21cdc605b",
+      "sha256": "7740f634162085ad2c5bcb666eea2e8a177246de9dafc050273f48dbedcdc552",
+      "local_copy": "g4-local-maxwell-second-sources/reference-witness.md"
+    }
+  ],
+  "verification": "Copied source text and verified every Git blob identity with git hash-object; SHA-256 obtained with sha256sum. No scientific script or measurement.",
+  "external_primary_source": {
+    "title": "Zeta functions, heat kernels and spectral asymptotics on degenerating families of discrete tori",
+    "authors": "G. Chinta, J. Jorgenson, A. Karlsson",
+    "version": "arXiv:0806.2014v2",
+    "url": "https://arxiv.org/html/0806.2014v2",
+    "read_scope": "Abstract and selected opening/definition material, particularly Eq.(3), product-kernel statement and §2.1 Laplacian convention; not the whole paper.",
+    "retrieval_refs": [
+      "turn833415788view0",
+      "turn477145019view0"
+    ]
+  },
+  "independent_new_deduction": "Report §8 checks B4's proposed physical-time all-frequency bound for arbitrary deterministic disjoint grouped Gaussian gains. It is not attributed to G4's pinned maxwell.md. Appended §10 reviews the final standalone B4 artifact with the general wrapped-time assumption and square-summable deterministic masks.",
+  "final_standalone_artifact": {
+    "path": "/workspace/scratch/eb2486a1f4c4/millennium-b4/yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/renormalized-paths/maxwell-physical-time.md",
+    "sha256": "c2229b40d326640ee8174dbfaad23f2a2cbe754c0a9188d20fa1309bb1ea9929",
+    "bytes": 7572,
+    "read_scope": "Complete file; direct analytical check of wrapped distance, square-summable masks, all-frequency curl bound, uniform variance floor, and scope.",
+    "disposition": "No mathematical defect identified within stated scope."
+  },
+  "additional_citation_identity_check": {
+    "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/witness.md",
+    "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+    "git_blob_sha1": "fad545f847f3331d6b484ea275b323c21cdc605b",
+    "result": "Exact fetched content is byte-identical to the already fully read witness at cd04294c0ba1143093df8ac24147e5aef044acfe."
+  },
+  "scope_exclusions": [
+    "No referenced scientific script was read or executed.",
+    "No measurements or scientific programs.",
+    "No peer-file edit or public write.",
+    "No certification of the whole interacting Wilson delta.",
+    "No inference that coherent-overlap decay alone bounds masked local squares."
+  ]
+}

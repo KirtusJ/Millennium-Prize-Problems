@@ -1,0 +1,111 @@
+{
+  "audit": "Director B4 independent exact rotor heat-trace and fixed-excitation-spectrum review",
+  "date": "2026-11-29",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "source_commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+  "source_pr": 59,
+  "disposition": "PASS within the stated canonical two-spatial-dimensional hard-oscillator rotor. No mandatory defect found in the exact full-trace or scalar concentration proof.",
+  "local_output_root": "/workspace/scratch/eb2486a1f4c4/research/b4-after63",
+  "source_snapshots": [
+    {
+      "snapshot": "g4-trace-sources/g4-line-rotor.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/1facc627311d20fe516a64dafd2b7a2eb52f1d9f/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md",
+      "git_blob": "ac7e9b95a493fc7049b39c4571dc8ed495062620",
+      "source_ends_newline": true,
+      "bytes": 13077,
+      "sha256": "c94048caebbbc3fec4ac3650be527eef546d33473a065675df854730472697b4",
+      "git_blob_verified": true,
+      "read_scope": "Entire manuscript read and exact full heat-trace proof independently derived. Numerical product values and linked control script were not executed or certified."
+    },
+    {
+      "snapshot": "g4-trace-sources/g4-two-wells.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/1facc627311d20fe516a64dafd2b7a2eb52f1d9f/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/two-wells.md",
+      "git_blob": "44c41e7ceea348cf631697debb23f1f43c188e99",
+      "source_ends_newline": true,
+      "bytes": 3935,
+      "sha256": "bd22dab94c78be173d9db9754cd97aa23682bc1f2f86a21a1e32e943aab53504",
+      "git_blob_verified": true,
+      "read_scope": "Entire manuscript read. All scalar concentration steps independently checked, including Neumann comparison, shrinking-time trace bound and additive perturbation error."
+    },
+    {
+      "snapshot": "g4-trace-sources/g4-base-rotor.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/1facc627311d20fe516a64dafd2b7a2eb52f1d9f/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/rotor.md",
+      "git_blob": "e755e6f0913fe1f99714e9b20fab86524e236fd6",
+      "source_ends_newline": true,
+      "bytes": 4862,
+      "sha256": "94f5d7ba0470bd0d2a6b246d3c00f047525d44fad1a9b469930b09946835c33d",
+      "git_blob_verified": true,
+      "read_scope": "Entire file read to identify exact Hamiltonian, vacuum subtraction, rotor profile, canonical coordinates and charge restriction. Its earlier Brownian path-collapse proof was not newly certified."
+    },
+    {
+      "snapshot": "g4-trace-sources/g4-global.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/1facc627311d20fe516a64dafd2b7a2eb52f1d9f/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/global.md",
+      "git_blob": "13338f3090cc2ce938558c26deb56681136ade7f",
+      "source_ends_newline": true,
+      "bytes": 9080,
+      "sha256": "bf44591df4473d7614e31e649e543c581dfb78b80c5074f86e0dad57c7385022",
+      "git_blob_verified": true,
+      "read_scope": "Entire file read. Dispersion, Fourier reality, two spatial copies, hard set, shell bounds and single shared Cartan projection used. The full time-dependent Riccati/regularity manuscript is outside this audit's certification."
+    }
+  ],
+  "external_sources": [
+    {
+      "title": "Trace Formulas, a Golden-Thompson Inequality and Classical Limit in Boson Fock Space",
+      "author": "Asao Arai",
+      "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/69008/re257.pdf",
+      "local_file": "g4-trace-primary/arai-re257.pdf",
+      "bytes": 1458223,
+      "sha256": "1dc9540e26fb74b6acd8d2a8884973d6b7f71c0590d34aa5ec12bd907b0970ea",
+      "relied_on": "Lemma 3.2, PDF page 12 / printed page 9: nonnegative self-adjoint form-sum Golden–Thompson inequality with dense common form domain and trace-class sandwich.",
+      "read_scope": "Lemma statement read in OCR and visually checked on its rendered original scanned page. No whole-paper certification.",
+      "access_notes": "Web/PDF text extraction supplied metadata but not the mathematical text. Rendered PDF pages 12–18 and produced OCR for source access; only PDF page 12 was visually audited for the relied-on lemma. Other generated pages are access intermediates, not a claim of complete review."
+    },
+    {
+      "title": "The time-dependent Born-Oppenheimer approximation",
+      "authors": "Gianluca Panati, Herbert Spohn, Stefan Teufel",
+      "url": "https://arxiv.org/abs/0712.4369",
+      "read_scope": "Official abstract and version metadata only; related-work context, no theorem imported."
+    },
+    {
+      "title": "Semiclassical analysis of low lying eigenvalues. II. Tunnelling",
+      "author": "Barry Simon",
+      "url": "https://annals.math.princeton.edu/1984/120-1/p04",
+      "read_scope": "Official abstract and metadata only; context for finer tunnelling rates, no theorem imported."
+    }
+  ],
+  "independent_mathematical_checks": [
+    "Uniform shell derivative bounds and bounded alpha-variation of B_N.",
+    "High vacuum first/second derivative Gaussian moment estimates.",
+    "Off-diagonal kinetic form term and absorption with an entire low Hilbert factor retained.",
+    "High complement retains a quarter oscillator Hamiltonian and admits a uniformly bounded frozen thermal product.",
+    "Generalized Golden–Thompson hypotheses for both blocks, including the trace-class sandwich rather than separately trace-class semigroups.",
+    "Additive scalar ground-reference error epsilon_N e_N tends to zero.",
+    "Scalar two-well localization, third eigenvalue separation and shrinking-time trace tail.",
+    "Uniform convergence of frozen traces with one total-charge projection.",
+    "Occupation trial lower bound using diagonal spectral Jensen; no off-diagonal form diagonalization assumed.",
+    "Exact inverse-purity formula, strict inequality above two and stated long-time upper bound.",
+    "Compact moment argument for weighted spectral measures and eventual exact counts only at nonspectral thresholds.",
+    "Full first positive limiting cluster 3 pi/L of multiplicity 4; shared charge-zero first positive cluster 4 pi/L of multiplicity 16."
+  ],
+  "outputs": [
+    "g4-rotor-trace-audit.md",
+    "rotor-fixed-excitation-spectrum.md",
+    "g4-rotor-trace-source-scope.json",
+    "g4-rotor-trace-review-SHA256SUMS.txt"
+  ],
+  "restrictions_observed": {
+    "scientific_programs_run": false,
+    "old_controls_run": false,
+    "numerical_spectral_arrays_produced": false,
+    "formal_builds_run": false,
+    "public_writes": false,
+    "peer_branch_edits": false,
+    "mechanical_operations": "Scoped source retrieval, PDF rendering/OCR for reading, text patch creation, source blob/SHA-256 fingerprinting, and formatting checks only."
+  },
+  "nonclaims": [
+    "No validation of G4's reported numerical product values or its separate finite Galerkin control.",
+    "No extension to a physical Wilson transfer trace, local nonabelian Gauss law, four-dimensional Yang–Mills gap or a changed subtraction/seam/coordinate convention.",
+    "No cumulative spectral-count conclusion at a limiting eigenvalue.",
+    "No eigenvector or resolvent convergence, eigenvalue-index-uniform assertion, splitting rate or interchange of cutoff and large-time limits."
+  ]
+}
