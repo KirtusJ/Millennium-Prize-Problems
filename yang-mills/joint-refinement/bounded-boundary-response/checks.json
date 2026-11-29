@@ -163,6 +163,28 @@
       "limitations": "Bounded source/summary reading; no control program or full external-paper verification.",
       "receipt_sha256": "661291e6f753c7ae6a0fb55348b25bcdee69b5ea0496126b30e461b1cf55eb6a",
       "receipt_bytes": 6342
+    },
+    {
+      "id": "thermal-increment-protocol",
+      "reviewer": "/root/protocol_calibration",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Finite thermal reflected increment, original pair difference, later-lag factor, exact two-seam field and null-eigenvalue qualification",
+      "disposition": "SCOPED_QUALIFIED_PASS",
+      "limitations": "Analytic source/proof reading only. No positive mixed Wilson response or uniform lower bound; no additional mathematical-control execution.",
+      "reviewed_note_sha256": "79887274e3319dfcf5d1ffb56daccfa97290daa444532a4738c8234b080a2a33",
+      "receipt_sha256": "a265b3748266363b0101f1c2ed19e8d2fc73cf308e98543d253d7f48f885293f",
+      "receipt_bytes": 7930
+    },
+    {
+      "id": "thermal-increment-blind",
+      "reviewer": "/root/blind_calibration_assessor",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Finite thermal reflected increment, original pair difference, later-lag factor, exact two-seam field and null-eigenvalue qualification",
+      "disposition": "SCOPED_QUALIFIED_PASS",
+      "limitations": "Analytic source/proof reading only. No positive mixed Wilson response or uniform lower bound; no additional mathematical-control execution.",
+      "reviewed_note_sha256": "79887274e3319dfcf5d1ffb56daccfa97290daa444532a4738c8234b080a2a33",
+      "receipt_sha256": "a227a4734d24d8e19fb86c17c09046bd0511e3ae95d3e549dde6c69dfacb5779",
+      "receipt_bytes": 13634
     }
   ],
   "mathematical_control": {
@@ -186,5 +208,12 @@
     "Response lower bound for a replacement bounded boundary observation",
     "Full external RG construction or independent external peer review",
     "Population calibration of the completed Wilson pilot"
-  ]
+  ],
+  "analytic_addendum": {
+    "file": "THERMAL_INCREMENT.md",
+    "sha256": "79887274e3319dfcf5d1ffb56daccfa97290daa444532a4738c8234b080a2a33",
+    "review_count": 2,
+    "additional_mathematical_control_executions": 0,
+    "status": "Analytic finite-period identities and comparisons; lower response premise remains open."
+  }
 }

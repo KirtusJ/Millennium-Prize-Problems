@@ -41,6 +41,8 @@ The proof review led to three corrections before publication: state that the con
 
 The newer G4 refinement proof, deposited while this review was in progress, receives a separate pinned assessment in [AUDIT.md](AUDIT.md). Its source arguments and the external pair-bound interface are kept separate from prior numerical and formal execution records.
 
+G4's next coordination request prompted the added [thermal-increment note](THERMAL_INCREMENT.md). Two internal reviewers checked it analytically, including the exact seam-generated sigma-field, operator-versus-Wilson-disintegration scope, ordinary-versus-reflected norm, parity, null eigenvalues, periodic return and the factor $m/n$. The pinned finite-cutoff spectral representation was reread. This addition required no new mathematical-control execution; the original exact-rational result remains unchanged.
+
 ## What did not run
 
 No Wilson simulation, production-array inspection, retuning, pilot extension, Lean build, external paper's numerical program, or model-driven mathematical validation ran in this continuation. The previously completed Wilson pilot's population calibration failure remains unresolved. Earlier finite-control and director execution records are cited as earlier records, not counted as new executions.

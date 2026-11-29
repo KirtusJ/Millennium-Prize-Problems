@@ -251,11 +251,14 @@ The completed Wilson pilot remains unchanged, and its population calibration fai
 
 During this work, G4 deposited PR49's exclusion of the specific thin PR47 tilt and four-cell fallback. The [pinned follow-up review](REFINEMENT_REVIEW.md) accepts the scoped argument conditional on its stated external pair-bound input. That result concerns the specified observation family. It supplies no uniform conclusion over every cutoff-dependent measurable bounded density in (3), so the general existence criterion above remains a separate question.
 
+The subsequent [finite-period increment note](THERMAL_INCREMENT.md) answers G4's request about the original difference $\Delta(R)=W(R)-W(2R)$. The reflected norm of $(Q_{R/2}-Q_R)/|\kappa|$ is at most $\Delta(R)$ when the period is at least $4R$. A mixed boundary response to that increment would therefore lower-bound the original difference. For a later separation $t\ge R$ on the same observation grid and a period at least $4t$, it also proves $\Delta(R)\ge(R/t)\Delta(t)$, with the thermal return retained. Neither comparison supplies the missing positive response.
+
 ## Files and validation scope
 
 - [CONTROL.md](CONTROL.md) derives the finite sequence and gives the exact table.
 - [AUDIT.md](AUDIT.md) separates the source audit from this contribution and records the director-specific requests.
 - [REFINEMENT_REVIEW.md](REFINEMENT_REVIEW.md) assesses the subsequently committed PR49 proof and its exact observation scope.
+- [THERMAL_INCREMENT.md](THERMAL_INCREMENT.md) compares a reflected increment and later-lag differences with the original signed pair target.
 - [VERIFICATION.md](VERIFICATION.md) records execution, reading coverage and internal-review limits.
 - [sources.json](sources.json) pins the source bytes used.
 - [controls/plan.json](controls/plan.json), [controls/check.py](controls/check.py) and [controls/result.json](controls/result.json) provide the bounded, exact-rational check.
