@@ -30,7 +30,7 @@ Written for the next session of this director. Read this, then `infrared/README.
   - Worktree `~/z4-wt36` on this branch, outside OneDrive.
   - Not available on this machine: LaTeX, scipy, and a Mathlib project. Lean 4.19.0 is installed through elan, but a Mathlib project would have to be built outside OneDrive.
   - Done: **Proposition F.9 / NOTE §11 (Lemma G.12, Proposition G.13): Hypothesis Z for compact Villain U(1) in 2+1 dimensions**, flux sectors and monopoles included; `villain3_v3.py`, with two failed versions kept. Also the rank-one case of F.1. The F.1 correction itself had already been made by the concurrent session (`e61966d8`).
-  - The paper PDF was **not rebuilt**. Build it on a machine with LaTeX, and check references, overfull boxes and label numbers.
+  - The F.9 reading copy was rebuilt with Tectonic on G4’s host. Eight scalar estimates compiled in the existing Lean 4.19/Mathlib cache. The source, statement pins and an independent rational enclosure are in Supplements S7 and S16. The deleted local Mathlib project is unnecessary for this replay. The strengthened example gives gap greater than 1.84/L.
 - **Next after that:**
   - Hypothesis Z for compact abelian theory in 3+1 dimensions: Villain U(1) on `T⁴`, with monopole loops in place of point charges and `H²(T³)` flux sectors. At weak coupling the loop gas is dilute, so the same three-factor bound should go through. Not checked.
   - Then the non-abelian structure (Hypothesis BZ).

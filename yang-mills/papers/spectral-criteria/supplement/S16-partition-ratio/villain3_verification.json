@@ -1,0 +1,79 @@
+{
+  "scope": "Scalar dispersion, logarithm, shell sum and charge tail. The transfer identification, duality, determinant and the interacting nonabelian theory are outside the Lean file.",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lean": "4.19.0",
+  "standalone_lake_replay_exit": 0,
+  "normalized_source_sha256": "6cd53f5de4e7dcb6020e953cbb0485a766e2df389f6a57789fab179f9c37039e",
+  "statement_pins": {
+    "arsinh_chord": "2289fc61d2d9f4e6946a1b5c88e757e6d6e7b894e8d6c83cc15a18a91517cbdd",
+    "sine_coordinate": "c743a5040234da72d50c132280db55a711ea86b4237c179ca2f6648ee536613d",
+    "photon_mode": "6fabf03e082604e2d96e11c152a99ba7c38fea18cb4ac2cb2f5acb64e1698605",
+    "photon_log": "90c38af773efaf8b297b9b45b3ec007af2de18181645cc868c2473989f382c01",
+    "photon_shell_series": "c34d7813f3d614b4da55cb836f0c532965078f3b865d4b9e4cee8eaa1ff203f1",
+    "shell_count": "0e9b4cdefad699f0d55f2ab574132abd8449c0908403188a9ac9278dacb9fa86",
+    "charge_tail": "f029fa17b0d8d16f3a9212dc214e70f41c844fbb8aa80442322e8d416888fe3c",
+    "monopole_tail": "5e53367382b23e1f05f66184a92d5105eef7ac3c7b4021903604a29e2e3e0272"
+  },
+  "formal": {
+    "axioms_output": "'VillainRefinement.arsinh_chord' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VillainRefinement.sine_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VillainRefinement.photon_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VillainRefinement.photon_log' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VillainRefinement.photon_shell_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VillainRefinement.shell_count' depends on axioms: [propext]\n'VillainRefinement.charge_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VillainRefinement.monopole_tail' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "runs": {
+      "positive": {
+        "exit": 0,
+        "log_sha256": "38b9b9b2e021b6c35761b4eac5ba52df6fd106ceafee41f804671f4c4a55eadf"
+      },
+      "negative_photon": {
+        "exit": 1,
+        "log_sha256": "1d52f77b2f2d18d95bffe9e7cea900026a46976620657adeab23be0507a80a91"
+      },
+      "negative_tail": {
+        "exit": 1,
+        "log_sha256": "07e66336f2945fdb3bd67cf2cfe6ef96efa7b51d644a69bb41d01c40406b88ee"
+      }
+    },
+    "negative_controls": [
+      {
+        "label": "negative_photon",
+        "find": "(4*arsinh (√2)/√2)*τ*p ≤",
+        "replace": "(8*arsinh (√2)/√2)*τ*p ≤",
+        "diagnostic": "error:"
+      },
+      {
+        "label": "negative_tail",
+        "find": "1 + 3*k ≤ (k+1)^2",
+        "replace": "1 + 4*k ≤ (k+1)^2",
+        "diagnostic": "error:"
+      }
+    ],
+    "parent_head": "5d4565123ac464f9ee5ae52c17f2433033987226bcc70dbee660f377a5cbb44c",
+    "child_head": "8eb9c3a9dccaeaca5f80937c6086298b4dc004c52eab476c9baee15da6ca8686"
+  },
+  "exact_rational_example": {
+    "exp_minus_c_tau_upper": "1/640",
+    "exp_minus_2pi_upper": "1/530",
+    "uniform_one_plus_R_upper": "21/20",
+    "uniform_gap_times_L_lower": "46/25",
+    "rational_upper_rounded_up_1e6": 1048968
+  },
+  "review": {
+    "kind": "Same-family internal PCP model challenge, hosted Python registers",
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "parent_head": "54684d6663a5e2d5ad346e9e220077d1cc83dbde2174ba3a9a83c4a8a62e6d24",
+    "child_head": "96d4cc98444db9abf892f382615dedd19c6518304791d2cc5c1df00aed406bc7",
+    "response_sha256": "d348dbe563a297ac08dd216b22ebd6f8cbce22406e6b9ee3219e6c6b845eb523",
+    "disposition": "Accepted the Nyquist and monopole monotonicity checks. F.1 applied to the gauge-projected positive Villain transfer gives the sharper inverse cosh bound even for a single excited eigenvalue. Temporal normalization cancels in the ratio."
+  },
+  "reading_copy": {
+    "pages": 57,
+    "criterion_page": 50,
+    "villain_pages": [
+      54,
+      55
+    ],
+    "table_3_pages": [
+      27,
+      28
+    ],
+    "log_checks": "No overfull boxes or undefined references; all text and link rectangles fit their pages.",
+    "sha256": "c20a729aac9f9da999e4d8393a7147836f7bfd14e407b2300e720a97834aab55"
+  }
+}

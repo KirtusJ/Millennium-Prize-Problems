@@ -260,3 +260,7 @@ Two reviews of the first draft, a same-family referee ([`../../papers/spectral-c
 - **Readability** ([`../../papers/spectral-criteria/supplement/S10-review-records/version-2-readability/report.md`](../../papers/spectral-criteria/supplement/S10-review-records/version-2-readability/report.md)): a plain-words subsection before the results; an "in words" paragraph after each of Theorems 1.2 and 1.3; the outline section rewritten to be read from the top of the figure; Question / Setup form for the three measurements, with "stream", "mark", "frozen background", "gate" and the two-time energy defined at first use; the one-link proposition's statement moved to its own section; sources and the external construction moved toward the end; the figure's arrows made consistent with its caption; the count of open items made consistent (two for one refinement step, a third for chaining them).
 
 Not yet done from the readability report: its full table of about 35 terms, the symbol collisions it lists (R, p, M, L and G each carry more than one meaning), and its inventory of repeated disclaimers.
+
+## Villain reading copy and verification
+
+The rebuilt paper includes F.9 and the rank-one case of F.1. A square-shell estimate gives a certified gap greater than 1.84/L in the stated compact three-dimensional example. Eight auxiliary estimates were checked in Lean 4.19. The outward rational calculation and reproduction instructions are in Supplements S7 and S16. The partition criterion for the interacting four-dimensional Wilson theory remains open.
