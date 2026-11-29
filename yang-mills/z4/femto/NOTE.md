@@ -1008,3 +1008,12 @@ For G.24, `E` is evaluated at the trivial background `U = 1`, which is the minim
 - *K2.* `|G(T)| = |2 log Z_T − log Z_{2T}|` is `1.55, 0.377, 0.0536, 0.00925` for `T = 2, 4, 6, 8`, strictly decreasing. PASS. The fitted rate is `0.87` per lattice step. The sign alternates, consistent with the odd-winding form of G.25.
 
 This supports, at one scale and in the abelian case, the lower bound and exponential locality that G.24 cites from ref. [5]. It is not a proof for SU(2) or for all scales.
+
+**Secondary source on Balaban's 4D series (supplied by the principal, not stored): L. Eriksson, "The Bałaban–Dimock Structural Package", February 2026, an unrefereed preprint.** It is used here **only as a pointer to equation numbers** in the primary papers. Its abstract claims an "unconditional discharge of the UV structural inputs … to the Yang–Mills mass gap problem at finite volume"; Z4 does not accept that claim. Two quotations bear on G.26.
+- **(S1) in 4D.** Its Theorem 8.6, citing Balaban CMP 122 (1989) 355–392, Theorem 1, eq. (0.1): if `g_k ∈ (0, γ)` for all `k`, then `χ_k exp[−A(U_k)/g_k² − E_−|T_η|] ≤ ρ_k ≤ exp[E_+|T_η|]`, with `E_±` **independent of `k`, `T_η` and `U_k`**. This has the same form as the 3D bound (5). At the final scale `|T_η|` is the physical volume in units of `ε₀`, so if the quotation is accurate it gives (S1) in 4D for boxes small enough that all effective couplings stay below `γ`.
+- **(S2) in 4D, partial.** Its eqs. (28)–(31), citing CMP 109, eqs. (0.22)–(0.24) and (1.18): `E_k(U_k) = Σ_j [−β_j(g_{j−1})A^η(U_k) + E^{(j)}(U_k)]`, with a polymer decomposition `E^{(j)} = Σ_X E^{(j)}(X, U)` and `|E^{(j)}(X)| ≤ E₀e^{−κd_j(X)}`.
+  - The coupling-renormalisation term `−β_j A^η` is part of the action, not of the constant counterterm.
+  - At `U = 1` the polymers give the vacuum constant. Their decay is exponential, not of bounded diameter, so G.26 is needed in its (H2) form: winding polymers cost `e^{−κt/(L^jε)}` each.
+  - The constrained Gaussian terms and the per-site normalisation terms are not shown in the excerpt.
+
+**Status.** If the quotations are accurate and the 4D vacuum counterterm has the 3D four-term form, G.26 gives continuum spectral limit points for **4D SU(2) in a small box**. That is still weak existence in the sense of Jaffe–Witten footnote 2. Checking against the primary text remains blocked: CMP 109 and CMP 122 are behind the paywall.
