@@ -1,0 +1,381 @@
+{
+  "scope": "Ordinary four-dimensional isotropic SU(2) Wilson law, PR47 thin-link smooth tilt and four-cell variant. At fixed period the bare separated response vanishes under the stated beta growth. Its renormalized response vanishes with a bounded original centered pair at R/2. The latter is a scoped external input. Non-nullness and mass gap remain open.",
+  "pcp": "Hosted PCP OS Python; director -> coordinator -> child supervisor -> hosted model. Same-family internal challenges. Post-exit receipt and artifact digests checked.",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "workers": {
+    "g4seamclt": {
+      "disposition": "Used the original three-coordinate Poisson weight on the physical patch, and supplied the exact conditional Haar test at beta=0.",
+      "response": "The conditional Gaussian limit survives the supplied checks, assuming nonwrapping squares, frozen weights, and \\(\\sigma^2=\\sum_i w_i^2\\) over retained marks. A singleton residue gives a whole private side, and collinear links on that side occupy distinct plaquettes. Conditioning on the complement therefore gives the required product law even with interlayer interactions. The surviving tuple count has exponent at most \\(3k/2\\), with equality only for two occurrences per layer. Distinct squares then have an extremal private side, leaving identical pairs. The exponential error beats the polynomial tuple count for each fixed \\(k\\) under the stated joint limit.\n\nThe first open step toward the proposed negative theorem is the connection to PR47. The source gives neither its observable nor its order of limits. The three components are expressed in a root color frame. On a single vector, root gauge projection kills linear components and preserves the covariance tensor \\(\\delta_{ab}/4\\).\n\nA discriminating control is the exact conditional second moment at \\(\\beta=0\\), for every frozen configuration. Distinct marks must contribute zero, and identical marks must give \\(\\delta_{ab}/4\\) after normalization, including with the shared connectors. A mismatch would expose a private-side, normalization, or projection error.",
+      "candidate_sha256": "7b85b5fda8d2cc0a36f2ed4f54e4797d734c8273f24eeb0513c309d4e1571de7",
+      "response_sha256": "e724911724c0ef73143a5d75945cc2b261dc8822b80b4f7fd1cd7b3595cdfe4d",
+      "supervisor_register": "eb4ff645bb6536e1ecce8703c1ecb158d4d4ef6f485634fedc309beb1adaede2",
+      "child_register": "7817d057030c529d69c1c2d7f2c4c7d607dd9851ce981707a6caaea431a3ffd3",
+      "supervisor_receipt_sha256": "0bcf84ff2adce195e8055acecf7c1a222fe713757391ea8608565d39fab91a18",
+      "child_receipt_sha256": "4c424adfd029114d84bbe04c2518329c21c197f716744f694e4bf449c176bc63",
+      "post_exit_readback": true
+    },
+    "g4seamcut": {
+      "disposition": "Both intermediate spatial slices are in the off-entrance exterior. The per-layer root variance divided by sigma squared vanishes on the actual logarithmic matching window. A two-cut control reproduces the original centered pair.",
+      "response": "The covariance bound survives if the off-seam slices \\(S\\) lie in the conditioning field of the uniform CLT and the root is negligible in \\(L^2\\) at scale \\(\\sigma\\). The normalized Gaussian weight then has conditional expectation tending to one in \\(L^2\\). Jensen gives \\(L\\le\\sqrt e\\) with \\(b=E|Y|^2\\).\n\nThe first open scale check is root negligibility. With \\(\\sigma^2\\asymp m^{-3}\\), the stated bound suffices only if \\(m^3e^{-cm/(1+\\beta)}\\to0\\) along the actual UV trajectory. If this is already established, the next check is that reflection and conditional factorization identify \\(H(\\tau)\\) with the squared norm of the conditional expectation of the **centered** \\(Q/|\\kappa|\\), using the same boundary gauge projection on both halves. A separated correlator alone does not establish that identity. Boundedness of this \\(H\\) is the remaining external hypothesis.\n\nA discriminating control is to compute the projected conditional squared norm and the reflected pair independently at finite cutoff, with identical centering and normalization.\n\nWith those checks, the bound gives zero at each fixed torus, hence zero along a subsequent period subsequence. It requires no rate relative to \\(\\kappa\\), independent endpoints, altered cutoff measure, or time-zero continuum composite.",
+      "candidate_sha256": "f5dd2b4e855661c20c83a5fd37948fed6d8a2cc1670b633c5816d2131916fc15",
+      "response_sha256": "d99060b96bf897eb92a6d0988adb9e3666aa11fe3b40722205e4811818b4b5b3",
+      "supervisor_register": "9b7b43aba17b3373750a6c02d29e4da0f6d5459d80a3cea4b5f2379872d8818c",
+      "child_register": "9c6ec30d7b1711226250bbdf60211ca51c0ed6d6dd8a5d9843c0cfb96d940a0c",
+      "supervisor_receipt_sha256": "2452f105e82e716e3bd1962a4bedcd07290497637f593d8f3bf366a28f5e0719",
+      "child_receipt_sha256": "86414e70750343a23a0d28184b4414f554c6b88e0996689dde42c7c99c02af79",
+      "post_exit_readback": true
+    },
+    "g4seamlinks": {
+      "disposition": "Derived the exact integration-by-parts bound and its extension to every nontrivial degree. The active side is free under the stated conditioning. The root-layer squared weights and connector geometries are checked explicitly.",
+      "response": "For SU(2), the one-link estimate survives. After rotating away the staple direction, \\(t=\\tfrac12\\operatorname{tr}U\\) has density proportional to \\(e^{kt}\\sqrt{1-t^2}\\). Integration by parts gives \\(kE(1-t^2)=3Et\\). Since \\(1-t^2\\le2(1-t)\\), the normalized degree-one coefficient satisfies \\(r_1=Et\\le2k/(2k+3)\\). The Bessel integral represents \\(I_3/I_2\\) as the mean of \\(t\\) under a tilt of \\((1-t^2)^{3/2}\\), so \\(0\\le r_2\\le r_1\\). Both vanish at \\(k=0\\). Thus \\(k\\le6\\beta\\) gives \\(r_n\\le e^{-1/[4(1+\\beta)]}\\). Fixed rotations and inversion preserve the norm.\n\nThe stated path geometry gives an exclusive side. Conditioning on its complement fixes the staples and the other loop. An imaginary quaternion component is linear in the once-traversed side matrices, so degree one suffices, including after any fixed norm-one gauge projection.\n\nThe first open hypothesis is that the off-seam conditioning leaves that side unfixed. The diagonal bound also requires squared weights summing to \\(O(m^{-4})\\). The cross bound \\(e^{-m/[4(1+\\beta)]}\\) decays at fixed \\(\\beta\\).\n\nDiscriminating control: enumerate directed link supports for extreme pairs and verify exclusive single traversals remain outside the conditioning set.",
+      "candidate_sha256": "03e4ad355a054c08e8676e8bf89472e465edecccca721eff0358431754188d73",
+      "response_sha256": "8dcbf51f980a9bca1f41da9384cd2fd725056d8c29b149e4982d3d26dc6ca910",
+      "supervisor_register": "bea665dbe0a2854c5ff852de8704ef259baf0b8413baf1a32dc285a2c4e9d0e6",
+      "child_register": "c813da8a277584cd943c237041ede58ffd1483a03370f1a89304f8cd10a9df93",
+      "supervisor_receipt_sha256": "f6861446de36d1b3fcb10fa46d98e2500e60fdceb1734e541f18dfa7cd3a9b82",
+      "child_receipt_sha256": "ced82996fafc6b59ff9cd9ec42fe2a11f166f90e17541fb338c46d7651dacb78",
+      "post_exit_readback": true
+    },
+    "g4seamorders": {
+      "disposition": "Successive pair replacements use a tower bound with the other factors measurable and bounded; the remaining expectation stays under the original Wilson measure. Adjacent coupled sides disprove factorization and satisfy the sequential bound.",
+      "response": "The private-side geometry survives for the stated paths, provided the square and connectors use the same signed axes. Translating to the root and exchanging the in-plane axes covers the six orders. Negative coordinates preserve the residue argument. For two distinct marks, the extreme side avoids the other square and its connectors. For identical marks, that side is shared by both occurrences, so a one-occurrence cancellation cannot be used on the pair.\n\nThe first open hypothesis is the product estimate. Fixing flags at each conditional step does not by itself show that integration leaves the remaining integrand in a form to which the next bank’s bound applies. The proof needs that closure or a uniform bound on the joint conditional operator, including the gauge-invariant channel of repeated words.\n\nIf the exterior-conditioned root bound is for the **squared** \\(L^2\\) norm, dividing by \\(\\sigma^2\\asymp m^{-3}\\) gives \\(O(m^{-1}+m q^m)\\), which vanishes for fixed \\(q<1\\). This step requires averaging over root spatial links.\n\nA discriminating control is to compute the two-adjacent-bank conditional integral on the repeated-word channel and test it against the claimed product bound.",
+      "candidate_sha256": "9782c894b1220830f024b25bbfa239d5920841f45fbd250f11bce96b5a540578",
+      "response_sha256": "a1737ad6faacb59e8b68b6f0df567d42222958db8cfea5657ed5d7bd772ecc22",
+      "supervisor_register": "e696cbd4d17b94b2042900479187dba0d6eff7b783e0a69ae9b761b41a9a889c",
+      "child_register": "7b6043bd0cb7c94b3aa0bb61fca3e08f99c608b92eb3b3b2e91e6b41a5888327",
+      "supervisor_receipt_sha256": "d2d2158851d98140331adedaf94fc5f80dcf422a3c66e93684595ab1df176c16",
+      "child_receipt_sha256": "605633760156a5e587b10c5e4db0a1c8b2cd35101e7e762852e04a7ae0015a9e",
+      "post_exit_readback": true
+    },
+    "g4seamcells": {
+      "disposition": "The exterior contains S. A separate two-mark estimate controls the actual b. Conditional Gaussian and Haar-trace limits with continuous boundaries give a uniform threshold bound, including rare cells.",
+      "response": "The first open step is the move from conditioning on \\(E\\) to conditioning on \\(S\\). It follows by the tower property if \\(\\sigma(S)\\subseteq E\\), or if the same uniform convergence is established conditional on \\(E\\vee\\sigma(S)\\). The description of \\(S\\) alone does not establish either.\n\nThe joint convergence survives provided the root-plane links determine \\(Q_0\\) and the uniform Gaussian convergence is understood in a metric for weak convergence. The conditional \\(L^2\\) bound makes the root contribution negligible in conditional probability. Weak convergence does not justify replacing \\(\\mathbb E|Y|^2\\) by the Gaussian mean. A grid in both limiting marginals gives uniform rectangle convergence, so the proof can retain the actual energy threshold and allow \\(z\\) to move.\n\nFor \\(u=\\mathbb P(C\\mid S)\\), \\(\\operatorname{Var}(u)=\\mathbb E[u(u-p_C)]\\le\\epsilon_m p_C\\). Thus rare positive-mass cells introduce no inverse-mass loss, and zero-mass cells can be omitted. The conclusion for \\(V\\) still requires the stated mirror bound with its normalization. The supplied argument does not establish vanishing norm.\n\nDiscriminating control: check whether every link generating \\(\\sigma(S)\\) lies in \\(E\\). If any lies outside, test the conditional Gaussian and trace limits with those links held fixed.",
+      "candidate_sha256": "56259ee4f18a4a9a821eafa51da3bb63c53b1e71f8ec7192c8de04685b3478a4",
+      "response_sha256": "41a14fcc1ce649e230fef36c05f221641631aff28011393fdb11a55aa68a53f2",
+      "supervisor_register": "cb781eb2372fb2448e3e99ea011eb1b00252e101b2f07fc3a9a194a79002fc32",
+      "child_register": "d9976c69e17fe1d41f1635a1febfe3b9ad9af4f117c9c43e8f77d584431d9637",
+      "supervisor_receipt_sha256": "72f8d15ad55b2733b0d627ae18283c891e9ab40021b514d74619aba8f32e041e",
+      "child_receipt_sha256": "38ad11b8700fc874bb5c6a708443f06fcdb30358877ee955cc4acce0f2adf7f1",
+      "post_exit_readback": true
+    },
+    "g4seamscale": {
+      "disposition": "Every private-side contraction holds uniformly conditional on all links outside that side. Fourth-order counting and exact Haar moments test the powers after normalization and summation.",
+      "response": "The first open hypothesis is the private-side estimate. Admissibility at level \\(q\\) must yield a bound uniform over the marked path geometries and strong enough when tested against off-slice fields. An unconditional \\(O(q^m)\\) moment bound alone does not give that conditional estimate. Exponential decay beats the polynomial translate count for each fixed moment order if \\(-m\\log q/\\log m\\to\\infty\\).\n\nThe normalization \\(\\sigma^2=\\sum_x w_x^2\\) fixes the diagonal weight. It leaves the covariance of a single square and the total of surviving off-diagonal terms to be checked. Gauge covariance rotates the transported vectors at the common basepoint. It permits a scalar tilt from \\(|Y|\\), but does not establish independence from off-slice fields.\n\nWhat survives is the reflection-bound implication. If leakage vanishes in the norm used by the cut, and the original renormalized mirror norm stays bounded at separation \\(R/2\\), then \\(D\\to0\\) in the UV-first limit at fixed torus. Positive fixed-cutoff coefficients do not test that order of limits.\n\nA discriminating control is to compare the fully summed paired and nonpaired fourth-moment contributions after division by \\(\\sigma^4\\), against bounded off-slice probes. Use the supremum over those probes if the leakage claim is in \\(L^1\\).",
+      "candidate_sha256": "155ae780227bd26039999b8d44c10772585213c5e1155f33408d83c3cca45a96",
+      "response_sha256": "a8893560100f018385425974763cd07f4efa588c8a2bc090cf3815796186e7f6",
+      "supervisor_register": "2b2c34e02fe34e1026810030075e19fec14636e99c7bb809e3f51152132b94c4",
+      "child_register": "2a7114bf14d65268cf37fd2236c5c88f83fe624c10ce8e7865a0524a3e52d7ba",
+      "supervisor_receipt_sha256": "1eeb7a59ac0045259cd8a337a9bcac13d99005a2a0ae0a02b59822816432f816",
+      "child_receipt_sha256": "876fe0c981ae08268c791a82b2ebb972a4822f5e3b677f534a2cca803ea837bb",
+      "post_exit_readback": true
+    },
+    "g4seamfinal": {
+      "disposition": "Read the complete proposed Wilson argument. Checked the external source for the exact admissible two-square ensemble at R/2, level-q product denominator and reflected conjugate factor. The RG construction itself remains an input. The product eta H tending to zero would also suffice.",
+      "response": "The finite-cutoff inequality and vanishing bare shift survive. I found no algebraic or conditioning error in the supplied argument. The private-side estimate conditions on the full complement, and successive integrations use the tower property under the original Wilson law. At the time cut, fixing both boundary slices gives conditional independence by Haar disintegration before gauge fixing. Reflection identifies the two conditional trace means, so their variance is the centered mirror covariance. The Haar quaternion second moment gives \\(1/4\\) per component and \\(b/\\sigma^2\\to3/4\\).\n\nThe first open input for the renormalized conclusion is the cited bound on \\(H_{s,K}(R/2)\\) for the original squares with the original counterterm. The supplied text does not establish that bound or a positive continuum norm. The conclusion takes refinement at fixed period first. The subsequent limit of those zeros needs no uniform bound in the period.\n\n**Discriminating control.** At one fixed admissible period, check the cited estimate for the exact two original squares at separation \\(R/2\\), with denominator \\(|\\kappa_{s,K}|^2\\). If that estimate fails, test the weaker sufficient condition \\(\\eta_{s,K}H_{s,K}(R/2)\\to0\\).",
+      "candidate_sha256": "75195091c4dccb79d2258d5f41edc209893d741b73bbe30514833962e17cab1e",
+      "response_sha256": "806f42c1f05c8633500cd9b35641e86289d23ebcc96cbc0c699699bfa4a4a3b0",
+      "supervisor_register": "31de91123f4b2948e4d3b55c397a2a26c3eefe38c38f899e81e7f18dbc760eec",
+      "child_register": "de195af8f0ff2a42a0de3dad1d28e3d578e90f48de5db8b4f62045b6ce19aec6",
+      "supervisor_receipt_sha256": "5a8bf134008bb5ca334fa7c96c126bfe58ba1dfa191e241f368510293482286c",
+      "child_receipt_sha256": "7334c0e25cecc6b150f3f33366f746512d5bd4662174b921f88edc80b2d284e8",
+      "post_exit_readback": true
+    }
+  },
+  "compiler": "Lean 4.19 and Mathlib, scalar/combinatorial declarations only",
+  "lean": {
+    "original_imports": {
+      "passed": false,
+      "source_sha256": "3243655d04233bc9e44c99444401edc79960e927750d5380e498b7ebed7b54b4",
+      "mutations_sha256": "82325f8555570a25e3c0b90b9f67c79eeba2bf6906fd4d4ea9c1c2b80f0726cc",
+      "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+      "runs": {
+        "positive": {
+          "exit_code": 1,
+          "log_sha256": "5a8ff840c1416dc2c0b85427bd97e8453dc3ed1914bb6ccefb0c1701e1dfcca2"
+        }
+      },
+      "positive_log": "The initial imports lacked Finset.sum_le_sum and Finset.sum_mul. Definitions and theorem statements were unchanged in the successful run.",
+      "supervisor_register": "e2a1192d39dce946f825d414366f6bf8db0743611d373e9fa5d156b897ee8fec",
+      "child_register": "7c3c6c9349bbcbb221e4e776ef2cd62b3672451ccaec50e8ad5910496065d5ae",
+      "supervisor_receipt_sha256": "3020f91c21055730ace12b782168f606413b8140a3232dd5de4569fdfe50a7f3",
+      "child_receipt_sha256": "7fe80fb4d1cdfe39abe8a8b65db543b52c6ae9fd9d2dece524654559eaff7813"
+    },
+    "full": {
+      "passed": true,
+      "source_sha256": "8648614e049979368ba1a158f61ba04ec43e0e4f01983443c8be6a8dcaed4d60",
+      "mutations_sha256": "82325f8555570a25e3c0b90b9f67c79eeba2bf6906fd4d4ea9c1c2b80f0726cc",
+      "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+      "runs": {
+        "positive": {
+          "exit_code": 0,
+          "log_sha256": "c941e2e750d7dd95fc44b334951970beb920d27c15141ccdc78434f1aacdc354"
+        },
+        "negative_occupancy": {
+          "exit_code": 1,
+          "log_sha256": "0c8b6b5d151efa1102722ef0fb91cb7c6610aea65f0825c702a0ef5912c06b93"
+        },
+        "negative_count": {
+          "exit_code": 1,
+          "log_sha256": "abb8fc4c50c27c3c9163653088c7403eda08db57905275ffe0451861cb94f0bf"
+        },
+        "negative_cell": {
+          "exit_code": 1,
+          "log_sha256": "9768ddd840283e885131b2c902d5ead7d2a318466986e2183dd81b0f2011a08e"
+        }
+      },
+      "positive_log": "'Millennium.G4.ThinBoundary.pairedLayers' depends on axioms: [propext, Quot.sound]\n'Millennium.G4.ThinBoundary.exceptionalCount' depends on axioms: [propext, Quot.sound]\n'Millennium.G4.ThinBoundary.replacePair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.ThinBoundary.rareCell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.ThinBoundary.normalizedCut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "supervisor_register": "64e2656c441e40e1f9543505a5033fc0e272e1e5dbc9f7d61ef4ff79c4d3fe25",
+      "child_register": "18ca28f7bcb4a956e09a8773b51230a01d19ad49793456fee3542996b2d8c341",
+      "supervisor_receipt_sha256": "ed7ade9148b0f27ca8e294b682abd559322d808640de5174ef7a6e79e5c6fa6f",
+      "child_receipt_sha256": "dc9f0d60ef76309329c1fa248c473f8f436b3b7da0ed0b912f26c4076526de4a"
+    }
+  },
+  "sources": {
+    "external_rg": {
+      "commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+      "blob": "d1075ef7e8036afefe237e1d6db302ab167bf6a4",
+      "sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b"
+    },
+    "A4_seams_support": {
+      "commit": "1df88433c6c873e73e5910f0875500ca79b15252",
+      "blob": "212ecc8b3e52741105c0440d223035785326f763",
+      "sha256": "3b6717562e03118ad8d63dce6a71948ab723930b51c4340390294b3303cd01ad"
+    },
+    "B4_inverse_return": {
+      "commit": "f287b0837fc5806e07fc35ce8271ff68de5ffb3a",
+      "blob": "6e18973d2233a657345152656c528ca14654fe5a",
+      "sha256": "e10f2007e0c5f54681273a7e74e12f914ac46650fe23b9c16b24d2214ae3afec"
+    },
+    "Z4_appendix_F": {
+      "commit": "e61966d8bacc307695fccbec094bc54a2f6e2366",
+      "blob": "af14d31f690ce0b0fde2d097cced19a010a1ebed",
+      "sha256": "1cfe55e476bca68e94e3f732c44ffaa421aa3b3cad190efd2c9227fa35ae85b5"
+    },
+    "program_wilson_staples": {
+      "commit": "4d36bddf4e878985a250d5263209d91cbddc1a3d",
+      "path": "yang-mills/z4/reviews/r11-match/ym.py",
+      "blob": "5645a4db267cb991cc2e3c031c1c96223d177a8c",
+      "local_sha256": "afd6f05fc1ebca4a8a02106d3e47ff469399c8aba2b2a087413b56c8ad6c386f"
+    },
+    "stack_base_PR47": "4d36bddf4e878985a250d5263209d91cbddc1a3d"
+  },
+  "controls": {
+    "geometry.py": {
+      "geometry": {
+        "orders": 6,
+        "two_mark_cases": 15984,
+        "four_mark_cases": 53130,
+        "singleton_sides_checked": 122724,
+        "haar_distinct_mark_eliminations": 864,
+        "four_distinct_with_no_private_full_side": true
+      },
+      "fourth_order": [
+        {
+          "m": 2,
+          "same_layer_bound": "2",
+          "distinct_layer_wick_weight": "3/32",
+          "exact_haar_fourth": "23/128"
+        },
+        {
+          "m": 3,
+          "same_layer_bound": "49/27",
+          "distinct_layer_wick_weight": "1/8",
+          "exact_haar_fourth": "5/27"
+        },
+        {
+          "m": 4,
+          "same_layer_bound": "25/16",
+          "distinct_layer_wick_weight": "9/64",
+          "exact_haar_fourth": "191/1024"
+        },
+        {
+          "m": 8,
+          "same_layer_bound": "121/128",
+          "distinct_layer_wick_weight": "21/128",
+          "exact_haar_fourth": "1535/8192"
+        },
+        {
+          "m": 32,
+          "same_layer_bound": "2209/8192",
+          "distinct_layer_wick_weight": "93/512",
+          "exact_haar_fourth": "98303/524288"
+        },
+        {
+          "m": 128,
+          "same_layer_bound": "36481/524288",
+          "distinct_layer_wick_weight": "381/2048",
+          "exact_haar_fourth": "6291455/33554432"
+        }
+      ]
+    },
+    "wilson_checks.py": {
+      "action": {
+        "side_links": 4,
+        "extent": 8,
+        "prediction_errors": {
+          "cold": 2.028599510595086e-12,
+          "seeded": 5.329070518200751e-15
+        },
+        "adjacent_side_changes": [
+          -48,
+          -48,
+          -80
+        ],
+        "mixed_change": 16
+      },
+      "adjacent": [
+        {
+          "beta": 0.0,
+          "quadrature_difference": 1.7442079509384896e-15,
+          "channels": [
+            3.932039878880763e-17,
+            -1.1026414091794806e-15,
+            5.523073920941731e-16,
+            -1.09855638103311e-16
+          ],
+          "lengths": [
+            {
+              "links": 1,
+              "joint": 0.5625,
+              "product_of_means": 0.5625,
+              "haar_error_bound": 0.4828417665375181
+            },
+            {
+              "links": 4,
+              "joint": 0.5625,
+              "product_of_means": 0.5625,
+              "haar_error_bound": 0.02403927604146361
+            },
+            {
+              "links": 16,
+              "joint": 0.5625,
+              "product_of_means": 0.5625,
+              "haar_error_bound": 1.4770241681902758e-07
+            },
+            {
+              "links": 64,
+              "joint": 0.5625,
+              "product_of_means": 0.5625,
+              "haar_error_bound": 2.1050017938450873e-28
+            },
+            {
+              "links": 128,
+              "joint": 0.5625,
+              "product_of_means": 0.5625,
+              "haar_error_bound": 3.3760248015931692e-56
+            }
+          ]
+        },
+        {
+          "beta": 3.196581051,
+          "quadrature_difference": 1.1535217225855376e-13,
+          "channels": [
+            0.8008985930196998,
+            0.6901142198043945,
+            0.665443886336599,
+            0.6187419341219539
+          ],
+          "lengths": [
+            {
+              "links": 1,
+              "joint": 0.022748804691835267,
+              "product_of_means": 0.022298270772113514,
+              "haar_error_bound": 1.2206677737806457
+            },
+            {
+              "links": 4,
+              "joint": 0.1963709378761131,
+              "product_of_means": 0.1948493509225479,
+              "haar_error_bound": 0.9819558919185944
+            },
+            {
+              "links": 16,
+              "joint": 0.5308469871975936,
+              "product_of_means": 0.5307221089799387,
+              "haar_error_bound": 0.4112159818144824
+            },
+            {
+              "links": 64,
+              "joint": 0.5624992412264007,
+              "product_of_means": 0.5624992412226789,
+              "haar_error_bound": 0.012646839414079927
+            },
+            {
+              "links": 128,
+              "joint": 0.5624999999994882,
+              "product_of_means": 0.5624999999994883,
+              "haar_error_bound": 0.00012186098831659087
+            }
+          ]
+        },
+        {
+          "beta": 3.493705679,
+          "quadrature_difference": 2.1107560144173476e-12,
+          "channels": [
+            0.816633802567452,
+            0.7129473202236332,
+            0.6896227187792067,
+            0.6452572131600756
+          ],
+          "lengths": [
+            {
+              "links": 1,
+              "joint": 0.01929331850921842,
+              "product_of_means": 0.018913028827990598,
+              "haar_error_bound": 1.2277152989998168
+            },
+            {
+              "links": 4,
+              "joint": 0.17489225829885907,
+              "product_of_means": 0.17342437927001295,
+              "haar_error_bound": 1.004830328716255
+            },
+            {
+              "links": 16,
+              "joint": 0.5195374303793038,
+              "product_of_means": 0.5193470579481726,
+              "haar_error_bound": 0.45089249147041444
+            },
+            {
+              "links": 64,
+              "joint": 0.5624973642905025,
+              "product_of_means": 0.562497364259954,
+              "haar_error_bound": 0.018280752830935058
+            },
+            {
+              "links": 128,
+              "joint": 0.5624999999938247,
+              "product_of_means": 0.5624999999938248,
+              "haar_error_bound": 0.00025461784690723055
+            }
+          ]
+        }
+      ],
+      "time_cut": {
+        "centered_pair": "66/2209",
+        "two_cut_covariance": "66/2209",
+        "projected_variance": "66/2209",
+        "one_cut_covariance": "717409/24409450"
+      },
+      "inverse_ratio": {
+        "inverse_mean": "71/53",
+        "unrestricted_ratio": "72/53",
+        "forward_mean": "53/72"
+      }
+    }
+  },
+  "artifact_sha256": {
+    "conditional-moments.md": "6293e07b7b870d7d699868b8516f54ecdb44acf9902088dfabe747d7d6c8bc15",
+    "controls.md": "32ce09997959768b2cd25fdea63abec73e38c2dd9a9161f2e8ba1301d9ab2632",
+    "geometry.py": "afaf614dae343afb25613991268978a45b6898d27e697e475060ffcd22d6d23c",
+    "mutations.json": "82325f8555570a25e3c0b90b9f67c79eeba2bf6906fd4d4ea9c1c2b80f0726cc",
+    "README.md": "afd75cc516b5253101533f62c5e363c362f5ed7a1edd7467c69f6d452f9b27c3",
+    "ThinBoundary.lean": "8648614e049979368ba1a158f61ba04ec43e0e4f01983443c8be6a8dcaed4d60",
+    "wilson_checks.py": "ac967d14d30b355e101b74ba8a4b4fb4fe16f3a766276d468092a1c86ee8a93f"
+  }
+}
