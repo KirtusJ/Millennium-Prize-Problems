@@ -701,7 +701,7 @@ So the condition is a separate obligation, needed only by the bounded-statistic 
 | 4 | 8 | 2 | `−0.134 ± 0.095` | 0.87 (consistent with the bound `Γ ≥ 1`) |
 
 **Reading.**
-- At `t = L` the ratio is near or above 2 and rises from `N = 4` to `N = 6` (1.4σ). That is consistent with electric-flux states of energy `E` with `Et ≈ 1–2` (§16 handoff heuristic).
+- At `t = L` the ratio is near or above 2 and rises from `N = 4` to `N = 6` (1.4σ). That is consistent with electric-flux states of energy `E` with `Et ≈ 1–2` (heuristic in the handoff of 29 November).
 - At `t = 2L` the ratio is consistent with 1 on the coarse lattice.
 - None of this bears on Hypothesis Z along the refinement: two meshes, small lattices, and an unestimated quadrature error.
 - The midpoint values interpolated from the central nodes are about `+0.6` (`L=6, n=6`), `+0.66` (`L=4, n=4`) and `−0.11 ± 0.08` (`L=4, n=8`). G4's theorem (`c801cc96`) requires a positive value. At `n = 8` it should be tiny, so the last value is consistent with zero, but it is noted.
