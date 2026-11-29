@@ -837,3 +837,19 @@ Any divergence that is extensive in time is absorbed in `n A_N`, and it cancels 
 - The University of Michigan Deep Blue copy (handle 2027.42/46460) returned HTTP 403 to the fetch tool.
 
 The secondary source read is Faria da Veiga–O'Carroll, arXiv:1903.09829, Theorem 1. It proves `e^{c_ℓ d(N)Λ_r} ≤ Z^n ≤ e^{c_u d(N)Λ_r}` on a cube with free boundary, where `Λ_r` is the **number of retained bond variables**, of order `L³` in lattice units. Its error is extensive in lattice units, so it does **not** give Hypothesis U, which needs an error of order the physical volume (`c(1 + t)` at fixed `L_s`). Whether Balaban's theorem has the physical-volume form, and with which reference and which boundary conditions, remains open until the paper is read. A copy of the paper from the principal, or an authenticated route, would settle it.
+
+**§19, source read (29 November; copy supplied by the principal, not stored).** Balaban, CMP 102 (1985) 255–275. Read: pp. 255–259 and 270–275.
+- **Setting.** Wilson action on a torus `T` with spacing `ε` and `g₀² = g²ε`, for a semisimple compact group (SU(2) included). The density is `ρ₀ = exp[−A(U)/g₀² − E]`.
+- **The constant `E`.** It "includ[es] normalization terms and vacuum energy renormalization counterterms". It is defined inductively, `E = Σ_j E^{(j)}`, and eq. (62) gives `E^{(k)} = log σ₀|T₁^{(k)*}| + d(g) log g_k |T₁^{(k)}| + log Z^{(k)}(T₁^{(k)}, 1) + Σ_X 𝒫′_{k+1}(g_k, X, 1)`. Here `Z^{(k)}(·, 1)` is the Gaussian partition function of scale `k` on the whole lattice `T^{(k)}`.
+- **Theorem 1 with (5)–(6).** `χ e^{−O(1)|T₁^{(K)}|} ≲ ρ_K ≤ e^{O(1)|T₁^{(K)}|}`, with `|T₁^{(K)}| = ε₀^{−3}|T|`, `|T|` the physical volume, and `O(1)` depending on `g` and `ε₀` only. Hence `log Z_Wilson = E + O(ε₀^{−3}|T|)`, uniformly in `ε`.
+- The author calls the proof "very sketchy".
+
+**Comparison with Hypothesis U.**
+1. *Matches.* The error is a physical volume, uniform in the lattice spacing, for any `t ≥ ε₀`. Choosing `ε₀ ≤ t` for each fixed `t` is allowed; the constant then depends on `t`. That is all G.23 needs: `sup_N z_N(t) < ∞` for each `t > 0`.
+2. *Not stated: the time-extent dependence of `E`.* Hypothesis U needs `E(n) = nA_N + O(|T|)`, i.e. the part of `E` that is not linear in `n` must be of the order of the physical volume. `E` contains the full-torus Gaussian determinants `log Z^{(k)}` and the sums of localised terms `𝒫′`.
+   - Plausibly, translation invariance makes the local terms exactly linear in `n`, apart from polymers that wrap the time circle.
+   - Plausibly, the scale-`k` Gaussians, which carry averaging constraints, have finite-size corrections that decay like `e^{−κt/(L^kε)}`, summing to `O(ε₀^{−3}|T|)`.
+   - The paper does not state this. It is the one step left between Balaban's Theorem 1 and Hypothesis U for SU(2) in 2+1 dimensions. Call it **U′**: the non-extensive-in-time part of Balaban's `E` is `O(|T|)` uniformly in `ε`.
+3. *Uniformity in the torus shape.* Rectangular `L_s² × t`, with each side a multiple of the final block size, is assumed by the RG. It is not discussed separately in the paper.
+
+So with this source the SU(2) 2+1 continuum spectral limit points in a box (G.23) rest on U′, together with Balaban's proof as published, which is sketchy and was not checked line by line here.
