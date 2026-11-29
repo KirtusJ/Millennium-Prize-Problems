@@ -1,0 +1,87 @@
+{
+  "schema": "b4.publication_summary_review.receipt.v1",
+  "date": "2026-11-29",
+  "reviewer": "/root/a4_response_continuation",
+  "identity": "Internal B4 specialist, same inherited model family; not external A4 or G4",
+  "disposition": "Final summary texts are consistent with the scoped mathematical sources and review records inspected; both requested precision corrections are resolved.",
+  "required_corrections_remaining": [],
+  "targets": [
+    {
+      "file": "README.md",
+      "path": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/README.md",
+      "snapshot": "snapshots/README.md",
+      "bytes": 8447,
+      "sha256": "bee698c1713c69b43fb1d1b0c716b0ecbef3f606457691695b3a1d56076170a7",
+      "git_blob": "7bdf3c8d70b702b14a174eae42fc7a04e99427dd",
+      "final_complete_read": true
+    },
+    {
+      "file": "root-source-review.md",
+      "path": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/root-source-review.md",
+      "snapshot": "snapshots/root-source-review.md",
+      "bytes": 11125,
+      "sha256": "9b21bb407ecdb73d67f8b0d19ff70281687c4708bff2ad84e6408f537ebd22ac",
+      "git_blob": "f996fc4df7773e1297bdaf9deff647b5c75d6960",
+      "final_complete_read": true
+    }
+  ],
+  "complete_supporting_reads": [
+    {
+      "file": "conditional-transfer.md",
+      "bytes": 17268,
+      "sha256": "d3476bbc8c59ea11b1f4d8e664051edabac54407ccfa3b845c5636ddae485441",
+      "git_blob": "bdf17bdbb2024c9398245bde487dec34d803e5e4",
+      "scope": "Fresh full read as publication-summary source; two existing final mathematical review receipts checked"
+    },
+    {
+      "file": "slab-audit.md",
+      "snapshot": "snapshots/slab-audit.md",
+      "bytes": 20671,
+      "sha256": "ab2c675ef74572632563cca17d094d03a5cc56b24db0bb798862ab8b7a943a09",
+      "git_blob": "912d8e47f306d3a6832b1da21bf0036441214934",
+      "scope": "Fresh complete read, lines 1-258, as summary source; primary late slab mathematics assigned to the other two specialists"
+    },
+    {
+      "file": "seam-periods-audit.md",
+      "bytes": 26790,
+      "sha256": "5927d3c67fb17d6f485211ff97244d49c0b4f3c9f1cf672e83d1ba5a99d9ffac",
+      "git_blob": "1bceec9d88fb5413bc84fe51389130895f774b90",
+      "scope": "Reused this reviewer's completed exact-file full mathematical review under seam-review/; current hash reverified"
+    }
+  ],
+  "inventory_check": {
+    "scope": "Explicit distinct Markdown snapshot lists mechanically byte-counted; no new claim that this child fully read all forty sources",
+    "groups": [
+      {"unit": "A4 continuum survival", "pin": "c85cb26051e63abd1552a738bb1ac7d2f1721811", "files": 9, "bytes": 112170},
+      {"unit": "G4 thin graphs", "pin": "2e631d31df57a6b21ef0ac5afe327b3ccee07601", "files": 13, "bytes": 85308},
+      {"unit": "G4 seam periods", "pin": "2e631d31df57a6b21ef0ac5afe327b3ccee07601", "files": 9, "bytes": 55777},
+      {"unit": "G4 late slabs", "pin": "fdc37c07133f22239dc940b133218fa99fcbd6f9", "files": 9, "bytes": 60610}
+    ],
+    "total_files": 40,
+    "total_bytes": 313865
+  },
+  "resolved_corrections": [
+    {
+      "target": "README.md",
+      "initial_sha256": "3e340b148c2502f8c899f606c6ce49ad021e75274a5433243a6c1ff7e627d65b",
+      "correction": "Distinguish exact sin-squared limiting Rayleigh coefficient from fixed smooth compact approximations retaining only a strict bound below 27."
+    },
+    {
+      "target": "root-source-review.md",
+      "initial_sha256": "8dd0f5cb26808115ecdf8f6b65788e0c1c1ef1d947f3b7ad34f5ca5ecb0773ec",
+      "correction": "Exclude reported numerical replays without excluding the responsible child's analytical strong-coupling bound above 0.00493; ring and typical-box numerical exclusions remain unchanged."
+    }
+  ],
+  "bounded_scope_details": "See review.md sections 5-6. A4 private/public checks entry and public hash verified, no private before-image. Bounded companion audit passages and existing receipts were used. No external primary paper or complete late slab source set was newly reviewed by this child.",
+  "publication_boundary": "Root undertook to read the final late bridge/boundary packet before publication. Completed-review wording and final artifact links require that packet and root's final reconciliation; this bounded receipt is not their substitute.",
+  "report": {
+    "file": "review.md",
+    "bytes": 9224,
+    "sha256": "72d4e9afc240b7db3f0e1a46c257a64fabfd10b79464edff7039e26945a7961a",
+    "git_blob": "c0cf058d75207b8501fc78cbe807bf993bde2a32"
+  },
+  "snapshots_match_final_targets": true,
+  "scientific_execution": false,
+  "external_writes": false,
+  "root_or_peer_edits_by_reviewer": false
+}

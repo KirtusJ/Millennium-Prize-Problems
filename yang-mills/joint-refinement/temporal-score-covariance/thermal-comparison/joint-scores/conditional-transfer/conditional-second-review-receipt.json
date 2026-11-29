@@ -1,0 +1,110 @@
+{
+  "reviewer": "/root/g4_physical_continuation",
+  "identity": "Second internal B4 reviewer; same inherited model family; not external G4 or a different-model certificate",
+  "target": {
+    "path": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/conditional-transfer.md",
+    "bytes": 17268,
+    "sha256": "d3476bbc8c59ea11b1f4d8e664051edabac54407ccfa3b845c5636ddae485441",
+    "read_scope": "Complete exact file, introduction and all six sections, all equations and qualifications",
+    "snapshot": "sources/conditional-transfer-reviewed.md",
+    "changed": false,
+    "explicit_boundary_assumptions_checked": [
+      "a > 0",
+      "K_s >= 0",
+      "vacuum complement nonzero"
+    ],
+    "final_hash_reverified": true
+  },
+  "disposition": "All mathematical claims pass within the stated hypotheses; no required correction",
+  "required_corrections": [],
+  "independent_checks": [
+    "Positive C* C row-diameter lemma and spectral-measure proof",
+    "Sharp common-reference TV norm sqrt(min(1,2 epsilon)), including singular laws and rare unit inputs",
+    "Sharp density norm epsilon via forward and reverse row diameters",
+    "Optimal normalized-tilt TV formula and full-measure version handling",
+    "Tower identity and direct one-step physical transfer bound",
+    "Bounded-energy overlap, autocorrelation and full-slice source-cost consequences",
+    "Joint product-density lower as well as upper bounds",
+    "Same-J orthogonality and whole-subspace projection geometry",
+    "Physical-energy, multiplicity and counting inequalities",
+    "Clipped retained-gap test, including empty retained centered space",
+    "Four-state stationary reversible kernel and exact observation conditional law",
+    "Injective regularization, positive real powers and continuous-time Markov semigroup",
+    "Absolute gap distortion and exact noniterability after regularization"
+  ],
+  "additional_analytical_check": "For k > 1, ||U_zeta^k G||^2 = 2 e theta^(2k)+(1-2e) zeta^(2k) > [2e theta^2+(1-2e)zeta^2]^k by strict convexity; no numerical execution.",
+  "sources": [
+    {
+      "file": "GRAPH_CONDITIONAL_TRANSFER.md",
+      "path": "yang-mills/joint-refinement/continuum-survival/GRAPH_CONDITIONAL_TRANSFER.md",
+      "commit": "c85cb26051e63abd1552a738bb1ac7d2f1721811",
+      "bytes": 8219,
+      "git_blob": "3663390cb532ba5ec5cc5abe0a2121fb111fefac",
+      "sha256": "d8eea427c5aae9638533b2348e97b3c85592fce5950f4c6f988d937e288cf3c2",
+      "snapshot": "sources/GRAPH_CONDITIONAL_TRANSFER.md",
+      "scope": "Fresh immutable fetch and complete text read; exterior, common-reference, rare-input and original-constant hypotheses checked"
+    },
+    {
+      "file": "graph.md",
+      "commit": "2e631d31df57a6b21ef0ac5afe327b3ccee07601",
+      "bytes": 6983,
+      "git_blob": "6552ff799b89623f6d16dde2952a8121ba4e84c3",
+      "sha256": "f7bb8e7e7a1d472647521b2e42d624a698eb780ea9a72f0d301dc5a4c0ca3be3",
+      "snapshot": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/g4-thin/sources/graph.md",
+      "scope": "Complete source-first review in immediately preceding same-pin audit reused; one-step Hellinger and tower provenance crosschecked",
+      "prior_review": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/g4-thin/audit.md",
+      "prior_review_sha256": "2a647ce5b94de0e066a2802d980dafe5d71e04a50fb630a3c1cfb0e6d845e603"
+    },
+    {
+      "file": "directors.md",
+      "commit": "2e631d31df57a6b21ef0ac5afe327b3ccee07601",
+      "bytes": 4002,
+      "git_blob": "3efe94075cf7533346bfd1efc53b0d7b21f080a4",
+      "sha256": "6eec2f821c34ed538de328b82932cde1646b0ab193692ff93888f0573eef3787",
+      "snapshot": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/g4-thin/sources/directors.md",
+      "scope": "Complete source text read and joint-deletion argument independently reviewed in preceding same-pin audit; historical numeric readback remains uncertified"
+    },
+    {
+      "file": "joint-score-threshold.md",
+      "commit": "f23da31a84331b387f042dce5cc876953b1f0b8e",
+      "bytes": 18638,
+      "git_blob": "bd77bd3946c8b06b29e324c1e7d069da69a4ca36",
+      "sha256": "58cfe8e32c1d2c03801569ac455843a97496a862ae9ec7d8722b078645f0a0cf",
+      "snapshot": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/g4-thin/sources/prereq-joint-score-threshold.md",
+      "scope": "Complete earlier independent theorem review reused after exact identity of the published source; projection geometry and cost application rederived here",
+      "prior_review": "/workspace/scratch/eb2486a1f4c4/research/b4-after69/joint-score-second-review/review.md",
+      "prior_review_sha256": "e7d0c54951c516b4696553324091db4a6a043250c3edcaa3ff6d76163a70d241"
+    }
+  ],
+  "report": {
+    "path": "/workspace/scratch/eb2486a1f4c4/research/b4-after71/conditional-review2/review.md",
+    "bytes": 17364,
+    "sha256": "f0a7a40d75e9bcf75a66d8299f9a67af8a88b451f7be622aad17a71a23476c15"
+  },
+  "limitations": [
+    "Sharpness applies to the abstract channel hypotheses; no new conditional-law estimate for a physically smeared Wilson field is supplied",
+    "Graph suppression extends by contraction, not by powers of its one-step constant",
+    "Graph deletion error remains absolute relative to a potentially much smaller gap",
+    "A positive retained-gap bound remains an additional hypothesis",
+    "No continuum reconstruction, eigenvector identification, or infinite-volume transfer is established",
+    "External comparison citation was not used as a substitute for the independently checked elementary proof",
+    "Same-family internal review only"
+  ],
+  "execution_counts": {
+    "scientific_programs": 0,
+    "numerical_diagonalizations": 0,
+    "controls": 0,
+    "formal_builds": 0,
+    "external_model_prompts": 0,
+    "external_writes": 0,
+    "target_edits": 0,
+    "peer_edits": 0,
+    "tracked_edits": 0
+  },
+  "mechanical_operations": [
+    "Source fetch and read",
+    "Exact-byte snapshot",
+    "Byte/Git-blob/SHA256 verification",
+    "Review and receipt preparation"
+  ]
+}

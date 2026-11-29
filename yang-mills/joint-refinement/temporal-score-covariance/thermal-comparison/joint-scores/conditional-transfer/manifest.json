@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "unit": "B4 conditional transfer and thermal/physical-box audits",
+  "parent_commit": "f23da31a84331b387f042dce5cc876953b1f0b8e",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 8447,
+      "sha256": "bee698c1713c69b43fb1d1b0c716b0ecbef3f606457691695b3a1d56076170a7",
+      "git_blob": "7bdf3c8d70b702b14a174eae42fc7a04e99427dd"
+    },
+    {
+      "file": "a4-gauge-audit-scope.json",
+      "bytes": 18164,
+      "sha256": "699a079e2c593a84c8d0ebdb687f78b9bc3f1d158149c725b3404500418ccb42",
+      "git_blob": "127ea3fbe859d37bf414bcb9cf43bafc9e6098bf"
+    },
+    {
+      "file": "a4-gauge-audit.md",
+      "bytes": 29151,
+      "sha256": "0feb1ccbffda1398173b370a588c15cce4d5de854154e3ee7e46d9e0883ac63c",
+      "git_blob": "66d3ca6a3899936128b7c3fb98ab3faa22536695"
+    },
+    {
+      "file": "a4-survival-audit-scope.json",
+      "bytes": 57258,
+      "sha256": "d88470480b68aac2125d39584df157325007b0a35346fce1e059ca05aef2c8f5",
+      "git_blob": "7745262ba88cd6812997c0fc757b031ccf19c140"
+    },
+    {
+      "file": "a4-survival-audit.md",
+      "bytes": 28338,
+      "sha256": "3f702eb0ea3a23575d16a023b3ea4d709fe4da8895517f81fecd9aa3fa979025",
+      "git_blob": "1e76062a0f421213ddab44bcb35a30be97b2141f"
+    },
+    {
+      "file": "artifact-provenance.json",
+      "bytes": 14402,
+      "sha256": "1f25ff752697e3313247fe89e8acdae58a16a75348560b720e94adef9aceed58",
+      "git_blob": "a10edfa2957627230465560b2327d1496f2e4d79"
+    },
+    {
+      "file": "conditional-first-review-receipt.json",
+      "bytes": 1973,
+      "sha256": "44d1f303d3eade411a53ed2bf23e8195dd1473c0538da7fe8d3ba688360aa514",
+      "git_blob": "b71eb9bf8be068a2c04d1bb0156061a81b28a19a"
+    },
+    {
+      "file": "conditional-first-review-scope.json",
+      "bytes": 13810,
+      "sha256": "7c080f5efee1dbbbecdabdbf952c8971eec70a693eb0067661ad98fa450c5497",
+      "git_blob": "3441c218335b6d32fb26ae1a1d1378e1c9711c4e"
+    },
+    {
+      "file": "conditional-first-review.md",
+      "bytes": 23631,
+      "sha256": "c36519ed84bddb1866da124d233d20f61d0e235cc9aaa8e03b0c3d88db349d60",
+      "git_blob": "ee6d9362717eb4a777097bd8a88188496253628a"
+    },
+    {
+      "file": "conditional-second-review-receipt.json",
+      "bytes": 6012,
+      "sha256": "3012f835a7db1c83a49fa8e93c2dcfe96d0c2eb58d51309295fdd72292cd92bc",
+      "git_blob": "ed8b5a97660b0d99cb85acd920040a3e0810d237"
+    },
+    {
+      "file": "conditional-second-review.md",
+      "bytes": 17364,
+      "sha256": "f0a7a40d75e9bcf75a66d8299f9a67af8a88b451f7be622aad17a71a23476c15",
+      "git_blob": "5e7470d2ee4e69330abac36eaf0e450632039718"
+    },
+    {
+      "file": "conditional-transfer.md",
+      "bytes": 17268,
+      "sha256": "d3476bbc8c59ea11b1f4d8e664051edabac54407ccfa3b845c5636ddae485441",
+      "git_blob": "bdf17bdbb2024c9398245bde487dec34d803e5e4"
+    },
+    {
+      "file": "g4-slab-box-audit-scope.json",
+      "bytes": 19556,
+      "sha256": "f913f3d8dc63ef291625e8c76d2f33c348c8dc2127a36887a7e6b380808a6280",
+      "git_blob": "f3765c403c6bec2f5ace9e250da8fec2c73f4ee3"
+    },
+    {
+      "file": "g4-slab-box-audit.md",
+      "bytes": 31097,
+      "sha256": "c97561cf79b4d45c94dc9a1466f6b11160f0bb9f519124cbba541e216451ee04",
+      "git_blob": "07f73e56e0e1546785a5d66c4f3598d27ed82325"
+    },
+    {
+      "file": "g4-slab-bridge-audit-scope.json",
+      "bytes": 26130,
+      "sha256": "9f2db9c32aff9ad4fcad05830602fa6ee60b4745b95095bfc5f3019fc106e2db",
+      "git_blob": "d196fadabf829e41a4c21a8b145a386afd4ba9c0"
+    },
+    {
+      "file": "g4-slab-bridge-audit.md",
+      "bytes": 34974,
+      "sha256": "99401d855e8362490a484b633af81fe17ced39f3f3df1c519badc419b9c86a2d",
+      "git_blob": "7e3e0d982e000ae101bc2761dc7e17f03acaeef1"
+    },
+    {
+      "file": "g4-thin-audit-scope.json",
+      "bytes": 21082,
+      "sha256": "8966bb659ce3e75f402c8863e062ebe5e519857a399834aded55ff07703fc6e0",
+      "git_blob": "23ebd6c80cc3689fcc65c6194c67e16c33424c89"
+    },
+    {
+      "file": "g4-thin-audit.md",
+      "bytes": 37726,
+      "sha256": "2a647ce5b94de0e066a2802d980dafe5d71e04a50fb630a3c1cfb0e6d845e603",
+      "git_blob": "7ddc7cf1c483a41776578baed11b681c920b025c"
+    },
+    {
+      "file": "graph-tower-bound.md",
+      "bytes": 6512,
+      "sha256": "9db8e207cf46a4d3eb13e752fefe58bf1bd4c39bc8a70ed4a6dbe982bd0e69cf",
+      "git_blob": "a5399d6051333367c4e693a16eedf96b734fc6f2"
+    },
+    {
+      "file": "publication-summary-review-receipt.json",
+      "bytes": 4630,
+      "sha256": "ffd81ed2b0c0f1a64aa3503a9eb1d473d4a34f3443f70890efdd055ce2573df4",
+      "git_blob": "ad1435ac190dab238778a78cdbd332247d290c66"
+    },
+    {
+      "file": "publication-summary-review.md",
+      "bytes": 9224,
+      "sha256": "72d4e9afc240b7db3f0e1a46c257a64fabfd10b79464edff7039e26945a7961a",
+      "git_blob": "c0cf058d75207b8501fc78cbe807bf993bde2a32"
+    },
+    {
+      "file": "root-source-review.md",
+      "bytes": 11125,
+      "sha256": "9b21bb407ecdb73d67f8b0d19ff70281687c4708bff2ad84e6408f537ebd22ac",
+      "git_blob": "f996fc4df7773e1297bdaf9deff647b5c75d6960"
+    },
+    {
+      "file": "runtime-hierarchy.json",
+      "bytes": 1925,
+      "sha256": "ab002460ac1e291a7870ca89a84e78a086394b477e12582f81e73101e88c65f9",
+      "git_blob": "be5bb26fee6e9e714cc3a6a410b73861504a78a8"
+    },
+    {
+      "file": "seam-periods-audit.md",
+      "bytes": 26790,
+      "sha256": "5927d3c67fb17d6f485211ff97244d49c0b4f3c9f1cf672e83d1ba5a99d9ffac",
+      "git_blob": "1bceec9d88fb5413bc84fe51389130895f774b90"
+    },
+    {
+      "file": "seam-review-scope.json",
+      "bytes": 29276,
+      "sha256": "165590199d621b7371e096c22c130ec5cb94adcb43c42061adfefff024f481dd",
+      "git_blob": "6412fb71497840258358b2672ac2dcc10f7f920d"
+    },
+    {
+      "file": "seam-review.md",
+      "bytes": 25183,
+      "sha256": "37976fdeea8ac1545e524c20a50c4f7774b69ba9df98f0d443e03a479ed2fb0c",
+      "git_blob": "1a0cad21180b0e842dad489766674ddd044a6c4a"
+    },
+    {
+      "file": "sharp-channel-addendum.md",
+      "bytes": 10672,
+      "sha256": "ec64c559afb93df3c54cf05e005f352132aa1b2162b00d070634b7ded95c9311",
+      "git_blob": "3ed73112e80bbe759171285db17b00d036479baf"
+    },
+    {
+      "file": "slab-audit.md",
+      "bytes": 20671,
+      "sha256": "ab2c675ef74572632563cca17d094d03a5cc56b24db0bb798862ab8b7a943a09",
+      "git_blob": "912d8e47f306d3a6832b1da21bf0036441214934"
+    },
+    {
+      "file": "source-manifest.json",
+      "bytes": 102149,
+      "sha256": "381c6dccb344291e93cf6749fab954784087cea20a2968d41d9b340550f93927",
+      "git_blob": "a87e4df8186117f68d860744ea7ef9bcded6ba2b"
+    },
+    {
+      "file": "verification.json",
+      "bytes": 1633,
+      "sha256": "194603a4cd9ef414027ffffc76e74a53cd7147e8302a99f3c9b7435a89d52b90",
+      "git_blob": "3ca254eafa972c84f2b380776cbc9070c4912528"
+    }
+  ],
+  "self_exclusion": "manifest.json intentionally excludes itself to avoid a circular hash; its remote bytes are checked separately."
+}
