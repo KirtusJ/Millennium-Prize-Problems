@@ -1,0 +1,391 @@
+{
+  "schema": "a4-poisson-interface-review-v1",
+  "assembled_at_utc": "2026-11-29T01:48:34.421183+00:00",
+  "relationship": "Same-session AI authoring and independently assigned same-party reviews. No external referee acceptance, formal proof certification, or independent empirical replication.",
+  "author": "Director A4, ChatGPT GPT-6 Astra Pro, for Kirtus Justus",
+  "root_disposition": "Conditional interface and current reductions accepted within the displayed domains and quantifiers; no uniform full-source Wilson premise or continuum result established.",
+  "root_coverage": "All four manuscripts, saved exact verifier and predicate plan read; relevant pinned primary repository texts and Douglas Theorem1 read. One fresh execution of the unchanged verifier compared all result fields except completion time. Mathematical source coverage is in sources.json.",
+  "exact_manuscripts": {
+    "README.md": {
+      "bytes": 5354,
+      "sha256": "1536528481601a1f10a20a856d29d6791fa35bce5a270183639c379b0491abc7"
+    },
+    "INTERFACE.md": {
+      "bytes": 11291,
+      "sha256": "d4b8adf8303ed82dba1b282127ee5b2aba84919c5b687fee4c3a9bc8fe968f12"
+    },
+    "CURRENT_COST.md": {
+      "bytes": 12549,
+      "sha256": "f44fdc0630ab6a97578b79438ea6e45812bb870eefcb5c7a1bde9cffd56698d5"
+    },
+    "CONTROLS.md": {
+      "bytes": 5040,
+      "sha256": "d0db7c06901fd5fa05f278042be8f592b1e9d8a4809cb9ab49b1c34eeb72a7c1"
+    }
+  },
+  "review_history": {
+    "initial_review_sha256": "57b4a5bea9700e41e49ea5e3922dd90f03fa89863ee1a2bb74b34d094271026b",
+    "initial_corrections": [
+      {
+        "id": "D1",
+        "location": "CURRENT_COST.md section 2, equation (7)",
+        "already_known_to_root": true,
+        "problem": "The display a^2 <= supremum budget is inconsistent with the following allowance to choose a larger bound. Define a as the square root of the budget or state sup_h ||Lv_h||_(D,*)^2 <= budget and choose a^2 >= budget.",
+        "impact": "Quantifier/inequality direction for the advertised admissible value of a; not a defect in current-cost estimate (5)."
+      },
+      {
+        "id": "D2",
+        "location": "README compression bound and INTERFACE.md equations (9)-(10)",
+        "already_known_to_root": false,
+        "problem": "For the abstract C=0 case, the trial hypotheses are vacuous and a=d=0 gives K=0, so K^(-2) is undefined. State that compression formulas using K^(-2) concern a nontrivial retained range, and handle C=0 separately.",
+        "impact": "Abstract degenerate case only; full P_1 application is nontrivial."
+      }
+    ],
+    "resolution": "The budget definition was corrected; C=0 handled separately; a,d explicitly nonnegative; necessity wording restricted to this chosen current. Final review below supersedes the initial pending disposition."
+  },
+  "final_draft_review": {
+    "retained_original_sha256": "0ac3e79573ae281602f38a3e366457fb945d1e15ef48c585a98b0add034c8aa8",
+    "public_representation": "Full original JSON content with the private workspace prefix normalized; hash identifies the retained original bytes.",
+    "record": {
+      "schema": "a4.poisson-interface.draft-review.v2",
+      "reviewer": "/root/protocol_calibration",
+      "status": "NO_REMAINING_REQUIRED_MATHEMATICAL_CORRECTION_AT_REVIEWED_HASHES",
+      "review_type": "Internal scoped source-first mathematical review, not external certification or a new uniform Wilson estimate",
+      "source_audit": {
+        "path": "interface-review.json",
+        "sha256": "36c63baf1cf02d14bd5177ab162f487f9f0b9c55e0217e2352855ea59066242d",
+        "b4_pin": "057fb2e7f4a2c5b066c723e1ead6b79db48d5716",
+        "g4_pin": "cc9348b84fe28ff514a2465d8d50e5d6781836ba"
+      },
+      "reviewed_directory": "[private-workspace]/interface/yang-mills/joint-refinement/poisson-source-interface",
+      "files_read_in_full": [
+        {
+          "file": "README.md",
+          "sha256": "1536528481601a1f10a20a856d29d6791fa35bce5a270183639c379b0491abc7",
+          "bytes": 5354,
+          "lines": 64
+        },
+        {
+          "file": "INTERFACE.md",
+          "sha256": "d4b8adf8303ed82dba1b282127ee5b2aba84919c5b687fee4c3a9bc8fe968f12",
+          "bytes": 11291,
+          "lines": 189
+        },
+        {
+          "file": "CURRENT_COST.md",
+          "sha256": "f44fdc0630ab6a97578b79438ea6e45812bb870eefcb5c7a1bde9cffd56698d5",
+          "bytes": 12549,
+          "lines": 214
+        },
+        {
+          "file": "CONTROLS.md",
+          "sha256": "d0db7c06901fd5fa05f278042be8f592b1e9d8a4809cb9ab49b1c34eeb72a7c1",
+          "bytes": 5040,
+          "lines": 59
+        }
+      ],
+      "readback_method": "All four documents read in full. README and INTERFACE were reread after the main amendments; their last two precision changes were inspected directly and compared to the prior read. CURRENT_COST was read in full again after the score-only amendment and the later PR44 addition. Exact hashes bind the final reviewed text.",
+      "history": {
+        "initial_full_read": [
+          {
+            "file": "README.md",
+            "sha256": "a0d211de97c7df79493bc020b5dc8b1c79b3df7948e056763ed5f5c303d84fca",
+            "bytes": 5004,
+            "lines": 60
+          },
+          {
+            "file": "INTERFACE.md",
+            "sha256": "df620b4d3d11ad1f2bae203f832bbcbfc7d507956175435bfee7b5729caa046c",
+            "bytes": 11356,
+            "lines": 189
+          },
+          {
+            "file": "CURRENT_COST.md",
+            "sha256": "8074c30d70430acdcbe2f9577afce8c5c6367ee7edeb94ed0258fac837ce3502",
+            "bytes": 9870,
+            "lines": 172
+          }
+        ],
+        "initially_identified": [
+          {
+            "id": "D1",
+            "location": "CURRENT_COST.md section 2, equation (7)",
+            "already_known_to_root": true,
+            "problem": "The display a^2 <= supremum budget is inconsistent with the following allowance to choose a larger bound. Define a as the square root of the budget or state sup_h ||Lv_h||_(D,*)^2 <= budget and choose a^2 >= budget.",
+            "impact": "Quantifier/inequality direction for the advertised admissible value of a; not a defect in current-cost estimate (5)."
+          },
+          {
+            "id": "D2",
+            "location": "README compression bound and INTERFACE.md equations (9)-(10)",
+            "already_known_to_root": false,
+            "problem": "For the abstract C=0 case, the trial hypotheses are vacuous and a=d=0 gives K=0, so K^(-2) is undefined. State that compression formulas using K^(-2) concern a nontrivial retained range, and handle C=0 separately.",
+            "impact": "Abstract degenerate case only; full P_1 application is nontrivial."
+          }
+        ],
+        "subsequent_corrections": [
+          {
+            "id": "D3",
+            "location": "INTERFACE theorem hypotheses",
+            "problem": "The newly explicit C=0 case makes the source bounds vacuous; a and d must be stated nonnegative to guarantee (4).",
+            "resolution": "Now states 0<=a,d<infinity."
+          },
+          {
+            "id": "D4",
+            "location": "CURRENT_COST section 3",
+            "problem": "The current-cost estimate establishes necessity only for this current. It did not prove that the condition is unnecessary within the actual Wilson family.",
+            "resolution": "Now says these estimates do not make it a necessary physical-gap condition and that divergent current cost alone does not prove a vanishing gap."
+          }
+        ],
+        "corrections_resolved": [
+          "D1: a^2 is now defined as the uniform budget, with any larger value allowed afterwards.",
+          "D2: nonzero retained range is explicit for reciprocal K formulas; C=0 treated separately.",
+          "D3: a,d explicitly nonnegative.",
+          "D4: physical-gap necessity language is restricted to what the estimates establish."
+        ],
+        "other_checked_amendments": [
+          "Explicit beta>=0 in CURRENT_COST.",
+          "Score-only target T_k and alternative M_k; attribution to G4 retained.",
+          "GitHub-compatible math delimiters.",
+          "Pinned PR44 conditional amplitude inequality and notation boundary."
+        ]
+      },
+      "mathematical_disposition": {
+        "main_interface": "Valid. The proof yields C<=K^2 D on every centered fine vector, not only a compressed estimate on retained test vectors.",
+        "domains": "Extended inverse-energy norm includes exact range and kernel compatibility. Positive weighted generator sign, centering, trial L^2 divergence, and dense-class extension are correctly stated.",
+        "selectors": "Uniform nonlinear source-dependent trials are allowed; no linear/measurable selector or commutation is required.",
+        "full_P1_scope": "The amended note correctly distinguishes original G4 P_C from the new full-P_1 source class. None of the fixed-trial or smaller-source estimates is promoted to that larger class.",
+        "inverse_vs_compression": "Optimal inverse-compression constant and the two-dimensional Schur-complement counterexample check out. The fine residual substitute correctly requires every fine w, not only w in Ran(I-C).",
+        "raw_current": "Cost A+I+beta R and 0<=R<=B use the unprojected common-frame component lift, with the raw transported variance. The note preserves this distinction from orbit-effective variance.",
+        "clock": "The scalar inequality and resulting bound A+min{I+beta B,A+2I}/k are correct. The approximate a^2 budget has the correct direction and source normalization.",
+        "exact_poisson_targets": "For A=||h||^2, both T_k=(1/k)||H_raw^(1/2) grad L^(-1) C||^2 and M_k=(1/k)||(H_raw+beta I)^(1/2) grad L^(-1) C||^2 are sufficient as stated. A* A=C L^(-1) C is valid. The sum of the separate operator norms is only an upper bound, as explicitly qualified.",
+        "score_only_boundary": "For exact unit sources, bounded I/k is equivalent to bounded cost/k for this particular current by A+I<=cost<=2(A+I). No equivalence with the actual physical gap or with the weaker retained compression is established.",
+        "direction_selection": "The deterministic-direction average does not control a configuration-dependent Poisson field. Both elementary selection examples check out and are appropriately labeled non-Wilson and non-Poisson.",
+        "uniformity": "The full source sphere, actual regulator-dependent vacuum, physical lag and full-P_1 observation remain necessary premises. No new uniform weak-coupling, continuum, infinite-volume or all-group result is claimed."
+      },
+      "new_PR44_source": {
+        "pin": "c4c8478e5489b827c7e6214de20068e5ef56fd18",
+        "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/temporal-columns/README.md",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/c4c8478e5489b827c7e6214de20068e5ef56fd18/yang-mills/joint-refinement/tree-coarse-decorrelation/temporal-columns/README.md",
+        "cached_path": "[private-workspace]/reading/poisson-interface-20261128/g4_pr44_direction.md",
+        "sha256": "24944f70bdc1d71c708dfa4f06dc141a5cf4fd84ea118612eaa42d5cae03454a",
+        "bytes": 9390,
+        "lines": 54,
+        "coverage": "Full cached README read. Focused independent derivation of its conditional amplitude inequality and the note's use of it. The cache/pin acquisition was supplied by root, not independently refetched in this final read.",
+        "no_broader_audit": "Cycle, anisotropic, plaquette-family, geometry-code, quadrature and Lean claims were not independently audited or rerun in this task.",
+        "notation": "The new J_X(a) is raw score variance. It is not the conditional-mean covariance called J in the older temporal-score.md.",
+        "conditional_hypotheses": "Temporal/spatial couplings b,s>=0; fixed block of coordinates; a supported on the block and selected using only its exterior; smooth real amplitude A; conditional vacuum density relative to product Haar; finite expectations as needed.",
+        "derivation": [
+          "Conditional on the exterior, the coefficients of D_a are constant in active coordinates and D_a has zero product-Haar divergence.",
+          "The conditional normalization depends only on the exterior, so D_a log conditional-density=D_a log p, p=Psi^2.",
+          "Writing ell=log p, integration by parts gives E[A^2 D_a^2 ell]=-E[A^2(D_a ell)^2+2A(D_a A)(D_a ell)].",
+          "Therefore (1/2)E[A^2 D_a^2 log p]=(1/2)E[(D_a A)^2-(A D_a log p+D_a A)^2].",
+          "The raw geodesic score identity is J_x(a)=(1/2)D_a^2(log p-sV)+b sum_e |a_e|^2 E[x_e.Y_e|x].",
+          "A product geodesic gives |D_a^2 V|<=16|a|^2, using at most four differentiated factors per spatial face and four incident spatial faces per link.",
+          "Bounding the dot product by 1 and discarding the negative square yields E[A^2 J_X(a)|ext]<=(b+8s)|a|^2 E[A^2|ext]+(1/2)E[(D_a A)^2|ext].",
+          "At b=s=beta>=0 the coefficient is 9 beta."
+        ],
+        "conclusion": "The new section's formula and square completion are correct under these hypotheses. They charge amplitude selection along an exterior-selected direction. They do not supply a uniform bound for general Poisson fields whose direction depends on their active links."
+      },
+      "controls_document_review": {
+        "full_text_read": true,
+        "independently_executed": false,
+        "arithmetic_checked_directly": [
+          "For D=(1/455)[[64,86],[86,144]], det of the numerator is 1820, giving D^(-1)=[[36,-43/2],[-43/2,16]]. D and I-D are positive by their principal minors.",
+          "For h=e1, y=(1,1), r=(0,-1), the squared inverse-energy norms are 9,16 and 36 for y, (I-C)r and their sum, hence a=3,d=4,combined=6.",
+          "For w=D^(-1)h, E_D(w)=36 and ||Cw||=36. Constants 7 and 6 behave as stated, while constants 3 and 5 fail.",
+          "For epsilon=1/16 in INTERFACE equation (11), CDC=17C/32 and ||C D^(-1) C||=17/2.",
+          "The square-completion / Schur-complement interpretation is algebraically consistent with these examples."
+        ],
+        "reported_execution_scope": "The 164 predicates, 11 rejected false variants, replay equality, source/result hashes, nonlinear selector verification and refusal behavior are described by the document and attributed to its saved verifier/root replay. This reviewer did not execute the verifier, read all predicate records, or independently certify those execution claims.",
+        "limits": "The document explicitly keeps the controls finite-dimensional, exact and non-Wilson; no statistical or continuum conclusion is drawn."
+      },
+      "exclusions": [
+        "No public repository edits or remote posts by this reviewer.",
+        "No new Wilson arrays, Monte Carlo, large computation, Lean compilation, or verifier rerun.",
+        "sources.json, public review.json and file-manifest.json were not audited in this final four-note mathematical read.",
+        "Douglas and Anderson-Trapp primary papers were not reread here; the relevant Hilbert and finite-dimensional arguments were checked directly.",
+        "The earlier adverse Wilson pilot remains untouched."
+      ],
+      "required_corrections_remaining": [],
+      "recommendation": "The four reviewed mathematical texts can be used for the scoped conditional handoff at these hashes. All-source Wilson uniform estimates and continuum implications remain open.",
+      "final_hash_readback": [
+        {
+          "file": "README.md",
+          "observed_sha256": "1536528481601a1f10a20a856d29d6791fa35bce5a270183639c379b0491abc7",
+          "matches_reviewed_hash": true
+        },
+        {
+          "file": "INTERFACE.md",
+          "observed_sha256": "d4b8adf8303ed82dba1b282127ee5b2aba84919c5b687fee4c3a9bc8fe968f12",
+          "matches_reviewed_hash": true
+        },
+        {
+          "file": "CURRENT_COST.md",
+          "observed_sha256": "f44fdc0630ab6a97578b79438ea6e45812bb870eefcb5c7a1bde9cffd56698d5",
+          "matches_reviewed_hash": true
+        },
+        {
+          "file": "CONTROLS.md",
+          "observed_sha256": "d0db7c06901fd5fa05f278042be8f592b1e9d8a4809cb9ab49b1c34eeb72a7c1",
+          "matches_reviewed_hash": true
+        }
+      ],
+      "completed_utc": "2026-11-29T01:47:20.839027+00:00"
+    }
+  },
+  "source_scope_audit": {
+    "retained_original_sha256": "36c63baf1cf02d14bd5177ab162f487f9f0b9c55e0217e2352855ea59066242d",
+    "public_representation": "Selected findings; complete retained audit is preserved separately.",
+    "findings": [
+      {
+        "id": "F1",
+        "severity": "CONDITIONAL_PROOF_ACCEPTED",
+        "claim": "The displayed Hilbert-space interface is valid with the stated uniform bounds, correctly interpreted inverse-energy domains, and all centered fine test vectors.",
+        "evidence": [
+          "g4-vacuum-moments.md lines 42-46",
+          "b4-g4-vacuum-review.md section 6"
+        ],
+        "explanation": "No C-D, C-L, or L-S commutation, simultaneous diagonalization, linear trial selector, or gauge-coordinate chart is used."
+      },
+      {
+        "id": "F2",
+        "severity": "MATERIAL_SOURCE_SCOPE_BOUNDARY",
+        "claim": "G4's older C is not automatically the full P_1 conditional expectation used in B4's new handoff.",
+        "evidence": [
+          "g4-one-step-current.md line 18",
+          "g4-shape-mixing.md line 3",
+          "handoff-7248770461.md: Requested A4 handoff"
+        ],
+        "explanation": "At the G4 pin, C=P_C is the two separately rooted cluster orbits, J=P_J is their jointly rooted orbit, R=P_1-J, V=J-C, and P_1=C+R+V orthogonally. The abstract lemma remains true after replacing C by full E[.|P_1], but the source class, retained residual and fine residual all change. Bounds for P_C, a local shape polynomial, or a fixed polynomial-degree space are not bounds for the full P_1 unit sphere."
+      },
+      {
+        "id": "F3",
+        "severity": "DOMAIN_QUALIFICATION",
+        "claim": "The inverse-energy norm must include kernel compatibility, rather than a Moore-Penrose convention that silently discards kernel components.",
+        "explanation": "At the stated finite Wilson cutoff, centering and the simple positive ground state remove ker D_k and D_k has a bounded inverse. In gapless limits or abstract versions, impose f perpendicular to ker D_k and integral lambda^(-1) d<E_lambda f,f> finite. The bound's constants, not existence of the fixed-cutoff inverse, are the open uniform issue."
+      },
+      {
+        "id": "F4",
+        "severity": "QUANTIFIER_QUALIFICATION",
+        "claim": "Uniformity is over the entire retained unit sphere or a dense normalized source class with the same constants.",
+        "explanation": "A nonlinear source-dependent trial v_h is allowed. If the trial selection is linear, rho is the operator norm of the retained residual map; otherwise it is simply the displayed supremum. Pointwise solvability, finitely many trials, separate finite constants for each source, or bounds only on a finite-degree space do not establish this uniform assertion."
+      },
+      {
+        "id": "F5",
+        "severity": "IMPLICATION_NOT_EQUIVALENCE",
+        "claim": "The interface proves D_k >= b C on every centered fine vector, b=((1-rho)/(a+d))^2; this implies the compressed coarse deficit but is generally stronger.",
+        "explanation": "Restricting to retained vectors yields ||C S_1^k C|| <= 1-b because S_1^k is positive. A positive compressed deficit alone need not control fine completions and does not imply a uniform bound on C D_k^(-1) C."
+      }
+    ],
+    "domain_and_normalization": {
+      "hilbert_space": "H_0={f in L^2(Q,nu): f is gauge invariant and integral f dnu=0}, Q=SU(2)^E, nu=Omega^2 dHaar. Work over the reals as the pinned sources do; the complex form follows by real/imaginary decomposition or Hermitian pairings.",
+      "projection": "C=E_nu[.|sigma(P_1)] restricted to H_0 for the NEW handoff. C=C*=C^2, C preserves the vacuum mean, and its range is closed. Retained random variables and conditional expectations are understood modulo nu-null sets.",
+      "transfer": "S_1 is the normalized physical transfer on H_0, selfadjoint with 0<=S_1<=I. At each finite spatial cutoff its centered norm is strictly below 1. D_k=I-S_1^k for integer k>=1; E_k(w)=<w,D_k w>=one half of the stationary mean squared lag-k increment.",
+      "weighted_generator": "L=-div_nu grad=-Delta-2 grad(log Omega).grad, positive selfadjoint. Its quadratic form is integral |grad v|^2 dnu. It is the static one-slice weighted elliptic operator, not the physical Hamiltonian H_phys=-mesh^(-1) log S_1.",
+      "generator_domain": "For fixed finite Q and smooth strictly positive Omega, use the Friedrichs operator domain (equivalently H^2 on the compact product with equivalent smooth weighted norms), restricted to invariant functions. An admissible v_h has L v_h in H_0; smooth invariant trials suffice. Constants in v_h are immaterial and may be fixed by zero mean. A weak trial specified only in H^1 does not by itself make L v_h an L^2 vector; a dual-form extension would need explicit extra definitions.",
+      "centering": "For v_h in Dom L, <1,Lv_h>=<L1,v_h>=0. Thus h, r_h, C r_h and (I-C)r_h remain centered. Without excluding constants, the constant source would force ||C r_h||>=1, so rho<1 would fail.",
+      "finite_cutoff_kernel": "The uncentered ker D_k is the constants by the simple Perron eigenvalue. On H_0, D_k>=1-||S_1||_0^k>0. The static L also has only constants in its kernel because Q is connected. No uniform lower bound for either operator is supplied by this existence argument."
+    },
+    "refinement_quantifiers": {
+      "required_family": "Fix the actual full isotropic Wilson vacuum, the same agreed observation P_1, a specified spatial box and coupling/refinement trajectory, and a physical lag t. For each regulator i use k_i lattice steps with k_i*mesh_i=t, or explicitly controlled rounded lags bounded above and below by fixed positive physical times.",
+      "sufficient_uniform_bounds": "It suffices that rho_i<=rho_*<1 and a_i+d_i<=M uniformly over ALL unit retained sources and all regulators in the family. More generally the necessary output of this sufficient interface is inf_i [(1-rho_i)/(a_i+d_i)]^2>0; separate uniform bounds are convenient stronger premises.",
+      "distinct_meanings": "Uniformity over the exterior configurations of one fixed trial is different from uniformity over source functions. Uniformity at a fixed spatial cutoff is different from refinement uniformity. Fixed-box uniformity is different from physical-volume uniformity.",
+      "clock": "Keeping k=1 while mesh tends to zero does not keep physical lag fixed. The factor 1/k in the current-to-inverse bound is the explicit conversion; its existence does not prove the averaged current costs grow at most like k.",
+      "metric": "L and B_v use the unit-round link metric at that regulator. Do not identify this static L spectrum with physical time energies or rescale L without changing the source/trial/current normalization.",
+      "state": "All assumptions here concern the true infinite-time vacuum at each finite spatial cutoff, not an ordinary finite ring or a Monte Carlo transient. No new arrays were consulted."
+    }
+  },
+  "independent_control_review": {
+    "retained_original_sha256": "1a2aee5689d73587f151a569528eb110a1a7836ace6236666a977117b3a6e8c3",
+    "public_representation": "Selected disposition and domain conclusions; all computational witnesses are in checks/residual-interface-results.json.",
+    "disposition": "The original (a+d)/(1−rho) interface is valid with the strict energy-dual domain and all-source quantifiers stated below. No commutation or linear trial selection is needed. Every prescribed false control was rejected.",
+    "counts": {
+      "predicates": 164,
+      "unexpected_failures": 0,
+      "negative_controls": 11,
+      "negative_controls_rejected": 11
+    },
+    "execution": {
+      "numerical_case_runs": 1,
+      "exit_code": 0,
+      "unexpected_failures": [],
+      "overwrite_refusal_passed": true,
+      "optimized_execution_claim": false,
+      "arithmetic": "Exact rational matrices of dimensions2–3, small principal-minor checks, symbolic polynomial identities; no random draws or tolerance-based gates."
+    },
+    "domain_statement": {
+      "ambient": "H0 is the declared centered Hilbert space; C is its orthogonal projection. S is bounded self-adjoint with0<=S<=I, k is a positive integer, and D=I−S^k. Then D is a bounded positive contraction and its energy form is defined for every w in H0.",
+      "strict_energy_dual": "Define ||z||_(D,*) as sup of |<w,z>|/sqrt(<w,Dw>) over positive-energy w, with infinity when z has a nonzero pairing with ker D. It is finite exactly when z belongs to Ran(D^1/2), and equals the norm of the unique inverse image in (ker D)^perp.",
+      "spectral_equivalent": "Require z perpendicular to ker D and integral_(lambda>0) lambda^−1 d<z,E_D(lambda)z> finite. In finite dimension, kernel orthogonality plus z^T D^dagger z gives the norm square. The Moore–Penrose expression without the orthogonality requirement is not this dual norm.",
+      "infinite_dimensional_caveat": "Even when ker D is zero, range D^1/2 need not be closed. Orthogonality alone is then insufficient; the finite inverse-form integral must be checked.",
+      "trials": "For each unit h in Ran C, v_h must lie in Dom L and y_h=Lv_h must lie in H0. The lemma uses y_h and the three bounds; it establishes neither admissibility of v_h nor a Wilson-current construction. Set r_h=h−y_h and f_h=(I−C)r_h. Both y_h and f_h must have finite strict dual norm.",
+      "not_required": "No assumption that C preserves the full inverse-form domain, no identity CD=DC, no commutation of C with L, and no linear/continuous/measurable choice h→v_h is used in the pointwise supremum argument."
+    },
+    "operator_interpretation": {
+      "equivalence": "Put K=(a+d)/(1−rho). Squaring the conclusion gives the quadratic-form inequality C<=K²D because ||Cw||²=<w,Cw>. This is stronger than CDC>=K^−2 C.",
+      "factorization": "The conclusion makes B(D^1/2 w)=Cw well-defined and bounded by K. Extend B from Ran D^1/2 to its closure and by zero on ker D. Then C=B D^1/2 and, by adjoints, C=D^1/2 B*. Thus every retained source has finite strict dual norm. No commutation is used.",
+      "kernel_consequence": "The conclusion forces C(ker D)=0. Under the all-source hypotheses this is a consequence, not an omitted premise to infer from a pseudoinverse.",
+      "finite_optimal_constant": "When kernel compatibility holds, the optimal square is ||C D^dagger C||. In the main rank-one model this is36; in the compressed-gap control it is17/2.",
+      "not_a_full_gap": "For proper C this controls the observed component. It does not by itself supply a full H0 spectral gap or control the complementary directions."
+    },
+    "limitations": [
+      "These are abstract finite Hilbert-space comparators with L=I, not SU2 Wilson data, a gauge quotient model, or a construction of the required Poisson trial family.",
+      "No current divergence identity or trial admissibility for the full Wilson L is proved here. The raw-to-orbit-effective replacement still needs its own divergence construction.",
+      "A one-polynomial fixed-cutoff estimate remains a one-source estimate. Uniformity over the complete retained class, fine residual cost, refinement dependence and physical-time normalization remain substantive open premises.",
+      "The prespecified plan preceded execution. One exact run and one existing-output refusal were performed. All intentionally false variants and all unexpected failures are retained; there were no unexpected failures.",
+      "No Wilson arrays were opened or rerun, no sampling occurred, and no public repository edit or remote post was made."
+    ]
+  },
+  "root_replay": {
+    "schema": "a4-exact-replay-comparison-v1",
+    "original_result_sha256": "c91265caedbe41a8ce4677fdde0576be68b70434a7000279d93aa8522b62e008",
+    "replay_result_sha256": "9e0473e8d3767771e4ddfcaf1b7bd6655f75a658ae3c4e906299766a22da2b77",
+    "program_sha256": "df6003547cd3dadaaf492919c2368d163942ebd4c973eccb97749e17281c3076",
+    "sympy_version": "1.14.0",
+    "original_completed_at_utc": "2026-11-29T01:38:02.845959+00:00",
+    "replay_completed_at_utc": "2026-11-29T01:42:03.860436+00:00",
+    "compared_all_fields_except": [
+      "completed_at_utc"
+    ],
+    "field_matches": {
+      "arithmetic": true,
+      "counts": true,
+      "extra_exact_data": true,
+      "negative_controls": true,
+      "predicates": true,
+      "prespecified_sha256": true,
+      "program_sha256": true,
+      "schema": true,
+      "scope": true,
+      "sympy_version": true,
+      "unexpected_failures": true,
+      "valid_trials": true
+    },
+    "all_comparison_fields_match": true,
+    "counts": {
+      "predicates": 164,
+      "unexpected_failures": 0,
+      "negative_controls": 11,
+      "negative_controls_rejected": 11
+    },
+    "scope": "Same saved verifier and SymPy backend, fresh execution. Exact algebraic replay; not independent implementation, statistical calibration, formal theorem certification, or Wilson simulation."
+  },
+  "existing_output_refusal": {
+    "created_at_utc": "2026-11-29T01:39:28.182035+00:00",
+    "action": "One intentional existing-output refusal control; no numerical cases rerun after refusal.",
+    "program_sha256": "df6003547cd3dadaaf492919c2368d163942ebd4c973eccb97749e17281c3076",
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "usage: residual-interface-checks.py [-h] --out OUT [--predicates PREDICATES]\nresidual-interface-checks.py: error: Output already exists; refusing to overwrite it.\n",
+    "expected_exit_code": 2,
+    "output_sha256_before": "c91265caedbe41a8ce4677fdde0576be68b70434a7000279d93aa8522b62e008",
+    "output_sha256_after": "c91265caedbe41a8ce4677fdde0576be68b70434a7000279d93aa8522b62e008",
+    "passed": true
+  },
+  "not_established": [
+    "A trial/current estimate uniform over the full P_1 unit source sphere in the isotropic Wilson refinement.",
+    "A uniform fine residual estimate or a complete application of the program one-step criterion.",
+    "A statistical resolution or reinterpretation of the completed Wilson pilot.",
+    "A four-dimensional continuum construction or Yang–Mills mass gap."
+  ]
+}

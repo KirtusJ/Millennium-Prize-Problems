@@ -1,0 +1,34 @@
+{
+  "schema": "a4-exact-replay-comparison-v1",
+  "original_result_sha256": "c91265caedbe41a8ce4677fdde0576be68b70434a7000279d93aa8522b62e008",
+  "replay_result_sha256": "9e0473e8d3767771e4ddfcaf1b7bd6655f75a658ae3c4e906299766a22da2b77",
+  "program_sha256": "df6003547cd3dadaaf492919c2368d163942ebd4c973eccb97749e17281c3076",
+  "sympy_version": "1.14.0",
+  "original_completed_at_utc": "2026-11-29T01:38:02.845959+00:00",
+  "replay_completed_at_utc": "2026-11-29T01:42:03.860436+00:00",
+  "compared_all_fields_except": [
+    "completed_at_utc"
+  ],
+  "field_matches": {
+    "arithmetic": true,
+    "counts": true,
+    "extra_exact_data": true,
+    "negative_controls": true,
+    "predicates": true,
+    "prespecified_sha256": true,
+    "program_sha256": true,
+    "schema": true,
+    "scope": true,
+    "sympy_version": true,
+    "unexpected_failures": true,
+    "valid_trials": true
+  },
+  "all_comparison_fields_match": true,
+  "counts": {
+    "predicates": 164,
+    "unexpected_failures": 0,
+    "negative_controls": 11,
+    "negative_controls_rejected": 11
+  },
+  "scope": "Same saved verifier and SymPy backend, fresh execution. Exact algebraic replay; not independent implementation, statistical calibration, formal theorem certification, or Wilson simulation."
+}

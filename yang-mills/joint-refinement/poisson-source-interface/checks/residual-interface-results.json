@@ -1,0 +1,2364 @@
+{
+  "schema": "residual-interface-exact-controls-results-v1",
+  "completed_at_utc": "2026-11-29T01:38:02.845959+00:00",
+  "program_sha256": "df6003547cd3dadaaf492919c2368d163942ebd4c973eccb97749e17281c3076",
+  "prespecified_sha256": "0a85fdf4f8f9e889f5db65d4b5fba93dbe85fe18e310e2fe1a3177141fb507a5",
+  "sympy_version": "1.14.0",
+  "arithmetic": "Exact rational matrices and symbolic polynomial identities; no numerical tolerance or random draws.",
+  "scope": "Finite-dimensional structural comparators, not actual uniform Wilson premises.",
+  "counts": {
+    "predicates": 164,
+    "unexpected_failures": 0,
+    "negative_controls": 11,
+    "negative_controls_rejected": 11
+  },
+  "predicates": [
+    {
+      "name": "noncommuting_2d_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_noncommuting",
+      "passed": true,
+      "evidence": {
+        "commutator": [
+          [
+            "0",
+            "86/455"
+          ],
+          [
+            "-86/455",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "noncommuting_2d_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "noncommuting_2d_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "9",
+        "upper_square": "9"
+      }
+    },
+    {
+      "name": "noncommuting_2d_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "16",
+        "upper_square": "16"
+      }
+    },
+    {
+      "name": "noncommuting_2d_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "noncommuting_2d_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "7"
+      }
+    },
+    {
+      "name": "noncommuting_2d_expected_inverse",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "combined_constant_6_all_w",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "combined_constant_6_attained",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "separate_dual_cross_positive",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "omit_fine_residual_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "1296",
+        "rhs_squared": "324"
+      }
+    },
+    {
+      "name": "replace_norm_sum_by_root_sum_squares_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "1296",
+        "rhs_squared": "900"
+      }
+    },
+    {
+      "name": "rho_factor_sharp_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "rho_factor_sharp_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "rho_factor_sharp_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "1/4",
+        "upper_square": "1/4"
+      }
+    },
+    {
+      "name": "rho_factor_sharp_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "9",
+        "upper_square": "9"
+      }
+    },
+    {
+      "name": "rho_factor_sharp_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "rho_factor_sharp_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "rho_factor_sharp_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "6"
+      }
+    },
+    {
+      "name": "rho_factor_equality",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "rho_squared_as_norm_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "729",
+        "rhs_squared": "324"
+      }
+    },
+    {
+      "name": "squared_norm_units_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "squared_norm_units_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "squared_norm_units_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "225/256",
+        "upper_square": "225/256"
+      }
+    },
+    {
+      "name": "squared_norm_units_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "9/64",
+        "upper_square": "9/64"
+      }
+    },
+    {
+      "name": "squared_norm_units_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "squared_norm_units_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "squared_norm_units_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "6"
+      }
+    },
+    {
+      "name": "dual_norm_squared_as_norm_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "81/16",
+        "rhs_squared": "729/1024"
+      }
+    },
+    {
+      "name": "rho_one_original_vacuous",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "rho_one_zero_trial_premises",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "rho_one_positive_claim_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "1",
+        "rhs_squared": "0"
+      }
+    },
+    {
+      "name": "kernel_compatible_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "kernel_compatible_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "2",
+        "upper_square": "4"
+      }
+    },
+    {
+      "name": "kernel_compatible_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "kernel_compatible_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_compatible_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "2"
+      }
+    },
+    {
+      "name": "kernel_incompatible_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_incompatible_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_incompatible_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_incompatible_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_incompatible_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "kernel_incompatible_noncommuting",
+      "passed": true,
+      "evidence": {
+        "commutator": [
+          [
+            "0",
+            "6/25"
+          ],
+          [
+            "-6/25",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "strict_dual_kernel_refusal",
+      "passed": true,
+      "evidence": {
+        "pseudoinverse_square": "32/25",
+        "reason": "Nonzero kernel pairings: [3/5]"
+      }
+    },
+    {
+      "name": "misleading_pseudoinverse_bound_is_finite",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "pseudoinverse_ignores_kernel_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "9/25",
+        "rhs_squared": "0"
+      }
+    },
+    {
+      "name": "one_source_only_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_source_only_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_source_only_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_source_only_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_source_only_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_source_only_noncommuting",
+      "passed": true,
+      "evidence": {
+        "commutator": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1/32"
+          ],
+          [
+            "0",
+            "-1/32",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one_source_bounds_hold",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_source_promoted_to_all_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "1",
+        "rhs_squared": "1/16"
+      }
+    },
+    {
+      "name": "fine_L2_m4_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_noncommuting",
+      "passed": true,
+      "evidence": {
+        "commutator": [
+          [
+            "0",
+            "64/273"
+          ],
+          [
+            "-64/273",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "fine_L2_m4_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "fine_L2_m4_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "17/16",
+        "upper_square": "4"
+      }
+    },
+    {
+      "name": "fine_L2_m4_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "257/16",
+        "upper_square": "289/16"
+      }
+    },
+    {
+      "name": "fine_L2_m4_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m4_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "25/4"
+      }
+    },
+    {
+      "name": "fine_L2_m4_exact_costs",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_for_energy_dual_m4_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "289",
+        "rhs_squared": "1377/16"
+      }
+    },
+    {
+      "name": "fine_L2_m8_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_noncommuting",
+      "passed": true,
+      "evidence": {
+        "commutator": [
+          [
+            "0",
+            "512/4161"
+          ],
+          [
+            "-512/4161",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "fine_L2_m8_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "fine_L2_m8_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "65/64",
+        "upper_square": "4"
+      }
+    },
+    {
+      "name": "fine_L2_m8_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "4097/64",
+        "upper_square": "4225/64"
+      }
+    },
+    {
+      "name": "fine_L2_m8_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_m8_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "81/8"
+      }
+    },
+    {
+      "name": "fine_L2_m8_exact_costs",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fine_L2_for_energy_dual_m8_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "4225",
+        "rhs_squared": "18785/64"
+      }
+    },
+    {
+      "name": "nonlinear_selection_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_noncommuting",
+      "passed": true,
+      "evidence": {
+        "commutator": [
+          [
+            "0",
+            "0",
+            "-1/3"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1/3",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "nonlinear_selection_source0_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source0_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source0_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "1/16",
+        "upper_square": "1/16"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source0_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "59/16",
+        "upper_square": "4"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source0_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "1/8",
+        "upper_square": "1/4"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source0_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source0_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "10/3"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source1_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source1_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source1_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "1/16",
+        "upper_square": "1/16"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source1_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "9/16",
+        "upper_square": "4"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source1_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "1/4"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source1_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source1_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "10/3"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source2_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source2_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source2_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "1/16",
+        "upper_square": "1/16"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source2_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "15507/10000",
+        "upper_square": "4"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source2_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "81/5000",
+        "upper_square": "1/4"
+      }
+    },
+    {
+      "name": "nonlinear_selection_source2_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_selection_source2_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "10/3"
+      }
+    },
+    {
+      "name": "selection_is_nonlinear",
+      "passed": true,
+      "evidence": {
+        "difference": [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-3/50"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "nonlinear_uniform_polynomial",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "nonlinear_uniform_upper_bounds",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_unit_retained_source",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_rho_range",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_coarse_residual",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "one_step_clock_trial_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "16",
+        "upper_square": "16"
+      }
+    },
+    {
+      "name": "one_step_clock_fine_dual_bound",
+      "passed": true,
+      "evidence": {
+        "actual_square": "0",
+        "upper_square": "0"
+      }
+    },
+    {
+      "name": "one_step_clock_combination_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "one_step_clock_all_w_conclusion",
+      "passed": true,
+      "evidence": {
+        "K": "4"
+      }
+    },
+    {
+      "name": "physical_time_norm_scaling",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "missing_physical_time_factor_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "1",
+        "rhs_squared": "1/16"
+      }
+    },
+    {
+      "name": "fixed_physical_lag_m2_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m2_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m2_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m2_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m2_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m2_norms",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m4_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m4_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m4_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m4_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m4_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "fixed_physical_lag_m4_norms",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_rational_entries",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_orthogonal_projection",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_transfer_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_deficit_identity",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_deficit_positive_contraction",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_noncommuting",
+      "passed": true,
+      "evidence": {
+        "commutator": [
+          [
+            "0",
+            "-15/32"
+          ],
+          [
+            "15/32",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "compressed_gap_CDC_lower_bound",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_full_optimal_constant",
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "name": "compressed_gap_as_full_bound_exact_strict_violation",
+      "passed": true,
+      "evidence": {
+        "lhs_squared": "289/4",
+        "rhs_squared": "17"
+      }
+    },
+    {
+      "name": "exact_prespecified_mutant_set",
+      "passed": true,
+      "evidence": {}
+    }
+  ],
+  "valid_trials": [
+    {
+      "id": "noncommuting_2d",
+      "h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "y": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "r": [
+        [
+          "0"
+        ],
+        [
+          "-1"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "-1"
+        ]
+      ],
+      "combined": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "0",
+      "a": "3",
+      "d": "4",
+      "K": "7",
+      "dual_squares": {
+        "y": "9",
+        "fine": "16",
+        "combined": "36"
+      }
+    },
+    {
+      "id": "rho_factor_sharp",
+      "h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "1/2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "y": [
+        [
+          "1/2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "r": [
+        [
+          "1/2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "combined": [
+        [
+          "1/2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "1/2",
+      "a": "3",
+      "d": "0",
+      "K": "6",
+      "dual_squares": {
+        "y": "9",
+        "fine": "0",
+        "combined": "9"
+      }
+    },
+    {
+      "id": "squared_norm_units",
+      "h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "1/16"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "y": [
+        [
+          "1/16"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "r": [
+        [
+          "15/16"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "combined": [
+        [
+          "1/16"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "15/16",
+      "a": "3/8",
+      "d": "0",
+      "K": "6",
+      "dual_squares": {
+        "y": "9/64",
+        "fine": "0",
+        "combined": "9/64"
+      }
+    },
+    {
+      "id": "kernel_compatible",
+      "h": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "y": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "r": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "combined": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "rho": "0",
+      "a": "2",
+      "d": "0",
+      "K": "2",
+      "dual_squares": {
+        "y": "2",
+        "fine": "0",
+        "combined": "2"
+      }
+    },
+    {
+      "id": "fine_L2_m4",
+      "h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "1"
+        ],
+        [
+          "1/4"
+        ]
+      ],
+      "y": [
+        [
+          "1"
+        ],
+        [
+          "1/4"
+        ]
+      ],
+      "r": [
+        [
+          "0"
+        ],
+        [
+          "-1/4"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "-1/4"
+        ]
+      ],
+      "combined": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "0",
+      "a": "2",
+      "d": "17/4",
+      "K": "25/4",
+      "dual_squares": {
+        "y": "17/16",
+        "fine": "257/16",
+        "combined": "17"
+      }
+    },
+    {
+      "id": "fine_L2_m8",
+      "h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "1"
+        ],
+        [
+          "1/8"
+        ]
+      ],
+      "y": [
+        [
+          "1"
+        ],
+        [
+          "1/8"
+        ]
+      ],
+      "r": [
+        [
+          "0"
+        ],
+        [
+          "-1/8"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "-1/8"
+        ]
+      ],
+      "combined": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "0",
+      "a": "2",
+      "d": "65/8",
+      "K": "81/8",
+      "dual_squares": {
+        "y": "65/64",
+        "fine": "4097/64",
+        "combined": "65"
+      }
+    },
+    {
+      "id": "nonlinear_selection_source0",
+      "h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "3/4"
+        ],
+        [
+          "0"
+        ],
+        [
+          "1/4"
+        ]
+      ],
+      "y": [
+        [
+          "3/4"
+        ],
+        [
+          "0"
+        ],
+        [
+          "1/4"
+        ]
+      ],
+      "r": [
+        [
+          "1/4"
+        ],
+        [
+          "0"
+        ],
+        [
+          "-1/4"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "-1/4"
+        ]
+      ],
+      "combined": [
+        [
+          "3/4"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "1/4",
+      "a": "2",
+      "d": "1/2",
+      "K": "10/3",
+      "dual_squares": {
+        "y": "59/16",
+        "fine": "1/8",
+        "combined": "45/16"
+      }
+    },
+    {
+      "id": "nonlinear_selection_source1",
+      "h": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "0"
+        ],
+        [
+          "3/4"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "y": [
+        [
+          "0"
+        ],
+        [
+          "3/4"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "r": [
+        [
+          "0"
+        ],
+        [
+          "1/4"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "combined": [
+        [
+          "0"
+        ],
+        [
+          "3/4"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "1/4",
+      "a": "2",
+      "d": "1/2",
+      "K": "10/3",
+      "dual_squares": {
+        "y": "9/16",
+        "fine": "0",
+        "combined": "9/16"
+      }
+    },
+    {
+      "id": "nonlinear_selection_source2",
+      "h": [
+        [
+          "3/5"
+        ],
+        [
+          "4/5"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "9/20"
+        ],
+        [
+          "3/5"
+        ],
+        [
+          "9/100"
+        ]
+      ],
+      "y": [
+        [
+          "9/20"
+        ],
+        [
+          "3/5"
+        ],
+        [
+          "9/100"
+        ]
+      ],
+      "r": [
+        [
+          "3/20"
+        ],
+        [
+          "1/5"
+        ],
+        [
+          "-9/100"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "-9/100"
+        ]
+      ],
+      "combined": [
+        [
+          "9/20"
+        ],
+        [
+          "3/5"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "1/4",
+      "a": "2",
+      "d": "1/2",
+      "K": "10/3",
+      "dual_squares": {
+        "y": "15507/10000",
+        "fine": "81/5000",
+        "combined": "549/400"
+      }
+    },
+    {
+      "id": "one_step_clock",
+      "h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "L": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "v_h": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "y": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "r": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "fine_residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "combined": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho": "0",
+      "a": "4",
+      "d": "0",
+      "K": "4",
+      "dual_squares": {
+        "y": "16",
+        "fine": "0",
+        "combined": "16"
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "id": "omit_fine_residual",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "Replacing a+d=7 by a=3 loses a genuine noncommuting fine correction.",
+      "w": [
+        [
+          "36"
+        ],
+        [
+          "-43/2"
+        ]
+      ],
+      "coarse_norm_squared": "1296",
+      "deficit_energy": "36",
+      "lhs_squared": "1296",
+      "rhs_squared": "324",
+      "strict_margin": "972"
+    },
+    {
+      "id": "replace_norm_sum_by_root_sum_squares",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "a²+d²=25 is less than the combined dual square36; the cross term is positive.",
+      "w": [
+        [
+          "36"
+        ],
+        [
+          "-43/2"
+        ]
+      ],
+      "coarse_norm_squared": "1296",
+      "deficit_energy": "36",
+      "lhs_squared": "1296",
+      "rhs_squared": "900",
+      "strict_margin": "396"
+    },
+    {
+      "id": "rho_squared_as_norm",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "A coarse residual squared bound1/4 means norm1/2, not norm1/4.",
+      "w": [
+        [
+          "36"
+        ],
+        [
+          "-43/2"
+        ]
+      ],
+      "coarse_norm_squared": "1296",
+      "deficit_energy": "36",
+      "lhs_squared": "729",
+      "rhs_squared": "324",
+      "strict_margin": "405"
+    },
+    {
+      "id": "dual_norm_squared_as_norm",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "The trial dual square9/64 cannot replace its norm3/8 in a norm inequality.",
+      "w": [
+        [
+          "36"
+        ],
+        [
+          "-43/2"
+        ]
+      ],
+      "coarse_norm_squared": "1296",
+      "deficit_energy": "36",
+      "lhs_squared": "81/16",
+      "rhs_squared": "729/1024",
+      "strict_margin": "4455/1024"
+    },
+    {
+      "id": "rho_one_positive_claim",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "With rho1,y0 the original inequality is0<=0; dropping its vanishing factor is false.",
+      "w": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "coarse_norm_squared": "1",
+      "deficit_energy": "64/455",
+      "lhs_squared": "1",
+      "rhs_squared": "0",
+      "strict_margin": "1"
+    },
+    {
+      "id": "pseudoinverse_ignores_kernel",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "A finite Moore–Penrose quadratic form hides the source’s nonzero kernel component.",
+      "w": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "coarse_norm_squared": "9/25",
+      "deficit_energy": "0",
+      "lhs_squared": "9/25",
+      "rhs_squared": "0",
+      "strict_margin": "9/25"
+    },
+    {
+      "id": "one_source_promoted_to_all",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "An exact unit-cost trial for e1 supplies no trial bound for every retained source.",
+      "w": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "coarse_norm_squared": "1",
+      "deficit_energy": "1/16",
+      "lhs_squared": "1",
+      "rhs_squared": "1/16",
+      "strict_margin": "15/16"
+    },
+    {
+      "id": "fine_L2_for_energy_dual_m4",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "Fine L2 norm1/m cannot stand in for its energy-dual norm of order m.",
+      "w": [
+        [
+          "17"
+        ],
+        [
+          "-64"
+        ]
+      ],
+      "coarse_norm_squared": "289",
+      "deficit_energy": "17",
+      "lhs_squared": "289",
+      "rhs_squared": "1377/16",
+      "strict_margin": "3247/16"
+    },
+    {
+      "id": "fine_L2_for_energy_dual_m8",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "Fine L2 norm1/m cannot stand in for its energy-dual norm of order m.",
+      "w": [
+        [
+          "65"
+        ],
+        [
+          "-512"
+        ]
+      ],
+      "coarse_norm_squared": "4225",
+      "deficit_energy": "65",
+      "lhs_squared": "4225",
+      "rhs_squared": "18785/64",
+      "strict_margin": "251615/64"
+    },
+    {
+      "id": "missing_physical_time_factor",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "A bound in the normalized form D/tau requires division by sqrt(tau) before use with D.",
+      "w": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "coarse_norm_squared": "1",
+      "deficit_energy": "1/16",
+      "lhs_squared": "1",
+      "rhs_squared": "1/16",
+      "strict_margin": "15/16"
+    },
+    {
+      "id": "compressed_gap_as_full_bound",
+      "expected": "REJECTED",
+      "observed": "REJECTED",
+      "reason": "CDC>=C/2 tests retained vectors only; the desired inequality also permits fine components in w.",
+      "w": [
+        [
+          "17/2"
+        ],
+        [
+          "15/2"
+        ]
+      ],
+      "coarse_norm_squared": "289/4",
+      "deficit_energy": "17/2",
+      "lhs_squared": "289/4",
+      "rhs_squared": "17",
+      "strict_margin": "221/4"
+    }
+  ],
+  "extra_exact_data": {
+    "main_model": {
+      "C": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "D": [
+        [
+          "64/455",
+          "86/455"
+        ],
+        [
+          "86/455",
+          "144/455"
+        ]
+      ],
+      "S": [
+        [
+          "391/455",
+          "-86/455"
+        ],
+        [
+          "-86/455",
+          "311/455"
+        ]
+      ],
+      "k": 1
+    },
+    "main_exact_optimal_K_squared": 36,
+    "kernel_control": {
+      "C": [
+        [
+          "9/25",
+          "12/25"
+        ],
+        [
+          "12/25",
+          "16/25"
+        ]
+      ],
+      "D": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ],
+      "h": [
+        [
+          "3/5"
+        ],
+        [
+          "4/5"
+        ]
+      ],
+      "pseudoinverse_dual_square": "32/25",
+      "strict_dual_domain_refused": true,
+      "reason": "Nonzero kernel pairings: [3/5]"
+    },
+    "one_source_model": {
+      "C": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "D": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/16",
+          "1/32"
+        ],
+        [
+          "0",
+          "1/32",
+          "1/2"
+        ]
+      ],
+      "bounded_source": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "bounded_trial": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ]
+    },
+    "fine_norm_family": [
+      {
+        "m": 4,
+        "C": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "D": [
+          [
+            "257/273",
+            "64/273"
+          ],
+          [
+            "64/273",
+            "17/273"
+          ]
+        ],
+        "ordinary_fine_square": "1/16",
+        "energy_dual_fine_square": "257/16",
+        "optimal_K_squared": 17
+      },
+      {
+        "m": 8,
+        "C": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "D": [
+          [
+            "4097/4161",
+            "512/4161"
+          ],
+          [
+            "512/4161",
+            "65/4161"
+          ]
+        ],
+        "ordinary_fine_square": "1/64",
+        "energy_dual_fine_square": "4097/64",
+        "optimal_K_squared": 65
+      }
+    ],
+    "nonlinear_selection": {
+      "C": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "D": [
+        [
+          "1/3",
+          "0",
+          "-1/3"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "-1/3",
+          "0",
+          "5/6"
+        ]
+      ],
+      "unit_circle_energy_polynomial": "x**4/8 + 3*x**3/4 + 9*x**2/4 + 9/16",
+      "global_argument": "For |x|<=1 the displayed polynomial is <=59/16<4. Fine dual square is x^4/8<=1/8<1/4. Cr=h/4. These are all-source bounds, not inference from three test points."
+    },
+    "clock": {
+      "one_step_physical_lag": "1/16",
+      "D": [
+        [
+          "1/16",
+          "0"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ],
+      "dual_square_for_D_over_tau": "1",
+      "dual_square_for_D": "16",
+      "fixed_lag_comparisons": [
+        {
+          "m": 2,
+          "spacing": "1/4",
+          "k": 4,
+          "physical_lag": "1",
+          "one_step_dual_square": "4",
+          "fixed_lag_dual_square": "256/175"
+        },
+        {
+          "m": 4,
+          "spacing": "1/16",
+          "k": 16,
+          "physical_lag": "1",
+          "one_step_dual_square": "16",
+          "fixed_lag_dual_square": "18446744073709551616/11878335717996660991"
+        }
+      ]
+    },
+    "compressed_gap": {
+      "epsilon": "1/16",
+      "C": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "D": [
+        [
+          "17/32",
+          "-15/32"
+        ],
+        [
+          "-15/32",
+          "17/32"
+        ]
+      ],
+      "CDC": [
+        [
+          "17/32",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "optimal_full_K_squared": "17/2"
+    }
+  },
+  "unexpected_failures": []
+}
