@@ -3,7 +3,8 @@
 Pinned at commit `7769fdb3d080bc65e392ffd315bf9f4726ec1c7a` (27 November 2026). Main manuscript: *The Continuum Limit of the Correlation Functions of Wilson Loops in Four-Dimensional Lattice Yang–Mills Theory*, 295 pages.
 
 **Read so far:** §1 (all statements); §8.1 (Theorem 8.1); §11 up to Proposition 11.5 (exponent difference, classical depth, direct bounds, frozen differences); §12.5 (non-vanishing); §14 (notes on Bałaban's papers); the README and the infinite-volume draft's §1.
-**Not read:** §§2–7, §9, §10, the rest of §11, §§12.1–12.4, §13, the supplement (`BALABAN_SUPPLEMENT`), the 905-page `BALABAN_CORE`.
+**Read later the same day:** §§12.1–12.4 (lattice reflection positivity, normalisation covariance, the proof of Cor. 1.8); Def. 7.15, Prop. 7.16; Theorem 1.9 and §13.9.
+**Not read:** §§2–6, §7 apart from 7.15–7.16, §9, §10, the rest of §11, §13.1–13.8, the supplement (`BALABAN_SUPPLEMENT`), the 905-page `BALABAN_CORE`.
 
 ## What the theorem is (Theorem 1.5, with Corollaries 1.7, 1.8, Prop. 12.6, Theorem 1.9)
 
@@ -29,6 +30,8 @@ Pinned at commit `7769fdb3d080bc65e392ffd315bf9f4726ec1c7a` (27 November 2026). 
 | B7 | **gap (inherited, disclosed)** | §14 | The proof uses **as printed** several statements that Bałaban only sketched or deferred, including: the generalisation of the exponentiated cluster expansion to terms with large-field regions ("not written out"); the containment of configurations in the shrinking analyticity domains ("given without a computation"); the R-operation domain statement (proof "almost exactly the same", not repeated); and the walk-factor bounds (given "rather briefly", "up to powers of constants"). Theorem 1.5 is therefore **conditional on those printed statements**. The authors say so. |
 | B8 | consistent | §12.5 | Non-vanishing rests on the background at the stopping scale being nearly flat on the small-field term, with Lemma 12.7 bounding the holonomy. The lemma's proof (axial transport, telescoping over a strip) is correct as read. |
 | B9 | scope (stated) | README, infinite-volume draft | No mass gap; finite volume; the infinite-volume limit is only subsequential. |
+| B10 | **gap (in the proof of Cor. 1.8)** | (12.18); Prop. 12.3; text after (12.15) | The reflection is antilinear, `(ΘF)(U) = conj F(θU)`. So `⟨G_a, G_b⟩ = E[F_a ΘF_b]/(κ_a · conj κ_b)`. Identity (12.18) needs the normalisation of `θD̄_b` to equal `conj κ_b`. Prop. 12.3 gives `κ(θC, χ̄) = κ(C, χ) = κ_b` instead, and the text after (12.15) says the argument "does not show that the coefficients themselves are real". If some `κ_b` is not real, the matrix of Cor. 1.8(i) is `⟨G_a, G_b⟩ · conj(κ_b)/κ_b`, which is not Hermitian in general. **The corollary is therefore justified only for ensembles whose normalisations are real.** That is plausible for real characters, for example every irreducible character of SU(2), but it is not shown either. A possible repair is to normalise by the moduli `|κ|` of Prop. 12.5; it would then need convergence of the moduli-normalised quantities, which Theorem 1.5 does not give. |
+| B11 | scope (stated in the text) | Thm. 1.9, after the statement | "Not Gaussian" is proved against **abelian** Gaussian charge models only: `Y(W) ≥ c_O ḡ²` with `Y = 0` for every abelian model. The authors note that the test is silent on Gaussian fields with Lie-algebra values and path-ordered holonomies, which agree with Yang–Mills to second order. Non-triviality beyond second order is not established. The test uses moduli `log|W|`, so it avoids B10. |
 
 ## Against our framework (the stipulated continuum)
 
@@ -39,4 +42,4 @@ Stipulate their continuum: finite-volume Schwinger functions of renormalised loo
 4. **Large fields** are paid for extensively (B4). This independently supports PATHS §14 (rough configurations are typical).
 5. **Coupling.** (1.3) gives `β = 2/g₀² ∝ log(1/ε)`, consistent with Remark 3.5 of our paper.
 
-**Disposition so far.** No defect found in what was read. The main reservation is B7, which the authors disclose. Nothing in it bears directly on (i) or (ii). It is a plausible candidate for "the same theory" in a finite box. Linking it to our transfer-operator statements would need the loop algebra and the `P₁` algebra to be identified.
+**Disposition so far.** One gap in a proof (B10, the reflection-positivity corollary for possibly non-real normalisations). The rest of what was read is sound or correctly scoped. The main reservation is B7, which the authors disclose. Nothing in it bears directly on (i) or (ii). It is a plausible candidate for "the same theory" in a finite box. Linking it to our transfer-operator statements would need the loop algebra and the `P₁` algebra to be identified.
