@@ -568,3 +568,18 @@ The proof is analytic and self-contained. Monotonicity follows from the paired-r
 The analytic theorem does not use a numerical approximation or an assumed asymptotic eigenfunction. The separate [finite Galerkin calculation](numerics.md) checks consequences and normalization, and [exact controls](check.py) test rational quaternion and reflection fixtures. The [source note](sources.md) distinguishes verified primary-source context from the model-specific proof and records an excluded withdrawn paper. No novelty over the whole literature is asserted.
 
 The result concerns a specified raw observation and its actual vacuum. It is neither an effective-score obstruction at this background nor a counterexample for the full isotropic cubic Wilson model. The single-plaquette embedding, regular-direction extension, and vanishing of invariant gradients at the singular configuration must retain their stated quantifiers. Review provenance and the separate actual-Wilson trial audit are recorded in [review.md](review.md).
+
+## 10. Complementary control for every normalized Poisson source
+
+G4's subsequent [cycle proof at c4c8478e5489b827c7e6214de20068e5ef56fd18](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/c4c8478e5489b827c7e6214de20068e5ef56fd18/yang-mills/joint-refinement/tree-coarse-decorrelation/temporal-columns/cycle.md) addresses the source normalization in this exact model. With $\nu=\Omega_\beta^2\,dX$ and $L_\nu=-\operatorname{div}_\nu\nabla$, it proves
+
+$$
+\mathbb E_\nu H_{\rm raw}
+ \big(\nabla L_\nu^{-1}F,\nabla L_\nu^{-1}F\big)
+\le\frac{90\pi}{4}\,
+ \frac{\beta}{\sqrt{\max(1,\beta)}}\|F\|_\nu^2
+$$
+
+for every centered invariant $F\in L^2(\nu)$, with the regular full-manifold realization of the generator. The [scoped review](../continuation-review/cycle-review.md) checks the radial flux, constants, rough-source domain and physical inverse consequence.
+
+The quadratic raw bound in this note concerns a unit tangent direction. It is also accessible per unit gradient energy through thin regular-shell trials, but that does not bound the norm of their sources. G4's estimate includes that norm and allows a source concentrated in the antipodal region. The two results therefore give a concrete example in which the pointwise obstruction coexists with all-source physical control. The review states the resulting quantitative cycle contraction. None of these statements extends automatically to the full coupled cubic lattice.

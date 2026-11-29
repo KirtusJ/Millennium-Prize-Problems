@@ -89,3 +89,15 @@ The singular-point and nearby-regular-gradient quantifiers are explicit. A unit 
 The final finite Galerkin documentation was corrected to separate exact full-series identities from the truncated expressions. The computed raw-score expression approximates the true covariance; it is not an exact covariance for the full kernel acting on the approximate tail. Numerical values were unchanged.
 
 The separate [G4 review](g4-vacuum-review/README.md) is pinned to cc9348b84fe28ff514a2465d8d50e5d6781836ba. It found no substantive defect in the specified side-ten $g/1024$ descent, its twice-raw-score charge, the finite-cutoff physical-transfer bound or the fixed-spatial-volume moment characterization. Exact rational cap and geometry replays support that disposition. The report preserves the source's open all-retained-source, fine-residual and refinement requirements. It does not turn G4's one-trial result or B4's pointwise examples into a mass-gap claim.
+
+## Source-normalized continuation
+
+The [new review collection](continuation-review/README.md) is pinned to G4's c4c8478e5489b827c7e6214de20068e5ef56fd18 for the cycle, columns and prescribed-frame identities, and to Z4's 19cc693746250bbfdd99dea6fca9898594ab4da6 for the route-withdrawal audit. It does not silently extend the preceding review to unrelated later deposits.
+
+The cycle theorem passes the scoped analytic check for all centered invariant square-integrable sources, including the radial domain and physical inverse consequence. The column proof passes within its stated anisotropic region. One bounded exact replay covers the spatial-coupling $1/200$ endpoint and universal scalar bounds; the cycle quadrature and other trial suites were not rerun. Fixed-frame vacuum averaging at isotropy still differs from selection by an actual Poisson field.
+
+The rotor objection to a global linear vacuum-Hessian shortcut is valid. The claimed general weighted-fibre and gate obstruction is not established: the one-sided temporal Fisher term can cancel quadratic vacuum curvature, Proposition 3.7 retains a weight and permits weaker rates, and the supplied count does not prove the required occurrence probability. The [route audit](continuation-review/route-scope.md) records the inspected sources, preserved negative result and exact missing implications.
+
+The [derivative criterion](continuation-review/source-derivative-criterion.md) is an internally checked conditional implication. A bound on the second derivatives and energy of every actual retained-source Poisson solution would give the stated physical-lag energy comparison. The needed volume/refinement-uniform derivative bound is explicitly open.
+
+The [A4 interface review](continuation-review/a4-interface-review.md), pinned at 7ba05d171f6005f27c3c71cff1648addc669b46a, confirms the strict inverse-energy domain, full retained-source quantifier, dense-core extension and distinction between a full energy form and its retained compression. A bounded exact two-dimensional control was recomputed; the larger 164-predicate suite was not rerun. The uniform actual-Wilson source/cost family remains open.

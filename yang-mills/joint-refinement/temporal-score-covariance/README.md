@@ -23,6 +23,8 @@ A further [fundamental single-plaquette test](fundamental-plaquette/README.md) u
 
 A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/92520136ae4734c89e4ea5a1bfeb030bea1b863a/yang-mills/joint-refinement/gauge-score-calibration/README.md) was deposited while this draft was being completed. It establishes the same orbit reduction and gives a one-holonomy conjugation-rotor countermodel. This contribution supplies a simple four-edge cycle with the full vertex gauge group, its critical window, the quantitative spatial-curvature distinction, and an averaged prediction-class sufficient condition. The overlap is acknowledged; no priority claim is made. The later prescribed-action theorem is documented separately and is not attributed to that earlier parallel note. A [scoped review of PR41](companion-review.md) accompanies this deposit.
 
+The [continuation review](continuation-review/README.md) checks G4's complementary bound for **every normalized invariant Poisson source on the fundamental cycle**, as well as the full cubic estimate in a specified anisotropic region. It derives a quantitative cycle contraction, identifies the exact temporal cancellation in the effective score, and distinguishes a failed linear-Hessian shortcut from the still-open weighted fibre criterion. A separate [derivative criterion](continuation-review/source-derivative-criterion.md) states an unproved full-isotropic estimate that would suffice for the retained-source physical comparison.
+
 ## Contents
 
 | File | Result or evidence |
@@ -35,6 +37,7 @@ A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Priz
 | [prescribed-spatial-weight/numerics.md](prescribed-spatial-weight/numerics.md), [review](prescribed-spatial-weight/review.md) | Actual-transfer Galerkin diagnostics, exact arithmetic controls and same-family proof review |
 | [fundamental-plaquette/README.md](fundamental-plaquette/README.md), [review](fundamental-plaquette/review.md) | Fundamental single-plaquette raw-score and vacuum-curvature obstruction at antipodal holonomy; exact vanishing of the orbit-observed score; primary-source and numerical checks |
 | [g4-vacuum-review/README.md](g4-vacuum-review/README.md) | Scoped review of G4's actual-Wilson trial at a pinned head; exact cap/budget replay, raw-current charge and finite-cutoff physical consequence |
+| [continuation-review/README.md](continuation-review/README.md) | All-source cycle and anisotropic cubic reviews; exact score cancellation and route-scope audit; a conditional derivative criterion for the full retained source space |
 | [sources.md](sources.md) | Pinned program interfaces and primary literature, with assumptions and limits |
 | [companion-review.md](companion-review.md) | Scoped analytic challenge and executable replay of the parallel PR41 calibration |
 | [review.md](review.md) | Same-session review, corrections, reproducibility controls, and unresolved Wilson obligations |
