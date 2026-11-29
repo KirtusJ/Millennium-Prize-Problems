@@ -1,0 +1,538 @@
+{
+  "schema": "a4-external-primary-source-inventory-v1",
+  "session_date": "2026-11-28",
+  "timezone": "America/Vancouver",
+  "reading_attribution": "Coverage is attributed to root or the same-session assisting reviewer. Except where explicitly stated full, it is targeted reading, not a claim to have read every page.",
+  "evidence_relationship": "External primary literature; same-party AI reading and analysis, not external referee acceptance or independent empirical replication.",
+  "source_count": 27,
+  "sources": [
+    {
+      "review_lane": "protocol",
+      "id": "POLLARD12",
+      "citation": "David Pollard, A note on insufficiency and the preservation of Fisher information, arXiv:1107.3797v2 (20 April 2012).",
+      "original_url": "https://arxiv.org/pdf/1107.3797v2",
+      "local_pdf": "protocol-sources/pollard-1107.3797v2.pdf",
+      "sha256": "c4ebe9fdd611bbf73b4d6281abcd64dfe577473c589e427bcdb73bf78d2ed343",
+      "coverage": "Full 12-page text read, including Definition 4 (p.5), Theorem 7 (p.6), and its complete proof (§5, pp.8–11).",
+      "precise_source_result": "For a DQM statistical experiment and a fixed measurable statistic, the image experiment is DQM and its score is the conditional expectation of the original score. The proof gives an L2 orthogonal decomposition of information. Equality of Fisher information is equivalent to score measurability at that parameter, not in general to sufficiency. The theorem explicitly extends to Euclidean vector parameters.",
+      "source_hypotheses": "Definition 4 requires square-integrable score, quadratic-mean likelihood-root expansion, and singular mass o(t^2). The statistic does not depend on the parameter.",
+      "reliance": "Direct primary support for PR41 (4), (8) at the statistical-principle level; the explicit gauge quotient and weighted criterion insertion are checked separately below."
+    },
+    {
+      "review_lane": "protocol",
+      "id": "LUSCHER76",
+      "citation": "M. Lüscher, Construction of a Selfadjoint, Strictly Positive Transfer Matrix for Euclidean Lattice Gauge Theories, DESY 76/54; published CMP 54 (1977), 283–292, DOI 10.1007/BF01614090.",
+      "original_url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf?version=1",
+      "metadata_url": "https://link.springer.com/article/10.1007/BF01614090",
+      "local_pdf": null,
+      "sha256": null,
+      "acquisition": "Original DESY scan read through web extraction and page images. Direct local download returned a non-PDF response; no file hash is claimed. Publisher page supplies publication metadata only.",
+      "coverage": "Relevant §§I–II, Proposition 1 and tensor-character positivity argument, Proposition 2 and boundary conditions; page images checked for gauge-fixing (printed p.4), transfer factors/positivity (pp.8–9), reconstruction (pp.10–11), and footnotes (p.16). Fermionic appendix not independently verified.",
+      "precise_source_result": "The finite-lattice SU(N) construction is selfadjoint, bounded, gauge invariant and positive; its fermionic part has stated hopping restrictions. Physical states form the invariant subspace. The periodic trace is written for the specified gauge-fixed theory. Footnote 3 qualifies equivalence after fixing every temporal link under cyclic boundary conditions by an infinite-volume/unbroken-color assumption.",
+      "reliance": "Background for transfer factorization and positivity, not direct authority for discarding a finite-period temporal holonomy or for the exact projected trace used in PR41.",
+      "source_boundary": "Pure gauge specialization must be stated. Do not import the fermionic vacuum discussion as a pure-gauge uniqueness proof. Bounded transfer does not imply bounded logarithmic Hamiltonian."
+    },
+    {
+      "review_lane": "protocol",
+      "id": "OSII75",
+      "citation": "K. Osterwalder and R. Schrader, Axioms for Euclidean Green's Functions II, with an Appendix by Stephen Summers, CMP 42 (1975), 281–305, DOI 10.1007/BF01608978.",
+      "official_url": "https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-42/issue-3/Axioms-for-Euclidean-Greens-functions-II-with-an-Appendix-by/cmp/1103899050.pdf",
+      "original_scan_mirror": "https://scispace.com/pdf/axioms-for-euclidean-green-s-functions-ii-with-an-appendix-4g1guiqrrx.pdf",
+      "local_pdf": null,
+      "sha256": null,
+      "acquisition": "Project Euclid returned a security notice. An original article scan was read through the mirror, not the host's generated summaries. Local mirror download did not produce a PDF.",
+      "coverage": "§§I–IV, printed pp.281–289, including exact E0′/E0″ formulas on p.287 and the theorem/proof outline; Appendix pp.303–305 read in extraction with pp.303–304 page images. Detailed analytic-continuation estimates in §§V–VI were not re-proved.",
+      "precise_source_result": "The paper corrects a faulty lemma in the 1973 reconstruction argument. Its constructive sufficient theorem uses E0′ (or stronger E0″), Euclidean covariance, reflection positivity, symmetry and clustering. E0′ bounds the nth distribution by a Schwartz seminorm of order ns, with one fixed integer s and coefficients bounded by α(n!)^b. It also offers a stronger-distribution equivalence route.",
+      "reliance": "A correct reconstruction interface, not a claim that E0′ is the only possible axiomatization or a necessary condition for every solution.",
+      "exact_formula_note": "On p.287: |S_n(f)| ≤ σ_n |f|_{ns}, σ_n ≤ α(n!)^b; p.284 defines the seminorm. E0″ instead controls products by σ_n ∏|f_i|_s. The appendix proves E0″ implies E0′."
+    },
+    {
+      "review_lane": "protocol",
+      "id": "CLAY",
+      "citation": "Arthur Jaffe and Edward Witten, Quantum Yang–Mills Theory, official Clay Mathematics Institute problem description.",
+      "original_url": "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+      "local_pdf": "protocol-sources/jaffe-witten-official.pdf",
+      "sha256": "3558403ca14c11e382f73a09e548222708540bfdf478cf96aa11c52d43e23e09",
+      "coverage": "§§3–6 including the complete problem statement, comments, lattice-limit discussion, footnote 2, and references [35], [36], [45]. Historical motivation was not used as a current literature-status source.",
+      "precise_source_result": "The target is a nontrivial quantum Yang–Mills theory on R4 for every compact simple gauge group, with axioms at least as strong as the cited Wightman/OS schemes and positive finite mass. The description requires appropriately renormalized gauge-invariant local fields and the expected short-distance Yang–Mills structure. The lattice discussion distinguishes spacing removal from infinite-volume passage. Footnote 2 excludes compactness-only weak existence without establishing properties of the limit. Confinement and an isolated one-particle state are described as extensions.",
+      "reliance": "Exact target quantifiers and limit interfaces; no assertion that its historical survey is a current exhaustive account."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "RR04",
+      "title": "General state space Markov chains and MCMC algorithms",
+      "authors": "Gareth O. Roberts; Jeffrey S. Rosenthal",
+      "year": 2004,
+      "url": "https://probability.ca/jeff/ftpdir/probsurv.pdf",
+      "doi": "10.1214/154957804100000024",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/roberts-rosenthal-2004.pdf",
+        "sha256": "74427b1238e2de80bb48fb8d3a02b92203e0cd8b28b8d708342d5c2633c084a9",
+        "bytes": 404183
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/roberts-rosenthal-2004.txt",
+        "sha256": "e73043fcc4b24baa1c9dde65e426f1aa0be721773125182c3da189b9069af7b8",
+        "bytes": 150787
+      },
+      "read_locators": [
+        "Author PDF corrected August 2023: section 3.3, Theorem 8, pp.21–22; section 4.3 proof, p.32; section 5.2, Theorem 23 and Proposition 28, pp.43–45"
+      ],
+      "hypotheses": "Theorem 8: invariant probability π and a common minorization P^n0(x,·) >= ε ν(·) for every state, ε>0. Theorem 23: uniform ergodicity and π(h²)<∞. Proposition 28 treats nonstationary starts on the convergent set.",
+      "result_used": "Whole-space minorization gives total-variation bound (1−ε)^floor(n/n0). Uniform ergodicity gives a Markov CLT for square-integrable observables.",
+      "source_scope": "A research survey with direct coupling proofs; does not supply the pilot kernel’s minorization or certify any particular finite run. Those applications are derived separately below."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "JHCN06",
+      "title": "Fixed-Width Output Analysis for Markov Chain Monte Carlo",
+      "authors": "Galin L. Jones; Murali Haran; Brian S. Caffo; Ronald Neath",
+      "year": 2006,
+      "url": "https://www.stat.rice.edu/~dcox/Stat552/Mcmc/JonesEtalJASA2006.pdf",
+      "doi": "10.1198/016214506000000492",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/jones-haran-caffo-neath-2006-published.pdf",
+        "sha256": "50297a7f77fed17bd9fea7818ae36637993cffffb874771ff92217622d355f11",
+        "bytes": 308726
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/jones-haran-caffo-neath-2006-published.txt",
+        "sha256": "7a7ecedf21f29c653a9eb8b85eecfe0a6f8483c5d414ab544c518caf7ceb2bd1",
+        "bytes": 112222
+      },
+      "read_locators": [
+        "Published JASA 101(476),1537–1547: section 2 unnumbered CLT theorem, p.1538; section 3.2, equation (14), Propositions 2–3 and Remarks 5–6, pp.1540–1541; section 4.1.1, p.1542"
+      ],
+      "hypotheses": "Harris ergodicity, suitable mixing/moments and an increasing simulation regime. Proposition 3 uses geometric ergodicity, finite (4+δ) moment, increasing batch count/length, b_n/n→0, n^(2/(2+δ))(log n)^3/b_n→0, and summability of (b_n/n)^c. The article’s minorization setup is retained; BL07 states it explicitly.",
+      "result_used": "The nonoverlapping batch estimator is b/(a−1) times the sum of squared deviations of batch means. Strong consistency and the stated CLT do not require an exactly stationary initial distribution. Interval/stopping justification is asymptotic.",
+      "source_scope": "Read the original publication and relevant earlier preprint, not only its abstract. The example comparing convergence diagnostics and output accuracy is evidence for that example, not a calibrated Wilson error law."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "BL07",
+      "title": "A Few Remarks on “Fixed-Width Output Analysis for Markov Chain Monte Carlo” by Jones et al.",
+      "authors": "Witold Bednorz; Krzysztof Łatuszyński",
+      "year": 2007,
+      "url": "https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/latuszynski/remarks2.pdf",
+      "doi": "10.1198/016214507000000914",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/bednorz-latuszynski-2007.pdf",
+        "sha256": "e8ae7136474ece034603c3e3e5def9cf65413d778a7d2a57ca7bb68ea09a1831",
+        "bytes": 125576
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/bednorz-latuszynski-2007.txt",
+        "sha256": "2b1f58b0714fe1ee7cd2a9fb997a1553d956e2aad8a71be40bb8a798fffb2d1a",
+        "bytes": 8445
+      },
+      "read_locators": [
+        "Complete five-page author preprint, dated February 27,2007; Lemma 3 and Proposition 4, p.4"
+      ],
+      "hypotheses": "Harris and geometric ergodicity; P(x,·)>=s(x)Q(·), π(s)>0; finite (2+δ+ε) moment. Batch conditions: a_n→∞, b_n→∞, b_n/n→0, n^(2α)(log n)^3/b_n→0 with α=1/(2+δ), and sum_n(b_n/n)^c<∞ for some c>=1.",
+      "result_used": "Proposition 4 relaxes the moment hypothesis of JHCN06 Proposition 3 while retaining strong consistency of nonoverlapping batch variance estimation.",
+      "source_scope": "This is a strengthening, not a retraction of the older sufficient conditions. Bounded pilot scalar observables meet every stated moment requirement; growth conditions concern an asymptotic regime, not a finite accuracy certificate."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "FJ10",
+      "title": "Batch means and spectral variance estimators in Markov chain Monte Carlo",
+      "authors": "James M. Flegal; Galin L. Jones",
+      "year": 2010,
+      "url": "https://arxiv.org/pdf/0811.1729",
+      "doi": "10.1214/09-AOS735",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/flegal-jones-2010.pdf",
+        "sha256": "570df68964b7e73bb152519ee0ca3c0272552078353d96d0cf7c503b666f3bce",
+        "bytes": 398341
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/flegal-jones-2010.txt",
+        "sha256": "47de70e3b575a3deeccd0ec18301d251175dc0b68403773468bbe2d4a9bdf559",
+        "bytes": 123136
+      },
+      "read_locators": [
+        "Published electronic reprint arXiv:0811.1729v5: introduction pp.1–4; Assumptions 1–3 and Theorem 1 pp.5–6; section 3 equation (6), Theorem 2, Corollary 1 and Remark 7 pp.7–9; section 4.3 pp.17–18"
+      ],
+      "hypotheses": "Geometric ergodicity, moments and batch/window growth conditions. Assumption 2 requires both batch length and number to grow. Theorem 2 is for overlapping batch means, not the pilot’s nonoverlapping estimator.",
+      "result_used": "Long-run output variance differs from instantaneous population variance. Consistent variance estimates support asymptotic error analysis; initial conditions still affect finite-sample behavior. Their finite examples can perform poorly with short batches despite valid asymptotics.",
+      "source_scope": "Do not apply the OBM theorem by name to the pilot’s nonoverlapping code; JHCN06/BL07 supply the relevant nonoverlapping result. No universal minimum adequate batch length is provided."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "GW91",
+      "title": "Estimating the asymptotic variance with batch means",
+      "authors": "Peter W. Glynn; Ward Whitt",
+      "year": 1991,
+      "url": "https://web.stanford.edu/~glynn/papers/1991/GW91b.pdf",
+      "doi": "10.1016/0167-6377(91)90019-L",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/glynn-whitt-1991.pdf",
+        "sha256": "f4b2d3c14c1e68f93675695ea0089f7b3a66e4b0a7262ccd6e848414cbfa925c",
+        "bytes": 25815
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/glynn-whitt-1991.txt",
+        "sha256": "a961a85cbf8bb25269130983f6543402e2471827ebef8dc90bcce7e1ec468373",
+        "bytes": 19727
+      },
+      "read_locators": [
+        "Complete author manuscript revised December 11,1990, sections 1–4, Theorems 1–2; also opened published OR Letters 10,431–435 at https://www.columbia.edu/~ww2040/EstimatingAsympVarBatchMeans.pdf"
+      ],
+      "hypotheses": "Functional CLT (or adequate finite-dimensional convergence) to Brownian motion; fixed m nonoverlapping batches. The universal estimator in Theorem 1 depends on batch means/run length, not unknown process parameters.",
+      "result_used": "No fixed-m batch-only variance estimator is universally consistent over that class. The standard variance estimator converges in law to σ²χ²_(m−1)/(m−1). The paper explicitly distinguishes this from possible asymptotically valid fixed-run t-pivot methods.",
+      "source_scope": "It would be wrong to cite fixed-batch inconsistency as proving every fixed-count interval invalid. Neither the χ² limit nor a t-pivot is an established finite-n law for the current Ward statistic."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "B16",
+      "title": "Cross-validation based Nonlinear Shrinkage",
+      "authors": "Daniel Bartz",
+      "year": 2016,
+      "url": "https://arxiv.org/pdf/1611.00798",
+      "doi": null,
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/bartz-2016.pdf",
+        "sha256": "2f0d1f7004d01c24eae8c09611c9af0a5559b8898b336dda4832f5c346aced4c",
+        "bytes": 997936
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/bartz-2016.txt",
+        "sha256": "cb0ff3eec48456596b36f9a005c39feb49ccd08ea94d863d5146a9373c41d75d",
+        "bytes": 67408
+      },
+      "read_locators": [
+        "arXiv:1611.00798v1 preprint: section 3 equation (6), p.3; section 4 equations (9)–(10) and footnote 4, pp.3–4; surrounding discussion pp.4–5"
+      ],
+      "hypotheses": "The validation observation and fitted eigendirection are independent; the displayed uncentered squared projection assumes zero-mean data. The paper’s general CVC procedures are different from this pilot’s single fixed training split.",
+      "result_used": "Independent squared projections estimate variance along fitted directions. The oracle correction is vᵀΣv, not the corresponding population eigenvalue. The article itself does not establish blanket guarantees for its full CVC algorithm.",
+      "source_scope": "Used only to ground the direction/variance distinction. The pilot’s two-independent-chain difference formula and its unequal-law correction are proved directly below, rather than borrowing an IID cross-validation theorem."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "KL17",
+      "title": "Concentration inequalities and moment bounds for sample covariance operators",
+      "authors": "Vladimir Koltchinskii; Karim Lounici",
+      "year": 2017,
+      "url": "https://arxiv.org/pdf/1405.2468",
+      "doi": "10.3150/15-BEJ730",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/koltchinskii-lounici-2017.pdf",
+        "sha256": "a2b083373500d16cfd2f834d415e1322d3091cf0b9379fdfc9058819a7197e72",
+        "bytes": 243582
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/koltchinskii-lounici-2017.txt",
+        "sha256": "98bfca2192f3720c4e3fac4b9705c5fff46bddab99cce3c49c24285a51d7ade7",
+        "bytes": 74670
+      },
+      "read_locators": [
+        "arXiv:1405.2468v3: section 2 Definitions 2–3 p.4, Theorem 4 p.7; Theorems 5–6 pp.10–11; Theorem 9 equation (3.21), p.21"
+      ],
+      "hypotheses": "IID centered observations. Theorem 4’s upper bound and Theorem 9 allow subgaussian, pregaussian vectors; the two-sided expectation result and Gaussian concentration statements add Gaussianity. Subgaussian control is relative to each direction’s L² norm.",
+      "result_used": "Operator-covariance error depends on effective rank and n; Theorem 9 provides an IID subgaussian extension. Gaussian exact spectral laws do not follow merely from an isotropic covariance.",
+      "source_scope": "Finite-dimensional electric vectors are bounded and have nondegenerate covariance, so applicable IID bounds exist after constants/centering are handled. The Wilson draws are serially dependent; estimated lag correlations or an estimated effective n do not verify these IID hypotheses."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "T12",
+      "title": "User-Friendly Tail Bounds for Sums of Random Matrices",
+      "authors": "Joel A. Tropp",
+      "year": 2012,
+      "url": "https://arxiv.org/pdf/1004.4389",
+      "doi": "10.1007/s10208-011-9099-z",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/tropp-2012.pdf",
+        "sha256": "0536851fddb683a2c46da844e2e75c9f1a343320b43366683baa5916c60efba5",
+        "bytes": 324039
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/tropp-2012.txt",
+        "sha256": "a34f9958f0d9e7a6d4e18cb132180bca5f3930d3dff7045881a45a262a67a88b",
+        "bytes": 134897
+      },
+      "read_locators": [
+        "arXiv:1004.4389v7: section 1.2.3, Theorems 1.3–1.4, p.4"
+      ],
+      "hypotheses": "Theorem 1.3: independent mean-zero self-adjoint X_k with X_k²<=A_k² almost surely for fixed self-adjoint A_k. Theorem 1.4 additionally uses a uniform upper bound and matrix second-moment parameter.",
+      "result_used": "Matrix Hoeffding gives d exp(−t²/(8||sum A_k²||)) for the upper spectral tail; applying it to both signs bounds the operator norm.",
+      "source_scope": "The independent-pair matrix construction below yields an explicit but loose benchmark. Wilson thinning does not produce the independence needed to apply it."
+    },
+    {
+      "review_lane": "statistics",
+      "id": "NAS19",
+      "title": "Reproducibility and Replicability in Science, Chapter 3",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2019,
+      "url": "https://www.nationalacademies.org/read/25303/chapter/6",
+      "doi": "10.17226/25303",
+      "artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/nasem-2019-chapter3.html",
+        "sha256": "5a2b6205fed4f8c1c9b225ba47aa16e7eb72fded34b24b40894c459600e9a57c",
+        "bytes": 549105
+      },
+      "text_artifact": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/nasem-2019-chapter3.txt",
+        "sha256": "30dfbf19f2fb0e8e8f2742bac68acb4172de65677cebf2c1455d56c2a375586f",
+        "bytes": 56665
+      },
+      "read_locators": [
+        "Chapter 3, pp.44–46, especially Conclusion 3-1 and the discussion distinguishing available materials, actual recomputation and new studies"
+      ],
+      "hypotheses": "Terminological definitions, not a statistical theorem. The report acknowledges differing field usage.",
+      "result_used": "Computational reproducibility concerns consistent computation from the same data/methods; replication concerns new data addressing the same question. Availability and an actually executed independent recomputation are distinct.",
+      "source_scope": "Original raw pilot arrays are private, while code/seeds and compact summaries are public. Regeneration instructions and same-party audits are useful but are not an independently executed external empirical study."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "Creutz1980",
+      "citation": "M. Creutz, Monte Carlo study of quantized SU(2) gauge theory, Physical Review D 21 (1980) 2308–2315",
+      "doi": "10.1103/PhysRevD.21.2308",
+      "publisher_url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.21.2308",
+      "author_copy_url": "https://www.latticeguy.net/mypubs/pub037.pdf",
+      "author_index_url": "https://www.latticeguy.net/mypubs/pubs.html",
+      "file": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/sampler-sources/creutz1980.pdf",
+        "bytes": 1126632,
+        "sha256": "cc5e6fcc43ea0fba794ca4944cc84c627440032a2d79b58e82023b7873049809"
+      },
+      "read_scope": "Rendered PDF pages 1–3, printed pp2308–2310; algorithm section II. No claim to have read pp2311–2315. Scanned PDF has no usable text layer.",
+      "decisive_locators": [
+        "p2309 eqs(2.2)–(2.7): Haar product measure, Wilson action, single-link conditional heat bath, local gauge action",
+        "p2310 eqs(2.8)–(2.10): unit four-vector and Pauli convention",
+        "p2310 eqs(2.12)–(2.16): six staples, normalization k, tilted Haar draw and inverse right multiplication",
+        "p2310 eqs(2.17)–(2.20): scalar sqrt(1−q0²)exp(βkq0) density and original Creutz rejection method"
+      ],
+      "criterion_summary": "The code uses the same SU2 single-link conditional distribution and staple orientation. Coupling appears as a=beta*k, with half-trace plaquette normalization. Constants multiplying unnormalized Haar volume cancel; the audit uses normalized Haar explicitly."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "Creutz1987",
+      "citation": "M. Creutz, Overrelaxation and Monte Carlo simulation, Physical Review D 36 (1987) 515–519",
+      "doi": "10.1103/PhysRevD.36.515",
+      "publisher_url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.36.515",
+      "author_copy_url": "https://www.latticeguy.net/mypubs/pub097.pdf",
+      "file": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/sampler-sources/creutz1987.pdf",
+        "bytes": 441427,
+        "sha256": "9b0241e8a52c7a9fdea19682a85fa6ed50a0532929d63e75733b53a879dcc5b8"
+      },
+      "read_scope": "Rendered PDF pages1–3, printed pp515–517. No claim to have read pp518–519. Scanned PDF has no usable text layer.",
+      "decisive_locators": [
+        "p515 eqs(1)–(4): invariant target and detailed-balance criterion",
+        "p516 eq(5): reflection g_new=g0*g_old_inverse*g0",
+        "p516 eq(6) and subsequent SU2 discussion: staple-based minimizer and action-preserving microcanonical case",
+        "pp516–517: OR alone fixes energy; rapid gauge-dependent decorrelation need not imply change of gauge-invariant observables; hidden long-time correlations remain possible"
+      ],
+      "criterion_summary": "With g0=V dagger, the published reflection agrees with the executed overrelaxation map. This is an equivalent original primary source for the microcanonical update. The source itself separates invariant measure, ergodicity and observed correlation decay."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "KennedyPendleton1985",
+      "citation": "A.D. Kennedy and B.J. Pendleton, Improved heatbath method for Monte Carlo calculations in lattice gauge theories, Physics Letters B156 (1985)393–399",
+      "doi": "10.1016/0370-2693(85)91632-6",
+      "url": "https://www.sciencedirect.com/science/article/pii/0370269385916326",
+      "read_scope": "Publisher metadata and abstract only. Full PDF access returned403; no original formula was read.",
+      "access_limit": "The actual four-uniform code is proved against the Creutz scalar target below. Its exact textual match to Kennedy–Pendleton1985 remains open; the algorithm name is not used as a substitute for a density calculation."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "BrownWoch1987",
+      "citation": "F.R. Brown and T.J. Woch, Overrelaxed heat-bath and Metropolis algorithms for accelerating pure gauge Monte Carlo calculations, Physical Review Letters58 (1987)2394–2396",
+      "doi": "10.1103/PhysRevLett.58.2394",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.58.2394",
+      "read_scope": "Publisher metadata and abstract only. Publisher PDF returned401.",
+      "access_limit": "No Brown–Woch equation-level verification is claimed; the available original Creutz1987 paper supplies the exact reflection comparator."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "Adler1988",
+      "citation": "S.L. Adler, Overrelaxation algorithms for lattice field theories, Physical Review D37 (1988)458",
+      "doi": "10.1103/PhysRevD.37.458",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.37.458",
+      "read_scope": "Publisher abstract only",
+      "criterion_summary": "Its general nonmultiquadratic construction can preserve an effective action differing from Wilson by lattice corrections. Therefore a generic reference to Adler overrelaxation does not establish exact Wilson invariance for an arbitrary implementation. The specific SU2 reflection is checked directly here."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "VercauterenProceedings",
+      "citation": "D. Vercauteren, Schwinger–Dyson equations for manifestly gauge invariant correlators, PoS(QCD-TNT-II)049, conference2011",
+      "doi": "10.22323/1.136.0049",
+      "url": "https://pos.sissa.it/136/049/pdf",
+      "file": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/sampler-sources/vercauteren2011.pdf",
+        "bytes": 86369,
+        "sha256": "41fa30a5c76abe2f8dd7ae2e1b256e24c98dab16aa7ca8ea5ade0a9fef3a44ab"
+      },
+      "read_scope": "Full extracted7-page text; visually inspected p3, section2.1 eqs(2.1)–(2.6). PDF rendering loses some Greek glyphs; not relied on alone for those symbols.",
+      "decisive_locators": [
+        "p3 eq(2.4): Haar integration of a link derivative is zero",
+        "p3 eq(2.6): lattice Schwinger–Dyson master identity"
+      ],
+      "criterion_summary": "Compact Haar integration by parts supplies the external criterion for the frozen-slice Ward identity. The local conditional specialization below is our derivation, not an equation quoted from the paper."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "Vercauteren2012v2",
+      "citation": "D. Vercauteren, Schwinger–Dyson equations for gauge-invariant correlators, arXiv:1203.0422v2 (27 September2012)",
+      "url": "https://arxiv.org/abs/1203.0422v2",
+      "pdf_url": "https://arxiv.org/pdf/1203.0422v2",
+      "source_url": "https://arxiv.org/src/1203.0422v2",
+      "file": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/sampler-sources/vercauteren2012v2.pdf",
+        "bytes": 271594,
+        "sha256": "3a6d3a61d72d9037bd0b6b23c73af85b1a66fccecb02488b12d4977fd71f68da"
+      },
+      "tex": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/sampler-sources/arxiv-source-ArXivversie.tex",
+        "bytes": 66497,
+        "sha256": "79cc5a5c1a15f2b9d21bbec884252102475443c0641b8cbefdcf316b116af1ca"
+      },
+      "source_archive": {
+        "path": "[private-workspace]/reading/external-grounding-20261128/sampler-sources/vercauteren2012v2-source.tar",
+        "bytes": 19759,
+        "sha256": "dedc587332c377c371808454acb4c768cd9478946dd2b4dc2da78a7d947239c1"
+      },
+      "read_scope": "Extracted pp1–3 through section2.2; visually inspected p2; inspected TeX derivative definition. Remaining paper not read for this audit.",
+      "decisive_locators": [
+        "p2 section2.1 eqs(2)–(5): left derivative, derivative of U dagger, generator normalization",
+        "p3 section2.2 eq(8): Haar derivative master identity"
+      ],
+      "exception": "Eq(2), also TeX line50, literally omits epsilon inside exp(i tau^a/2) while taking epsilon→0. This is not a well-defined derivative as written. The intended exp(i epsilon tau^a/2) is inferred from eq(3), surrounding Haar-invariance argument, and directly defined in this audit; the source is not silently corrected."
+    },
+    {
+      "review_lane": "sampler",
+      "id": "NISTDLMF",
+      "citation": "NIST Digital Library of Mathematical Functions, equation10.32.2",
+      "url": "https://dlmf.nist.gov/10.32.E2",
+      "read_scope": "Official equation10.32.2, its Re(nu)>−1/2 condition and normalization read through web tool. DirectTeX download403, no local source copy.",
+      "criterion_summary": "Set nu=1 and real a≥0 to obtain the integral of exp(a t)sqrt(1−t²). With normalized Haar this gives Z(a)=2I1(a)/a and its continuous value1 at a=0."
+    },
+    {
+      "id": "SZZ22",
+      "citation": "Hao Shen, Rongchan Zhu, Xiangchan Zhu, A stochastic analysis approach to lattice Yang–Mills at strong coupling, arXiv:2204.12737v1 (2022); CMP 400 (2023), 805–851.",
+      "url": "https://arxiv.org/pdf/2204.12737v1",
+      "read_coverage": "Root: §§1.1–1.2, metric definition §2.1, full Lemma 4.1 proof and §4.1 Poincare argument. Protocol reviewer: action/metric definitions, Lemma 4.1, Theorem 4.2 proof, equations (4.7)–(4.11), Corollary 4.4. Not the entire 43-page paper.",
+      "result_used": "A four-dimensional strong-coupling functional-inequality regime. For SU(2), beta_W=4b and g_HS=2g_round; round curvature lower bound 2−24|beta_W|.",
+      "limits": "The pinned-coordinate and one-temporal-layer extensions are derived in STRONG_COUPLING.md, not represented as the quoted source theorem. No weak-coupling or continuum import.",
+      "doi": "10.1007/s00220-022-04609-1",
+      "artifact": {
+        "private_cache_name": "sources/SSZ22.pdf",
+        "sha256": "21d0cf19e74e13f8468d1f980ba05849a781f28018301ea2b11d7551822597d1",
+        "bytes": 525950,
+        "republished": false
+      }
+    },
+    {
+      "id": "GOVW09",
+      "citation": "Natalie Grunewald, Felix Otto, Cédric Villani, Maria G. Westdickenberg, A two-scale approach to logarithmic Sobolev inequalities and the hydrodynamic limit, AIHP Probab. Stat. 45 (2009), 302–351.",
+      "url": "https://www.numdam.org/article/AIHPB_2009__45_2_302_0.pdf",
+      "read_coverage": "Root: §§2.1–2.2 and complete §3 proof, including Theorem 3 and Lemmas 21–22. Not all 50 pages.",
+      "result_used": "Combines conditional and marginal LSI under a normalized linear coarse map and bounded mixed Hessian; the differentiated conditional expectation contains a covariance term.",
+      "limits": "The nonlinear compact Wilson coarse-fibre hypotheses have not been verified. The theorem cannot supply its own input inequalities.",
+      "doi": "10.1214/07-AIHP200",
+      "artifact": {
+        "private_cache_name": "sources/GOVW09.pdf",
+        "sha256": "9c09c1060fb297c6da5f300232d203cf3b538f086561c0d81fbd61da7d75cb75",
+        "bytes": 404709,
+        "republished": false
+      }
+    },
+    {
+      "id": "LEL09",
+      "citation": "Tony Lelièvre, A general two-scale criteria for logarithmic Sobolev inequalities, JFA 256 (2009), 2211–2221.",
+      "url": "https://doi.org/10.1016/j.jfa.2008.09.019",
+      "read_coverage": "Publisher metadata and abstract only; no full theorem read in this period.",
+      "result_used": "Identified as relevant nonlinear two-scale literature; no theorem imported.",
+      "limits": "Publisher PDF returned 403; author-site attempts timed out or returned 503; the DOI HAL query returned no result. Exact nonlinear-map hypotheses remain unchecked."
+    },
+    {
+      "id": "PS26",
+      "citation": "Jack Piazza, Hao Shen, Log-Sobolev inequality for 2D SU(N) lattice gauge theory at all couplings, arXiv:2610.35286v1 (26 October 2026).",
+      "url": "https://arxiv.org/pdf/2610.35286v1",
+      "read_coverage": "Root: full 13-page v1 preprint.",
+      "result_used": "Volume-uniform LSI at every fixed coupling in two dimensions; planar group-convolution block integration and conditional block interiors are decisive.",
+      "limits": "Not a four-dimensional or coupling-uniform estimate. Section 7 lower-bound mechanism uses matrix size divisible by four, not a claimed general SU(2) obstruction. Peer-review status not established.",
+      "acquisition": "Direct HTTPS PDF download succeeded although the web retrieval tool rejected that PDF URL.",
+      "artifact": {
+        "private_cache_name": "sources/PS26.pdf",
+        "sha256": "14815da17ded71d55301e2561476980e6c005b57bb731d68d2be6a75092ae5d3",
+        "bytes": 393904,
+        "republished": false
+      }
+    },
+    {
+      "id": "YMG26-ASSESSMENT",
+      "citation": "Assessment 1 of the OpenAI October 28, 2026 Yang–Mills submission, dated 10 November 2026.",
+      "url": "https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf",
+      "read_coverage": "Root: opening scope, §§1–2, Theorems 4.1 and 5.1, §7.4, plus targeted comparison to public Lean declarations; not all dependencies or all 35 pages.",
+      "result_used": "Attributed continuum-construction assessment with subsequential volume limits and phase reconstruction. It states no mass-gap conclusion and distinguishes its short-distance result from full perturbative agreement.",
+      "limits": "Not a new certification by this session, official Clay acceptance, or an independent build of the submitted Lean development.",
+      "artifact": {
+        "private_cache_name": "sources/YMG26.pdf",
+        "sha256": "8e658c00900bf723cbe90436eb1f78fca4f287e008a85c21fdceaf59e61db219",
+        "bytes": 657626,
+        "republished": false
+      }
+    },
+    {
+      "id": "YMG26-LEAN",
+      "citation": "Public declarations of yang-mills-group/OpenAI-YM-20261028",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "read_coverage": "Root: complete Solution.lean, ChallengeSpec.lean and PublicWilson.lean; relevant contexts, declarations and short proof bodies for Light.light_bound and Decay.inverse_square. Protocol reviewer checked the same quantifier boundaries. No full dependency audit.",
+      "result_used": "Target quantifiers, positive logarithmic running coupling, subsequence-dependent hierarchy, per-word low-energy and inverse-square heat bounds. Heat bound subtracts the full zero-energy projection.",
+      "limits": "No Lean build, full axiom/dependency audit, uniqueness conclusion, or mass-gap proof. Acquiring declarations does not certify their imported proofs.",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "files": [
+        {
+          "path": "Solution.lean",
+          "git_blob": "840270835f3ef60e74d461c83631dc380a859aa4",
+          "sha256": "1838214ba7159a2babe703000cfd9c43905fb909c1f27b73c46aae48c11ece24",
+          "bytes": 505,
+          "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/Solution.lean",
+          "git_blob_and_sha256_match": true
+        },
+        {
+          "path": "ChallengeSpec.lean",
+          "git_blob": "b161625f436a8c5c9f5a8241df916ab7612d6276",
+          "sha256": "e48b0be2b72d16b9b87c6c1923b3ae814270387bf9312b5cb0661dfa3e243749",
+          "bytes": 10157,
+          "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/ChallengeSpec.lean",
+          "git_blob_and_sha256_match": true
+        },
+        {
+          "path": "PublicWilson.lean",
+          "git_blob": "ccf44de9da2ff0010c02be77deff03e447a720bc",
+          "sha256": "c1542c816cd42d23448b66b4cb021c7f3bdad64b64f1c643dde27147ce0c3233",
+          "bytes": 4244,
+          "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/PublicWilson.lean",
+          "git_blob_and_sha256_match": true
+        },
+        {
+          "path": "YM/EveryPhase/Light.lean",
+          "git_blob": "a2a725f5a4680a26e6a452c905e7881e0771beed",
+          "sha256": "ebe20053122ab974ff779cea297d029c642068667682bda40f9469aad6d75164",
+          "bytes": 13483,
+          "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/EveryPhase/Light.lean",
+          "git_blob_and_sha256_match": true
+        },
+        {
+          "path": "YM/EveryPhase/Decay.lean",
+          "git_blob": "777e82419b45d309700109dce01bc3cb790d29c8",
+          "sha256": "51d2205b300d3727dbfa44a9cc450682ce83cbe35e5438ec4e182a9751b89c94",
+          "bytes": 10988,
+          "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/EveryPhase/Decay.lean",
+          "git_blob_and_sha256_match": true
+        }
+      ]
+    }
+  ],
+  "withdrawn_attribution": "A link-translation integral in Creutz 1977 was initially mistaken for the physical gauge projector. The attribution was withdrawn after inspection and is not used as a premise.",
+  "extra_access_notes": [
+    "JHCN06’s arXiv preprint was also downloaded, but the ledger uses the published JASA PDF for theorem numbering.",
+    "RR04 author PDF explicitly includes August2023 corrections. No statement here relies on the unrelated corrected submultiplicativity proposition.",
+    "The Koltchinskii–Lounici source was checked beyond its Gaussian abstract: the IID subgaussian extension is retained.",
+    "The primary GW91 journal PDF was readable through the web retrieval tool; the locally cached author manuscript provides full text.",
+    "Caltech Tropp direct download returned403; the original arXiv version was downloaded. Peng2011 and Ledoit–Wolf2015 access attempts failed and are not relied upon. No missing source is represented as read."
+  ],
+  "source_pdf_policy": "Links, hashes, and reading records only. Full third-party papers and external Lean source files are not republished in this package."
+}

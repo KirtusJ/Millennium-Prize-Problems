@@ -1,0 +1,260 @@
+{
+  "scope": "Portable replay of the 37 retained deterministic sampler-integral checks.\n\nNo RNG, Markov transition, production array, network access, or private path is\nused. The original audit's nine source/archive hash checks are not repeated.\nNumerical integration at high precision is not interval arithmetic or proof.\n",
+  "precision_decimal_digits": 80,
+  "fixed_tolerance": "1.0e-60",
+  "tilts": [
+    {
+      "tilt": "0",
+      "direct_partition": "1.0",
+      "mean": "0",
+      "vector_component_second_moment": "0.25",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "3.20023138755e-88",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "3.20023138755e-88",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "1",
+      "direct_partition": "1.13031820798497005441539205521972661465779924324218401896059",
+      "mean": "0.240193723870089741105220641729829772027246867290393653544778",
+      "vector_component_second_moment": "0.240193723870089741105220641729829772027246867290393653544778",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "2.63554948581e-82",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "1.999",
+      "direct_partition": "1.58994818473509551490649371108142527855620159405626510217578",
+      "mean": "0.432964687145457720930790734364566071307197891586800676122887",
+      "vector_component_second_moment": "0.216590638892174947939365049707136603955576734160480578350619",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "2",
+      "direct_partition": "1.59063685463732906338225442499966624795447815949553664713229",
+      "mean": "0.433127426722311758317183455775991820431512767905980523434429",
+      "vector_component_second_moment": "0.216563713361155879158591727887995910215756383952990261717214",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "2.001",
+      "direct_partition": "1.59132608175377249827693521030449866210141518849204890588865",
+      "mean": "0.433290106132612373412163318756632727975349558869062976619557",
+      "vector_component_second_moment": "0.21653678467396920210502914480591340728403276305300498581687",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "3.5",
+      "direct_partition": "3.54619138414763741349863385865647541914156795531980316026316",
+      "mean": "0.617485333735454034389416275047207750526548711132592941174228",
+      "vector_component_second_moment": "0.176424381067272581254118935727773643007585346037883697478351",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "8",
+      "direct_partition": "99.9682841956400245547707715364556887224071109760169118266436",
+      "mean": "0.819249410355620542583299979378889507353930335696835956916027",
+      "vector_component_second_moment": "0.102406176294452567822912497422361188419241291962104494614503",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "24",
+      "direct_partition": "176912324.440609479250148210769439167571576633563213971866634",
+      "mean": "0.938179768848059558067131460231441703098689772501075404573797",
+      "vector_component_second_moment": "0.0390908237020024815861304775096434042957787405208781418572415",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "3.16265938297e-81",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "deterministic_check_count": 37,
+  "passed": true,
+  "scientific_rows_identical_to_retained_audit": true,
+  "private_source_hash_checks_repeated": false
+}

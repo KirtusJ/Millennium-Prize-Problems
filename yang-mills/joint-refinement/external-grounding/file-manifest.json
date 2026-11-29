@@ -1,0 +1,87 @@
+{
+  "schema": "a4-grounding-file-manifest-v1",
+  "created_at_utc": "2026-11-29T00:50:23.912887+00:00",
+  "self_exclusion": "This manifest is not self-hashed; its exact bytes are identified by the Git commit.",
+  "files": [
+    {
+      "path": "ERRATA.md",
+      "bytes": 2127,
+      "sha256": "1ff16504543070da79cf3a7a943b835c803e59a90ad1af23a0462a4373a3f37e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 16363,
+      "sha256": "23390ce9329806672fa8806e8fc46044f341855fec706a50ac79b6bd3a408944"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3830,
+      "sha256": "b67f2934e5309264a84b479f98559f1eb0b32a74b7e817f6ddf4eedf45b99efe"
+    },
+    {
+      "path": "SAMPLER.md",
+      "bytes": 11387,
+      "sha256": "7f984b4dbfb0ee4df9ca508cea3fa20b0903a42846aebf5dd7a8da559fb3a080"
+    },
+    {
+      "path": "STATISTICS.md",
+      "bytes": 9975,
+      "sha256": "57ee362ceec90cc59f94475e4d6ecf30a1a7c62f1e2f89582bb13b907afc864c"
+    },
+    {
+      "path": "STRONG_COUPLING.md",
+      "bytes": 10004,
+      "sha256": "c48dd46e60f1870b26ead07a601245e39ace3d0ea37581d992957a18d9ea31b3"
+    },
+    {
+      "path": "checks/replay-receipt.json",
+      "bytes": 774,
+      "sha256": "26e3e3990df4305618a07fd1a613f362e7bd4b7b7ece4e3e08d9aecf7f6e1303"
+    },
+    {
+      "path": "checks/replay-sampler-integrals.json",
+      "bytes": 8378,
+      "sha256": "5c3af3f3552ae1ab401ffb5f4fc54b7e37389bfc31a2375382514c4fecb3c459"
+    },
+    {
+      "path": "checks/replay_sampler_integrals.py",
+      "bytes": 4514,
+      "sha256": "1a116b809d32402194b448cf23a31c3b345a3af206571891db459a1e038f72e4"
+    },
+    {
+      "path": "checks/sampler-analytic-checks.json",
+      "bytes": 14067,
+      "sha256": "32a29e3da2500c421d9ee44961acdaaac022dc31fb3707688a469a1c27f575c0"
+    },
+    {
+      "path": "checks/sampler_analytic_checks.py",
+      "bytes": 4266,
+      "sha256": "4b75d09b10f2461753c2e2a06ceaa103070fdc5409f6c6f5e584ffc60220febf"
+    },
+    {
+      "path": "review.json",
+      "bytes": 45620,
+      "sha256": "4f961060bbf0e6368ffa0f40dedfa778123ca3e7225c374ee8dbd4c429159558"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 40786,
+      "sha256": "8cd9722d19587d3cf1c83eded3c774148ebd5c6a20261538c4732040511a0920"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 3072,
+      "sha256": "765964cff88a872136ba79214b0ab8d0bbd7470de6bbc983b73cb87dcba5f0e6"
+    }
+  ],
+  "updated_at_utc": "2026-11-29T01:36:28.011980+00:00",
+  "historical_review_scope": {
+    "historical_commit": "f11c753e1633412e690e2a14008e6aac535278df",
+    "preserved_records": [
+      "review.json",
+      "verification.json"
+    ],
+    "erratum": "ERRATA.md",
+    "note": "review.json and verification.json are unchanged historical records at f11c753e1633412e690e2a14008e6aac535278df. Their exact manuscript hashes and manuscript references retain that historical scope; they are not rewritten as a review or verification of the corrected bytes. ERRATA.md supplies the postpublication typesetting-only byte correction to STRONG_COUPLING.md. The files entries in this manifest identify the current package bytes."
+  }
+}

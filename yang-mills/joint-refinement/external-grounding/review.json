@@ -1,0 +1,668 @@
+{
+  "schema": "a4-public-grounding-review-v1",
+  "assembled_at_utc": "2026-11-29T00:50:23.912887+00:00",
+  "relationship": "Same-session AI authoring, source reading, and adversarial review. No external referee acceptance or independent empirical replication.",
+  "root_reviewer": "Director A4, ChatGPT GPT-6 Astra Pro",
+  "root_integration_coverage": "All four research manuscripts read in full. Reproduction instructions and portable script inspected. Primary source reading is limited to the coverage in sources.json; helper-only reading is not attributed to root. Formatting defects in the first SAMPLER draft were corrected before this record.",
+  "root_disposition": "No blocking defect identified within the stated finite-regulator, mathematical and provenance scopes. This is a review outcome, not certification of a Millennium Prize solution.",
+  "exact_manuscripts": {
+    "README.md": {
+      "sha256": "23390ce9329806672fa8806e8fc46044f341855fec706a50ac79b6bd3a408944",
+      "bytes": 16363
+    },
+    "STRONG_COUPLING.md": {
+      "sha256": "e139f5e86fd11aedb663bfe65129d50a45a097ee4e55ae42a3b4298ae69a7f34",
+      "bytes": 10003
+    },
+    "STATISTICS.md": {
+      "sha256": "57ee362ceec90cc59f94475e4d6ecf30a1a7c62f1e2f89582bb13b907afc864c",
+      "bytes": 9975
+    },
+    "SAMPLER.md": {
+      "sha256": "7f984b4dbfb0ee4df9ca508cea3fa20b0903a42846aebf5dd7a8da559fb3a080",
+      "bytes": 11387
+    },
+    "REPRODUCE.md": {
+      "sha256": "b67f2934e5309264a84b479f98559f1eb0b32a74b7e817f6ddf4eedf45b99efe",
+      "bytes": 3830
+    }
+  },
+  "scoped_reviews": [
+    {
+      "retained_record": "strong-coupling-review.json",
+      "retained_record_sha256": "f84ada8035af4b774b00f8309113b7039e9f75338d8a6421f3e9f586239868c2",
+      "public_representation": "Original JSON content with private-workspace paths shortened and internal web reference IDs removed; source record hash refers to the retained original.",
+      "record": {
+        "schema": "a4.scoped-mathematical-review.v1",
+        "created_utc": "2026-11-29",
+        "reviewer": "/root/protocol_calibration",
+        "relation": "SAME_PARTY helper, independent derivation and source comparison; no theorem certification",
+        "subject": {
+          "path": "STRONG_COUPLING.md",
+          "sha256": "28e8367afb5c229ed6f4dc38080e6ab46912030bc8f25c1dd69ee9592b472fc6",
+          "coverage": "Initial full draft read and checked; amended full draft re-read after both nonblocking clarifications. §§3–5 received detailed independent derivation.",
+          "initial_sha256": "95d99e992a5076d52a492b4ce72944712dca15499f87137c447300d652143271"
+        },
+        "disposition": {
+          "status": "NO_BLOCKING_MATHEMATICAL_DEFECT_IDENTIFIED",
+          "scope": "Finite periodic four-dimensional pure SU(2) Wilson lattice, all sides at least3, unit-round S3 link metric, density exp[β sum_p ReTr(U_p)/2], 0<β<1/12.",
+          "result": "The coordinate-conditioned and one-temporal-layer-aligned laws have Poincaré constant at most 1/(2−24β). At each fixed spatial lattice, passage to the infinite time-circle limit preserves this constant and gives Σ_raw(x) <= I/(2−24β) for every x. Combining this covariance estimate with the vacuum Poincaré inequality and total variance yields the stated physical transfer contraction.",
+          "not_established": "No nonlinear coarse-fibre inequality, weak-coupling bound, continuum construction, continuum gap, finite-period approximation error, or MCMC stationarity conclusion."
+        },
+        "external_source": {
+          "citation": "Hao Shen, Rongchan Zhu and Xiangchan Zhu, A stochastic analysis approach to lattice Yang–Mills at strong coupling, arXiv:2204.12737v1,27April2022.",
+          "url": "https://arxiv.org/pdf/2204.12737v1",
+          "local_pdf": "[private-workspace]/reading/external-grounding-20261128/sources/SSZ22.pdf",
+          "sha256": "21d0cf19e74e13f8468d1f980ba05849a781f28018301ea2b11d7551822597d1",
+          "actual_reading": "Title/version, equations(1.1)–(1.3), §2 inner-product definition(2.3), full Lemma4.1 proof, Theorem4.2 proof and equations(4.7)–(4.11), Corollary4.4.",
+          "precise_comparison": "For SU(2), their matrix size n_c=2 and inverse-coupling b give S=2b sum ReTr(U_p)=4b sum s_p. Thus β_W=4b. Their metric is ReTr(XY*)=2 times the unit-round quaternion metric. Their curvature coefficient 1−48|b| becomes 1−12|β_W| in Hilbert–Schmidt units, and the corresponding round-metric Poincaré coefficient is 1/(2−24|β_W|).",
+          "attribution_boundary": "The source gives the ordinary Wilson curvature/Poincaré theorem. The pinned-coordinate and temporal-alignment extensions are derived in the draft, not attributed as a quoted source theorem."
+        },
+        "checks": [
+          {
+            "id": "S1",
+            "topic": "Curvature constant and sign",
+            "status": "VERIFIED_BY_DIRECT_DERIVATION",
+            "argument": "For each round geodesic link U_e(t), |U'_e|=|v_e| and U''_e=−|v_e|²U_e; inverse factors obey the same speed and second-derivative norm. Twice differentiating the four-factor plaquette gives absolute bound sum|v_e|²+2sum_{e<f}|v_e||v_f|=(sum|v_e|)² <=4sum|v_e|². Each link lies in six unoriented squares in four dimensions. Hence |Hess Sβ(v,v)|<=24β|v|². The density is e^{Sβ}, so weighted Ricci is Ric−HessSβ, yielding κβ=2−24β with the correct sign.",
+            "qualifications": "One orientation per square and normalized trace ReTr/2 are essential to the numerical coefficient. The stipulated side lengths ensure four distinct link variables."
+          },
+          {
+            "id": "S2",
+            "topic": "Frozen coordinates are not nonlinear fibres",
+            "status": "VERIFIED",
+            "argument": "Fixing link values leaves a product of round S3 factors. A tangent vector on the remaining factors extends by zero in frozen directions. The same plaquette estimate and incidence bound therefore apply, uniformly in the frozen values. The smooth positive conditional density has no new boundary. The Bakry–Émery Poincaré bound applies to all remaining coordinates.",
+            "qualifications": "The argument would not follow for holonomy/coarse-map level sets, gauge-fixing slices with induced Jacobians, topological sectors, or hard cutoffs. The draft expressly excludes them."
+          },
+          {
+            "id": "S3",
+            "topic": "Exact temporal-layer change of variables",
+            "status": "VERIFIED",
+            "argument": "For every fixed τ0 field, transform all nonfrozen link variables using h1(v)=τ0(v), with h=1 elsewhere. This sends τ0 toI and sends Y_e toτ0(s)Y_eτ0(t)^{-1}. Crucially the outgoing temporal links become τ1'(v)=τ0(v)τ1(v). All transformed variables remain independently Haar as a base measure conditional onτ0; there is no coordinate determinant or Faddeev–Popov factor. Gauge invariance converts the action to exactly the Wilson action with the present spatial fieldx and τ0=I frozen. After this invertible conditional change the integrand is independent ofτ0, whose normalized Haar integral is1.",
+            "qualifications": "The whole first temporal layer is removed, not the whole time-circle connection. For M>=3 the transformed outgoing layer and return seam are distinct, and all other temporal links remain integrated. Spatial slice0 is unchanged."
+          },
+          {
+            "id": "S4",
+            "topic": "Marginal Poincaré and ambient covariance",
+            "status": "VERIFIED",
+            "argument": "Lift a test function ofY' to the full remaining product. Its product gradient has components only inY', so the joint Poincaré inequality immediately gives the same marginal inequality; one does not need a lower curvature bound on the marginal density itself. For f_a(Y')=sum_e a_e·Y'_e, its gradient is(P_{Y'_e}a_e)_e and its squared norm is at most|a|². Thus Var(a·Y')<=|a|²/κβ for every ambienta, yielding Σ<=I/κβ without a dimension factor.",
+            "qualifications": "This is the aligned law. Substituting the untransported projected covariance would test a different object. The unpinned slice marginal separately inherits the joint inequality by the same lifting argument."
+          },
+          {
+            "id": "S5",
+            "topic": "Projected transfer and exact finite-circle law",
+            "status": "VERIFIED",
+            "argument": "Π is the orthogonal Haar projection and commutes withT0. The Wilson time-circle integral retains temporal integration, hence usesT=T0Π. After alignment of the first bond, the tail remains separately gauge invariant and the pinned density isT0(x,y)T^{M−1}(y,x)/T^M(x,x). Integratingy usesT0T^{M−1}=T^M. No all-temporal-links-fixed trace is substituted.",
+            "qualifications": "This is a direct finite-dimensional Haar calculation; the qualified temporal gauge trace in the Lüscher preprint is not needed as a premise."
+          },
+          {
+            "id": "S6",
+            "topic": "Vacuum limit",
+            "status": "VERIFIED_AT_FIXED_CUTOFF",
+            "argument": "For each fixed finite spatial lattice andβ>0 the kernel is smooth and strictly positive pointwise, giving a unique positive normalized top eigenfunctionΨ. Gauge invariance makesΨ invariant. WithS=T/λ0 andP0=Ψ⊗Ψ, compact positivity and the spectral gap give operator convergenceS^n→P0. The identityS^n−P0=S(S^{n−2}−P0)S bounds the kernel uniformly through endpoint L2 sections. The trace diagonal and the pinned numerator therefore converge; positivity ofΨ on compactQ prevents a vanishing limiting denominator.",
+            "qualifications": "This convergence rate may depend onβ and the spatial lattice. No uniform rate is needed to pass a uniform Poincaré constant to the limit for each fixed smooth test function. It supplies no numerical error bound for periods4or8."
+          },
+          {
+            "id": "S7",
+            "topic": "Stationarity and prediction inequality",
+            "status": "VERIFIED",
+            "argument": "T0Ψ=λ0Ψ becauseΠΨ=Ψ. The raw aligned Doob joint measure is λ0^{-1}Ψ(x)T0(x,y)Ψ(y)dxdy, which is symmetric and has both marginalsν=Ψ²dx. For invariantg its conditional mean is the physicalKg. For any unit tangentv, covariance Cauchy–Schwarz gives|D_vKg|²<=β² Var_mu_x(g)Var_mu_x(v·Y)<=β² Var_mu_x(g)/κβ. Taking the directional supremum gives the gradient estimate without summing a dimension factor.",
+            "qualifications": "The vacuum law is used here, with x-independentφ=WΨ. The finite-ring family has an additional tail-score derivative and cannot replace this derivative step."
+          },
+          {
+            "id": "S8",
+            "topic": "Variance rearrangement and operator norm",
+            "status": "VERIFIED",
+            "argument": "Vacuum Poincaré givesVarν(Kg)<=β²/κβ² EνVar_mu_x(g). Stationarity and total variance giveEνVar_mu_x(g)=Varν(g)−Varν(Kg). Rearranging producesVarν(Kg)<=β²/(κβ²+β²) Varν(g). Smooth invariant functions are dense by smoothing and compact group averaging, so the bound extends to centered invariantL2(ν).",
+            "qualifications": "The unitary mapU:g↦Ψg identifiesK with(T/λ0) restricted to physical HaarL2. Both representations have the same nonvacuum operator norm."
+          },
+          {
+            "id": "S9",
+            "topic": "Hamiltonian and gap interpretation",
+            "status": "VERIFIED_WITH_PHYSICAL_SPACE_RESTRICTION",
+            "argument": "Forβ>0 the SU2 dot-product convolution has strictly positive representation coefficients; multiplication by positiveW preserves strict quadratic-form positivity. Restriction to invariant states is injective. Thus the physical logarithm is a selfadjoint spectral operator on its natural domain, and||K||_{1⊥}<=qβ yields infspec(H|Ψ⊥)>=−log(qβ)/a. The full projectedT on the unphysical ambient space has a kernel, so its logarithm is not asserted there.",
+            "qualifications": "This is a dimensionless lattice contraction converted using the chosen time stepa. It is not a positive finite continuum mass along aβ(a)→∞ trajectory. Atβ=0 the transfer is rankone; the draft correctly treats that case separately."
+          },
+          {
+            "id": "S10",
+            "topic": "Exact rational checks",
+            "status": "CHECKED_ALGEBRAICALLY_WITHOUT_NEW_RUN",
+            "argument": "β=1/48 givesκ=3/2 andq²=1/5185; β=1/24 givesκ=1 andq²=1/577; β=1/16 givesκ=1/2 andq²=1/65. Atβ=1/12,κ=0 so the curvature criterion supplies no Poincaré constant."
+          }
+        ],
+        "nonblocking_clarifications": [
+          {
+            "location": "Opening sentence",
+            "issue": "The phrase small-coupling can mean small physical gauge coupling, whereasβ here is inverse coupling.",
+            "recommendation": "Use small β or small inverse coupling. The title and formulas already identify the intended strong-coupling regime.",
+            "status": "ADDRESSED_IN_REVIEWED_REVISION"
+          },
+          {
+            "location": "Equation(8)",
+            "issue": "Ω is not locally introduced, whileΨ is the Haar-space eigenfunction and1 is the vacuum-space constant.",
+            "recommendation": "WriteΨ⊥ for the Haar representation, or explicitly identifyΩ and the unitary mapg↦Ψg. This changes no estimate.",
+            "status": "ADDRESSED_IN_REVIEWED_REVISION"
+          }
+        ],
+        "retained_limits": [
+          "Constants are uniform in spatial side and in the finite-circle construction only within the fixed interval0<β<1/12 and the specified metric/action normalization.",
+          "Coordinate conditioning does not establish the weighted Poincaré inequality on the agreed nonlinearP1fibres.",
+          "The estimate neither reachesβ=1or3.5nor resolves the existing Ward discrepancy or any finite-chain statistical-control failure.",
+          "A familyβ(a)/log(1/a)→c>0 eventually exits this interval. Sendinga→0at fixedβ is a different trajectory and does not establish the requested continuum theory.",
+          "OnlySU2is treated; no all-compact-simple-group conclusion is supplied.",
+          "No production data, sampler process, register, source repository, or remote discussion was modified."
+        ],
+        "followup_revision": {
+          "status": "CLARIFICATIONS_ADDRESSED",
+          "changes": "The opening now says small β; §3 names the first temporal layer; Ω is explicitly identified in both representations. No estimate or hypothesis was weakened."
+        }
+      }
+    },
+    {
+      "retained_record": "final-readme-review.json",
+      "retained_record_sha256": "1211c2c291e8e4ccf786a3305ddd18060ed3b8fecc47d29c8258d61cdc403a8d",
+      "public_representation": "Original JSON content with private-workspace paths shortened and internal web reference IDs removed; source record hash refers to the retained original.",
+      "record": {
+        "schema": "a4.final-readme-review.v1",
+        "reviewer": "/root/protocol_calibration",
+        "relation": "Same-party scoped review, not external referee acceptance",
+        "reviewed_file": "README.md",
+        "initial_full_read_sha256": "a58297bf1717e4b3c13fd8055ec2cdc5b6acd1772011832bf78e2aed38994b93",
+        "reviewed_revision_sha256": "23390ce9329806672fa8806e8fc46044f341855fec706a50ac79b6bd3a408944",
+        "coverage": "Full initial README read. Revised §5 read after correction of the spectral counterexample and clarification of the zero-energy projection. Compared benchmark statements with the completed strong-coupling review and source boundaries with the completed primary-source ledger. Read the newly supplied cached Lean public declarations listed below; no dependency graph audit.",
+        "status": "NO_REQUIRED_CORRECTION_REMAINING_IN_REVIEWED_SCOPE",
+        "required_corrections": [
+          {
+            "location": "§5 spectral counterexample",
+            "finding": "The exact equality for the light spectral mass needed 0<u<=1; the displayed Laplace formula needed t>0.",
+            "status": "ADDRESSED"
+          },
+          {
+            "location": "§5 dense-core statement",
+            "finding": "The polynomial-weighted core is dense in the excited sector Ω⊥=L2(0,1), not in CΩ⊕L2(0,1) without adding Ω.",
+            "status": "ADDRESSED"
+          }
+        ],
+        "source_precision_clarification": {
+          "location": "§5 inverse-square decay",
+          "finding": "Decay.inverse_square subtracts the full zero-energy projection.",
+          "status": "ADDRESSED"
+        },
+        "substantive_checks": [
+          {
+            "topic": "Strong-coupling benchmark",
+            "result": "The action convention, interval 0<β<1/12, covariance 1/(2−24β), and transfer contraction β/sqrt((2−24β)^2+β^2) match the reviewed derivation. The README preserves the finite-cutoff setting and does not extend this bound to the pilot couplings or nonlinear coarse fibres."
+          },
+          {
+            "topic": "Score and transfer source boundaries",
+            "result": "The fixed-statistic/DQM interpretation, unknown orbit distribution, retained Gauss seam, qualified Lüscher citation and withdrawn Creutz attribution match the primary-source ledger. No unsupported uniform Wilson estimate is asserted."
+          },
+          {
+            "topic": "External existence quantifiers",
+            "result": "ChallengeSpec.JointExistence has ∀ simple gauge group g, ∃ Wilson family C, then ∀ strictly increasing requested sequence p, ∃ strictly increasing q and hierarchy T with Properties(p∘q). The README does not upgrade this to one hierarchy for all sequences or to a unique full-volume limit."
+          },
+          {
+            "topic": "External mesh and coupling",
+            "result": "PublicWilson.Converges specifies the full mesh limit at suitable fixed physical volume, followed by the selected volume subsequence. WilsonRegularity.running requires a positive logarithmic slope, with eventual mesh control uniform in the volume index. The README correctly says this does not identify the present lattice family and cannot remain in β<1/12."
+          },
+          {
+            "topic": "External light-energy and heat bounds",
+            "result": "For a fixed finite sum of words, Light.light_bound supplies a constant uniform in the phase index for 0<u<=1. Decay.inverse_square supplies a possibly word-dependent constant for s>=1 after removing the full zero-energy projection. Neither declaration supplies a norm-uniform exponential estimate on all unit vectors."
+          },
+          {
+            "topic": "Gapless counterexample",
+            "result": "On Ω⊥, H is multiplication by E on (0,1). The vector sqrt(2E) has light mass u^2 for 0<u<=1 and heat correlation 2[1−(1+t)e^(−t)]/t^2. For p(E)sqrt(2E), the same upper bounds have the factor ||p||∞². This set is dense in L2(0,1), while spec(H)=[0,1]. Thus the corrected example establishes the intended nonimplication."
+          },
+          {
+            "topic": "Evidence status",
+            "result": "The adverse Ward discrepancy, distinction between implementation checks and population calibration, lack of a Lean build/dependency audit, and no-continuum-gap conclusion remain explicit. No statistical guarantee is inferred from this mathematical reading."
+          }
+        ],
+        "lean_declaration_coverage": {
+          "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+          "acquisition_record": "[private-workspace]/reading/external-grounding-20261128/sources/external-lean/acquisition.json",
+          "files": [
+            {
+              "name": "ChallengeSpec.lean",
+              "sha256": "e48b0be2b72d16b9b87c6c1923b3ae814270387bf9312b5cb0661dfa3e243749",
+              "coverage": "WilsonRegularity, hierarchy context, Properties and JointExistence declarations"
+            },
+            {
+              "name": "PublicWilson.lean",
+              "sha256": "c1542c816cd42d23448b66b4cb021c7f3bdad64b64f1c643dde27147ce0c3233",
+              "coverage": "Complete file, especially WilsonFamily, mesh and Converges"
+            },
+            {
+              "name": "Light.lean",
+              "sha256": "ebe20053122ab974ff779cea297d029c642068667682bda40f9469aad6d75164",
+              "coverage": "Relevant variable context, word_bound, light_bound and supporting declaration ranges; not the entire proof dependency graph"
+            },
+            {
+              "name": "Decay.lean",
+              "sha256": "51d2205b300d3727dbfa44a9cc450682ce83cbe35e5438ec4e182a9751b89c94",
+              "coverage": "decay, relevant variable context and inverse_square"
+            },
+            {
+              "name": "Solution.lean",
+              "sha256": "1838214ba7159a2babe703000cfd9c43905fb909c1f27b73c46aae48c11ece24",
+              "coverage": "Complete public wrapper; imported Construction not audited"
+            }
+          ],
+          "hash_provenance": "Hashes retained from root's supplied acquisition record. This bounded read did not rebuild the Lean submission."
+        },
+        "limits": [
+          "Previously checked original papers were not reread.",
+          "The other lanes' Piazza–Shen, GOVW, assessment-PDF and statistical/sampler source checks were not independently repeated here.",
+          "Companion source inventory and statistical/sampler files were being finalized separately and are not covered by this README review.",
+          "No tests, model inference, production reruns, source repository edits or remote posts were performed."
+        ]
+      }
+    },
+    {
+      "retained_record": "publication-boundary-review.json",
+      "retained_record_sha256": "8e01f79818cf2530cb29f38255de9195779f40ac9e52040106e15437b778dbb7",
+      "public_representation": "Original JSON content with private-workspace paths shortened and internal web reference IDs removed; source record hash refers to the retained original.",
+      "record": {
+        "schema": "a4.publication-boundary-review.v1",
+        "observed_utc": "2026-11-29T00:45:38Z",
+        "reviewer": "/root/protocol_calibration",
+        "relation": "Same-party final source/claim boundary review; not an external referee report",
+        "status": "MATHEMATICAL_SCOPE_CLEAR_COMPANION_FILES_PENDING_AT_INSPECTION",
+        "inspected_directory": "[private-workspace]/grounding/yang-mills/joint-refinement/external-grounding",
+        "files": [
+          {
+            "name": "STRONG_COUPLING.md",
+            "current_sha256": "e139f5e86fd11aedb663bfe65129d50a45a097ee4e55ae42a3b4298ae69a7f34",
+            "bytes": 10003,
+            "retained_review": "[private-workspace]/reading/external-grounding-20261128/strong-coupling-review.json",
+            "retained_review_file_sha256": "f84ada8035af4b774b00f8309113b7039e9f75338d8a6421f3e9f586239868c2",
+            "retained_review_target_sha256": "28e8367afb5c229ed6f4dc38080e6ab46912030bc8f25c1dd69ee9592b472fc6",
+            "comparison": "Exactly one wording amendment from the retained reviewed bytes.",
+            "amendment": {
+              "before": "single removed temporal bond",
+              "after": "single removed temporal layer",
+              "occurrences": 1,
+              "method": "Reverse this exact replacement in memory and hash the resulting bytes.",
+              "reversed_sha256": "28e8367afb5c229ed6f4dc38080e6ab46912030bc8f25c1dd69ee9592b472fc6",
+              "equals_retained_target": true,
+              "assessment": "Editorial precision: the operation removes the entire first temporal layer. No formula, hypothesis, proof step, source attribution or scope limit changed."
+            },
+            "coverage": "Current full text read; mathematical disposition from the retained detailed review remains applicable."
+          },
+          {
+            "name": "README.md",
+            "current_sha256": "23390ce9329806672fa8806e8fc46044f341855fec706a50ac79b6bd3a408944",
+            "bytes": 16363,
+            "retained_review": "[private-workspace]/reading/external-grounding-20261128/final-readme-review.json",
+            "retained_review_file_sha256": "1211c2c291e8e4ccf786a3305ddd18060ed3b8fecc47d29c8258d61cdc403a8d",
+            "retained_review_target_sha256": "23390ce9329806672fa8806e8fc46044f341855fec706a50ac79b6bd3a408944",
+            "comparison": "Byte-identical SHA-256 to retained final reviewed revision.",
+            "coverage": "Current full text read again for publication boundaries and crossreferences. Previously requested counterexample and zero-energy-projection clarifications remain present."
+          }
+        ],
+        "crossreferences": {
+          "local_markdown_links": [
+            {
+              "source": "README.md",
+              "label": "strong-coupling benchmark",
+              "target": "STRONG_COUPLING.md",
+              "status": "PRESENT"
+            },
+            {
+              "source": "README.md",
+              "label": "the benchmark",
+              "target": "STRONG_COUPLING.md",
+              "status": "PRESENT"
+            }
+          ],
+          "named_companions": [
+            {
+              "name": "STATISTICS.md",
+              "status": "PRESENT",
+              "bytes": 9975,
+              "inspection": "Its headings and relevant mentions include the source discussion, ideal fixed-regulator sampler minorization and unresolved Ward discrepancy. Its full argument was not re-audited in this bounded pass."
+            },
+            {
+              "name": "SAMPLER.md",
+              "status": "ABSENT_AT_INSPECTION",
+              "mentioned_in": "README §6"
+            },
+            {
+              "name": "sources.json",
+              "status": "ABSENT_AT_INSPECTION",
+              "mentioned_in": "README §8"
+            },
+            {
+              "name": "review.json",
+              "status": "ABSENT_AT_INSPECTION",
+              "mentioned_in": "README §8"
+            },
+            {
+              "name": "verification.json",
+              "status": "ABSENT_AT_INSPECTION",
+              "mentioned_in": "README §8"
+            }
+          ],
+          "required_package_action": "Supply the four named companion files, or correct their present-tense descriptions, before presenting the directory as a complete publication package. Root was notified. This is a snapshot packaging issue, not a defect in the benchmark proof.",
+          "external_links": "The retained revision pins and source URLs match the already reviewed claim context. Remote URLs were not re-fetched and current network reachability is not certified by this pass."
+        },
+        "material_scope_assessment": {
+          "required_mathematical_corrections": [],
+          "retained_boundaries": [
+            "The SU(2) bound remains restricted to the stated Wilson action and round metric, spatial side at least3, temporal period at least3 during the approximation, and 0<β<1/12.",
+            "The first temporal layer is removed while outgoing temporal variables and the return seam remain integrated.",
+            "The covariance and physical transfer estimates are volume-independent lattice bounds; no weak-coupling, nonlinear coarse-fibre or continuum conclusion is asserted.",
+            "Historical transfer references are not used to erase the finite-period projector; the withdrawn Creutz attribution remains withdrawn.",
+            "The external Lean hierarchy may depend on the requested volume subsequence, its light/heat constants depend on the finite word sum, and the heat statement removes the full zero-energy projection. No Lean build or dependency audit is claimed.",
+            "The gapless spectral counterexample retains its correct parameter ranges and identifies the dense core in the excited sector.",
+            "The adverse Ward discrepancy and distinction between implementation integrity and population calibration remain explicit."
+          ],
+          "result": "No broken mathematical crossreference, new overclaim, or mismatch to the retained benchmark/source reviews was identified in the two current texts."
+        },
+        "operations": {
+          "performed": [
+            "Read both current texts and retained review metadata",
+            "Read-only hashes and exact in-memory amendment comparison",
+            "Local reference existence inspection",
+            "Created this requested private review artifact"
+          ],
+          "not_performed": [
+            "Primary-paper rereading",
+            "Lean build or dependency audit",
+            "Tests or numerical experiments",
+            "Production reruns",
+            "Public/source repository edits",
+            "Remote posts"
+          ]
+        },
+        "publication_condition": "The mathematical review is clear for the exact hashes above. Package completeness remains conditional on the four missing companions recorded at the observation time; their later contents are outside this record unless separately reviewed."
+      }
+    },
+    {
+      "retained_record": "final-statistics-review.json",
+      "retained_record_sha256": "979fdb4cc8992e00629430ff6cc65607e9542c2af197b527472bf6728bbc8024",
+      "public_representation": "Original JSON content with private-workspace paths shortened and internal web reference IDs removed; source record hash refers to the retained original.",
+      "record": {
+        "schema": "a4-final-statistics-publication-review-v1",
+        "created_at_utc": "2026-11-29T00:46:06.556917+00:00",
+        "reviewer": "/root/blind_calibration_assessor",
+        "relation": "Same-party bounded document/source review, not external empirical validation.",
+        "reviewed_file": {
+          "path": "STATISTICS.md",
+          "sha256_before": "57ee362ceec90cc59f94475e4d6ecf30a1a7c62f1e2f89582bb13b907afc864c",
+          "sha256_after": "57ee362ceec90cc59f94475e4d6ecf30a1a7c62f1e2f89582bb13b907afc864c",
+          "bytes": 9975,
+          "coverage": "Complete document, sections1–6."
+        },
+        "retained_ledger": {
+          "path": "[private-workspace]/reading/external-grounding-20261128/statistical-grounding.json",
+          "sha256": "81b11d8baf3148fd5ef73ca326fe8ea27428c0f2f684401c96d4231b08333f25"
+        },
+        "disposition": "No required correction found within this final-review scope.",
+        "required_corrections": [],
+        "edits_made": [],
+        "checks": [
+          {
+            "section": "1",
+            "kind": "Formula and primary theorem scope",
+            "finding": "The displayed batch variance and SE equal the retained a16,b32,n512 implementation. Nonoverlapping consistency is attributed to JHCN06/BL07; the overlapping FJ10 result is distinguished. Stationary starts and literal batch independence are not imposed as universal necessary conditions. No finite-run coverage is claimed.",
+            "sources": [
+              "JHCN06",
+              "BL07",
+              "FJ10"
+            ]
+          },
+          {
+            "section": "1",
+            "kind": "Fixed-count limit versus finite diagnostic",
+            "finding": "The GW91 fixed-batch variance-noise result and possible asymptotic Student pivots are correctly separated. Neither distribution is assigned to the Ward output. The retained adverse mean/SE and14 negative batches are not promoted to significance or an independent sign test.",
+            "sources": [
+              "GW91"
+            ]
+          },
+          {
+            "section": "2",
+            "kind": "Direct mathematical derivation followed by a cited theorem",
+            "finding": "The six-staple density lower bound, full-sweep product minorization and composition with common measure hR are valid for the declared ideal kernel. All four free-link counts/exponents agree with the retained derivation. RR04 is used for uniform ergodicity/CLT, not as a source for the application-specific minorization. Algorithmic and physical-time operators are explicitly separated. The finite warmup bound remains effectively trivial.",
+            "sources": [
+              "RR04"
+            ]
+          },
+          {
+            "section": "3",
+            "kind": "Direct covariance expansion and convexity",
+            "finding": "Equation2 has the correct stationary serial-covariance coefficient and matrix transpose. The IID Jensen conclusion and opposing dependent-chain bias are distinguished. The bounded rare-switch example is correct and is not asserted to explain Wilson observations. The archived /training_bias_scope attribution correction is recorded without changing historical results.",
+            "sources": []
+          },
+          {
+            "section": "4",
+            "kind": "Direct conditional-expectation derivation",
+            "finding": "Equation3 correctly conditions on an independently trained direction, assumes mutually independent heldout streams, and retains the unequal-mean term. The selected-direction target is not mislabeled as a population eigenvalue or an upper/lower confidence bound. The Bartz relation is scoped as related IID validation rather than a transferred MCMC theorem.",
+            "sources": [
+              "B16"
+            ]
+          },
+          {
+            "section": "5",
+            "kind": "Analytical falsifier and theorem limitations",
+            "finding": "The hidden slow-component example is a possibility counterexample, not a diagnosis. The cited KL results concern centered IID subgaussian/pregaussian vectors; pregaussianity is automatic in this finite-dimensional setting. The text does not claim Gaussian/Wishart laws from isotropy or apply IID operator bounds to Wilson chains.",
+            "sources": [
+              "KL17"
+            ]
+          },
+          {
+            "section": "5",
+            "kind": "Derived matrix-Hoeffding benchmark",
+            "finding": "For actual independent target pairs, Q has norm at most2d and meanΣ. Thus centered Q−Σ has norm at most2d, giving the displayed two-sided2p exp(−n t²/(32d²)) bound from Tropp1.3. It is not applied to thinned MCMC or used to issue an interval.",
+            "sources": [
+              "T12"
+            ]
+          },
+          {
+            "section": "6",
+            "kind": "Evidence/provenance distinction",
+            "finding": "Public regeneration material, private original arrays, an actually executed external replay and empirical replication are distinguished consistently with NAS19. No new external validation claim is introduced.",
+            "sources": [
+              "NAS19"
+            ]
+          }
+        ],
+        "primary_passages": [
+          {
+            "id": "RR04",
+            "url": "https://probability.ca/jeff/ftpdir/probsurv.pdf",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/roberts-rosenthal-2004.pdf",
+              "sha256": "74427b1238e2de80bb48fb8d3a02b92203e0cd8b28b8d708342d5c2633c084a9",
+              "bytes": 404183
+            },
+            "read_locators": [
+              "Author PDF corrected August 2023: section 3.3, Theorem 8, pp.21–22; section 4.3 proof, p.32; section 5.2, Theorem 23 and Proposition 28, pp.43–45"
+            ]
+          },
+          {
+            "id": "JHCN06",
+            "url": "https://www.stat.rice.edu/~dcox/Stat552/Mcmc/JonesEtalJASA2006.pdf",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/jones-haran-caffo-neath-2006-published.pdf",
+              "sha256": "50297a7f77fed17bd9fea7818ae36637993cffffb874771ff92217622d355f11",
+              "bytes": 308726
+            },
+            "read_locators": [
+              "Published JASA 101(476),1537–1547: section 2 unnumbered CLT theorem, p.1538; section 3.2, equation (14), Propositions 2–3 and Remarks 5–6, pp.1540–1541; section 4.1.1, p.1542"
+            ]
+          },
+          {
+            "id": "BL07",
+            "url": "https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/latuszynski/remarks2.pdf",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/bednorz-latuszynski-2007.pdf",
+              "sha256": "e8ae7136474ece034603c3e3e5def9cf65413d778a7d2a57ca7bb68ea09a1831",
+              "bytes": 125576
+            },
+            "read_locators": [
+              "Complete five-page author preprint, dated February 27,2007; Lemma 3 and Proposition 4, p.4"
+            ]
+          },
+          {
+            "id": "FJ10",
+            "url": "https://arxiv.org/pdf/0811.1729",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/flegal-jones-2010.pdf",
+              "sha256": "570df68964b7e73bb152519ee0ca3c0272552078353d96d0cf7c503b666f3bce",
+              "bytes": 398341
+            },
+            "read_locators": [
+              "Published electronic reprint arXiv:0811.1729v5: introduction pp.1–4; Assumptions 1–3 and Theorem 1 pp.5–6; section 3 equation (6), Theorem 2, Corollary 1 and Remark 7 pp.7–9; section 4.3 pp.17–18"
+            ]
+          },
+          {
+            "id": "GW91",
+            "url": "https://web.stanford.edu/~glynn/papers/1991/GW91b.pdf",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/glynn-whitt-1991.pdf",
+              "sha256": "f4b2d3c14c1e68f93675695ea0089f7b3a66e4b0a7262ccd6e848414cbfa925c",
+              "bytes": 25815
+            },
+            "read_locators": [
+              "Complete author manuscript revised December 11,1990, sections 1–4, Theorems 1–2; also opened published OR Letters 10,431–435 at https://www.columbia.edu/~ww2040/EstimatingAsympVarBatchMeans.pdf"
+            ]
+          },
+          {
+            "id": "B16",
+            "url": "https://arxiv.org/pdf/1611.00798",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/bartz-2016.pdf",
+              "sha256": "2f0d1f7004d01c24eae8c09611c9af0a5559b8898b336dda4832f5c346aced4c",
+              "bytes": 997936
+            },
+            "read_locators": [
+              "arXiv:1611.00798v1 preprint: section 3 equation (6), p.3; section 4 equations (9)–(10) and footnote 4, pp.3–4; surrounding discussion pp.4–5"
+            ]
+          },
+          {
+            "id": "KL17",
+            "url": "https://arxiv.org/pdf/1405.2468",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/koltchinskii-lounici-2017.pdf",
+              "sha256": "a2b083373500d16cfd2f834d415e1322d3091cf0b9379fdfc9058819a7197e72",
+              "bytes": 243582
+            },
+            "read_locators": [
+              "arXiv:1405.2468v3: section 2 Definitions 2–3 p.4, Theorem 4 p.7; Theorems 5–6 pp.10–11; Theorem 9 equation (3.21), p.21"
+            ]
+          },
+          {
+            "id": "T12",
+            "url": "https://arxiv.org/pdf/1004.4389",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/tropp-2012.pdf",
+              "sha256": "0536851fddb683a2c46da844e2e75c9f1a343320b43366683baa5916c60efba5",
+              "bytes": 324039
+            },
+            "read_locators": [
+              "arXiv:1004.4389v7: section 1.2.3, Theorems 1.3–1.4, p.4"
+            ]
+          },
+          {
+            "id": "NAS19",
+            "url": "https://www.nationalacademies.org/read/25303/chapter/6",
+            "artifact": {
+              "path": "[private-workspace]/reading/external-grounding-20261128/statistics-sources/nasem-2019-chapter3.html",
+              "sha256": "5a2b6205fed4f8c1c9b225ba47aa16e7eb72fded34b24b40894c459600e9a57c",
+              "bytes": 549105
+            },
+            "read_locators": [
+              "Chapter 3, pp.44–46, especially Conclusion 3-1 and the discussion distinguishing available materials, actual recomputation and new studies"
+            ]
+          }
+        ],
+        "scope_limit": "Clearance concerns this exact document’s consistency with the retained ledger, decisive original-source passages and displayed mathematics. It does not certify the pilot’s stationary law, finite-MCMC error, Ward compatibility, effective-orbit covariance, vacuum approximation or mass gap.",
+        "ward_disposition": "Unresolved; no significance level, formal pass/fail decision, or calibrated sampling distribution is assigned to the descriptive mean/SE ranking.",
+        "activity": "No sampling, production-array analysis, source expansion, remote posts or public edits. Only this new local review record was written."
+      }
+    },
+    {
+      "retained_record": "sampler-authorship-receipt.json",
+      "retained_record_sha256": "3d1fe4d450ed77fd979e44fd5b4e77711000e29076e37528fa6284ad705d2829",
+      "public_representation": "Original JSON content with private-workspace paths shortened and internal web reference IDs removed; source record hash refers to the retained original.",
+      "record": {
+        "schema": "director-a4-sampler-note-authorship-v1",
+        "created_utc": "2026-11-29T00:50:00.743080+00:00",
+        "client_date": "2026-11-28",
+        "client_timezone": "America/Vancouver",
+        "author": {
+          "session_moniker": "Director A4",
+          "agent": "/root/runtime_discovery",
+          "model_label": "ChatGPT GPT-6 Astra Pro",
+          "review_relationship": "same-party post hoc authoring and source review; not external refereeing"
+        },
+        "artifact": {
+          "path": "SAMPLER.md",
+          "sha256": "7f984b4dbfb0ee4df9ca508cea3fa20b0903a42846aebf5dd7a8da559fb3a080",
+          "bytes": 11387,
+          "whitespace_word_count": 1366
+        },
+        "inputs": [
+          {
+            "path": "[private-workspace]/reading/external-grounding-20261128/sampler-external-source-mapping.json",
+            "sha256": "77da1fea7a2480d326a52974f862f379ae8765ee390fef435e6412bc32bbbdf8",
+            "bytes": 40838
+          },
+          {
+            "path": "[private-workspace]/reading/external-grounding-20261128/sampler_analytic_checks.py",
+            "sha256": "4b75d09b10f2461753c2e2a06ceaa103070fdc5409f6c6f5e584ffc60220febf",
+            "bytes": 4266
+          },
+          {
+            "path": "[private-workspace]/reading/external-grounding-20261128/sampler-analytic-checks.json",
+            "sha256": "32a29e3da2500c421d9ee44961acdaaac022dc31fb3707688a469a1c27f575c0",
+            "bytes": 14067
+          }
+        ],
+        "formatting_qc": {
+          "control_characters_below_32_except_newline_tab": [],
+          "tabs": 0,
+          "inline_math_open_count": 63,
+          "inline_math_close_count": 63,
+          "display_math_open_count": 9,
+          "display_math_close_count": 9,
+          "client_date_corrected": true,
+          "adler_1981_mention_removed": true,
+          "check_count_description": "37 numerical checks in eight scientific tilt rows; 32 partition/moment/Ward plus five KP acceptance checks"
+        },
+        "preserved_limits": [
+          "Original pilot bytes and numerical script/results unchanged.",
+          "No sampling, new mathematical or numerical tests, chain extension, tuning, or remote posting during note authoring.",
+          "Same-party post hoc deterministic identity checks are distinct from prespecified empirical calibration and independent empirical replication.",
+          "Adverse finite-chain Ward result remains unresolved.",
+          "KP and Brown-Woch full text access limitations and Adler 1988 abstract-only scope are explicit.",
+          "Vercauteren missing-epsilon typo and generator normalization are explicit.",
+          "Runtime session6244 was not stopped or restarted during this task."
+        ],
+        "activity_scope": "Read existing local sources; author requested local Markdown note; repair typography; count words, inspect formatting, and hash input/output bytes only."
+      }
+    }
+  ],
+  "source_review_records": [
+    {
+      "retained_private_record": "protocol-source-claim-map.json",
+      "sha256": "bb69424708680f592a2f74c90b268d2584b370a338fa8db6104fe2b3a4ca404c"
+    },
+    {
+      "retained_private_record": "statistical-grounding.json",
+      "sha256": "81b11d8baf3148fd5ef73ca326fe8ea27428c0f2f684401c96d4231b08333f25"
+    },
+    {
+      "retained_private_record": "sampler-external-source-mapping.json",
+      "sha256": "77da1fea7a2480d326a52974f862f379ae8765ee390fef435e6412bc32bbbdf8"
+    }
+  ],
+  "package_completion": "The four companions absent during the earlier boundary review are now supplied: SAMPLER.md, sources.json, review.json, verification.json. The earlier receipt remains historical and does not claim to have reviewed their later contents.",
+  "preserved_exceptions": [
+    "The Wilson Ward discrepancy remains unresolved.",
+    "No weak-coupling weighted coarse-fibre inequality or continuum mass gap.",
+    "No external Lean build or complete dependency/axiom audit.",
+    "Full-text acquisition failures are explicit in sources.json.",
+    "Only the identified editorial layer/bond amendment follows the earlier strong-coupling manuscript review."
+  ]
+}
