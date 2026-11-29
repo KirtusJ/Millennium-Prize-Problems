@@ -1,0 +1,13 @@
+constrbloch_rig_v2.py; numpy 2.5.3; command: python3 constrbloch_rig_v2.py
+lam=0.5: 16^3 min=0.01461 Lip=23.469 ratio=0.00062
+lam=1.0: 16^3 min=0.02735 Lip=23.469 ratio=0.00117
+lam=2.0: 16^3 min=0.04854 Lip=23.469 ratio=0.00207
+lam=5.0: 16^3 min=0.09096 Lip=23.470 ratio=0.00388
+Q0: reconstruction error 1.24e-14; chosen lam=5.0, Lip=23.4698
+  size=0.39270 cubes=4096 certified=0 min lam_c=0.09142
+  size=0.19635 cubes=32768 certified=0 min lam_c=0.09108
+  size=0.09817 cubes=262144 certified=0 min lam_c=0.09099
+  size=0.04909 cubes=2097152 certified=0 min lam_c=0.09097
+Q1: evaluations=2396160; certified lower bound=inf; all cubes certified: False
+Q0: PASS
+Q1: FAIL

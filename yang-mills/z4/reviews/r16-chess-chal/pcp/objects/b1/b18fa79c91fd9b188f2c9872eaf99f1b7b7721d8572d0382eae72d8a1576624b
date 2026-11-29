@@ -1,0 +1,19 @@
+P3a MET; (2/pi)int_0^pi sin^2=1.0
+P3b argmin=0.187500 MET
+P3c C=19739703.496297; max ratio b/(C beta^4.5 e^-beta eta/2)=1.000000000000004 (at beta=1.0) MET
+P3d eta=0.2 gamma=1 tau=1.0: smallest N=170, smallest even N=170 MET
+P3d eta=0.1 gamma=1 tau=1.0: smallest N=369, smallest even N=370 (measured only)
+P3d eta=0.5 gamma=1 tau=1.0: smallest N=61, smallest even N=62 (measured only)
+  monotone beyond 170: True
+P3e algebra: 3+4.5-2K<0 <=> K>3.75: MET
+P3e numeric: d log(bound)/d log N at K=4, N=1e6 -> -0.5000 (expect about 15/2-2K=-0.5, plus log corrections)
+P3f derived (1+R)=(1+Rsm)(1-pn)^2/(1-p2n) holds in 1000/1000 draws; statement-as-written holds in 0/1000 draws => FAILED (statement inverted under 1+R=Z(2n)/Z(n)^2)
+P3g b0=0: eta=2 min over N in [2,1e12] with beta>=1 of log B4 = 37.320 at N=16 (B4>=1 iff log>=0) MET
+P3g b0=1: eta=2 min over N in [2,1e12] with beta>=1 of log B4 = 30.068 at N=2 (B4>=1 iff log>=0) MET
+P3g b0=2: eta=2 min over N in [2,1e12] with beta>=1 of log B4 = 33.043 at N=2 (B4>=1 iff log>=0) MET
+P3g b0=4: eta=2 min over N in [2,1e12] with beta>=1 of log B4 = 35.829 at N=2 (B4>=1 iff log>=0) MET
+P3g c-scan b0=0: min log B4 over c,N = 37.320
+P3g c-scan b0=2: min log B4 over c,N = 33.043
+  (measured) b0=8: min log B4=37.792
+  (measured) b0=12: min log B4=38.158
+  (measured) b0=20: min log B4=37.169

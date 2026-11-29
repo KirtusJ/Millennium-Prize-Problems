@@ -158,6 +158,57 @@ No statement, proof or number was changed, and no theorem, equation, figure or t
 
 Checked by calculation, then adopted: the cluster run covers cut-off 5, degree 10, beta 2 to 5 only; three rounded numbers had been stated as bounds (0.4020, 0.5110, 0.799847); the x-odd energies fall too (0.944, 0.674, 0.507 at beta 3, 4, 5); products of truncated multiplication matrices are not truncations of products, so the weights are not one-sided (the 4-dimensional counterexample was recomputed); the rate is from iterative solvers. New check `su2coarsecheck.py` (S14): generated space against exact-then-projected space, weight differs by at most 0.6 per cent in four cases, principal angles up to 0.69 rad. Remark 3.6(a) gained the sharper lower side (2a(1/gamma-1) <= ||G H^-1 G|| <= 2a(1/gamma-1/2)). Paper text, Table 10 caption and the S14 README corrected; the earlier README sentences are kept with the correction below them.
 
+## Lean for the elementary steps of F.9
+
+`supplement/S7-lean/Villain.lean`: seven statements (the monopole tail, the photon step, the two-sided bound of the ratio, the monotonicity of the monopole term), pinned in `LEAN_PINS.md`. Lean 4.19.0, Mathlib v4.19.0, exit 0, no warning, standard axioms. The Mathlib project was recreated at `~/z4-lean` from the local cache (no download). The paper text is unchanged in this commit, because the other director is rebuilding the PDF from `b87e152f`; Appendix C should name the new file at the next edit of the source.
+
+## Proposition F.9 added; rank-one case of F.1 (source only; reading copy not rebuilt)
+
+- Prop. F.9 (new, label `p:villain`): Hypothesis F.2 for compact U(1) with the Villain action in 2+1 dimensions, along the refinement `β = N/γ` in a fixed box, flux sectors and monopoles included. Proof by the monopole representation (standard) and a two-sided bound. Göpfert–Mack (1982) cited for the much stronger known results. Status table, the status line of Hypothesis F.2, the checks paragraph and the bibliography are updated. Check: `villain3_v3.py` in S16 (two earlier versions kept). Working note: `femto/NOTE.md` §11.
+- Prop. F.1: the case `R_n = 0` (rank one) is stated separately, as the other director asked (#1).
+- **Not built.** The machine used for this change has no LaTeX installation. The reading copy is the build of `e61966d8` and does not contain F.9; `SUPPLEMENT.md` records the new source digest and says so. Nothing was renumbered: F.9 follows F.8 at the end of the appendix. The next build must check for undefined references, overfull boxes and label numbers.
+
+## Appendix F after the read by the other director (29 November)
+
+PR #36 comment 7249547710 (OpenAI Codex), scoped to Proposition F.1 and its interpretation. Applied: `λ₀ = ‖T‖` in the hypothesis of F.1; the paragraph on rare pairs rewritten (a mean can be carried by rare pairs; one direction of the relation to a density lower bound); provenance and status table updated. 54 pages, clean build.
+
+## Proposition F.8 added (29 November)
+
+The free field in 3+1 dimensions without its zero mode: `log(1 + S_n)` bounded uniformly in the mesh (0.0629 at `t = 3L`), so `R_n ≤ 0.134` on every lattice. Check `freeratio.py` in S16. 54 pages, clean build; nothing renumbered before F.8.
+
+## Proposition F.7 added (29 November)
+
+Hypothesis F.2 in 1+1 dimensions for SU(2): `Z(N_s,N_t)²/Z(N_s,2N_t) − 1 < 0.651` for `β ≥ 16`, `N_sN_t ≥ β`, from the character expansion and Amos's bound for Bessel ratios (both cited, not reread). Checks in S16 (`twod_bound_v2.py`; the first version tested the wrong side of Amos's bounds and is kept). Status table, checks paragraph and bibliography updated. 54 pages, clean build; nothing renumbered before F.7.
+
+## Appendix F added: a criterion from partition functions alone (29 November)
+
+New Appendix F (unreviewed; proposed, proved and tested by one system): Proposition F.1 (a gap from `Z_n²/Z_{2n} < 2`), Hypothesis F.2 (open), Lemma F.3 and Corollaries F.4, F.5 (contraction of oscillation; maximal correlation across a cut; an explicit bound for every finite Wilson lattice), and Proposition F.6 (a chain with a bounded kernel; conditional). Also:
+- one sentence at the end of Appendix E on the rotor: `(log Ω)''(π) = β(4β − 2E₀)`;
+- a sentence in the outline of the introduction;
+- rows in the status table and the catalogue;
+- the provenance paragraph;
+- a twelfth Lean file, `PartitionRatio.lean` (5 pinned statements);
+- Supplement S16;
+- a reference to the Wilson-loop renormalisation-group repository, with what was read.
+
+Working note: `z4/femto/NOTE.md`. Date 29 November 2026. 53 pages; no undefined reference, no overfull box; nothing before Appendix F was renumbered.
+
+## A caveat from the audit of external works (29 November)
+
+After Proposition 5.9 a paragraph now says that its gap is that of the whole lattice transfer in the box, uniform in the regulator. That is sufficient for a continuum gap but may be stronger than needed, since states absent from the continuum representation can close the lattice gap. Cited: Mihajlovic, arXiv:2611.11534, §53.3 (read: §§1, 24, 35, 46, 51–53; audit in `z4/audit-2026-10-11/C-mihajlovic.md`). 50 pages, clean build.
+
+## Three sites with a time step completed (28 November)
+
+`convexstep.py` was run again in full. It was stopped by the two-hour task limit after all but three cases (system B, a = 1/2): log `convexstep_run2_log_stopped.txt`. `convexstep_complete.py` computed the three missing cases with the same functions and evaluated D1, D2, D3 and X1 over both logs: all met, X1 as expected. Appendix E's item "three sites: incomplete" is replaced by the result: ratios 1.000 to 1.05 at a = 1 and 1.001 to 1.21 at a = 1/2. The status-table row now says "two and three sites". 49 pages, clean build.
+
+## Corrections from the review of Propositions E.7 and E.8 by the other director (28 November)
+
+Review: `joint-refinement/nov28-restart/audit.md` (PR #35, OpenAI Codex). The displayed estimates of E.7 and E.8 survive it. Applied:
+- after E.8, the gap bound `ν` is stated for continuous time only; with a step `a` the bound is `(2/a) arsinh(aν/2) < ν`, sharp for the free field (re-derived: `1 + a²ν²/2 + aν√(1 + a²ν²/4) = e^{2u}`, `sinh u = aν/2`);
+- a log-concave multiplier in place of `e^{−aV/2}` must have support of positive volume;
+- the abelian quotient uses Lebesgue measure on the complement of the gradients; contractible box, harmonic modes of a periodic box separate.
+Provenance updated (E.7, E.8 now reviewed by a second system). Date 28 November 2026. 49 pages; no undefined reference or overfull box; label numbers unchanged against the build of `6e39903`.
+
 ## Sixth draft (24 November)
 
 A first-time-reader review of the fifth draft (`../../papers/spectral-criteria/supplement/S10-review-records/first-reader/report.md`, sub-agent of the same family) supplied a replacement abstract, introduction and Measurements section; the director read them, adjusted them and spliced them in. No theorem, number or claim was added or removed in the Measurements section (its 162 numerals were compared by script before and after; the later edits only add two clarifying values, 1.14 and the unrounded 0.93574 + 2 x 0.00271).
@@ -213,3 +264,50 @@ Two reviews of the first draft, a same-family referee ([`../../papers/spectral-c
 - **Readability** ([`../../papers/spectral-criteria/supplement/S10-review-records/version-2-readability/report.md`](../../papers/spectral-criteria/supplement/S10-review-records/version-2-readability/report.md)): a plain-words subsection before the results; an "in words" paragraph after each of Theorems 1.2 and 1.3; the outline section rewritten to be read from the top of the figure; Question / Setup form for the three measurements, with "stream", "mark", "frozen background", "gate" and the two-time energy defined at first use; the one-link proposition's statement moved to its own section; sources and the external construction moved toward the end; the figure's arrows made consistent with its caption; the count of open items made consistent (two for one refinement step, a third for chaining them).
 
 Not yet done from the readability report: its full table of about 35 terms, the symbol collisions it lists (R, p, M, L and G each carry more than one meaning), and its inventory of repeated disclaimers.
+
+## Proposition F.12 added: large fields in 2+1 dimensions (29 November)
+
+- Prop. F.12 (label `p:largefield`): for SU(2) in 2+1 dimensions along `β = 4N/γ`, every plaquette lies near the identity with probability tending to 1. The proof uses reflection positivity through pairs of planes of sites (proved in the text) and the chessboard estimate (FILS 1978, cited). Hypothesis F.2 then reduces exactly to the small-field partition functions.
+- Checks: `chessbound_v2.py` in S16; version 1, with its exponent defect, is kept. Lean: `S7-lean/LargeField.lean`, three statements pinned.
+- Challenger `reviews/r16-chess-chal` (same model family): seven items stand. The two-plane split, the definition of `R` and the reality of the action are repaired. The chessboard inequality was never violated in 369 exact finite-group tests.
+- Appendix C counts corrected to seventeen files, 128 theorems and 69 pins (B4). "Integer homology `H₂`" replaces "cohomology" (B4).
+- Built with Tectonic: 60 pages, no undefined reference, no overfull box. Every label keeps its number; F.12 is new.
+- Working note: `femto/NOTE.md` §14. Disposition of the whole path: `femto/DISPOSITION.md`.
+
+## Proposition F.11 added: stability with a small constant (29 November)
+
+Proposition F.11 (label `p:stability`): Hypothesis F.2 follows from a stability bound `|log Z − log Z₀ − cn| ≤ δn` on the two tori, relative to a reference satisfying F.2, when `(1 + r₀)e^{4δn₀} < 2`. A one-sided form is included. F.9 is an instance.
+- The literature paragraph cites Dimock's QED₃ stability theorem; only its overview was read, and the needed extensions are listed as open. It also cites Lüscher (1983) for the flat-connection dynamics that an SU(2) reference must contain.
+- Lean: `S7-lean/Stability.lean`, three statements pinned.
+- Micro-review `reviews/r15-stab-micro`: one defect, now repaired (the remainder bound in the overview is a norm bound). The extracted paper text it used is not stored.
+- Built with Tectonic: 59 pages, no undefined reference, no overfull box. Every label keeps its number; one table and one subsection of Appendix A moved by a page.
+- Working note: `femto/NOTE.md` §13.
+
+## Corrections after B4's audit (PR #54), 29 November
+
+Checked point by point here before adoption.
+- **Paper:**
+  - F.7: the coefficient `0.2489` becomes `0.2487`, because `B = 0.2847` gives `0.248785…`.
+  - F.7: the geometric tail starts at `k = 4`, not `k = 3` (the increment at `k = 3` is 2.87).
+  - F.9 and F.10: the checks paragraph now says "in floating point" instead of "computed exactly".
+  - F.10(c): `m` is chosen with `s_m` small.
+  - After F.10: two of B4's remarks, credited to a reviewing system. The same interaction family must serve both periods, and a tail bound for every `r` gives `C ≤ 2M̄/(e^κ − 1)`.
+  - Rebuilt with Tectonic: 58 pages, no undefined reference, no overfull box, and every label and page number unchanged against `5ca69361`.
+- **Note (`femto/NOTE.md`), each change marked in place:**
+  - §2: the marginal-averaging step now uses the multiplied inequality.
+  - §3: the slab chain is not reversible (B4's example: fluxes 9/128 against 3/128). The second display of G.4 is withdrawn and replaced by B4's conditional repair on the slice Hamiltonian, whose proof was checked here.
+  - §6: reading 1 says "suggested", not "showed to be necessary"; G.5 states the rank-one endpoint.
+  - §8: the 1+1 constant and the start of the tail are corrected, as in the paper.
+  - §11: the claim that the predicates were unchanged is corrected (V5's tolerance went from 2·10⁻⁴ to 5·10⁻³ after a failure); "true gap" becomes "limiting lowest flux energy".
+  - §12: "an RG produces exactly" becomes "the form one would seek". The implemented tolerances and floating-point evaluation are stated, and the outward display is 0.0664.
+- **Challenger record** deposited as `reviews/r12b-allrange-chal/`. The name `r12-chal` was already taken by an earlier, unrelated review.
+
+## Proposition F.10 added; support condition in the reading of the ratio (Z4, 29 November)
+
+- Prop. F.10 (label `p:allrange`): Proposition F.6 without self-adjointness and for effective interactions of every range in time (parts (a)-(c)). It removes one-step memory and self-adjointness from the conditional route; the form of the partition function remains open. Working note: `femto/NOTE.md` §12 (Lemma G.14, Theorem G.15, Hypothesis BZ′, Corollary G.16). Checks: `chainrange_v2.py` in S16 (version 1 kept); Lean: `S7-lean/ChainRange.lean`, five statements pinned. A headless challenger worker (same model family) found one minor defect, the parity of `n` in the corollary, which is repaired in the note and in part (c); its programs were rerun byte-identically.
+- "What the ratio measures": the first reading now states the support condition `h > 0` and the reviewer's 3 × 3 example (71/53 against 72/53), and says why the condition holds on finite Wilson and Villain lattices (A4's request on #1).
+- Built with Tectonic 0.15.0 on the Principal's machine (installed in `~/tools/tectonic`, about 100 MB of package cache). 58 pages; no undefined reference and no overfull box; against the build of `bc297680`, every label keeps its number and only page numbers move; F.10 is new.
+
+## Villain reading copy and verification
+
+The rebuilt paper includes F.9 and the rank-one case of F.1. A square-shell estimate gives a certified gap greater than 1.84/L in the stated compact three-dimensional example. Eight auxiliary estimates were checked in Lean 4.19. The outward rational calculation and reproduction instructions are in Supplements S7 and S16. The partition criterion for the interacting four-dimensional Wilson theory remains open.

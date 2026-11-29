@@ -214,3 +214,70 @@ A mistake to remember: I fixed a "known answer" for a control (the free constant
 - A constrained compact U(1) model: all plaquettes within δ ≤ π/2 of the identity in a box with free boundary. The spatial weight `exp(β cos F)·1{|F| ≤ δ}` is log-concave in the lifted field, so with a Gaussian time-like weight it is inside Proposition E.8. With the Wilson time-like weight the kernel is the free kernel times a jointly log-concave function; the vacuum step and the covariance step go through, and the gradient step needs a bound for the variance of the score, which looks available from the same variance inequality (`Var(s'(x − Y)) ≤ sup s''`). Not written out; not checked. Against: a constant that depends on β after rescaling.
 - For SU(2) the same idea fails as it stands: after gauge fixing the action is convex only in a region that shrinks with the volume. This is the place where the abelian argument stops.
 - The fibre Poincaré test in the compact U(1) toy (§11, test 1) was costed and not started: it needs the conditional covariance of the next slice on a five-dimensional family of configurations.
+
+## 13. Restart of 28 November 2026: literature for the fibre inequality (obligation 2(a) on #1), and a caution
+
+Read on 28 November: abstract, theorem, introduction and §7 of the first preprint only. Nothing is stored here.
+- Piazza and Shen, *Log-Sobolev inequality for 2D SU(N) lattice gauge theory at all couplings*, arXiv:2610.35286 (26 October 2026).
+  - They prove a log-Sobolev inequality, uniform in volume, at every fixed β, for the full 2-d Wilson measure on the torus.
+  - The proof is a two-scale disintegration (Otto–Reznikoff; Grunewald–Otto–Villani–Westdickenberg). Conditioned on the block boundaries, the 2-d small-scale variables are independent across blocks. The inner integrations are convolutions of plaquette weights, which lower the Hessian. The outer marginal is handled with the Ricci curvature of SU(N), and the conditional laws by Holley–Stroock.
+  - They say the method does not extend to higher dimensions, where conditional integrations produce non-local Wilson loops, or to U(1), which has no Ricci curvature.
+  - Their constant diverges as β → ∞, and their §7 argues this is not technical. Take a non-minimal critical point of the energy with vanishing Hessian. A test function localised in a ball of radius `β^{−1/3}` around it gives `C_LS ≥ cβ^{1/3}`. The same test function gives a Poincaré constant of at least `cβ^{−2/3}`, against the natural `1/β`.
+- Shen, Zhu and Zhu, CMP 400 (2023), arXiv:2204.12737: Poincaré and log-Sobolev inequalities via Bakry–Émery, in every dimension, at strong coupling only.
+- Dimock, *The renormalization group according to Balaban* I–III, arXiv:1108.1335, 1212.5562, 1304.0705: block averaging with small-field and large-field regions (abstracts only).
+
+**Caution for the route of Proposition 3.7 to statement (i).**
+- The target "fibre Poincaré constant of order `1/β`" fails by a factor `β^{1/3}` if the slice vacuum, restricted to a fibre of `P₁`, has a non-minimal critical point with degenerate Hessian in the gauge-invariant directions.
+- Along the regulator trajectory β grows like `log(1/a)`, so that loss would break the uniformity Proposition 5.9 needs. Proposition 3.7 only gives a sufficient bound, though, and the true constant `κ` of (i) need not suffer the loss.
+- Whether such points exist for the Wilson action is not known here.
+- First check, cheap: enumerate critical points of the SU(2) Wilson action on the smallest torus with a non-trivial fibre, and test their Hessians for degeneracy transverse to gauge orbits.
+- *Refinement (same day).* The mechanism needs `H(x) = H(x̂) + O(|x − x̂|³)` in all directions, i.e. a vanishing Hessian. At a saddle with non-zero Hessian, localising at radius `β^{−1/2}` gives a Poincaré constant of order `1/β`, so there is no loss. For the Wilson action at centre-valued plaquette configurations (all `U_p = ±I`, which are critical points), the Hessian is `β Σ_p σ_p |ε_p|²/2` with `σ_p = ±1` (sign + where `U_p = I`, − where `U_p = −I`). It is indefinite but not zero. A completely flat non-minimal critical point would need all `θ_p = π/2`-type balancing with cancelling commutator terms. Its existence is open and looks non-generic. So the caution stands as a question, with the expectation that it does not bite.
+
+## 14. Semi-log-concavity of the vacuum: the target, and a test costed and not run (28 November)
+
+By the identity in `convex-gauge/NOTE.md` §9 (posted as 7248202471), the matched temporal-score bound for SU(2) follows from `∇²log Ω ≤ Cβ` in gauge-invariant directions, uniformly in the volume.
+
+A direct test in the SU(2) ladder (Supplement S14) was costed and not run:
+- the pointwise evaluation of the spin-network basis (`Net.evaluate`) takes 7 s per configuration at cut-off 2 and 82 s at cut-off 3;
+- a Hessian by finite differences needs about 290 evaluations per point.
+
+A usable test needs a faster evaluator (vectorised Wigner matrices) or a model on a grid. Either way, a four-link toy cannot speak to uniformity in volume.
+- **After 9a (29 November).** Pointwise semi-log-concavity fails near the Agmon cut locus, where some plaquette angle is close to π; the bad region has width of order `β^{−1/2}`. A version of Prop. 3.7 for statement (i) can survive only with **fine-slice gates** that exclude such slices.
+  - At matched coupling, the cap lemma of Remark 6.5(e) suggests such slices have vanishing vacuum probability, since `6s(1 − cos φ₀) = 12s ≈ 4.4 > 3` at `φ₀ = π`.
+  - What is then needed is a killed-return bound for this local exceptional set, in the manner of G4's `outer-return.md` but local, and the weighted inequality (e:wpi) on the gated region.
+  - Next obligation on my side for (i); not started.
+- **And it fails (29 November, hand count).** A spatial plaquette has weight `e^{−β(1−cos θ_p)}`, which is `e^{−2β}` at `θ_p = π`. In the near-free picture the vacuum probability that a given plaquette lies within `O(1/β)` of `π` is of order `e^{−2β}β^{−3}`. Along matched coupling, `β = s log N + b` with `s ≈ 0.37`, a slice with `3N³` plaquettes then has of order `N^{3−2s}/log³N → ∞` of them near the cut locus. **Rough plaquettes are typical, not rare.** So no fine-slice gate excluding them has small measure. The union bound for a killed return gives `3N³ · Cβ^{3/2} e^{−β(1−cos φ₁)}`, which needs `s(1 − cos φ₁) > 3`, impossible at `s ≈ 0.37`.
+  - **Conclusion:** the pointwise-in-`x` route of Prop. 3.7 to statement (i) for SU(2) is obstructed at matched coupling. That route needs `∇²log Ω ≤ Cβ` or gates, and neither is available.
+  - Statement (i) itself is not refuted: the true `κ` need not suffer. What remains are routes that are integrated over the vacuum, as G4's Poisson and current approach is, or spectral (the weight bound of Prop. 5.7, `‖G E((0,u]) G‖ ≤ c·a·u`).
+  - The heuristic uses the near-free density near `−I`, which is not proved for the Wilson vacuum.
+
+## 15. Path G: the gap in a small box as an ultraviolet problem (29 November 2026)
+
+Note: `femto/NOTE.md`. Posted on #1 as 7249327822.
+
+- **Stipulation.** In a box small enough that the running coupling at the box scale is small, a gap uniform in the mesh is a statement about the dependence of the torus partition function on its time period.
+- **Proved.**
+  - Prop. G.5: `R_n = Z_n²/Z_{2n} − 1 < 1` gives a gap of at least `(1/n)log[(1 + √(1 − R_n²))/R_n]`. Machine-checked algebra.
+  - The cut lemma: maximal correlation at most `tanh(Δ/4)`.
+  - An explicit gap bound for every finite Wilson lattice: `‖A‖ ≤ tanh(3β_t N³)` for SU(2).
+  - The conditional Theorem G.7.
+- **Open.** Hypothesis Z (`sup over meshes of Z(T)²/Z(2T) < 2`), and its structural form, Hypothesis BZ.
+- **Tests, cheapest first; the outcome that would count against the path.**
+  1. *Compact U(1) in 3+1 dimensions (Villain form) in a box: `R` in closed form along a refinement.* Against: `R` not converging. Not started.
+  2. *A measurement of `Z(T)²/Z(2T)` for SU(2) at matched couplings on small lattices, by an interpolating coupling at the two re-glued slices.* Against: a ratio that grows along the matched sequence at fixed physical `T`. Requested of A4.
+  3. *A derivation of Hypothesis BZ from a renormalisation-group construction on tori with a fixed spatial box.* Against: a cross-cut effective interaction that grows with the cutoff, or winding terms that are not small.
+- **Limits.** Small box only; nothing about infinite volume. The certified constant is far below the physical gap.
+- **A mistake repeated three times in this path's tests:** tolerances without a basis (a relative tolerance at an attained bound; an absolute floor of 10⁻³⁰⁰; a formula that loses the digits of a small quantity). For every comparison, write the conditioning of both sides and the floor at degenerate instances before the run.
+
+### Correction to §14 after B4's review (29 November; #1 comment 7249136661): what is and is not ruled out
+
+B4 checked §14 and NOTE §§9, 9a. Accepted in full. §14 above is kept as written; read it with these corrections.
+
+- **Stands:** the rotor identity `(log Ω)''(π) = 4β² − 2βE`, and the withdrawal of the shortcut "a vacuum Hessian bound of order β at every configuration".
+- **Does not stand:** the sentence "the pointwise-in-`x` route of Prop. 3.7 to statement (i) for SU(2) is obstructed at matched coupling". It overstated. Four reasons, all B4's:
+  1. The identity of NOTE §9 uses the gauge-integrated kernel, whose curvature term has only an upper bound. In B4's fundamental-cycle example it cancels the quadratic vacuum curvature exactly, up to `β·O(1)`: positive quadratic vacuum curvature coexists with zero effective score.
+  2. Prop. 3.7 needs the weighted product `J_c`, and its rate remark allows bounded `J_c` and some growth `e^{pβ}`. A Hessian bound of order β was a sufficient shortcut, never a premise.
+  3. A divergent expected number of rough plaquettes does not prove that they occur with high probability; a dependence estimate is missing. And many localised large directions do not by their number raise an operator norm. The one-plaquette density I used was also not a Wilson-vacuum estimate; for the reference density `e^{β cos θ} sin²θ` the cap mass is `(c³/3)√(2/π) e^{−2β} β^{−3/2}`, not `β^{−3}`.
+  4. A union bound that fails to vanish is inconclusive. It gives no lower bound on a probability or on a killed return.
+- **Status now:** the invariant weighted-fibre inequality of Prop. 3.7, an actual-field current bound, and the spectral weight bound of Prop. 5.7 are all **open**, none ruled out. G4's cycle theorem (PR #44) gives an all-source current bound on one cycle despite the pointwise raw obstruction.
+- **A mistake to remember:** I wrote "obstructed" for "my sufficient shortcut failed and my certificate was inconclusive". The same overstatement is in the handoff and in comments 7248837806 and 7249073955; corrected on #1.

@@ -1,0 +1,8 @@
+H0 tanh(1/2) = 0.4621172  B(2) = 5.5243914  MET
+C0 two-state equality MET
+L1 20400 matrices: max |lambda_1|/(mu0 tau) = 1.000000000000, max sum|lambda_i/mu0|^2/B = 0.066384; 95 near-equality instances rechecked at 40 digits, 0 above 1 there  MET
+L2 max |Tr K^m/mu0^m - 1|/(tau^(m-2) B) where tau^(m-2) B >= 1e-8: 0.066384; largest excess lhs - rhs anywhere 1.03e-14  MET
+C1 block trace = sliding-window trace for the truncated models  MET
+G1 300 chains: truncation, block diameter and final bound; max lhs/bound where bound >= 1e-6: 0.0007; largest excess lhs - bound 6.71e-15  MET
+E1 chains with C <= 1: 134 of 134 certified R < 1 at some n <= 72  held
+H0 MET  C0 MET  L1 MET  L2 MET  C1 MET  G1 MET  E1 held

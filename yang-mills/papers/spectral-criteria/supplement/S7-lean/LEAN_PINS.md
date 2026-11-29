@@ -185,3 +185,72 @@ Proposition 5.7 now has a sharper statement and a direct proof (from a reviewer)
 | `WeightStep.direct` | `bfdd4410038991996c009867fe26cabdf6c21649094c230981ef72704d75eb11` | exit 0 | exit 1 |
 
 Totals: eleven files, 97 theorems, 38 pinned.
+
+## PartitionRatio.lean (29 November 2026)
+
+The algebra of the appendix "A criterion from partition functions alone": the two inequalities in the proof of the lemma on the contraction of oscillation (`tv_core`, `abs_chord`), and the proposition on two partition functions from its three spectral inputs (`ratio_two`, `ratio_two_solved`, `ratio_k`). File SHA-256 `1606ec9d4aec84f961a683907952adfc361ef71ed0a7dab4cca6d6327bfaf4cc`. Lean 4.19.0, Mathlib v4.19.0: exit 0, no `sorry`, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `PartitionRatio.tv_core` | `4554f17502f006bde3800e8e866a92d1c86713589897d847e18afad6a8bc8aae` | exit 0 | exit 1 |
+| `PartitionRatio.abs_chord` | `90a7e07b5fd98d4b4ed736b9e69ad0cd327d67e0bbd56426e862307d425b4ef0` | exit 0 | exit 1 |
+| `PartitionRatio.ratio_two` | `56cebb35a5a540568bbf3cbfa52813f3685a25a2fb3cd508512ce63856f0c4a7` | exit 0 | exit 1 |
+| `PartitionRatio.ratio_two_solved` | `9582e20647db43a2500e637d5b7993cff4fd42fc3bf1f04a04e56a168008907e` | exit 0 | exit 1 |
+| `PartitionRatio.ratio_k` | `2ab24932185864d47aeff3a4d4b311d8bfaa0e4ee704ee398d82c52b18b1cd41` | exit 0 | exit 1 |
+
+The elementary steps of the proposition on compact U(1) with the Villain action in 2+1 dimensions (Proposition F.9): the monopole tail (`sq_sub_one_ge`, `term_le`, `tail_le`, partial sums), the photon step (`log_coth_le`), the two-sided bound of the ratio (`ratio_sandwich`), and the monotonicity of the monopole term (`cube_exp_antitone`, `denom_antitone`). Not formalised: the monopole representation, the lattice-sum identity for the photons, and the concavity bound for arsinh. Lean 4.19.0, Mathlib v4.19.0; `lake env lean Villain.lean`, exit 0, no warning; axioms in `Villain.axioms.txt` (`propext`, `Classical.choice`, `Quot.sound`). Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `Villain.sq_sub_one_ge` | `271d80c7c4bb777d3ad3fabf9f3bc7e26f0eef8fcb50b4ffd46944e8bfa9c2b4` | exit 0 | exit 1 |
+| `Villain.term_le` | `d4efc858924abd8ddfea0f987d0fc192ec4e7192647e7ca3c4257d6470825cb4` | exit 0 | exit 1 |
+| `Villain.tail_le` | `36a293645a6f63e556fd16bd4bcda3233d577aca87faf8d8eee17782c8277d6f` | exit 0 | exit 1 |
+| `Villain.log_coth_le` | `0d3d091617539bb2ddc3e6473f436cbb5378b36d11eff67806c2a3661d4e483b` | exit 0 | exit 1 |
+| `Villain.ratio_sandwich` | `35c7e4373083f4b082bc4c6bf3aefbe34a963e67006d599915f824bb85996790` | exit 0 | exit 1 |
+| `Villain.cube_exp_antitone` | `9aac66360b32a6d41545c9164aee65c462e6748d5dea9a1f768ad757fabc4ecf` | exit 0 | exit 1 |
+| `Villain.denom_antitone` | `c7c155489dd8ce29f316cbbd9c53fd12cfb2453d54b972286b731529250e8373` | exit 0 | exit 1 |
+
+Totals at this revision: thirteen files, 109 theorems, 50 pinned.
+
+## Compact Villain refinement
+
+The eight scalar declarations in `VillainRefinement.lean` compiled with Lean 4.19.0 and Mathlib v4.19.0. The compiler printed only the usual axioms and emitted no warnings. A doubled dispersion constant and an inflated charge cost each failed compilation. The analytic duality and transfer arguments are in Appendix F. [Replay instructions](REPLAY.md) · [Compiler and rational checks](../S16-partition-ratio/villain3_verification.json)
+
+| Theorem | SHA-256 of the statement | Correct pin | Altered pin |
+|---|---|---|---|
+| `VillainRefinement.arsinh_chord` | `2289fc61d2d9f4e6946a1b5c88e757e6d6e7b894e8d6c83cc15a18a91517cbdd` | exit 0 | exit 1 |
+| `VillainRefinement.sine_coordinate` | `c743a5040234da72d50c132280db55a711ea86b4237c179ca2f6648ee536613d` | exit 0 | exit 1 |
+| `VillainRefinement.photon_mode` | `6fabf03e082604e2d96e11c152a99ba7c38fea18cb4ac2cb2f5acb64e1698605` | exit 0 | exit 1 |
+| `VillainRefinement.photon_log` | `90c38af773efaf8b297b9b45b3ec007af2de18181645cc868c2473989f382c01` | exit 0 | exit 1 |
+| `VillainRefinement.photon_shell_series` | `c34d7813f3d614b4da55cb836f0c532965078f3b865d4b9e4cee8eaa1ff203f1` | exit 0 | exit 1 |
+| `VillainRefinement.shell_count` | `0e9b4cdefad699f0d55f2ab574132abd8449c0908403188a9ac9278dacb9fa86` | exit 0 | exit 1 |
+| `VillainRefinement.charge_tail` | `f029fa17b0d8d16f3a9212dc214e70f41c844fbb8aa80442322e8d416888fe3c` | exit 0 | exit 1 |
+| `VillainRefinement.monopole_tail` | `5e53367382b23e1f05f66184a92d5105eef7ac3c7b4021903604a29e2e3e0272` | exit 0 | exit 1 |
+
+The algebra of Proposition F.10 (effective interactions of every range): the variance of a bounded variable with mean one in finite form (`var_le`), the tail of the trace (`tail_le`), the ratio of the block chain (`ratio_le`), the truncation step (`trunc_le`) and the last step of the contraction argument (`contraction_step`). Not formalised: Jentzsch's theorem, Weyl's inequality, Lidskii's theorem and the measure theory. Lean 4.19.0, Mathlib v4.19.0; `lake env lean ChainRange.lean`, exit 0, no warning; axioms in `ChainRange.axioms.txt` (`propext`, `Classical.choice`, `Quot.sound`). Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `ChainRange.var_le` | `2b9bc92b2ace520ee451b27329e31fccc496a733530c8824fdbbd24ed4de90c0` | exit 0 | exit 1 |
+| `ChainRange.tail_le` | `97c7bbb1d55b1f13a40a08976861dab125e6a2fceaf4f24bdc75866d155b3b16` | exit 0 | exit 1 |
+| `ChainRange.ratio_le` | `bdcd7a5549dca215d5c5cc505008ebcfd68f502f84e22a29ec4a5a234a069e04` | exit 0 | exit 1 |
+| `ChainRange.trunc_le` | `204c2ffdc4929bd7901f5082ab1a82c02ae808c7d04050c9ca7ef955a775de0b` | exit 0 | exit 1 |
+| `ChainRange.contraction_step` | `2b276638321c8728a1ec7b1e0cf395caf45d30d41d3b0256b05229c5a09a1ce6` | exit 0 | exit 1 |
+
+The algebra of Proposition F.11 (stability with a small constant): the two-sided form (`ratio_shift`), the criterion below 2 (`criterion`) and the one-sided form (`one_sided`). Lean 4.19.0, Mathlib v4.19.0; `lake env lean Stability.lean`, exit 0, no warning; axioms in `Stability.axioms.txt` (`propext`, `Classical.choice`, `Quot.sound`). Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `Stability.ratio_shift` | `1bce5aff0f27f98d29925d3fbbace06a2d503a6b1752ca368ad439b02d5a1f28` | exit 0 | exit 1 |
+| `Stability.criterion` | `f63222d4ab5c17cdd64f98cc9525c3b8a74fa4b27b93c76dd2fc221ae706500b` | exit 0 | exit 1 |
+| `Stability.one_sided` | `e07385d95e5a4bcd2eb7b1552233f79a5760ae366ed30aeb855dd22af5521915` | exit 0 | exit 1 |
+
+The algebra of Proposition F.12 (large fields in 2+1 dimensions): the identity between the ratio and its small-field part (`ratio_identity`), its two-sided consequence (`ratio_bounds`) and the arithmetic of the plaquette bound (`eight_rho`). Lean 4.19.0, Mathlib v4.19.0; `lake env lean LargeField.lean`, exit 0, no warning; axioms in `LargeField.axioms.txt`. Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `LargeField.ratio_identity` | `c526d8145e6f7806324a83b0e636af26766e225ae2672d3819a1c109646039de` | exit 0 | exit 1 |
+| `LargeField.ratio_bounds` | `539319c2786b66ec60caa758eedb80ee1342f05abe0f159422984ed5d30cc287` | exit 0 | exit 1 |
+| `LargeField.eight_rho` | `fcc814fab940de94e62f424fe06e6d8383ea488a4354e51f0b253f5630ba4d17` | exit 0 | exit 1 |
+
+Totals across S7 are seventeen proof files, 128 declarations and 69 statement pins.

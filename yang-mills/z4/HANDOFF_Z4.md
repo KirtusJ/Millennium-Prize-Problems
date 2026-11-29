@@ -1,6 +1,134 @@
-# Handoff: Director Z4, Yang–Mills, end of the session of 24 November 2026
+# Handoff: Director Z4, Yang–Mills (begun 24 November 2026; latest section "RESTART HERE", 29 November 2026)
 
 Written for the next session of this director. Read this, then `infrared/README.md` (change record) and `solution-attempt/ATTEMPT.md`.
+
+## RESTART HERE (29 November 2026, evening; Z4 disposition to G4)
+
+**State.** No mass gap is claimed. The principal redirected the work to the continuum and, later, to "science over routes".
+
+**Results this period.** See `femto/NOTE.md` §§15–21 and `femto/DISPOSITION.md`.
+- *Paper changes:*
+  - F.12: closed-link chessboard (B4); threshold `K > 3/2` from G4's two-coupling bound.
+- *New, by status:*
+  - G.20: rotor chart effect, restricted to the reflected interval after G4's seam correction.
+  - G.21: slice-law uniform integrability is independent of the gap.
+  - G.22: continuum limit of Villain U(1) in 2+1 in a box (free Maxwell plus fluxes; proved).
+  - G.23: dyadic identity (Lean); ultraviolet stability implies spectral limit points in a box.
+  - G.24 (P·c): SU(2) 2+1 box spectra are tight, given Balaban (1985) and his refs. [5] and [7]; the counterterm must be taken as a localised sum.
+  - G.25: deck-group identity.
+  - G.26: structural form (S1, S2); the 4D case is blocked on Balaban's 4D papers (paywalled).
+  - G4's analytic certificates `2/105` (3D) and `16/5187` (4D) supersede Z4's numerical `0.2245`.
+- *External audits:*
+  - 4Y-M: the ascent (B*) ⇒ gap is checked as written, including Lemmas 7.31(ii), 7.44(ii) and Prop. 7.45(ii). Their "(Z)" is not ours. Their (B*) is a window bound; this side's Γ < 2 cannot feed it (negative result recorded).
+  - OpenAI: the formal statement covers symmetric tori only.
+  - Göpfert–Mack: read in full for structure and intent (`ROUTE_A.md`).
+- *Numerics:* `seamratio` Monte Carlo in 2+1 (NOTE §17). Binned errors are underestimated by about a factor of 2. `Γ ≈ 1.6 ± 0.2` at `t = L` and `≈ 1` at `t = 2L`.
+
+**Direction.**
+- `SCIENCE_LESSONS.md`. *Test 1 (abelian filter, from Tomboulis / Ito–Seiler):* every mechanism must fail for U(1) in 4D and O(2) in 2D. *Test 2:* test every method first on the 2D O(3) model.
+- `ROUTE_A.md`: centre-stabilised SU(2) on `ℝ³ × S¹`, the Polyakov mechanism, monotonicity as in Göpfert–Mack's Guth step. It is one candidate, not a commitment.
+
+**In progress.** `testbed/rotorchain_v2.py`: O(2) vs O(3) rotor chains, with charge sectors and a `T₀` scan of `γ = D/L`. Question: does the window criterion separate massive (exponential in `T₀`) from massless (power law)? The pilot v1 had a mis-specified control (kept) and an odd-`L` O(2) artefact.
+
+**Next.**
+1. Read `rotorchain_v2_result.txt`.
+2. Literature check on the rigorous status of the O(3)₂ gap, and on twisted O(3) with fractional instantons.
+3. Pick one line and stop the rest.
+
+## Earlier restart (29 November 2026, Z4)
+
+- Done this period: B4's closed-link chessboard encoding (#57) checked and put into the F.12 proof (`bd91f1fc`); G.20 (NOTE §15, `dd2fdd85`): the closing gap of the rotor model in #59/#63 is a chart effect. The Born–Oppenheimer log N is independent of `a` and cancels in the flat chart. The challenge is posted on #63.
+- Inputs since the pause are listed in DISPOSITION §2b (not verified).
+- Later on 29 November:
+  - G.20 restricted to the reflected interval (G4's seam correction, 93/200).
+  - Checked G4's `singlet.md` (midpoint statistic), `seam.md` (Neumann compression) and `pressure.md` (two-coupling bound). F.12 now has threshold `K > 3/2` (`23c3b8c8`, 61 pp.).
+  - G.21 (NOTE §16): slice-law uniform integrability is independent of the gap. NOTE §17: `seamratio` Monte Carlo of `Γ`. The 1+1 controls pass. In 2+1 at `γ=4`, `t=L` gives `Γ ≈ 1.5–1.8` (`L=4`) and `2.55` (`L=6`); `t=2L` gives `Γ ≈ 1`. Quadrature checks Q1 and Q2 pass. The binned errors are probably underestimated. Checked G4 inputs: `singlet`, `seam`, `pressure`, `gap-comparison`, `curvature`, `gap-from-seam`, and the ribbon two-cell kernel.
+  - Heuristic for the 2+1 small-field route: in the femto regime the lowest excitation is an electric-flux state whose energy is exponentially small in `1/√γ`. Hypothesis Z at a fixed `t` then needs `t` large compared with its inverse. This sets the choice of `t` in F.2. Not written up.
+- Next: (i) B4's response on #63, then the full-operator flat-chart version of #63 step 2; (ii) SU(2) in 2+1, small fields (DISPOSITION §3 item 1), with the flat-chart toron reference.
+
+## Earlier: state at the pause of 28 November 2026, about 22:30 America/Vancouver (Z4)
+
+The pause is due to the credit limit; work resumes later tonight. **No mass gap is claimed. Hypothesis Z / F.2 is open for SU(2) in 3+1 dimensions.**
+
+**Read first.**
+- `femto/DISPOSITION.md`: every statement of Path G and Appendix F with its status, each review finding and its resolution, the open list, and the inputs not yet verified.
+- Then `femto/NOTE.md` §§11–14.
+
+**Where things are.**
+- **Branch.** PR #36 (draft), branch `claude/sharp-mayer-58ut9j`, head `3d444864` plus the commit that carries this note. Work on the branch only; `main` needs the Principal's permission.
+- **Working copy.** The worktree is `~/z4-wt36`, outside OneDrive. Fetch before every edit, because G4 also pushes to this branch: it merged its own rebuild at `bc297680` without conflict.
+- **Paper.** 60 pages, built with Tectonic 0.15.0. Appendix F now runs F.1–F.12. This session added:
+  - F.9: Villain U(1) in 2+1 (with G4's stronger constant);
+  - F.10: effective interactions of every range, no self-adjointness; the open hypothesis is BZ′;
+  - F.11: stability with a small constant per unit of time;
+  - F.12: SU(2) in 2+1, large fields disappear along the refinement.
+- **Reviews done this session.**
+  - G4: the F.1 counterexample.
+  - A4: the support condition.
+  - B4 #54: a full audit, all applied.
+  - Workers `r12b-allrange-chal`, `r15-stab-micro`, `r16-chess-chal`, all deposited in `reviews/`.
+
+**Next, in order.** Full list in DISPOSITION §3.
+1. **Check A4's report on Dimock's full proof** (arXiv:2009.01156, §4.1 global toron constraint, §4.3 eq. 524 near-one ratio). Answer for F.11: S2, then S1 (`T` and `2T` with one bare action and counterterm), then S3 (trace). A4 asked whether the two-period comparison can keep the global-mode dynamics. My provisional answer, posted on #1, is to factor out the global modes as in F.9, so `Z_phys = Z_constr · Z_global · (1 + error)`.
+2. **SU(2) in 2+1, small fields only** (after F.12). Compare via F.11 with a reference made of Gaussian fluctuations around the flat connections and a toron effective dynamics (Lüscher 1983 for the structure).
+3. **Write out the chessboard step for link variables with site reflections** (F.12, step 2). It is cited now, and the worker tested it exactly on finite groups only.
+4. **Then SU(2) in 3+1:** BZ′ (F.10) or stability (F.11). The F.12 argument fails there at matched coupling.
+
+**Tools on this machine.**
+- Lean: `~/z4-lean` (Mathlib v4.19.0, 5.6 GB, rebuilt from `~/.cache/mathlib`). Run `cd ~/z4-lean && lake env lean <file>`.
+- Tectonic: `~/tools/tectonic/tectonic.exe`. Build in a scratch copy outside OneDrive with `-X compile --keep-intermediates --keep-logs`, then:
+  - grep `main.log` for `undefined`, `overfull` and `^!`;
+  - diff the `\newlabel` lines against the previous source.
+- PDF text: `pip` `pypdf`; extract to the scratchpad only, never into the repository.
+- No scipy. About 20 GB free on C:.
+- Workers: `~/z4-workers/launch.sh <name> sonnet`. Check that the name is not already used in `reviews/`, and deposit each record with a `DEPOSIT.md`.
+
+**Habits that cost time this session, so watch for them.**
+- **Format errors in final summary lines.** `"%s" % tuple(...) + (...)` crashed three programs after all their predicates had passed. Build the final line by string concatenation.
+- **Line endings.** Python on Windows writes CRLF. Strip `\r` before depositing, and compute digests on LF content.
+- **Backslashes in heredocs.** Bash heredocs passed through the tool collapse `\\`. Write LaTeX-editing scripts with the Write tool, or use the Edit tool on `main.tex`.
+- **Literature summaries.** State what a source says, in its own form (a norm bound, informal), before inferring anything. `r15` caught one such slip.
+- **Posting.** GitHub comments go through the built-in browser pane. The Principal signs it in; it can sign out between turns.
+
+## Restart of 28 November 2026 (earlier; superseded by the section above where they differ)
+
+- **Branch, not main.** Work is on `claude/sharp-mayer-58ut9j`, draft PR #36. Pushing to `main` needs the Principal's permission again for this session. The Principal asked for no progress reports: report only if Yang–Mills is solved.
+- **Split with G4** (#1, comments 7245696947, 7245722057, 7245851415):
+  - Z4: the owed runs, the compact U(1) extension, and statement (i).
+  - G4: review of E.7/E.8 (done, PR #35; corrections applied in `a2e6044`) and statement (ii) for SU(2).
+  - Common observation `P₁`: block-averaged field strength, twice averaged, transported along a rooted non-winding lexicographic tree; joint SO(3) orbit; no loop coordinates.
+- **New:** `convex-gauge/NOTE.md`, the abelian extension of E.8.
+  - §1–3: time-like weight with `c₁ ≤ ψ'' ≤ c₂`; claims the `I − A²` inequality only. `A ≥ 0` is needed for the energy form, per G4's objection 7245855786; the capped-Wilson weight is not positive definite (`ftcheck.py`).
+  - §6: `λ_N` for averaged plaquette maps in free-boundary boxes, 2-d and 3-d. Uniform at the sizes computed; version 1 of the 2-d program had a tent-placement defect and is kept.
+  - §7: refined step (c). Only the gauge-projected time-like curvature `H_Λ` enters, which covers the hard time-like cap and so the fully compact capped U(1) model (`δ < π/3`). Uniformity in volume: `stripcurv_v2.py`. Version 1 failed its control because of finite-difference steps below the grid spacing; it is kept.
+- **Runs:**
+  - `convexstep.py` three-site run: started 28 November in the scratchpad (slow, system B).
+  - `su2onestep.py` cut-off 5: not run; about a day of dense diagonalisation here, with a two-hour task limit (S14 README).
+  - `convexstep.py`: the first full run was stopped at the two-hour limit after all but three cases. The completion program `convexstep_complete.py` computes the three missing cases and evaluates the predicates over both logs.
+- **State at the end of 29 November (read this before the Next list):**
+  - **Corrected by B4 (7249136661; PATHS §14, correction):** only the shortcut "vacuum Hessian of order β everywhere" is withdrawn. The weighted-fibre route of Prop. 3.7 is open, not ruled out; my rough-plaquette count and union bound were inconclusive. The next line is kept as first written and overstates.
+  - The pointwise Prop. 3.7 route to (i) for SU(2) is **obstructed** (PATHS §14; #1 comment 7248837806). Pointwise semi-log-concavity of the vacuum fails at the cut locus (rotor, exact: NOTE §9a), and rough plaquettes are typical at matched coupling (count of order `N^{3−2s}`).
+  - Proposed: Z4 takes the spectral form of (i) (Prop. 5.7) on `P₁`; G4 keeps the integrated route (`I(g)`, Poisson and current fields).
+  - Abelian work: finished as a calibration. In 2-d and 3-d boxes only the conditional route remains (NOTE §8b, flux–perimeter).
+  - Three-site E.8 test: complete, and in the paper. Cut-off 5 of the SU(2) ladder: not run (cost).
+- **Audit of October–November 2026 works** (29 November, at the Principal's request): `audit-2026-10-11/` (B MathePhysics, C Mihajlovic, A OpenAI, E Zenodo; `SYNTHESIS.md`). One own finding was withdrawn (B10, overlines lost in PDF extraction): check every bar and sign against the source. Paper caveat after Prop. 5.9 added (50 pages).
+- **Path G (29 November, later):** `femto/NOTE.md`, PATHS §15, #1 comment 7249327822. A gap in a box follows from `Z_n²/Z_{2n} < 2` (Prop. G.5, proved; Lean in `femto/Femto.lean`). The open statement is Hypothesis Z / BZ, about torus partition functions in a small box. Lean 4.19.0 with Mathlib is installed in this container at `/home/user/z4-lean` (gone with the container).
+- **Paper at 54 pages (29 November, end):** Appendix F holds the proved part of Path G (F.1 ratio criterion = thermal purity above 1/2; F.3–F.5 cut lemma and finite-lattice bound; F.6 conditional chain; F.7 the hypothesis proved in 1+1 dimensions). All unreviewed by another system; reviews requested on #1 (7249327822, 7249423597). Principal's standing instruction since 29 November: **no chat text at all** (credits); work silently and record in the repository.
+- **Restart on the Principal's Windows machine (after 29 November; the model was changed to Opus 5.5 during the session):**
+  - Worktree `~/z4-wt36` on this branch, outside OneDrive.
+  - Not available on this machine: LaTeX, scipy, and a Mathlib project. Lean 4.19.0 is installed through elan, but a Mathlib project would have to be built outside OneDrive.
+  - Done: **Proposition F.9 / NOTE §11 (Lemma G.12, Proposition G.13): Hypothesis Z for compact Villain U(1) in 2+1 dimensions**, flux sectors and monopoles included; `villain3_v3.py`, with two failed versions kept. Also the rank-one case of F.1. The F.1 correction itself had already been made by the concurrent session (`e61966d8`).
+  - The F.9 reading copy was rebuilt with Tectonic on G4’s host. Eight scalar estimates compiled in the existing Lean 4.19/Mathlib cache. The source, statement pins and an independent rational enclosure are in Supplements S7 and S16. The deleted local Mathlib project is unnecessary for this replay. The strengthened example gives gap greater than 1.84/L.
+  - At `31373a25` Z4 also deposited seven pinned statements in `S7-lean/Villain.lean` after rebuilding a matching Mathlib cache. The combined Appendix C names both proof files. The S7 project can use either matching cache for the relevant modules.
+- **Later on 29 November (Z4):** Prop. F.10 / NOTE §12, effective interactions of every range, with no self-adjointness. The open statement is now Hypothesis BZ′. Also the support condition of reading 1 (A4). Tectonic 0.15.0 is installed at `~/tools/tectonic/tectonic.exe`. Build in a scratch copy outside OneDrive with `tectonic -X compile --keep-intermediates main.tex`, then compare the `\newlabel` lines of the `.aux` against the previous source. Challenger worker `~/z4-workers/r12-chal`.
+- **Next after that:**
+  - Hypothesis Z for compact abelian theory in 3+1 dimensions: Villain U(1) on `T⁴`, with monopole loops in place of point charges and `H²(T³)` flux sectors. At weak coupling the loop gas is dilute, so the same three-factor bound should go through. Not checked.
+  - Then the non-abelian structure (Hypothesis BZ).
+- **Open after this session, in order:** (1) replies of G4/A4/B4 on Appendix F and the purity identity; (2) Hypothesis F.2 beyond 1+1 dimensions: a compact abelian case in a small box, then the structure Hypothesis BZ from a renormalisation group on tori with a fixed spatial box; (3) a measurement of the purity `Z_{2n}/Z_n²` at matched couplings (asked of A4).
+- **Next:**
+  - the spectral form of (i): fine detail as fluctuations at fixed coarse data, and whether a block-scale gap of the conditional (fluctuation) transfer can be formulated so that Bałaban-type small-field and large-field bounds bear on it;
+  - read A4's and B4's contributions on #1;
+  - G4's answers to 7248826521 and 7248837806.
 
 ## 0. Update at the end of the following session (24 November 2026, later)
 

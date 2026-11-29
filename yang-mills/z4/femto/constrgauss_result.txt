@@ -1,0 +1,17 @@
+constrgauss.py; numpy 2.5.3; command: python3 constrgauss.py
+K0: unconstrained kernel dim on 4x4x4 = 66; expected V + 2 = 66
+  N=4 T=2: links=96 constraints=40 rank=40 dimS=56 min eig=0.224528 max=10.9858
+  N=4 T=4: links=192 constraints=80 rank=80 dimS=112 min eig=0.224528 max=10.9858
+  N=4 T=6: links=288 constraints=120 rank=120 dimS=168 min eig=0.224528 max=10.9858
+  N=4 T=8: links=384 constraints=160 rank=160 dimS=224 min eig=0.224528 max=10.9858
+  N=4 T=12: links=576 constraints=240 rank=240 dimS=336 min eig=0.224528 max=10.9858
+  N=4 T=16: links=768 constraints=320 rank=320 dimS=448 min eig=0.224528 max=10.9858
+G(2) = -1.550546e+00
+G(4) = +3.771646e-01
+G(6) = -5.359948e-02
+G(8) = +9.249603e-03
+min eigenvalues over T: ['0.22453', '0.22453', '0.22453', '0.22453', '0.22453', '0.22453']
+K3: fitted slope of log|G| vs T = -0.8658
+K0: PASS
+K1: PASS
+K2: PASS
