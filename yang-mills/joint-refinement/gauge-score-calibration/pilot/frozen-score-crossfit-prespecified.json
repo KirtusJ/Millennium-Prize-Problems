@@ -1,0 +1,180 @@
+{
+  "schema": "frozen-score-crossfit-analysis-prespecified-v1",
+  "locked_at_utc": "2026-11-28T23:56:17.374888+00:00",
+  "status": "rules_fixed_before_any_production_or_electric_array_creation",
+  "outcome_access_statement": "Only sampler source and prespecified metadata read. No production or electric outcomes inspected.",
+  "study_manifest_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/global-manifest.json",
+  "study_manifest_sha256": "0f097a573a7ebb55bd64ad48927c401e143de555c9e6885bd2e0780b24b27ebc",
+  "study_manifest_lock_sha256": "a0aaf84de1086ed47d44b28a7de30c937322d44a3477d02c9d2caba1ab5d9263",
+  "sampler_sha256": "428757ca489452efd42fb6081b2f17e5e7f59879afc33ac63a3722c480addd3b",
+  "mc_sha256": "478b295ae43c1961d43851bfb748ece09be15a788d05142eb795ae8ee4fc0755",
+  "source_commit": "f69e3d5615ece4087805bf49731f71b1f7ff2346",
+  "analysis_program": "frozen-score-crossfit-analysis.py",
+  "implementation_lock_policy": "Hash the implementing program in a separate code-lock file before its first production-array access. Any rule deviation must be disclosed; no adaptive direction, lag, budget or condition selection.",
+  "settings": {
+    "N": 3,
+    "beta_wilson": [
+      1.0,
+      3.5
+    ],
+    "time_periods": [
+      4,
+      8
+    ],
+    "frozen": [
+      "identity",
+      "nearflat"
+    ],
+    "nearflat_amplitude": 0.1,
+    "roles": [
+      "training",
+      "holdout_a",
+      "holdout_b"
+    ],
+    "starts": {
+      "training": "cold",
+      "holdout_a": "hot",
+      "holdout_b": "cold"
+    },
+    "warmup": 256,
+    "draws": 512,
+    "thin": 2,
+    "batch_size": 32,
+    "nor": 1,
+    "tangent_dimension": 243,
+    "electric_beta": [
+      0.0,
+      1.0,
+      3.5
+    ],
+    "wilson_chains": 24,
+    "electric_arrays": 9
+  },
+  "observations": {
+    "wilson": [
+      "aligned",
+      "backward",
+      "untransported",
+      "diagnostics",
+      "frozen_X"
+    ],
+    "electric": [
+      "aligned",
+      "quaternions"
+    ],
+    "coordinate_order": "C-order (spatial direction,x,y,z,left-tangent color)",
+    "electric_absent": [
+      "backward",
+      "untransported"
+    ],
+    "raw_backward": "Not stored. No raw backward comparison will be fabricated."
+  },
+  "direction_selection": {
+    "fit_data": "Only training role forward aligned; and separately only training role untransported for the naive raw control.",
+    "covariance": "Center by the training sample mean; C=(Z-mean)^T(Z-mean)/(n-1), symmetrized in float64.",
+    "eigenvector": "Unit eigenvector of largest eigenvalue from symmetric eigh; sign fixed so the first largest-absolute coordinate is positive. Never reselect on holdout values.",
+    "report": [
+      "training largest eigenvalue",
+      "beta times training largest eigenvalue",
+      "trace(C)/p",
+      "full spectrum sum and minimum",
+      "largest-minus-second eigenvalue gap",
+      "eigenvector norm and residual",
+      "coordinate hash and complete selected vector"
+    ],
+    "interpretation": "The selected training top is upward biased. It is neither a population top-eigenvalue estimate without selection bias nor a certified upper bound."
+  },
+  "primary_holdout": {
+    "pairing": "For each condition, pair holdout_a and holdout_b at the same retained draw index. These are distinct seed streams; this does not certify stationarity.",
+    "statistic": "s_i=0.5*(w dot (Z_A[i]-Z_B[i]))^2. Evaluate forward aligned with its training direction; separately untransported with its own training direction.",
+    "scale": "Report s and beta*s. For beta=0 retain unscaled covariance comparisons.",
+    "reference": "Electric population covariance is c(beta) I, c(0)=1/4 and c(beta)=I2(beta)/(beta I1(beta)). Wilson raw population covariance is I/4, hence beta/4. No exact aligned Wilson reference is asserted.",
+    "meaning": "For independent stationary holdouts from the same law, the mean estimates a fixed directional variance <= population lambda_max. Different holdout means instead add half their squared mean difference; this is why mean/start differences are retained."
+  },
+  "batching": {
+    "contiguous_batch_size": 32,
+    "batch_count": 16,
+    "statistics": [
+      "mean",
+      "sample standard deviation",
+      "batch means",
+      "sample standard deviation of batch means",
+      "batch-mean standard deviation divided by sqrt(16)",
+      "naive draw standard deviation divided by sqrt(512)",
+      "minimum",
+      "maximum"
+    ],
+    "interpretation": "Batch uncertainty is descriptive; no confidence upper bound, effective-sample certificate or stationarity claim. Do not manufacture confidence intervals by treating batches as proved independent."
+  },
+  "chain_and_orientation_diagnostics": {
+    "means": "Per role and feature report vector mean norm/max component and training-direction scalar mean/variance. Report all three role-pair scalar mean differences and vector-mean distances; hot/cold contrasts are confounded with independent streams.",
+    "aligned_forward_backward": "Use the SAME forward-trained direction for backward arrays. Report within-chain paired forward-minus-backward and square differences, same-draw correlation and half squared difference, explicitly not an independent-branch variance estimator.",
+    "independent_backward_pair": "Also form the A/B backward pair statistic using the fixed forward-trained direction, and batch the forward-pair minus backward-pair difference before estimating descriptive uncertainty.",
+    "ward": "For each Wilson role form beta*q_squared-r on each draw BEFORE batching; verify stored q_squared agrees with q*q. Also report q, q_squared, r and their role contrasts. No independent-error propagation for the Ward subtraction.",
+    "ward_scope": "q=sum d_e dot Yaligned_e/sqrt(L); r=sum d_e dot (xi_source Yaligned_e-Yaligned_e xi_target)/L, xi=color1 at vertex0, d=xi_source X-X xi_target. Exact expectation beta E[q^2]=E[r] and E[q]=0 for the target gauge-invariant tail. No nearflat identity simplification or pointwise equality imposed.",
+    "other_diagnostics": [
+      "mean aligned scalar",
+      "fixed loop-probe coordinate",
+      "q times loop-probe",
+      "plaquette"
+    ],
+    "loop_scope": "The chosen circulation is horizontal only for identity X; neither it nor a selected raw/aligned top is the orbit-effective invariant score covariance."
+  },
+  "lag_correlations": {
+    "lags_in_retained_draws": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "formula": "Pearson correlation of the two lag-separated segments, each centered by its own segment mean; constant segments return null with a reason.",
+    "series": "Every reported scalar projection, paired statistic, Ward residual and scalar diagnostic.",
+    "limits": "Descriptive only. No integrated autocorrelation time, ESS or mixing certificate inferred."
+  },
+  "cross_period_direction_transfer": {
+    "selection": "For each beta, frozen field and feature, retain both M4-trained and M8-trained directions.",
+    "validation": "Evaluate each fixed direction on the independent holdout A/B pairs at BOTH periods. Batch the M4-minus-M8 paired-statistic difference; all four chains are distinct.",
+    "purpose": "Permits a finite-period comparison with an unchanged observable. Same-condition selected directions alone need not match across periods. No vacuum-convergence certificate follows."
+  },
+  "integrity_and_numerics": {
+    "input_checks": [
+      "global and individual manifest hashes",
+      "NPZ file hash against receipt",
+      "explicit parameters and roles",
+      "distinct declared seeds",
+      "source hashes",
+      "array shapes and float64 finiteness",
+      "quaternion and per-link tangent-coordinate bounds",
+      "frozen X hashes and exact equality across roles/periods",
+      "electric aligned columns exactly equal quaternion vector parts",
+      "Wilson final arrays equal concatenated checkpoint blocks and checkpoint hashes",
+      "stored diagnostic batch means and source means/traces agree with arrays"
+    ],
+    "linear_algebra_tolerances": {
+      "unit_vector_absolute": 1e-12,
+      "relative_eigen_residual": 1e-10,
+      "PSD_floor_relative": 1e-10,
+      "trace_relative": 1e-10,
+      "array_unit_bound": 1e-10,
+      "diagnostic_squared_consistency_relative": 1e-12
+    },
+    "failure_policy": "Retain every condition, every expected field absence and every failed check. Do not analyze a corrupt/invalid condition silently. Write a failure report and notify root; no rerun or data replacement."
+  },
+  "prohibited_interpretations": [
+    "actual Wilson vacuum identification",
+    "independence of forward/backward branches of one ring",
+    "gauge-invariant orbit-effective covariance identification",
+    "dyadic-fibre interpretation at N=3",
+    "uniform-in-X or all-direction bound from tested directions",
+    "mass-gap or continuum inference",
+    "Monte Carlo theorem certificate"
+  ],
+  "outputs": [
+    "frozen-score-crossfit-analysis.py",
+    "frozen-score-crossfit-code-lock.json",
+    "frozen-score-crossfit-summary.json"
+  ],
+  "storage": "Private reading directory only; no repository or remote edits."
+}

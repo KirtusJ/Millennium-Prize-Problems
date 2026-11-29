@@ -1,0 +1,58 @@
+{
+  "schema": "a4-continuous-score-calibration-manifest-v1",
+  "all_fixed_predicates_met": true,
+  "elapsed_seconds": 8.97171071699995,
+  "maximum_observed_errors": {
+    "precision_variance": "9.5417732907431393727E-82",
+    "precision_relative_normalizer": "1.5369131087303438562E-81",
+    "reverse_variance": "4.1581639062579596874E-112",
+    "reverse_relative_normalizer": "0",
+    "absolute_signed_mean": "1.6053213948704101661E-118",
+    "electric_relative_normalizer": "1.663265562503183875E-111",
+    "electric_mean": "8.3163278125159193748E-112",
+    "electric_tangent_variance": "2.0790819531289798437E-112"
+  },
+  "files": [
+    {
+      "name": "predicates.json",
+      "bytes": 3919,
+      "sha256": "5dbcb1e04eb7557cc4efe7236078e71f303b1044ddcb0fd34bd7d563adcc849e"
+    },
+    {
+      "name": "analysis.json",
+      "bytes": 5212,
+      "sha256": "968706376211ba559d67d0b8ce38b131fed6ee1a37a61564855fbe445ee5eb21"
+    },
+    {
+      "name": "run_controls.py",
+      "bytes": 11346,
+      "sha256": "843e886380b19406644c2863352385bf76ca66acd5688128d5df46dfea705b6f"
+    },
+    {
+      "name": "results.json",
+      "bytes": 27086,
+      "sha256": "874a580d8e28be82f4c6abad02005048f7f8c3c882dd411428e7518116cb919d"
+    },
+    {
+      "name": "progress.jsonl",
+      "bytes": 1824,
+      "sha256": "d8d616d83d7cb2c35e5f3642d2ace046ff2692fafd973094caad7dcb0f27e617"
+    },
+    {
+      "name": "rotor.csv",
+      "bytes": 1004,
+      "sha256": "901aeb519174d8e910cf200ff9a34d82763691557bab82ae13b77d840ed55018"
+    },
+    {
+      "name": "electric.csv",
+      "bytes": 2335,
+      "sha256": "e4802805262f2fd99076cfe8b40415068da36756cd1cdab9ff9ec6fad2458bd7"
+    },
+    {
+      "name": "sample-rank.csv",
+      "bytes": 428,
+      "sha256": "3127dc7d631ae5b9f60259fe4c2ee12a51c4e50459b8a9335351f891d6a24435"
+    }
+  ],
+  "scope": "Manufactured rotor / electric SU(2) / exact rank controls; no Wilson simulation and no mass-gap claim; decimal stability is not an interval enclosure."
+}

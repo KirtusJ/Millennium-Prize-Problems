@@ -1,0 +1,29 @@
+{
+  "schema": "crossfit-relocation-helper-validation-v1",
+  "helper_sha256": "c6016a7828d51a18f8761ffee7eea7b39948fa61c2ffa3141d644b0b8680dd51",
+  "syntax_valid": true,
+  "populated_study_refusal": {
+    "command": [
+      "python",
+      "-B",
+      "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-relocate.py",
+      "--new-study-manifest",
+      "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/global-manifest.json",
+      "--destination",
+      "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/replay-binding-refusal-should-not-exist"
+    ],
+    "exit_code": 1,
+    "expected_refusal_observed": true,
+    "destination_created": false,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-relocate.py\", line 193, in <module>\n    main()\n  File \"/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-relocate.py\", line 129, in main\n    ensure_absent(planned_outputs)\n  File \"/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-relocate.py\", line 77, in ensure_absent\n    raise ValueError('Fresh-study binding refused: production paths already exist: '+\nValueError: Fresh-study binding refused: production paths already exist: /workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/electric/beta0/training.npz, /workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/electric/beta0/training.json, /workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/electric/beta0/holdout_a.npz, /workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/electric/beta0/holdout_a.json, /workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/electric/beta0/holdout_b.npz\n"
+  },
+  "historical_artifacts_unchanged": true,
+  "historical_hashes": {
+    "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-prespecified.json": "6c79cdbd9f174f7de1c07e48692df06dd65ff9c303e648ff808b321c140246aa",
+    "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-code-lock.json": "74b4eadf0dce92909dd93090f4b331fd4928b05bd652c8fc539e8d6a95dcb7a5",
+    "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-code-lock-v2.json": "6084cb5825e15794ed8812652796009e487bb20a0050420e1c2da9dfb0fcbe27",
+    "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-summary.json": "05a00f0e038e0d6cb67a802add523feb4df640eb57ad707dc47e7eeb972043cd"
+  },
+  "production_or_primary_analysis_rerun": false,
+  "coverage": "Metadata-only refusal test. No fresh production study was generated or run."
+}

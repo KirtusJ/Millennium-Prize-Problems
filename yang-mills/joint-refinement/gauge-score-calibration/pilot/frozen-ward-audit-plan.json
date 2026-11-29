@@ -1,0 +1,57 @@
+{
+  "schema": "post-hoc-saved-state-ward-audit-plan-v1",
+  "locked_at_utc": "2026-11-29T00:08:41.347749+00:00",
+  "selection": "Root flagged Ward residuals in nearflat beta3.5 M8 holdout_b and identity beta3.5 M8 training. Audit all three roles in those two backgrounds; selection is post-outcome and explicitly diagnostic.",
+  "conditions": [
+    "identity_beta3p5_M8",
+    "nearflat_beta3p5_M8"
+  ],
+  "roles": [
+    "training",
+    "holdout_a",
+    "holdout_b"
+  ],
+  "global_manifest_sha256": "0f097a573a7ebb55bd64ad48927c401e143de555c9e6885bd2e0780b24b27ebc",
+  "state_scope": "All sixteen saved post-batch states plus post-warmup state for each selected chain; compare each batch endpoint to the retained original last row.",
+  "independent_checks": [
+    "d squared norm=6",
+    "r equals six incident X dot Yplus divided by6",
+    "q equals outgoing spatial-frame minus incoming body-frame color1 sum divided bysqrt6",
+    "q and r equal color1/sqrt6 and scalar/6 of tau*original-temporal-staple",
+    "finite-angle temporal-link action identity at angles0.37 and-0.29",
+    "frozen X digest, unit norms and active-mask membership"
+  ],
+  "existing_series_diagnostics": {
+    "original_primary_batch_size": 32,
+    "additional_posthoc_batch_sizes": [
+      16,
+      64,
+      128
+    ],
+    "quarters": 4,
+    "autocorrelation_lags": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "series": [
+      "q",
+      "r",
+      "beta*q_squared-r",
+      "mean_aligned_scalar",
+      "plaquette"
+    ]
+  },
+  "prohibitions": [
+    "No new chain",
+    "No reheating, rethermalization, rerun or extension",
+    "No alteration of data, manifests or controls",
+    "No replacing the adverse primary Ward result with a more favorable posthoc statistic"
+  ],
+  "output": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-saved-state-ward-audit.json"
+}
