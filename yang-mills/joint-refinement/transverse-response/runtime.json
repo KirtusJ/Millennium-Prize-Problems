@@ -1,0 +1,89 @@
+{
+  "schema": "a4.transverse_runtime.v1",
+  "as_of_utc": "2026-11-29T11:13:34.640016+00:00",
+  "as_of_client": "2026-11-29T04:13:34.640016-07:00",
+  "run": "run-011-restored",
+  "topology": {
+    "1": [
+      2,
+      3
+    ],
+    "2": [
+      4,
+      5
+    ],
+    "3": [
+      6,
+      7
+    ]
+  },
+  "hosted_model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "seven_hosted_rust_model_pairs_ready_alive": true,
+  "native_guest": "Separate model-free PCP kernel guest; QMP running at observation",
+  "exact_parent_startup_readbacks": 6,
+  "startup_model_calls_run011": 14,
+  "startup_model_calls_run010": 14,
+  "startup_model_calls_this_unit": 28,
+  "scientific_prompts_or_jobs": 0,
+  "new_downloads_or_builds_this_unit": 0,
+  "native_serial": {
+    "pass": 71,
+    "fail": 0,
+    "readme_expected": 72,
+    "discrepancy_resolved": false
+  },
+  "registers": "Seven six-event chains intact; zero replay problems; exit1 retains relayed/unobserved adoption attention",
+  "modules": "All selected by carried user session contract; native workspace profiles unset; no invented enable-all API",
+  "source_pins": {
+    "pcp_os": "18b35b4f7101e9402a93dbd86356c970c4b62eea",
+    "pcp_method": "c0fbde739b4cc3bc409878d901de0974702c506e"
+  },
+  "cached_asset_identities": {
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "llama_server_sha256": "300aed2e66448ac4379f34bd5f3945e8d1e51f33ddddef2a10c368be92b6580a",
+    "native_iso_sha256": "2e76936c78dccb2c269c898651f839b18dd9319b33a3d02b21f501325a741ab3",
+    "method_manifest_sha256": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707"
+  },
+  "run011_changed_source_identities": {
+    "adapter_original_sha256": "652fcf5b44b2ebe54f76a928e873581c0c341571f23af2d852df96790e33c3ed",
+    "adapter_sha256": "c150671f0c838950f6e9f2bda18d591634c98e4c7ec9f6a79794fc7695841b65",
+    "adapter_change": "Exactly the23600→25600 port-base literal; other adapter source unchanged. The new adapter directory has unchanged copied configuration/contract/instruction.",
+    "controller_original_sha256": "6d62e9748a6a287b6d38537e76860e12a2c2545c4807e10b1af9a4ba78a1c635",
+    "controller_sha256": "7eff3f3c57a60ae45fc11071b5cc034cf81907f25ec5b2e79228657097acae09",
+    "controller_change": "Only BASE/RUN path literals changed; BRIDGE derives from this new subdirectory."
+  },
+  "root_status_response_identity": {
+    "bytes": 5187,
+    "sha256": "c7f88032f9b256a2def92fef730419166bceb8225c3eb8053e6c201708167de8",
+    "git_blob_sha1": "3892f08fb3502f2d507da6ef62e77306cb12c569"
+  },
+  "initial_recovery_observation_identity": {
+    "bytes": 14938,
+    "sha256": "4568bcccda7c41b25d8a314c77d4d482246b93e993707e9a611398df7884d3e3",
+    "git_blob_sha1": "37e3aa88ec8aed9d3b5613c19a3b373765c7b552"
+  },
+  "interruption_history": [
+    {
+      "run": "run009",
+      "status": "Owned handle lost and heartbeat stale; historical PR64 observation retained",
+      "descendant_death_confirmed": false
+    },
+    {
+      "run": "run010",
+      "status": "Owned handle54486 lost; heartbeat ended10:56:45Z; root status request unanswered; no stop/exception receipt found",
+      "descendant_death_confirmed": false
+    },
+    {
+      "run": "run011",
+      "status": "Fresh isolated recovery, different directories and ports, owner active during publication observation",
+      "uninterrupted_survival_claimed": false
+    }
+  ],
+  "limits": [
+    "Time-bounded liveness only; future survival not guaranteed",
+    "No confirmed old-descendant death or absence of inaccessible duplicates",
+    "Seven hosted pairs plus separate guest, not seven native kernel VMs or Qwen inside native guest",
+    "Same-model reviews and infrastructure checks are not independent mathematical certification",
+    "Prior run009 rebuilt Rust hashes differ from earlier historical binaries; inherited preparation records preserve this fact"
+  ]
+}
