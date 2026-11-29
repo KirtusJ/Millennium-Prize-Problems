@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Matched side-ten vacuum.** The twice-averaged shape trial at coefficient $1/1024$ improves the zero trial even after paying twice its temporal-score variance. The $1/128$ coefficient is proved through $\beta=1/3$ and remains open at the matched coupling. [Proof, exact Haar benchmark and signed certificates](vacuum-moments/README.md)
+
 **Side-10 multi-link comparison.** Exact Wilson integrals give common counterexamples for 576 outer link pairs and for 16 internal pairs. Releasing the full 156-link support gave positive sample means even on the adverse boundaries. The new conditional bound retains both temporal marks and gives an explicit error for the remaining polynomial integral. The vacuum sign is open. [Proofs, signed intervals and full-block measurements](multi-link/README.md)
 
 **Vacuum disposition for the common 1/128 trial.** A [one-link moment proof](vacuum-128/README.md) certifies an absolute squared-residual reduction greater than 0.00522 on side 5. On side 10 a flat exterior defeats the one-link Hessian estimate. The note gives the measured full Hessian energies, a stronger purity floor and a full-slice alternative to a global purity certificate.
