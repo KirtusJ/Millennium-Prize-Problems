@@ -116,7 +116,7 @@ Status key:
   - *Claim.* Choose $b-D$ independent Haar plaquette traces, with $b=(D-1)V+1$. Then $[Z(c\beta)/Z(\beta)]^{1/V}\le C(c)\beta^{D\dim G/(2V)}$.
   - *Consequence.* Combined with B4's chessboard, this gives $\mathbb E e^{\alpha\beta s_p}$ bounded for $\alpha<2^{2-D}$. In 3D at $\beta=4N/\gamma$ that gives vanishing for every $K>3/2$, in place of $15/4$.
   - *Z4's check of the reduction.* The disseminated product lowers the coupling only on the orbit, so it is at most $Z(c\beta)/Z$ with $c=1-2^{D-2}\alpha$, since $s\ge0$. Then $N^{3-4\alpha K}\to0$ needs $K>3/(4\alpha)\to3/2$. This reduction checks.
-  - *Not yet checked.* The plaquette-selection bound itself. The paper is to be updated after that check.
+  - *Checked.* The plaquette-selection bound, at `137bc0f2` (`pressure.md`). Z4 checked the seam inversion and the independence. Added to the paper: F.12 now gives `O(N^{3−4αK})` for every `α < 1/2`, with threshold `K > 3/2`.
 
 ## 3. Open, in the order the director would take them
 

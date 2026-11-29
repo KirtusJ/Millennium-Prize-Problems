@@ -609,7 +609,11 @@ So `b ≤ C β^{9/2} e^{−βη/2}`, with `C = e^{4.5}(3π/2)³ c^{−9/2}(1 −
 6. Combining steps 2–5 gives `P(s_p ≥ η) ≤ e^{−βη/2} Z^{−1/V} ≤ b`. ∎
 
 **Corollary G.19 (the refinement).** Take the box `N × N × n` with `β = 4N/γ`, `n = τN`, and `N`, `n` even. Let `p_n` be the probability that some plaquette has `s_p ≥ η`. Then `p_n ≤ 3τN³ b(4N/γ, η)` and `p_{2n} ≤ 6τN³ b(4N/γ, η)`, and both tend to 0 faster than any power of `N`.
-- **The threshold may shrink.** With `η_N = Kγ log N/N`, `βη_N/2 = 2K log N`, so the bound on `p_{2n}` is at most `C″ N^{3 + 9/2 − 2K}`, with `C″` depending on `γ` and `τ`. This tends to 0 for `K > 15/4`. So with probability tending to 1, every plaquette has `s_p ≤ 4γ log N/N`.
+- **The threshold may shrink.** With `η_N = Kγ log N/N`, `βη_N/2 = 2K log N`, so the bound on `p_{2n}` is at most `C″ N^{3 + 9/2 − 2K}`, with `C″` depending on `γ` and `τ`. This tends to 0 for `K > 15/4`. So with probability tending to 1, every plaquette has `s_p ≤ 4γ log N/N`. **Improved, 29 November (G4, #59 at `137bc0f2`, `pressure.md`; checked by Z4):**
+  - *Two-coupling bound.* `b − 3` plaquettes have independent Haar classes: nonseam ratios, then seam tree faces, then recursion. This gives `[Z(cβ)/Z(β)]^{1/V} ≤ C_c β^{9/(2V)}`.
+  - *Threshold.* The chessboard estimate applied to `e^{αβ s_p}` with `α < 1/2` gives `N^{3−4αK}`, so the threshold is `K > 3/2`.
+  - *What Z4 checked.* The triangular inversion of the layer ratios, the conditional Haar property of each seam face along the tree, the count `(K−1)E₀ + V₀ − 1 + [(s−2)V₀ + 1 − (s−1)] = b − s`, the lower bound with `b` chords, and the dissemination multiplicity `2^{s−2}`.
+  - *Paper.* Added to the F.12 proof.
 - **Reduction of Hypothesis Z.** As in Proposition G.5, `1 + R = Z(n)²/Z(2n)`, and `1 + R^{sm}` is the same ratio for `Z^{sm}`, the partition function restricted to `{s_p < η` for every `p}`. [Corrected after the challenger `reviews/r16-chess-chal`]: `R` was not defined in this section, and the challenger, reading `1 + R` as `Z(2n)/Z(n)²`, found the factor inverted.] Then `Z^{sm}(n) = Z(n)(1 − p_n)` and
 
   `1 + R = (1 + R^{sm}) · (1 − p_{2n})/(1 − p_n)²` (`LargeField.ratio_identity`).

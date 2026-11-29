@@ -3165,8 +3165,8 @@ P(s_p\ge\eta)\le e^{-\beta\eta/2}\,e^{24c}\Bigl[\tfrac2\pi\bigl(\tfrac{\rho^3}3-
 \]
 Along the refinement $\beta=4N/\gamma$ on the tori $N\times N\times n$ and $N\times N\times2n$ with $n=\tau N$, the
 probabilities $p_n,p_{2n}$ that some plaquette has $s_p\ge\eta$ decay faster than every power of $N$
-for fixed $\eta>0$. For $\eta_N=K\gamma\log N/N$ they are $O(N^{15/2-2K})$ and tend to zero
-when $K>15/4$. With $Z^{\rm sm}$ the partition function restricted to
+for fixed $\eta>0$. For $\eta_N=K\gamma\log N/N$ they are $O(N^{15/2-2K})$, and also $O(N^{3-4\alpha K})$ for
+every $\alpha<1/2$; they tend to zero when $K>3/2$. With $Z^{\rm sm}$ the partition function restricted to
 $\{s_p<\eta$ for all $p\}$,
 \[
 \frac{Z(n)^2}{Z(2n)}=\frac{Z^{\rm sm}(n)^2}{Z^{\rm sm}(2n)}\cdot\frac{1-p_{2n}}{(1-p_n)^2}.
@@ -3189,6 +3189,17 @@ $\langle\prod_tf^{(t)}\rangle\le e^{-\beta\eta V/2}/Z$. If every link is within 
 $s_p\le8\rho^2$, and the Haar measure of such a link is at least $\tfrac2\pi(\rho^3/3-\rho^5/15)$, which gives
 $Z\ge v^{3V}e^{-24V\beta\rho^2}$. The union over $3\tau N^3$ and $6\tau N^3$ plaquettes and the identity, which is
 $Z^{\rm sm}=Z(1-p)$, complete the upper estimates and the ratio identity.
+The rate $N^{3-4\alpha K}$ uses a two-coupling bound instead of the entropy bound. In axial gauge the
+nonseam mixed plaquettes of each transverse edge are successive ratios of its layer variables, independent Haar
+given the bottom slice; seam plaquettes along a spanning tree of the bottom slice determine the seam links one
+after another from the root, each a Haar translate given the transverse links; recursion in the bottom slice
+gives in all $b-3$ plaquettes, $b=2V+1$, whose classes are independent Haar. Dropping the other plaquettes gives
+$Z(c\beta)\le z(c\beta)^{b-3}$, with $z(t)=\int e^{-ts}\,dU\le C_ct^{-3/2}$ for fixed $0<c<1$; keeping the $b$
+chords of a spanning-tree gauge within $O(\beta^{-1/2})$ of the identity gives $Z(\beta)\ge e^{-CV}(c'\beta^{-3/2})^b$.
+So $[Z(c\beta)/Z(\beta)]^{1/V}\le C_c\beta^{9/(2V)}$. The chessboard estimate applied to $f=e^{\alpha\beta s_p}$,
+whose images reach each plaquette of the orbit twice, gives $\langle e^{\alpha\beta s_p}\rangle\le
+[Z((1-2\alpha)\beta)/Z(\beta)]^{1/V}$, which is bounded for $\alpha<1/2$; Chebyshev's inequality and the union
+bound give $N^{3-4\alpha K}$.
 For the moving threshold a one-link lower bound also rules out superpolynomial decay. There are four
 staples in three dimensions. Given the exterior, the probability of the smooth cap is maximized by
 aligning the cap with the link tilt and taking the largest tilt $\lambda=4\beta$
