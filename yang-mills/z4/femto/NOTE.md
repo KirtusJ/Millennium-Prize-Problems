@@ -756,3 +756,33 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - At `t = 2L` both meshes are consistent with `Γ = 1`, which is the behaviour Hypothesis Z asks for at this `t`. The caveats stand: two meshes, small lattices, and uncalibrated errors.
   - Command: `python3 seamratio_combine.py 6.0 10 seamratio_v4_meas_d3L6n12b6Q10s3048nodes*_result.txt`.
 - **T1 (thermalization), fixed before the run.** The command is `seamratio_v4.py meas 3 4 4 4.0 10 1500 12000 4032 <nodes>`, with 1500 discarded sweeps instead of 300, split over three processes. T1 holds if `|log Γ(T1) − 0.585| ≤ 4√(σ_T1² + 0.063²)`. Distances to the two 16-node values, 0.378 and 0.588, are also reported.
+
+## 18. Continuum limit in a box: compact U(1) in 2+1 dimensions (proved; 29 November 2026)
+
+*Direction from the principal, 29 November: work toward the continuum rather than adding spectral criteria. This section is the first complete continuum statement in this note for a compact gauge theory beyond 1+1 dimensions.*
+
+**G.22 (proved).** Take the Villain model of §11 on `N × N × n`, with `n = τN`, `β = N/γ`, and `γ = e²L_s` and `τ = t/L_s` fixed. There are constants `c_N` and `E_N` such that, for every `t > 0`, uniformly on compact sets of `t`,
+
+`c_N^{−V} e^{n E_N} Z_N(n) → z_∞(t) = Π_{p∈ℤ²∖0} (1 − e^{−2πt|p|/L_s})^{−1} · [Σ_{e∈ℤ} e^{−tγe²/(2L_s)}]² · Σ_{k∈ℤ} e^{−2π²k²t/(γL_s)}`.
+
+Here `z_∞(t)` is the vacuum-normalised trace `Tr e^{−t(H−E₀)}` of free Maxwell theory on `T²` (side `L_s`) with all electric and magnetic flux sectors. Consequences:
+- The normalised finite-volume spectral measures of the lattice transfer operators, with energies in physical units, converge vaguely to the continuum spectrum. This follows from the continuity theorem for Laplace transforms.
+- The continuum gap in the box is `min(2π/L_s, γ/(2L_s), 2π²/(γL_s)) > 0`.
+- The ratio `Z(t)²/Z(2t)` converges to `z_∞(t)²/z_∞(2t)`.
+- The monopoles disappear in the limit.
+
+*Proof.*
+1. By the Corollary of §11, `GΘ ≤ Z ≤ GΘ(1 + E)`, with `log(1 + E) ≤ V log θ(π²β/6, 0) ≤ 3N²n e^{−π²N/(6γ)} → 0`.
+2. `det′Δ` on `N × N × n` equals `n² Π_{p≠0} 4 sinh²(nω_p/2)`. So `GΘ` is a per-site constant to the power `V`, times `e^{−nE_N}` (the photon zero-point energies), times
+   `ẑ_N(t) = Π_{p≠0}(1 − e^{−nω_p})^{−1} · σ(n/2β)² · σ(2π²βn/N²)`.
+   The factors `1/n` and `β`, together with the two spatial `θ` factors, combine into the Poisson-dual `σ(n/2β)²`, as in the closed form of §11.
+3. `n/(2β) = tγ/(2L_s)` and `2π²βn/N² = 2π²t/(γL_s)` are independent of `N`.
+4. `nω_p → 2πt|p|/L_s` for fixed `p`, and `nω_p ≥ c·t|p|/L_s` uniformly for reduced momenta. Dominated convergence of the log-product gives the photon limit.
+5. Steps 1–4 give the statement for `ẑ_N` and the sandwich gives it for `Z_N`. ∎
+
+*Scope.* The continuum theory is free. This is the expected continuum limit at fixed `γ`: the monopole (Polyakov) mass, in physical units, is about `(N/L_s) e^{−cN/γ} → 0`. No infinite-volume statement is made. The proof uses only the bounds already proved in §11.
+
+**Program** `villaincont.py` (predicates fixed before the run; `γ ∈ {1, 2π, 20}`, `τ ∈ {0.5, 1, 2}`, `N = 8, …, 512`):
+- V0 PASS: the lattice photon product at `N = 512` matches the continuum product to relative `< 2·10⁻⁴`.
+- V1 PASS: `|log ẑ_N − log z_∞|` decreases strictly from `N = 32`, falling by a factor of about 4 per doubling, to `1.8·10⁻⁵` (`τ = 0.5`).
+- **V2 FAIL (kept).** The monopole bound at `N = 512` is below `10⁻²⁰` for `γ = 1` and `2π`, but is `6.9·10⁻¹¹` for `γ = 20`. The threshold `10⁻²⁰` had no basis. The bound decreases from `N = 64` in every case and tends to 0 by the formula in step 1; for large `γ` the decrease only starts at `N ≫ γ`.
