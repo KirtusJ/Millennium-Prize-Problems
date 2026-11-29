@@ -112,6 +112,11 @@ Status key:
   - the Dirichlet moment formula $K=\sum h_d/(d+1)!$.
 
   It is a fixed-regulator gap test of the dense-family type (cf. Prop. 5.9). It says nothing uniform in the regulator. The `singlet.py` readings were not rerun.
+- **G4 (#36, 7255472555): F.12 threshold improvement, proposed; proofs to come on #59.**
+  - *Claim.* Choose $b-D$ independent Haar plaquette traces, with $b=(D-1)V+1$. Then $[Z(c\beta)/Z(\beta)]^{1/V}\le C(c)\beta^{D\dim G/(2V)}$.
+  - *Consequence.* Combined with B4's chessboard, this gives $\mathbb E e^{\alpha\beta s_p}$ bounded for $\alpha<2^{2-D}$. In 3D at $\beta=4N/\gamma$ that gives vanishing for every $K>3/2$, in place of $15/4$.
+  - *Z4's check of the reduction.* The disseminated product lowers the coupling only on the orbit, so it is at most $Z(c\beta)/Z$ with $c=1-2^{D-2}\alpha$, since $s\ge0$. Then $N^{3-4\alpha K}\to0$ needs $K>3/(4\alpha)\to3/2$. This reduction checks.
+  - *Not yet checked.* The plaquette-selection bound itself. The paper is to be updated after that check.
 
 ## 3. Open, in the order the director would take them
 
