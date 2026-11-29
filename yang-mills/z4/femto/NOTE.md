@@ -1099,3 +1099,9 @@ So the 4Y-M ascent (B*) ⇒ gap on all large tori ⇒ Theorem F is checked, exce
 - The formal statement covers neither the asymmetric tori `L³ × t`, `L³ × 2t` of Hypothesis Z, nor ratios of partition functions.
 - So the claimed continuum (W) does not, as stated, provide the box spectrum to which G.23–G.26 or F.1–F.2 refer.
 - The 4Y-M Theorem F uses (W) only for the reconstruction and the identification of phases (their Theorem E). Its lattice part, (B*) together with the ascent, concerns arbitrary tori of the lattice theory, which is consistent with this.
+
+**G4's certificate for the constrained Gaussian (#59 at `a44024d8`, `program-review/straight-block.md`; Z4 has not rerun it).**
+- An integer plaquette identity reconstructs every constrained link. It gives an **analytic** uniform lower bound for the constrained squared curl at every block momentum: `2/105` in 3D and `16/5187` in the 4D analogue.
+- A rational certificate checks every row. The bound also gives exponential decay of the covariance and of the difference of per-block log-determinants between periods `M` and `2M`.
+- This supersedes Z4's failed certifications (`constrbloch_rig*`). The sharper value `0.2245` remains numerical.
+- Still open: the gauge-covariant average, non-flat backgrounds, and the accumulation over scales.
