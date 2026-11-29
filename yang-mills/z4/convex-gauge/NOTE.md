@@ -268,3 +268,11 @@ For any compact group and positive temporal kernel, write `p(y|x) = Λ(x,y)G(y)/
 | 4 | 1.709 | 1.852 | 1.995 | 2.026 |
 
 The control W0 is met and both stipulated expectations held (growth below 10 and 25 per cent). With the wider time-like cap, even the crude pointwise supremum appears to **level off** in `n`. For this capped compact U(1) model the refined constant of §7 is then bounded with no ess-sup argument at all. The evidence is on strips up to `n = 8` only; general 2-d and 3-d boxes are not tested. The confirmation rerun is in progress.
+
+### 8b. Why the strip results do not carry to 2-d and 3-d boxes (29 November; hand argument)
+
+With the time-like cap `δ_t`, the increment of magnetic flux through any region `R` in one time step equals the circulation of the time-like link angles around `∂R`. That is at most `|∂R|·δ_t`. A coherent increment `w` per plaquette over an `L × L` region therefore needs `L²w ≤ 4Lδ_t`, i.e. `w ≤ 4δ_t/L`.
+
+So in 2-d and 3-d boxes the support of `Λ` has faces at coherent increments of order `δ_t/L`. These faces lie inside the reachable cube `|w_i| ≤ 2δ_s` for every fixed `δ_s` once `L` is large. Near them `H_Λ` is unbounded, so the **pointwise** supremum of §8 must diverge with the box in 2-d and 3-d. On a 1 × n strip, perimeter grows like area, and the levelling-off in `stripwide.py` is a strip effect.
+
+What remains possible is the ess sup over `x` of the conditional expectation (§7). Coherent flux changes of size `δ_t/L` per plaquette over the box are large deviations under `p(y|x)`: typical changes are of order `L/√β` in total, against an allowed `4Lδ_t`. The expectation also stays finite if `Λ` vanishes at its faces to an order above one, since `Λ·H_Λ ~ dist^{m−2}`; G4's example `1 − w²` has order one and diverges. The gauge fibre suggests a high order, but this is not proved. Proving the bound is the remaining step for the compact capped U(1) model in 2-d and 3-d.
