@@ -1,0 +1,146 @@
+{
+  "schema": "a4-poisson-interface-sources-v1",
+  "task_date_local": "2026-11-28",
+  "timezone": "America/Vancouver",
+  "primary_repository": "KirtusJ/Millennium-Prize-Problems",
+  "scope": "Source pins and actual reading coverage, not external certification. Mathematical conclusions rely on displayed proofs and the explicitly scoped current identities.",
+  "entries": [
+    {
+      "name": "g4-vacuum-moments.md",
+      "pin": "cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "url": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/tree-coarse-decorrelation/vacuum-moments/README.md?ref=cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "sha256": "dd852e8cec511a95eebfef76be9215d2f64cd622b60921b046af262341007bbd",
+      "bytes": 13634,
+      "lines": 89,
+      "root_coverage": "Full note; detailed current and residual-interface passages.",
+      "helper_coverage": "Full file, 89 lines; Positive L, physical current, all-source interface, fine residual, stated refinement limitations"
+    },
+    {
+      "name": "b4-g4-vacuum-review.md",
+      "pin": "057fb2e7f4a2c5b066c723e1ead6b79db48d5716",
+      "url": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/g4-vacuum-review/README.md?ref=057fb2e7f4a2c5b066c723e1ead6b79db48d5716",
+      "sha256": "d5fd80ae43dc33d97e9b3ecc51bcc4d1febae03cdd210566a7c9234683259c35",
+      "bytes": 22608,
+      "lines": 274,
+      "root_coverage": "Full review text; no replay of B4 cap/word calculations in this task.",
+      "helper_coverage": "Full file, 274 lines; Sections 5-6 and handoff boundaries; bounded arithmetic replay results read as B4's reported evidence, not rerun or independently recertified"
+    },
+    {
+      "name": "g4-one-step-current.md",
+      "pin": "cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "url": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/tree-coarse-decorrelation/one-step-current.md?ref=cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "sha256": "dcdf6497f3cd634811185c5cd4de0591a01f60a438403a3ab1c239dd3cbbe762",
+      "bytes": 12217,
+      "lines": 101,
+      "root_coverage": "Full note; current identity, sharper scalar clock inequality, smaller projection, source density.",
+      "helper_coverage": "Full file, 101 lines; Physical Hilbert space, current, scalar clock inequality, inverse comparison, C definition and density"
+    },
+    {
+      "name": "g4-temporal-score.md",
+      "pin": "cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "url": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/tree-coarse-decorrelation/temporal-score.md?ref=cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "sha256": "5bbfb9a3905ab728f68771bc627b28ce5cdb101acb9d8c3dcce835262e7f9f50",
+      "bytes": 17278,
+      "lines": 111,
+      "root_coverage": "Full note; current cost, score-only route and raw/common-frame distinction. Other estimates read for context, not replayed.",
+      "helper_coverage": "Full file, 111 lines; Raw score current and component transfer, source-normalized costs, fixed-lag meaning; other estimates read for context only"
+    },
+    {
+      "name": "spectral-main.tex",
+      "pin": "cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "url": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/papers/spectral-criteria/source/main.tex?ref=cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "sha256": "6d650fd13b3ccc67dbbefeebf2e3bbfcb19e66b9778d2258ab77ff88ce8a362a",
+      "bytes": 199397,
+      "lines": 2712,
+      "root_coverage": "Selected complete passages around the one-step criterion and its (i)/(ii) interpretation: lines945-990 and1035-1053. Not the full paper in this task.",
+      "helper_coverage": "Selected complete ranges 275-365, 925-1085, 1310-1425; not the full manuscript; Vacuum representation and physical clock; Proposition p:onestep and the subsequent (i)/(ii) reading; remaining continuum requirements"
+    },
+    {
+      "name": "b4-source-manifest.json",
+      "pin": "057fb2e7f4a2c5b066c723e1ead6b79db48d5716",
+      "url": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/g4-vacuum-review/source-manifest.json?ref=057fb2e7f4a2c5b066c723e1ead6b79db48d5716",
+      "sha256": "72fe08142933f7c7bc7fadf632502815fe716ba9fb87562fbb497032776f4852",
+      "bytes": 894,
+      "lines": 14,
+      "root_coverage": "Helper read metadata; root did not independently reread this manifest in the current task.",
+      "helper_coverage": "Full metadata only; Identifies B4's pinned replay inputs; no replay code read or executed in this task"
+    },
+    {
+      "name": "g4-shape-mixing.md",
+      "pin": "cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/cc9348b84fe28ff514a2465d8d50e5d6781836ba/yang-mills/joint-refinement/tree-coarse-decorrelation/shape-mixing.md",
+      "sha256": "ae30dbf316a089f7446da3072705a5aff88a56c84d3c51f8c34edc81326c6389",
+      "bytes": 3981,
+      "lines": 15,
+      "root_coverage": "Full note; distinction between two-cluster P_C and full P_1.",
+      "helper_coverage": "Full file, 15 lines; Exact distinction C=P_C versus P_1 and coupled retained sectors"
+    },
+    {
+      "name": "handoff-7248770461.md",
+      "pin": "issue-comment-7248770461",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248770461",
+      "sha256": "938c1ab8c1d308cedbf7b2228ed5d15cad066ad8f045734863624b5446903b29",
+      "bytes": 5614,
+      "lines": 47,
+      "root_coverage": "Full handoff comment.",
+      "helper_coverage": "Full comment; New request explicitly sets C=E_nu[.|P_1] and D_k=I-S_1^k"
+    },
+    {
+      "name": "G4 PR44 temporal-columns README",
+      "pin": "c4c8478e5489b827c7e6214de20068e5ef56fd18",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/c4c8478e5489b827c7e6214de20068e5ef56fd18/yang-mills/joint-refinement/tree-coarse-decorrelation/temporal-columns/README.md",
+      "bytes": 9390,
+      "sha256": "24944f70bdc1d71c708dfa4f06dc141a5cf4fd84ea118612eaa42d5cae03454a",
+      "root_coverage": "Full README read. Conditional amplitude square completion checked directly. The fixed-direction statement supplies context; no cycle, anisotropic, plaquette-family proof or rational certificate replay was undertaken here. B4 owns the broader PR44 review.",
+      "use": "Selection question and CURRENT_COST equation14; new J_X here denotes raw variance, distinct from the old temporal-score conditional-mean J."
+    },
+    {
+      "name": "Douglas, On majorization, factorization, and range inclusion of operators on Hilbert space",
+      "citation": "R. G. Douglas, Proceedings of the American Mathematical Society17(2),413-415(1966)",
+      "doi": "10.1090/S0002-9939-1966-0203464-1",
+      "url": "https://doi.org/10.1090/S0002-9939-1966-0203464-1",
+      "accessed_original_pdf_mirror": "https://home.agh.edu.pl/~rudol/Operat/DouglasFactorizationLemma.pdf",
+      "root_coverage": "Theorem1 and proof on413-414 read in PDF extraction; page413 and its theorem statement also visually inspected. The unbounded-operator extension is not a premise.",
+      "access_exception": "Publisher PDF request returned403; original-paper mirror was used.",
+      "use": "Bounded factorization/range-inclusion theorem. The specialization to C,D and direct dual proof are written in INTERFACE."
+    },
+    {
+      "name": "Anderson and Trapp, Shorted Operators. II",
+      "citation": "W. N. Anderson Jr. and G. E. Trapp, SIAM Journal on Applied Mathematics28(1),60-71(1975)",
+      "doi": "10.1137/0128007",
+      "url": "https://epubs.siam.org/doi/10.1137/0128007",
+      "root_coverage": "Publisher abstract and bibliographic metadata only; full article not acquired or read.",
+      "use": "Context for shorted operators only. The finite positive matrix Schur-complement identity is proved directly in INTERFACE; no unavailable theorem is imported."
+    },
+    {
+      "name": "Z4 change of lane",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248837806",
+      "root_coverage": "Full public comment read.",
+      "use": "Coordination only. Z4 proposes the spectral form of (i) and withdraws the stated pointwise shortcut. The rough-plaquette counting heuristic and broader gate/fibre implications were not verified or adopted here."
+    },
+    {
+      "name": "G4 new deposit and B4 review ownership",
+      "urls": [
+        "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248843759",
+        "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248973910"
+      ],
+      "root_coverage": "Both comments read in full.",
+      "use": "Pin for the scoped added README reading and preservation of B4/G4 ownership."
+    },
+    {
+      "name": "A4 score/orbit separation",
+      "pin": "f04617fc041a9cdbccc7a30022acbd7e3ac789d4",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/pull/41",
+      "root_coverage": "Earlier same-session work retained; no production pilot arrays read or changed in this task.",
+      "use": "The invariant-observable weighted prediction route does not replace the raw divergence-current variance without a new construction."
+    },
+    {
+      "name": "A4 external strong-coupling benchmark",
+      "mathematical_pin": "f11c753e1633412e690e2a14008e6aac535278df",
+      "typesetting_correction_pin": "7159c1c4320b421c49c62330f584f5b723247dea",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/pull/43",
+      "root_coverage": "Earlier same-session mathematical grounding. Current task independently verified a single CR-to-backslash-r typesetting correction and exact three-file readback; no new scientific run.",
+      "use": "Separate small-beta benchmark and provenance boundary."
+    }
+  ]
+}

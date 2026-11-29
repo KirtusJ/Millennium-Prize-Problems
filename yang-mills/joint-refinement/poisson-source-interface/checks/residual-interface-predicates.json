@@ -1,0 +1,86 @@
+{
+  "schema": "residual-interface-exact-controls-prespecified-v1",
+  "created_at_utc": "2026-11-29T01:36:12.699627+00:00",
+  "purpose": "Exact bounded structural checks of the all-source residual interface; no Wilson data or sampling.",
+  "claim": "For orthogonal C,0<=D=I−S^k<=I, every unit retained h admits y=Lv_h with r=h−y, ||Cr||<=rho<1, strict energy-dual norms of y and (I−C)r bounded by a,d; then (1−rho)||Cw||<=(a+d)sqrt(<w,Dw>).",
+  "domain_convention": "The energy-dual norm is finite only for z in Ran(D^1/2), with kernel orthogonality enforced; a Moore–Penrose value alone is not the full norm. Finite matrices use exact kernel checks before the pseudoinverse.",
+  "execution_policy": {
+    "arithmetic": "SymPy exact rationals, symbolic identities and small principal minors; no Monte Carlo or floating tolerance",
+    "overwrite": "Required output path must not exist",
+    "failures": "Retain all unexpected failed predicates and every expected false-control witness in the result",
+    "enumeration_limit": "Matrices dimension at most3; principal minors at most7 per matrix; only listed finite cases",
+    "optional_sharp_constant": "Original a+d bound and direct combined norm only; no expanded search for an optional universal improvement"
+  },
+  "positive_cases": [
+    {
+      "id": "noncommuting_2d",
+      "data": "C=diag(1,0), A=D^−1=[[36,−43/2],[−43/2,16]], D=[[64,86],[86,144]]/455; h=e1,y=(1,1),L=I; rho0,a3,d4.",
+      "expected": "Dual squares y9,f16,Cy36; original constant7 works; direct combined constant6 is exact."
+    },
+    {
+      "id": "rho_factor_sharp",
+      "data": "Same C,D; y=h/2,rho1/2,a3,d0.",
+      "expected": "Original factor1−rho is attained on w=D^−1h."
+    },
+    {
+      "id": "squared_norm_units",
+      "data": "Same C,D; y=h/16,rho15/16,a3/8,d0.",
+      "expected": "The dual squared norm9/64 cannot replace its norm3/8."
+    },
+    {
+      "id": "kernel_compatible",
+      "data": "D=diag(0,1/2),C=diag(0,1),h=y=e2.",
+      "expected": "Strict dual norm is finite; pseudoinverse is legitimate after kernel orthogonality."
+    },
+    {
+      "id": "nonlinear_selection",
+      "data": "A=I+v v^T,v=(2,0,1); C=diag(1,1,0); y(h)=3h/4+(h1^2/4)e3 for unit retained h; rho1/4,a2,d1/2.",
+      "expected": "Uniform analytical bounds hold, conclusion PSD holds, and selection is not linear. Only e1,e2,(3/5,4/5,0) are sampled as exact algebra points."
+    },
+    {
+      "id": "fixed_physical_lag",
+      "data": "S=diag(1−1/m^2,1/2), spacing1/m^2,k=m^2 for m2,4; C=e1 projection.",
+      "expected": "Exact coarse dual square at fixed lag1 is below2; for k1 it equals m²."
+    }
+  ],
+  "negative_controls_expected_rejected": [
+    "omit_fine_residual",
+    "replace_norm_sum_by_root_sum_squares",
+    "pseudoinverse_ignores_kernel",
+    "one_source_promoted_to_all",
+    "rho_one_positive_claim",
+    "rho_squared_as_norm",
+    "dual_norm_squared_as_norm",
+    "fine_L2_for_energy_dual_m4",
+    "fine_L2_for_energy_dual_m8",
+    "missing_physical_time_factor",
+    "compressed_gap_as_full_bound"
+  ],
+  "additional_negative_case_data": {
+    "kernel": "D=diag(0,1/2), C=u u^T,u=(3/5,4/5),y=h=u; MP norm finite but strict dual undefined; test w=e1.",
+    "one_source": "C=diag(1,1,0), D=diag block(1,[[1/16,1/32],[1/32,1/2]]); only h=e1,y=e1 is bounded by a1; w=e2 violates promoted full-source conclusion.",
+    "fine_L2": "For m4,8 let A=I+v v^T,v=(m,−m²), y=(1,1/m),C=e1 projection; fine ordinary norm1/m but dual square m²+1/m².",
+    "rho_one": "y0,r=h on the noncommuting2d case; original inequality is vacuous and positive-coercivity mutation fails.",
+    "clock": "S=diag(15/16,1/2),k1,spacing1/16; the dual norm for D/spacing is1 while the norm for D is4. Substitution without the square-root clock factor fails.",
+    "compressed_gap": "epsilon1/16, D=[[17,−15],[−15,17]]/32,C=e1 projection; CDC>=C/2 but optimal full constant squared17/2, not2."
+  },
+  "source_context": [
+    {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/poisson-interface-20261128/sources/acquisition-manifest.json",
+      "sha256": "1bdaac28fe247e894d6d9bbc06d955d40b05167023a568f0e17c99488d6f7ece"
+    },
+    {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/poisson-interface-20261128/sources/acquisition-payload.json",
+      "sha256": "670f0c091dd96197586d7a32ff3c7e563457a71f648052a2053ae98488f091b3"
+    },
+    {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/poisson-interface-20261128/sources/b4-g4-vacuum-review.md",
+      "sha256": "d5fd80ae43dc33d97e9b3ecc51bcc4d1febae03cdd210566a7c9234683259c35"
+    },
+    {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/poisson-interface-20261128/sources/g4-one-step-current.md",
+      "sha256": "dcdf6497f3cd634811185c5cd4de0591a01f60a438403a3ab1c239dd3cbbe762"
+    }
+  ],
+  "scope": "All-source/refinement-uniform Wilson premises remain unproved by these abstract controls. L=I is an admissible abstract realization used only to isolate interface algebra."
+}
