@@ -1,0 +1,714 @@
+{
+  "base": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+  "research_author": "Kirtus Justus, with ChatGPT assistance (G4).",
+  "scope": "Four-dimensional finite-regulator and ultraviolet estimates; continuum construction and uniform infrared mass gap remain open.",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "execution": "Hosted enterprise-method PCP compatibility implementation. Thirteen recursive internal challenges: director, coordinator, supervisor, model. Two recursive compiler registers, post-exit readback. No external referee sign-off or native Rust execution is represented.",
+  "workers": {
+    "lower": {
+      "brief": "Disprove or validate this four-dimensional SU(2) Wilson result. Condition on all except four perimeter links of a target plaquette. All 20 outside touching plaquettes contain exactly one perimeter link (periods >=4), so action is central half trace plus four linear fields of quaternion norms <=5. Select preferred oriented links h_j maximizing each exterior field (arbitrary at zero). Let W*=product h_j. Move the product to -I by distributing a geodesic of length <=pi in four equal rotations conjugated by the prefixes, each modified link distance <=pi/4 from h_j. On four radius-delta Haar balls about the new values, the product distance to -1 <=4delta. Relative to the conditional partition upper exp[beta(1+sum t_j)], probability >= v_delta^4 exp[-beta(2+20(1-cos(pi/4+delta)))]. Choose disjoint plaquette blocks on the spacing-four grid of a single spatial slice (or four-volume); conditioned on the complement the patch laws factor because no plaquette touches two patches. delta_N=1/log N. At fixed aspect ratios, beta/log N limsup c<3/(22-10sqrt2), Chernoff and union over O(N) slices show on every time slice at least N^{3-c(22-10sqrt2)-o(1)} spatial plaquettes near -I with high probability (precise upper slope plus slack). Challenge constants, simultaneous disintegration, configuration dependence, and bare/physical inference.\n",
+      "reply": "The lattice claim survives for the Wilson weight \\(e^{(\\beta/2)\\sum_p\\mathrm{Tr}\\,U_p}\\) with \\(\\beta\\ge0\\). Each perimeter link belongs to six plaquettes, five exterior. The exterior field loses at most \\(t_j[1-\\cos(\\pi/4+\\delta)]\\), and the central term loses at most \\(2\\). This gives the stated constant \\(C=22-10\\sqrt2\\). Prefix conjugation preserves rotation length, and the triangle inequality gives the \\(4\\delta\\) product bound.\r\n\r\nChoose the spacing-four grid with a periodic seam gap. Conditioning on its complement gives a single product law over blocks. Even though the ball centers depend on the complement, each gauge-invariant trace event has the same uniform lower bound. The four Haar balls cost \\(\\Theta((\\log N)^{-12})\\), so Chernoff and the slice union bound give the claimed exponent for \\(c=\\limsup\\beta/\\log N<3/C\\). No gauge fixing or projection is needed.\r\n\r\nThe first open hypothesis for a continuum inference is that the chosen physical scaling trajectory satisfies the slope condition. The count alone establishes no finite physical density or continuum observable. A discriminating control is to set the lattice spacing independently along that trajectory, then compare the raw count with a gauge-invariant observable at fixed positive physical smoothing scale.",
+      "disposition": "The four oriented preferred links are independent integration variables given their exterior. Verified the five exterior staples per link and the spacing-four seam gap. Kept the bare trajectory as a separate hypothesis.",
+      "brief_sha256": "b856712bcfee4778a41d581e3ddfea033da3f23b20a93a399607962b173f2423",
+      "reply_sha256": "76171bf275932f15e5cd0340561218897648042a1abe1c66670530195047d030",
+      "supervisor_head": "ad2102e2cc429016b39ec06bb0f93b1fea66b7e046d30f35c4f8e584631cf8ba",
+      "child_head": "35ab4c179f7f3742a3aeee31efb0434ca6d8ae320568c04d75db453940e2fb8a",
+      "supervisor_receipt_sha256": "1fb8c451468b3ca727cce27f331e86bc8f6fdac17d0c1d8dea26b65db0f54bba",
+      "child_receipt_sha256": "58c4964fd4945b7078459f02cd2d059e6ead1ea70191baaaa36204e684b90a66"
+    },
+    "chess": {
+      "brief": "Try to falsify a 4D periodic SU2 Wilson elementary-cube chessboard and cluster upper bound. Closed 4-cubes, mark bad if any of their 24 faces has s_p=1-Tr(U_p)/2>=eta. With every side even >=4, hypercube marked event invariant under all coordinate reflections. Propose to prove E product of selected indicators <= [P(all cubes bad)^(1/V)]^k by cyclic Schatten Holder in each coordinate, viewing a decorated unit slab as a bounded HS kernel on boundary tangential links after integrating its normal links, splitting boundary plaquette weights in half. Alternate slab and its transpose in an even period, repeat across four axes. Shared boundary variables allowed. All-bad implies at least V/4 rough plaquettes. Restrict all 4V links to Haar ball radius rho=(8beta)^-1/2 for Z lower. 6V plaquettes each s<=8rho², v_rho>=8rho³/(3pi³). Then q<= const beta^6 exp(-beta eta/4). Count closure-neighbor animals degree 80, V(6400q)^k controls any component size >=k. Under beta~log N, eta fixed gives bounded lattice size WHP, eta shrinking suitably gives vanishing physical size. Test proper reflection normalization, non-power-of-two rectangles, mixed axes, raw measure and geometry.\n",
+      "reply": "The bound survives the checks below. The first step that needs an explicit justification is the iteration across axes.\r\n\r\nFor a period of length \\(L\\), Schatten Hölder gives \\(\\lvert\\operatorname{Tr}\\prod_i A_i\\rvert\\le\\prod_i[\\operatorname{Tr}(A_iA_i^*)^{L/2}]^{1/L}\\). This needs even \\(L\\), with no power-of-two restriction. Each factor copies one slab in alternating reflected orientations. When iterating, track the reflections of the entire slab pattern. For these reflection-invariant marks, each original mark contributes a factor of the all-bad partition function to power \\(1/V\\). Split boundary plaquette weights in half and use raw Haar measure on boundary links. Gluing integrates each shared link once, so no separate gauge projection is needed. Divide by the same undecorated \\(Z\\).\r\n\r\nEach rough plaquette touches four cubes. The Haar-ball restriction gives \\(Z\\ge v_\\rho^{4V}e^{-6V}\\), yielding the stated \\(q\\) bound. Degree 80 and a depth-first walk give the \\(V(6400q)^k\\) tail.\r\n\r\nFor \\(\\beta\\asymp\\log N\\) and \\(V=N^4\\), fixed \\(\\eta>0\\) gives bounded lattice size with high probability. For shrinking \\(\\eta\\), \\(\\beta\\eta\\gg\\log\\beta\\) suffices for vanishing diameter at spacing \\(1/N\\).\r\n\r\nA discriminating control is an asymmetric mark pattern on a \\(4\\times6\\times4\\times6\\) torus, checking intermediate partition functions and final exponents in both axis orders.",
+      "disposition": "Proved the axis-by-axis Schatten inequality on arbitrary even lengths, reflecting the whole earlier pattern. Marked cells need not have disjoint faces. Included the asymmetric single-face corollary for Z4 and six orbit counts.",
+      "brief_sha256": "803181a5c9436020033a1af96313d93997272127a54b1f3ce64d72c4a586d770",
+      "reply_sha256": "ae942918df4cbae26ff6bef14420656e91e43f30e8ca30edc1572cf216cbd019",
+      "supervisor_head": "2a9b160229d22577d5bfc54bbf044e9f6629137d0344fd43b92dc61010de6fad",
+      "child_head": "ce00218dbe3a772a00435b9c83bcb8498feffc69a9a7cd6c278739f5aef9f948",
+      "supervisor_receipt_sha256": "0db5306e17f31bb67454aeebaca66440698c2271253dfe245293891bb7c742e4",
+      "child_receipt_sha256": "e28240e2a47bc1d6445f19e2364d47fd6400cd07cd5fcda0359f7f3d8d3abe05"
+    },
+    "transfer": {
+      "brief": "Adversarially review implication for YM. For fixed torus a=1/N, V=O_T(N^4), kernel Wilson, suppose bad-cell component tail P(B_k)<=V e^{-h k}, h=beta eta/4-6log beta-O(1)>0 tending to infinity. Restrict law to no component exceeding cut k (keeping all small defects). For any product of normalized insertions with sup norm <=A_N, conditional expectation differs <=2 A_N P(B_k) (exact mixture). Take k~[log V + log A_N + w_N]/h, w_N->infty, and require a*k->0, e.g. log A_N<=C/a and h->infty. This transfers finite collections of spatial loop matrix elements and separated finite OS Gram tests with normalization included; original RP then survives in any limits that exist; projected law need not be RP at finite mesh. Z_good(t)=Z(t)(1-p_t); two-period purity ratio differs multiplicatively by (1-p_t)^2/(1-p_2t); can transfer strict uniform fixed-box criterion with margin. Does this prove convergence/gap or suppress small defects? no. Propose counterexample: K_a three states with eigenvalues 1,2^(-1/N),2^(-1/N), coupled to fresh conditionally independent spatial Bernoulli flags, p0=1/N p1=p2=2/N at N^3 sites per slice, V isometry f -> f(h)sqrt(nu_h(flags)), enlarged positive transfer VKV*. Same full partition ratio at T=N equals 8/3. All-clear projected matrix D^1/2 K D^1/2, D_h=(1-p_h)^N^3, D1/D0->0; its ratio tends1. Every fixed finite bad pattern probabilities <=(2/N)^k. Challenge bounds, interpretation, periodic trace and ordered limits.\n",
+      "reply": "The fixed-box transfer survives. For each insertion product, the exact mixture gives an error at most \\(2A_Np\\), where \\(p\\) is the probability of exclusion. Choose \\(k=\\lceil(\\log V+\\log\\max(1,A_N)+w_N)/h\\rceil\\), with \\(w_N\\to\\infty\\) and \\(aw_N/h\\to0\\). The error vanishes and \\(ak\\to0\\) under the stated growth bound. Finite OS Gram positivity then passes to existing limits if the transfer estimate covers every normalized reflected product. Gauge projection must be accounted for in the physical trace. The purity correction has the stated direction and preserves a strict margin if both exclusion probabilities vanish uniformly over the boxes and periods in the criterion.\r\n\r\nThe first mismatch is conditioning on all-clear. In the flag model, even conditional on a periodic hidden-state path, all-clear has probability at most \\((1-1/N)^{N^4}\\to0\\). The periodic traces do give \\(8/3\\) and a projected limit of \\(1\\), so the example establishes sensitivity to removing small defects. The Wilson tail remains an input.\r\n\r\nA discriminating control is to use gauge-singlet flags, bound connected-component probabilities by counting connected sets, and compute the actual size-cut purity ratio at both periods. Keep physical volume fixed through the continuum limit. A subsequent large-volume or long-time inference requires separate uniform control.",
+      "disposition": "Separated a large-component cutoff from all-clear conditioning. Proved an absolute error for every bounded normalized insertion, with finite physical volume before the outer limit. Retained the flag example as a negative control.",
+      "brief_sha256": "a81b12e297b52f267e1c3c0c21b81620ad72b95083eb291f15e129977d7fa24f",
+      "reply_sha256": "20b887193d2579201b30417523bbcc1156550d4bd30e212c12300e970a3248a0",
+      "supervisor_head": "1c0616daaa5f4e701045a684d15d054809cb8ea778115b7240befcf89af92dbe",
+      "child_head": "9adbbdf7fb0134bb6951b77b594792eb12ec9d6157d1ee726dba504833be07d2",
+      "supervisor_receipt_sha256": "53a5a9510db77379978ca1ecce052139db847eacb3ed012a689ce4dadf4aab5a",
+      "child_receipt_sha256": "dd011fff8beb30a33308b95969a782938611f544048d883b6c9ae2cba6e996c2"
+    },
+    "slab": {
+      "brief": "Prove or disprove a positive blocked-transfer cutoff. At fixed 4D SU2 Wilson spatial torus, b time steps (fixed physical b*a), full real symmetric nonnegative gauge-invariant kernel A=T^b, splitting spatial boundary half weights. L from the same slab omitting configurations with a connected bad-cell cluster >=k entirely within the slab; reflected reverse is L*. Coarse kernel L*L is positive, repeated for both periods. A torus with no global cluster >=k is good in each slab, so Tr[(L*L)^m]/Z(2mb) in [1-p_{2mb},1], p global chessboard/animal tail. For m=1, use HS purifications A/sqrt Z and L/||L||HS, nonnegative pointwise L<=A, overlap >=||L||HS/||A||HS >=sqrt(1-p). Partial trace gives ||A*A/Z - L*L/Tr(L*L)||_1 <=2 sqrt(p) for the same gauge physical space. Uniform vacuum gap transfer needs physics if top thermal eigenvalue vanishes. For k=ceil(N/sqrt(h_N)), h=beta eta/4-6log beta-O(1)->infty, p<=V exp[-N sqrt(h)], a*k->0 and every fixed family of renormalized insertions sup <=exp(CN) has vanishing errors. Check boundary/dissemination/seams, gauge projection, positivity under coarse-block time and local vs macroscopic defects. Propose correction if needed.\n",
+      "reply": "The fixed-lattice comparison survives if the retained event is reflection-compatible and invariant under independent gauge transformations at the two boundaries. Every slab witness must also be a witness on the periodic torus. Then global goodness implies slab goodness, giving the stated trace-ratio bounds for every \\(m\\). On the common gauge-projected space, \\(0\\le L\\le A\\) pointwise gives the stated \\(m=1\\) trace-distance bound. Positivity holds for \\(L^*L\\) at coarse time spacing \\(2ba\\).\r\n\r\nThe first open hypothesis is the global tail estimate. A chessboard bound must justify dissemination for the actual bad-cell event, including seam-crossing animals and any torus parity restrictions. If the bound is \\(Ve^{-kh_N}\\), the ceiling gives the claimed exponent. Vanishing insertion errors require \\(\\log V+CN-N\\sqrt{h_N}\\to-\\infty\\) and a common path observable with the stated supremum bound. Also, \\(ak\\to0\\) follows if \\(a\\to0\\) and \\(aN\\) stays bounded.\r\n\r\nA discriminating control is to enumerate cluster events on a small periodic lattice, including clusters assembled across seams, and check both event inclusion and the projected trace ratio. A vacuum-gap conclusion additionally needs spectral control relative to the top eigenvalue, uniform in the limits used.",
+      "disposition": "The excluded rule is invariant under reflection and independent boundary gauges. A global good history is slab-good even if slab-good configurations have a cross-seam component. The positive paired-slab kernel is common to both periods.",
+      "brief_sha256": "d26f27789402ca633f34481cd786b6fc57edf98ad65a9c594133e223c9b622c0",
+      "reply_sha256": "1b696f27f4a41a8a53bb7e30ab833d0a6e52349ac6c0dffb273210680379575b",
+      "supervisor_head": "2be54bd06e8453e4ca88bbb50ea9cdd6b4346246bd5ab72d2596c859f7487fc3",
+      "child_head": "b585df3563874531bbf047e1769b8b21b7cbd8d0c112baf445b40f465642e4ae",
+      "supervisor_receipt_sha256": "c3e45c8e3c4bba6f6aacf4d61abb15e8286e70595dcf6e2d1882244317aee48a",
+      "child_receipt_sha256": "fa2afa8cd7065827e3f5e1ae477ff800a762362644d335ba846741216ae6a909"
+    },
+    "route": {
+      "brief": "Develop or falsify a quantitative route from microscopic rough clusters on the actual 4D SU2 Wilson lattice to a fixed-physical-box transfer bound. Integrating small clusters can yield extensive vacuum renormalization and also nontrivial coupling renormalization or long-range correlations mediated by smooth fields. Look for a rigorous finite-period winding cancellation in log Z(T)^2/Z(2T) when one has a translation-invariant anchored connected expansion consistently periodized in time, including source insertions when possible. Can low density alone supply it? Give a concise independently checkable argument, explicit volume/time factors and a meaningful remaining Wilson obligation. Distinguish conditional result from full theory.\n",
+      "reply": "**Conditional cancellation.** Let \\(V\\) be the number of spatial lattice sites and \\(T\\) the temporal period in lattice steps. Suppose the gauge-projected Wilson trace has an absolutely convergent, translation-invariant anchored expansion. Assume its periodization matches all infinite-time terms of temporal extent \\(<T\\), with identical weights and anchor multiplicities. If the absolute weight per anchor of all remaining terms is at most \\(\\epsilon(T)\\), including winding terms, then\r\n\\[\r\n|\\log[Z(T)^2/Z(2T)]|\r\n\\le 2VT[\\epsilon(T)+\\epsilon(2T)].\r\n\\]\r\nEach matched term has \\(VT\\) translates at period \\(T\\) and \\(2VT\\) at period \\(2T\\), so it cancels exactly.\r\n\r\nFor \\(Z(T)=\\operatorname{Tr}_{\\rm phys}K^T\\) with positive \\(K\\) and a simple largest eigenvalue, normalize that eigenvalue to one. Then \\(Z(2T)\\le Z(T)\\), so \\((\\lambda_1/\\lambda_0)^T\\le Z(T)^2/Z(2T)-1\\).\r\n\r\n**First open hypothesis.** Low rough-cluster density alone supplies neither matching nor the absolute tail. Smooth-field correlations can connect distant clusters. Source insertions require their own matching and normalization check.\r\n\r\n**Discriminating control.** At fixed physical box and time, bound the absolute per-anchor contributions of temporally spanning connected terms after smooth-field integration, including widely separated rough pairs. Test whether the displayed bound stays below \\(\\log 2\\) uniformly as the lattice spacing vanishes.",
+      "disposition": "The common extensive term cancels in the log ratio. Temporal spanning contributions and the integrated smooth background remain as explicit obligations. Independently checked a three-state comparison with opposite spectral behavior under the all-clear rule.",
+      "brief_sha256": "fc1f9ccacf7a225a52791d812376d82db29fae756fdb9738be5dd5a4d5dee075",
+      "reply_sha256": "d0d0ab3042a1b2a55068efceb55974925c680a9dd4434ac4814f8b47659dca10",
+      "supervisor_head": "c01b5baf5fe97ea1e6a535b994cd2463eee1715672bfe9375dc10edace7e61aa",
+      "child_head": "34c8b7c74720a9cea15d43afc3f1793a13a3918fe66167fd6ed6b49d995bbe32",
+      "supervisor_receipt_sha256": "61289786e4a916f321ce2b1673331ed828091e5bc4e574615f80008d866e85b5",
+      "child_receipt_sha256": "202568a900433843a0100b67499c8e899683e40c0a274e437c237a95cd9681f4"
+    },
+    "norm": {
+      "brief": "Try hard to falsify the following operator-norm reduction, including the fine one-step version, for the physical (gauge invariant) 4D Wilson transfer. Let A=T^b, symmetric, pointwise nonnegative, half-weight Wilson kernel; L integrates only configurations whose bad cells within that b-layer slab have no connected set of k; a mark is invariant/reflection-compatible. D=A-L is pointwise nonnegative, need not PSD. Tr[(D*D)^j] is Z(2jb) times probability that EVERY one of the 2j disjoint closed slabs has an internal k-cell bad connected set (alternate reflected slabs, no wrap within a slab). For each slab #candidate k-sets <= b V_s 80^(2k). Distinct interior 4-cells in different slabs may share faces but are distinct. Multi-mark chessboard P(all marked)<=q^number, q uniform in arbitrarily long even time period 2jb at fixed beta, even spatial periods. Union bound gives <=Z(2jb)[b V_s 6400^k q^k]^(2j). Take 2j-th roots and j->infty at each finite spatial lattice, since Z(2jb)=Tr[(A*A)^j]. Then ||A-L||op/||A||op <= e_b=b V_s(6400q)^k, independent of vacuum occupation. Gauge-independent endpoint integrations kill noninvariant states. ||L||<=||A|| from kernel domination. B=L*L positive. If e_b<1, ||B/||B|| - A*A/||A||^2||<=4e_b. At b=1, bounded normalized powers differ by <=4m e_1 at 2m steps. For fixed box N^3 and physical t with m~N take h=-log(6400q)->infty and hk-4log N->+infty; AK is two-step, finite spatial range of constraints <=ka->0 with k~logN/h for plain norm; if comparing each finite family of insertions sup <=exp(CN), take k=N/sqrt(h). Weyl/minmax makes positivity of ordered uniform fixed-time gap equivalent for restricted transfer and Wilson, no top eigenvalue occupancy assumption. Check if boundary compatibility, time-seam/trace/nonidentical histories, spectral vs kernel order, or normalization breaks this.\n",
+      "reply": "The norm reduction survives if the chessboard bound holds for the actual slab marks, uniformly in the time period. For Hilbert–Schmidt kernels on a finite spatial lattice, the alternating trace counts separate slab histories joined at their endpoints. Taking \\(2j\\)-th roots and then \\(j\\to\\infty\\) gives the operator-norm ratio without a vacuum occupancy assumption. Shared faces are harmless if the marks use distinct slab-contained cells. Independent gauge invariance at both endpoints gives the physical projection. Kernel domination gives \\(\\|L\\|\\le\\|A\\|\\), and the Gram-operator difference and normalization each cost at most \\(2e_b\\). Telescoping gives \\(4me_1\\), which controls the ordered fixed-time gap by min–max.\r\n\r\nThe first open hypothesis is the product bound for arbitrary distinct marked cells, including face neighbors across a slab seam. Gauge invariance and reflection compatibility alone do not establish it. A discriminating control is to construct the actual chessboard dissemination of a seam-adjacent pair at \\(b=1\\), checking that it preserves each mark’s support and multiplicity and yields \\(q^2\\) uniformly in \\(j\\).\r\n\r\nFor integer \\(k\\), use \\(\\max(1,\\lceil(4\\log N+\\omega(1))/h\\rceil)\\) for plain convergence, with \\(\\omega(1)=o(N)\\), or \\(\\lceil N/\\sqrt h\\rceil\\) for exponentially bounded insertions. Both give \\(k/N\\to0\\) as \\(h\\to\\infty\\).",
+      "disposition": "The full physical relative norm comes from a trace of 2j excluded slabs. Cell indices are distinct across the seam. The joint chessboard estimate counts shared faces. The root limit is taken before any regulator limit and both positive operators have their own top normalization.",
+      "brief_sha256": "662fece0e3b68aa64c39f46a4ada697f6275b370cd26dfddaa2c08904e6b0d79",
+      "reply_sha256": "127a3f67585048248f17c536acabd8ef9f2d6ba219f20808431dabdf915d7bd9",
+      "supervisor_head": "a2d526e088929ad46dc9e467e415c26b6889c00d383f0106adfc29cb783b940d",
+      "child_head": "0996d971a578a541e7bae87cae453adaabb0a0152b24dd03dbf0ff9e6eb64f4b",
+      "supervisor_receipt_sha256": "cdeee764f273ed64b971e392d39c78bf82bc3634620ecbbfc543e27ec24d5d48",
+      "child_receipt_sha256": "2b1d3fa2ce1e0e3b9123de6099b26c383a536eac0984c291cdeb728cad623192"
+    },
+    "group": {
+      "brief": "Check general-group scope. In d=4 for any compact connected Lie group G of dimension D and faithful finite unitary representation R with s(g)=1-Re Tr R(g)/dim R, s>=0, inversion invariant and O(dist(g,1)^2) near identity and v_r>=c r^D. With 4V links, 6V plaquettes, restricting all links to r proportional to beta^-1/2 gives Z>= [c_G beta^(-2D)]^V and multi-mark site-chessboard q<=C_G beta^(2D) exp(-beta eta/4). Transfer gauge invariance and positive semidefinite one-step via spatial multiplication times product of convolution kernels with positive-character coefficients: exp[beta(chi_R+conj chi_R)/(2 dim R)] positive definite termwise by tensor products, then gauge projection. This gives relative coarse physical operator convergence after deleting large clusters even for centerless groups, assuming beta->infinity and beta eta/4 -2D log beta -O(1)->infty, with no running trajectory or continuum claimed. The separate near-minus-identity four-link lower is SU(2) only. Check O(s^2), absolute positivity, representation center, and if general reduction claims more than hypotheses.\n",
+      "reply": "The partition-function lower bound survives with normalized Haar measure, \\(\\beta\\) sufficiently large, and volume-independent constants. A plaquette formed from links within radius \\(r\\) lies within \\(4r\\) of identity for a bi-invariant metric. Faithfulness makes the quadratic term of \\(s(\\exp X)\\) positive definite. Inversion symmetry gives a quartic remainder, hence an \\(O(s^2)\\) error in the quadratic approximation.\r\n\r\nThe character expansion gives a positive semidefinite transfer operator for \\(\\beta>0\\). Faithfulness ensures every irreducible occurs in tensor powers of \\(R\\oplus\\bar R\\), so every convolution eigenvalue is strictly positive. Gauge projection preserves positivity on physical states and annihilates their orthogonal complement. Central elements can act by different scalars on different irreducible summands. The near-\\(-I\\) lower bound needs a separate representation-specific argument.\r\n\r\nThe first open step is the chessboard estimate unless the reflection geometry, mark threshold, and \\(1/4\\) counting factor are established. Even granting that estimate, \\(q\\to0\\) controls marked configurations. Relative physical operator convergence requires an additional estimate.\r\n\r\nA discriminating control is to fix the coarse physical subspace and test\r\n\\[\r\n|\\langle\\psi,(T-T_{\\rm cut})\\psi\\rangle|\\le\\epsilon\\langle\\psi,T\\psi\\rangle\r\n\\]\r\nuniformly over its states, with \\(\\epsilon\\to0\\) in the claimed order of volume, cluster cutoff, and \\(\\beta\\) limits.",
+      "disposition": "Used compact connected groups with a fixed faithful unitary representation for the geometric upper bound and paired positive transfer. Kept the four-link near-minus-identity lower bound in SU(2). Uniform relative quadratic-form error state by state is stronger than the operator-norm result.",
+      "brief_sha256": "e4616b9959bbba4a5eab340c1bdce7c203f2e325f474028b9c7a979316a0a3f9",
+      "reply_sha256": "8ce2c9e88cd05cc6f394313d1a5ae680f988178e7ae3ba5d5beaa996448822d9",
+      "supervisor_head": "83116aaa2794a4d1acec862564cf15e2c648324b3b5acb4032e003d79067e0c3",
+      "child_head": "5dc0c5a30ed9bde3b9c2eeb7d6e6b85f4c53026557966a1be9ce06073cb53d2f",
+      "supervisor_receipt_sha256": "941e393439458658edb85de02819b3ac3d8271a565ab1b76edc11782021397db",
+      "child_receipt_sha256": "8f88c1930b426e16fb5692d8b43cf8f992a21515a26e56ca62a2929a405d8725"
+    },
+    "charts": {
+      "brief": "Check a constructive extension of the sparse 4D Wilson defect reduction. Partition a commensurate even torus into open charts with ell^4 constituent fine four-cells, aligned so their fine cell indices are disjoint even though boundary faces overlap. A block is contaminated if any constituent bad cell. Specifying k distinct contaminated blocks costs <=(ell^4 Q)^k by choosing one constituent per block and the joint Wilson chessboard bound. Thus in a coarse slab of exactly ell fine time steps there are V_s/ell^3 candidate roots and V_s/ell^3 [6400 ell^4 Q]^k bounds the RELATIVE operator error by the replicated every-slab trace proof. The rule has spatial range O(k ell a). For beta~log N, eta=beta^-1/2, choose ell~beta^1/8 dyadically dividing the mesh. Clean block rooted coordinate-order tree gauge gives distance of each transformed link from 1 <=3 ell arccos(1-eta) by commuting the last added coordinate step across the later directions, at most 3ell elementary plaquettes, with conjugations. Typical blocks thus admit small potentials O(beta^-1/8). h'=-log(6400 ell^4 Q)~sqrt(beta)/4, k=ceil(5log N/h') gives physical graph range O(a(log N)^5/8), normalized physical transfers converge; k=ceil(N/sqrt(h')) absorbs each e^{C N} insertion with a ell k->0. Local charts do not control transitions between patches, torons, defect weights after integrating smooth backgrounds, OS convergence or a mass gap. Does geometry, reflection, number of blocks, axial gauge or cost fail?\n",
+      "reply": "The contamination bound survives if each bad-cell indicator is assigned to exactly one block and the joint Wilson bound applies to every selection of distinct fine cells. Shared boundary faces do not affect that counting. The tree-gauge estimate also survives for links in the chart closure if cleanliness controls every plaquette used in the commutations. For the angular \\(SU(2)\\) distance, conjugation invariance and the triangle inequality give \\(3\\ell\\arccos(1-\\eta)=O(\\beta^{-1/8})\\).\r\n\r\nThe first open step is the **relative operator bound**. A joint probability estimate does not supply the replicated trace inequality. The coarse construction must show that slab reflection preserves the rule and its boundary assignments, that replicated witnesses satisfy the requisite joint bound, and that the trace comparison yields the claimed denominator after Gauss projection, uniformly in the replication count. The root count \\(V_s/\\ell^3\\) applies to one aligned slab of thickness \\(\\ell\\).\r\n\r\nA discriminating control is to compare the projected transfer difference directly with the claimed relative bound on a small commensurate torus, including a contaminated block touching the reflection plane. The range exponents are consistent with the stated \\(h'\\) and bounded \\(aN\\). Transfer convergence still requires the uniform projected estimate and control of error accumulation under physical-time iteration.",
+      "disposition": "The coarse slab has only one temporal layer of blocks and Vs/ell^3 possible roots. The b=ell replica argument proves the relative norm for coarse witnesses. The final smaller ell and new threshold meet stronger conditions needed for the Dirichlet comparison.",
+      "brief_sha256": "c293c58a503476bf63c13938b94b452a39127034d8fd9f6a779f40b6e27dc813",
+      "reply_sha256": "6c9c7db40667478992f8b39e974b0d57afa676c9711672c6485c304d54edf600",
+      "supervisor_head": "806b34de2d0a9ca78da51d4ba47c8695b0758b7896bea7f665cd6a5c52553836",
+      "child_head": "ff7cd56dc8314ed9627d8e0e9a0728c625092975ad1aa946cec809cb350e5ebc",
+      "supervisor_receipt_sha256": "a78b83bcf85877e4d254b1e66e2eca40c6f5fd304446755a835def1d77a1b486",
+      "child_receipt_sha256": "d13efaccdf9229ed51db636c3121b63a29bbb274876099a0a8a338834bdbd587"
+    },
+    "boundary": {
+      "brief": "Attack this claim about the actual 4D SU(2) Wilson DLR specification at large beta. Fix embedded open block [0,ell]^4 with ell~beta^1/64 in an even periodic torus, conditional on all exterior links INCLUDING boundary tangential links. A boundary-arrangement gauge can be chosen using only these links so all their principal log norms <= b0=beta^(-9/20), except on a set of exterior law O(ell^4 beta^-10). Reason: chessboard Q(eta')<=C beta^6 exp(-beta eta'/4) with eta'=64 log(beta)/beta. With probability 1-O(ell^4 beta^-10) the entire block is clean at eta'. Full internal coordinate tree gauge swapping at most 3ell plaquettes gives all links <=O(ell sqrt(eta'))=o(b0), an existence witness for the boundary orbit. Choose first satisfying gauge from a dense enumeration of boundary-vertex gauges, depending only on the boundary; extend arbitrarily to interior. In that frame fix one vertical tree link for each strictly interior vertex using the column from the lower time face. Interior gauge volume is one; forest links become identity, other nonboundary links still have product Haar in the conditional integral. On nonlinear clean domain s<=eta=beta^-4/5, every remaining principal link log is O(ell² sqrt(eta)+ell b0): full temporal-column transport changes spatial links relative to bottom by <=ell phi, phi=acos(1-eta). Restoring fixed side-boundary column transports costs <=ell b0, top interior column holonomy bounded by ell² phi+3ell b0 using rectangle out to spatial wall, with top, bottom, lateral boundary fixed. Abelian estimate holds too. Test conditioning measurability, DLR boundary vertices, flat boundary modes and geometric estimates.\n",
+      "reply": "The first open hypothesis is the chessboard input. The Wilson measure must satisfy the stated bound for a **single plaquette** with \\(s=1-\\tfrac12\\operatorname{ReTr}U_p\\), uniformly in the torus sizes claimed. A bound on a disseminated event needs the appropriate root before the union bound. With that input, \\(\\beta^6e^{-\\beta\\eta'/4}=\\beta^{-10}\\), and the block failure probability is \\(O(\\ell^4\\beta^{-10})\\).\r\n\r\nThe boundary selection survives. Every clean completion witnesses a boundary gauge with strict slack because \\(\\ell\\sqrt{\\eta'}=o(b_0)\\). A countable dense search is exterior-measurable. The probability estimate concerns the exterior marginal. Rooting the forest at the lower face uses only strictly interior vertex gauges, and Haar invariance gives unit gauge volume and product Haar for the remaining integration variables.\r\n\r\nWith the SU(2) angle norm, a time strip costs at most \\(\\ell\\phi\\). A rectangle to a spatial wall costs at most \\(\\ell^2\\phi\\) plus the lengths of its three fixed boundary paths, each at most \\(\\ell b_0\\). These bounds hold at finite volume and also in the Abelian case.\r\n\r\n**Discriminating control:** Use a flat block with nonconstant pure-gauge boundary data. The strip and rectangle identities must recover the oriented boundary transports exactly.",
+      "disposition": "Any clean interior witnesses a favorable boundary orbit. The selection event is exterior measurable. Relative forest fixing consumes only strictly interior gauges. A lateral rectangle recovers the top column; flat nonconstant boundary controls keep its nontrivial holonomy.",
+      "brief_sha256": "046779f372fa36d438c309e2a1cc42cb257ebfb2654216bb05cfcec0435646eb",
+      "reply_sha256": "326616899ae370fb60a08b7159ba706c097c581fabd8c17ddfe4dc75c3899726",
+      "supervisor_head": "eccd7465035b2b8667354c3b36375aa9837dd7aefa4f163c1beb4c9e75c947ff",
+      "child_head": "524531a42cea5faa87d077bdc9c91a0154ccabec0a537dd6d24dc34b4142c9f6",
+      "supervisor_receipt_sha256": "99122366c22ab3bd213f248997751d053dd18814b8d5c2e164b72362f15dc087",
+      "child_receipt_sha256": "02bd1eb31d2a7f154e266779029a8352a6226deb6bca36a94a33a1b98b29f991"
+    },
+    "gaussian": {
+      "brief": "Attack this growing-dimensional total-variation approximation for ACTUAL nonabelian Wilson conditional law, not a fixed-cutoff Taylor coefficient. Open ell^4 block with ell<=beta^1/64, gauge-fixed boundary log norms <=b0=beta^-9/20 and one vertical forest link per interior vertex fixed to 1. q free remaining links. SU2 Haar in log coords (2pi²)^-1 (sin|X|/|X|)^2 d³X. Gaussian with same boundary and tree, density exp[-beta/2 ||D X+c||²], normalization includes (2pi²)^-q. D injective by zero-curl relative tree gauge and connected boundary. Gaussian curl mean bounded by ||c||2=O(ell² b0)=o(sqrt(eta)) and covariance <=beta^-1 I, eta=beta^-4/5. With probability 1-O(ell^4 exp[-c beta eta]), max curl <=c1 sqrt(eta), c1 small. Additive relative-tree bound then max link <=rho=O(ell² sqrt(eta)+ell b0). Four-link BCH bound O(rho²)=o(sqrt eta); this implies actual nonlinear s<=eta on Gaussian good outcomes. For Wilson, restrict Haar links to beta^-1/2 balls to get Z_W>=exp[-O(ell^4(log beta+1+beta b0²))], with cost o(beta eta). Outside nonlinear clean, unnormalized integral <=exp(-beta eta). On nonlinear clean, same gauge bound on X, log density difference <=C[beta ell^6? use beta ell^8 eta^1.5 + beta ell^12 eta² + ell^8 eta] = O(beta^-3/40). Mass in common nonlinear good domain goes to 1 for both laws. Therefore uniform relative partition error and total-variation distance O(beta^-3/40) including Gaussian outside principal balls; open/conditioned block, not macroscopic dynamics. Check determinant, Haar factor, boundary-only constant terms, Gaussian set, exponent, tails.\n",
+      "reply": "The rate \\(O(\\beta^{-3/40})\\) survives provided the nonlinear relative-tree estimate holds uniformly and the Wilson action is \\(\\sum_p(1-\\tfrac12\\operatorname{Tr}U_p)\\). The largest comparison term is \\(\\beta\\ell^8\\eta^{3/2}\\le\\beta^{-3/40}\\), with the other terms smaller. The Wilson tail bound uses a lower-bound cost \\(o(\\beta\\eta)\\). The Gaussian tail follows from curl covariance \\(\\beta^{-1}P_{\\operatorname{im}D}\\), mean \\((I-P_{\\operatorname{im}D})c\\), and inclusion of the additive good set in the principal-log nonlinear clean set for sufficiently large \\(\\beta\\), uniformly in \\(\\ell\\).\r\n\r\nThe first proof gap is the reverse direction. BCH gives nonlinear cleanliness from small additive curls with small links. The Wilson comparison needs nonlinear cleanliness to imply small principal link logs, including for configurations initially far from the identity.\r\n\r\nA discriminating control is to fill each free link’s boundary-closed tree path by plaquettes. Verify uniformly that the filling uses \\(O(\\ell^2)\\) plaquettes and \\(O(\\ell)\\) boundary links. Bi-invariance then gives the required link bound directly.\r\n\r\nFor the stated Haar convention, the Gaussian partition factor is \\((2\\pi^2)^{-q}(2\\pi/\\beta)^{3q/2}\\det(D^\\top D)^{-1/2}e^{-\\beta\\|(I-P)c\\|^2/2}\\), with \\(D\\) acting on all \\(3q\\) coordinates. Keep boundary-only terms in both partition functions.",
+      "disposition": "Proved the reverse small-link implication for actual compact fillings geometrically before invoking the local BCH estimate. The Gaussian determinant is the -3/2 power of the one-colour matrix determinant. Retained fixed-face weights, curl covariance and both tail bounds.",
+      "brief_sha256": "0c1bd243894f1a4a82d9d7e7e45ca421c4ceeb8192ea3f124087a6d424dffbfd",
+      "reply_sha256": "c2d5493cd2561685264c54530a6d784b495f6f2caf17336049f2055c43ab8ea6",
+      "supervisor_head": "eaa8b62da2944868c204238eaead7b5d28d0091f10df462364c0f25bfbbe6d32",
+      "child_head": "3a6a4f4b8a01f335714ec305b11659cd872698af9bb4cfeb3a1188942744440a",
+      "supervisor_receipt_sha256": "c907df366f02c638099af54db4311875251bd7a4c104f1ed725e04f306e5734e",
+      "child_receipt_sha256": "399b5a6d3271f7eedfc7ce1596e76367b85232755328915deab15f389786ac65"
+    },
+    "flux": {
+      "brief": "Check the following four-dimensional Wilson Dirichlet response, assuming the stated proven per-block comparison for SU(2) in relative tree gauge. On open [0,l]^4 keep every boundary-tangent link fixed. Relative forest eats time links up to all strictly interior vertices. For l<=beta^(1/64), each boundary with log norm <=beta^(-9/20) has Z_W(Y)=C(beta,l) exp[-beta||(I-P)c(Y)||²/2](1+O(beta^-3/40)), with P orthogonal projection on free-link curls and c boundary-only curls. All plaquettes including purely fixed ones have weight one. Set constant colour flux in the 12-plane with logs A_2(x)=theta x_1 e_3, other links 0. Its curl F always equals theta in this orientation, M=l²(l+1)² faces. Each free link has equal positive/negative partners in the 12-plane (any edge missing its partner is boundary-tangent). Hence D^TF=0, so F is the harmonic minimum for its boundary. At theta=tau/sqrt(beta M), boundary admissible, log Z_W(Ytau)/Z_W(0)=-tau²/2+O(beta^-3/40) uniformly bounded tau. For tiling cubes, all non-skeleton plaquettes belong to one block, all fully fixed plaquettes counted once separately. Divide full block Z by its own fixed-plaquette Boltzmann factor. This yields exact global boundary integration. On favorable boundary orbits replace each block by supremum of its Gaussian value over admitted frames (boundary gauges), and on other boundary orbits keep original. Pointwise absolute total log partition error <= C number_blocks beta^-3/40, which does not give finite physical partition ratio due volume. Check possible counterexamples, gauge non-equivariance and surface errors. 180 words.\n",
+      "reply": "The flux calculation survives. A 12-plane link missing a neighboring 12-plaquette lies tangent to the boundary and is fixed. Thus \\(D^TF=0\\) before tree restriction and after it, so \\((I-P)c=F\\). There are \\(M=l^2(l+1)^2\\) oriented faces, counted once. For bounded \\(\\tau\\), even the boundary-link \\(\\ell^2\\) norm is \\(O(|\\tau|\\beta^{-1/2}\\sqrt l)\\), within the cutoff. The stated comparison gives the claimed sign and coefficient.\r\n\r\nThe first open hypothesis is the tiling’s counting identity. Every plaquette must occur once after dividing out each block’s exact fixed-plaquette factor and restoring each skeleton plaquette once with normalized Haar integration. Given that identity, gauge non-equivariance is harmless. Exact block weights are boundary-gauge invariant by change of variables, and the uniform relative bound survives the supremum over admitted frames. The log error bound holds pointwise for integrands and carries through integration. It controls the ratio as \\(\\beta\\to\\infty\\) if \\(N_{\\rm blocks}\\beta^{-3/40}\\to0\\). At fixed \\(\\beta\\) it leaves the infinite-volume ratio unresolved.\r\n\r\nControl: on a \\(2^4\\)-block tiling, tally plaquette multiplicities at faces, edges and corners with nonzero skeleton flux, then compare two admitted frames on one orbit.",
+      "disposition": "Proved the uniform-flux stationarity against every free curl and evaluated the cost after removing fixed faces. A 16-block periodic tiling counted the multiplicity of all 1536 plaquettes. The hybrid skeleton error grows with the number of blocks.",
+      "brief_sha256": "191bfcd6dc0eb87ac73a7f43b2d998c838562c441a2007b06be9421acea51ecd",
+      "reply_sha256": "0c5dc375134f8d76107c17e94513aad8e5d6896100601ae3c597980f261f169f",
+      "supervisor_head": "2211db9bb994b1fd48f2edce3f89a54a965c03b8b52e771af4d09c1a3eadd895",
+      "child_head": "c6705669009d48070f4cad352936a1d97082c9268fef7ab50ada776d2fb77965",
+      "supervisor_receipt_sha256": "796ca6778d63401b3d4f33fa03c3f69719356429f2c663d18c13dd133bda213f",
+      "child_receipt_sha256": "edd9416b0cf78bb2712225cb7240095d53253df352929fd253326d2abca1f7d7"
+    },
+    "echo": {
+      "brief": "Try to falsify this SU(2) open Wilson four-cube two-boundary response. Assume log Z_W(Y) equals constant minus beta/2 times minimum squared additive curl to uniform O(beta^-3/40) for all boundary edges |log Y|<beta^(-9/20), 2<=l<=beta^(1/64). Fix temporal faces t=0,l, lateral walls trivial. The only nonzero tangential logs are spatial direction 1, constant across x1, times sin(pi x2/l)sin(pi x3/l), endpoint colour vectors s,r. Extension A1=u_t sin2 sin3, all other axes zero. D^T dA vanishes on free links of directions 0,2,3 by opposing x1 incidences; at x1 walls those edges are tangential fixed. Dirichlet Jacobi recurrence for e1 with lambda=8sin²(pi/(2l)), alpha=acosh(1+lambda/2). Energy norm squared is C=l^3/4 times [sum |u_{t+1}-u_t|²+lambda sum|u_t|²], both endpoint terms included. Cross term in minimized energy is -2 C sinh(alpha)/sinh(l alpha) s dot r. Scale s=tau sqrt(l/(beta C)), r=sigma sqrt(l/(beta C)). Exact compact Wilson log[Z(s,r)Z(0,0)/Z(s,0)Z(0,r)] = kappa_l tau.sigma+O(beta^-3/40) with kappa_l=l sinh(alpha)/sinh(l alpha)->sqrt(2)pi/sinh(sqrt(2)pi)>0. Any fixed boundary-only action cancels. Average the partition ratio over independent top frame orientations relative to bottom, using constant conjugation invariance of each single-end partition. Haar SO(3) gives sinh(x)/x>1 for x=kappa |tau||sigma| nonzero, hence a color-singlet connected boundary response survives on these shrinking physical blocks. Test false gauge-equivalence of independent rotations, boundary counting / mixed sign and exponent. No torus gap claimed.\n",
+      "reply": "**The mixed response survives conditional on the uniform Wilson-to-quadratic estimate.** For fixed \\(\\tau,\\sigma\\), the endpoint logs are \\(O(\\beta^{-1/2}/l)\\), inside the assumed window. The \\(l\\) direction-1 links and two sine-square sums of \\(l/2\\) give \\(C=l^3/4\\). Both endpoint spatial energies enter the norm and cancel in the mixed difference. Opposing \\(x_1\\) incidences give stationarity on the other free links, so convexity gives the minimum modulo null directions. The negative energy cross term yields the positive log-ratio coefficient.\r\n\r\nIndependent end rotations are generally gauge-inequivalent. The unchanged identity links connect the boundary vertices, forcing any gauge transformation between these data to act there by one common conjugation. Haar-averaging the **ratio** gives \\(\\sinh(x)/x+O(\\beta^{-3/40})\\) for fixed amplitudes, with \\(x=\\kappa_l|\\tau||\\sigma|\\).\r\n\r\n**First open hypothesis:** the uniform compact Wilson estimate. The limiting coefficient requires \\(l\\to\\infty\\) within the stated window. Physical shrinkage additionally requires \\(a(\\beta)l\\to0\\), where \\(a\\) is the lattice spacing.\r\n\r\n**Discriminating control:** at matched nonzero amplitudes, compare exact parallel and antiparallel log ratios. Their difference should be \\(2\\kappa_l|\\tau||\\sigma|+O(\\beta^{-3/40})\\), including along sequences approaching the upper size bound.",
+      "disposition": "The transverse wave is stationary against all free directions, including the other colours. The harmonic coefficient has the positive sign in the mixed log partition function. Averaged the ratio itself over relative colour. Both face controls and the longer Maxwell tube identify the ultraviolet scale.",
+      "brief_sha256": "f8760fc5e1464e2d1e3a2ded1576fd8542f3d9ac91674fd87aa853ef3dff90ef",
+      "reply_sha256": "adb839d2b24a956b6cd97dbd7f61afb935b0d5e381b15d6af07b09911794691c",
+      "supervisor_head": "1bb039b066c00fec7a218ea5ab1ab0d259b0eded4b9e77e6abdd932492a6352f",
+      "child_head": "c302bff4add095df75c0364ef580d68bde7b88307e233d5dd592c8e1d8be4c31",
+      "supervisor_receipt_sha256": "d05292c412509c11cce98ac15d432b795866c3cde3d0970616e1b51acfc636e1",
+      "child_receipt_sha256": "1c775557f2f9509b24a27cac5fefa44bf19a16f4e5ceeb77f47408e8d57909dc"
+    },
+    "glue": {
+      "brief": "Try to falsify this extension of the 4D SU(2) conditional Wilson block calculation. For open rectangle time m=j*l, three spatial sides l, 2<=l<=m<=beta^(1/64), the same two-tail Wilson versus Maxwell proof works using max side m in every upper bound, relative temporal columns length <=m and rectangle to a side wall <=m*l. No periodicity inside. A transverse A1=sin(pi x2/l)sin(pi x3/l) u_t source lives only on t=0,m and all actual lateral tangential links are identity. Integrate ALL shared spatial links at t=l,...,(j-1)l by product Haar, except lateral prescribed edges. In product of full block weights divide each duplicate spatial-plaquette weight on that seam exactly once, including fixed ones. It is exactly the long Wilson rectangle. Gaussian D^T dA=0 gives coefficient k_l,j=l sinh(alpha)/sinh(j*l*alpha), alpha=acosh(1+4sin²(pi/(2l))). Exact compact orientation-averaged mixed ratio equals sinh(x)/x times (1+O(beta^-3/40)), x=k_l,j |tau||sigma|, uniformly even when j grows in allowed window; fixed j with l->infty yields nonzero excess; j->infty yields ratio to one (no exponential relative rate claimed for connected excess). Temporal and internal spatial gauges cancel correctly in the glue; physical separation still shrinks on logarithmic coupling. Also evaluate separate global-holonomy diagnostic: two independent fermion occupations of opposite charges with q^n=1/2; constrained twist theta=0 trace (1+x)^2; neutral Haar trace 1+x². Inverse purities 81/25 and 25/17 across n and 2n. For positive holonomy fibers a reference-weighted ratio identity isolates the remainder away from theta=0; no QED3 trace claimed. Return first defect or exact conditions.\n",
+      "reply": "The first gap is the uniform two-tail estimate. Bounds on column length and rectangle area do not establish that the Wilson–Maxwell error remains \\(O(\\beta^{-3/40})\\) as the number of seams grows. The estimate needs a stated range for \\(\\tau,\\sigma\\) and control of the tails relative to each partition function in the mixed ratio.\r\n\r\nExact Wilson gluing survives with normalized Haar, one integration per free seam link, and one division per duplicated plaquette, including fixed plaquettes. This identity alone does not check gauge projection in the Gaussian proof. For the stated sine mode, the squared spatial norm is \\(l^3/4\\). With unit Maxwell stiffness and endpoint amplitudes \\(a,b\\), the mixed log term is \\((l^3/4)\\sinh\\alpha\\,a\\cdot b/\\sinh(m\\alpha)\\). The quoted coefficient follows with \\(a=2\\tau/l,\\ b=2\\sigma/l\\), after checking transversality under the allowed gauge variations.\r\n\r\nFor fixed nonzero source norms and fixed \\(j\\), the proposed Gaussian excess has a positive limit. For bounded sources and \\(j\\to\\infty\\), the ratio tends to one if the uniform error holds. A discriminating control is a direct, gauge-projected Maxwell calculation at \\(j=2\\) against seam integration with the duplicate plaquette term removed.\r\n\r\nBoth inverse purities check. The fiber identity requires a positive reference denominator and integrability.",
+      "disposition": "Kept bounded endpoint amplitudes and applied both tail estimates to each whole rectangle with the maximal side in all constants. Explicitly resolved the internal time seams and their duplicated spatial weights. Stationarity controls cover two and three joined slabs. The positive-fibre prerequisite and the two holonomy purities are recorded separately.",
+      "brief_sha256": "9b4cbe1c9a5b5e809b8a90d734c18cd7cb7944906a642fc4bd72ffbcac1a3543",
+      "reply_sha256": "b8dd33deea44f891605897fdcf843ce871e7d2a3c95993da110fcb1da8a8f0ba",
+      "supervisor_head": "03acb7fff99c541e645867e5e90c1a5a66c4461592df2e3fcddd5f020f1a6c31",
+      "child_head": "fca1a0c80fb8f0a280feedab01bf069a85e687ac568835d96de077121e5174db",
+      "supervisor_receipt_sha256": "68e708057c540acf40262a0e1bd66d16518c16e681ff78fa64081f3851477506",
+      "child_receipt_sha256": "7d15b48839217581cd38a5a55ef6b3d4afcc00af15725fc4b4ba9a46471f1658"
+    }
+  },
+  "lean_version": "4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lean": {
+    "RoughTransfer": {
+      "positive": [
+        "'RoughTransfer.trace_root_limit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RoughTransfer.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RoughTransfer.power_distance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RoughTransfer.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RoughTransfer.slope_margin' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "processes": {
+        "positive": {
+          "exit_code": 0,
+          "sha256": "1258d8b83e827f1ec43e7496d5cd646a3dc13fcb798857feaeb2e0a122f90dfe"
+        },
+        "negative_trace": {
+          "exit_code": 1,
+          "sha256": "7d237b871cc5c0550c24c7f1ee0123dd4bb8e3204e6c757a32652047787735f5"
+        },
+        "negative_time": {
+          "exit_code": 1,
+          "sha256": "45f296515d7c3a7a6215ae5b1b64e6754d0f397f67236bfe6a7dfe7177fb694f"
+        },
+        "negative_slope": {
+          "exit_code": 1,
+          "sha256": "4f1b40be4dd0335710138b99ba7b8e46a255d0e195dbf8f66b763bc4874cff28"
+        }
+      },
+      "source": "RoughTransfer.lean",
+      "source_sha256": "492a8e3052a58b9d06f9fdff60ee34432396815f92d18256511f6a6a673b1114",
+      "mutations": "mutations.json",
+      "mutations_sha256": "88460401be21718e0d5bbdc2959b5f207ec2de6807b97dc2ae2333502e57d356",
+      "supervisor_head": "cdf442064e9292157a665932267cd7b503964b1bc9276d13d505eb7c366474e4",
+      "child_head": "f285f89e4f2924a12927428b936eeadcd074ae90568151bf223c015b1ec85962",
+      "supervisor_receipt_sha256": "5df62867fd404215b3aaf44fb19c9843f0b583470c876c5c8ca8fdd53d922363",
+      "child_receipt_sha256": "2423cc0c5ed24cd67e5c9876a65ec6dde5fe15da0c73aa61a15b848eb8a30b7c"
+    },
+    "DirichletComparison": {
+      "positive": [
+        "'DirichletComparison.common_domain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'DirichletComparison.harmonic_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'DirichletComparison.flux_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "processes": {
+        "positive": {
+          "exit_code": 0,
+          "sha256": "6b2c61eef3561121f0a216d959f9294ec6e7d05d400e6e12a3ec490bcb6b2b5b"
+        },
+        "negative_missing_tail": {
+          "exit_code": 1,
+          "sha256": "7e764a30be4f5536d9dbb77aff88d000fc271cfb6a0e0c3e6b352052557906dd"
+        },
+        "negative_harmonic": {
+          "exit_code": 1,
+          "sha256": "73a38dcfe29138993eae4b04026edc5b7df8ca6a789aeeebea5e6e5ec60d7c99"
+        },
+        "negative_flux_sign": {
+          "exit_code": 1,
+          "sha256": "a9cbd1877aebba6a34b87a33dac687824e1cff64315b56ab7789b5f77caf4f91"
+        }
+      },
+      "source": "DirichletComparison.lean",
+      "source_sha256": "f772db11ec99758b58ecbc201c6fb8ebb6aed211b7f810b01034ac7866e66a54",
+      "mutations": "dirichlet-mutations.json",
+      "mutations_sha256": "3bf3ef491fa66211d90d31c07053950102b742e9c3ad01241b4a0d6636b9bdec",
+      "supervisor_head": "19e0bd1a1437d99199550ddc6c8ea427ceac0829edb6dff0929524a4b948bde6",
+      "child_head": "e03ac4fdd9fa8e63a3446aa42f93ef416761f4a327420614094823d3cb982378",
+      "supervisor_receipt_sha256": "109818df9346aa09d9e7c1f7a4381fac032f6e741ba521a6a00893cd6a00c8ee",
+      "child_receipt_sha256": "d6951fe1a54430b0b98b449f5ca41191403d834d4892a83bde8f042ea77bb072"
+    }
+  },
+  "development": {
+    "transfer_compiler": "First direct compile needed an import for the real topological multiplication instance.",
+    "dirichlet_compiler": "Initial register failed at the inner product notation. Corrected its scope and reran the full positive and negative cases.",
+    "periodic_sampler": "The initial JSON export encountered a NumPy integer. Converted the site count to a Python integer and reran the four fixed seeds. Only the complete runs are deposited.",
+    "interpretation": "Bounded Gaussian quadrature and periodic readings are floating-point observations. The signed and orientation-averaged limiting coefficients in the text come from the analytic Dirichlet energy, independently of these readings."
+  },
+  "sources": {
+    "Z4_F12": {
+      "commit": "3d444864bcf42a6cd345d378c4bba0ff3826f1cd",
+      "path": "yang-mills/z4/femto/NOTE.md",
+      "blob": "a772896ca1ad3acb193adc355ceb84b5ff81236f",
+      "sha256": "1842b33218559cd3ce84f0cac4905775bca62d93e80d08ad61da96a186349698"
+    },
+    "Z4_status": {
+      "commit": "3d444864bcf42a6cd345d378c4bba0ff3826f1cd",
+      "path": "yang-mills/z4/femto/DISPOSITION.md",
+      "blob": "a7acb82ef2f0288140c3fdccc13ee2fdf7737440",
+      "sha256": "43ab0cd2ac55690806f2043fe2ebdff63de69c320fc61cfcec4561def0ff3fee"
+    },
+    "Z4_Dimock": {
+      "commit": "28cf776909089f2b2a14d393181a3ebf41ea689f",
+      "path": "yang-mills/z4/femto/DISPOSITION.md",
+      "blob": "f1cd46a889343eabc9dc2e2e76d77a31f65e82d1",
+      "sha256": "6daa92747467c6d7e0f372c843691a9f1a503f1819e5c83a49cd5a654ce777ad"
+    },
+    "A4_two_periods": {
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "path": "yang-mills/joint-refinement/continuum-interface/STABILITY_COMPARISON.md",
+      "blob": "45779c5ba6e7dae9add81c07b79569eba283ac6c",
+      "sha256": "dd2f3d3edb4e0638426a31ce47dbad479650da26d0272d4296847ca658259d54"
+    },
+    "B4_seams": {
+      "commit": "792beaffb1d053b7e89baadbec2d68b337fcf82e",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/stability-response/closed-link-chessboard.md",
+      "blob": "014876b4429e01956d8624bb90868b2e366515b1",
+      "sha256": "ca398715a13eb0e0328af8eb9d3153dd0c3bbc0c2b3ceaff26ce68794ec29ff1"
+    },
+    "corrected_draft": {
+      "commit": "68c96ba2d5b33404eebb9c4d270c43b312997c9d",
+      "path": "yang-mills/papers/spectral-criteria/source/main.tex",
+      "blob": "b186b97c018ddcb71e1a49266b133eeae65aeda3",
+      "sha256": "e28e9644f104235e0b4f88388f2b3bbc3ad0cebf2998d0e959abacc62b23468e"
+    },
+    "A4_graph": {
+      "commit": "b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a",
+      "path": "yang-mills/joint-refinement/spatial-flow-continuation/STRAIGHT_GRAPH.md",
+      "blob": "9397c42fafd8dcbf34ecbcd30acba3d4a6dfd9bd",
+      "sha256": "69c143798919c7e0567839fcc199b509be1aa19b36c4fc0cd6525158dd762c53"
+    },
+    "B4_audit": {
+      "commit": "f883751e4167fd81f799f56f469be78e7f068664",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/compact-chain/g4-pr52-audit.md",
+      "blob": "acd18454f6762b422bf1ed77005445b8abe19c0b",
+      "sha256": "4edd8679bf6e0bf275ca054dfd9025bb8e4d1fc14df462796606e2648e112de7"
+    },
+    "G4_periodic": {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/README.md",
+      "blob": "5278bb62decd99c8af83ca7d712fa772ed154ac8",
+      "sha256": "a6da8d788e180d95e3f54a04b68dc8e272bc6b5d83082f0609a1e3232651d09f"
+    },
+    "sampler": {
+      "commit": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+      "path": "yang-mills/z4/reviews/r11-match/ym.py",
+      "blob": "5645a4db267cb991cc2e3c031c1c96223d177a8c",
+      "sha256": "4de69370776d5200a465b9702b56de6ad14e4d7d7b007ed9c80fe37a1429385f"
+    },
+    "calibration": {
+      "commit": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+      "path": "yang-mills/g4/full-attempt/physical-refinement/methods.md",
+      "blob": "c2d39c78c1442a640fce6a5eb95bb2abb53eaeed",
+      "sha256": "74cfdf5c3c4e252caa8bcf4b4f76b3bfa6c60854dbed2cb02ed1826a6bf00d65"
+    },
+    "compiler": {
+      "commit": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+      "path": "yang-mills/g4/site/check_site.py",
+      "blob": "1ee3c529376b3b1944ec7da9a732b9b9a38c45e7",
+      "sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff"
+    },
+    "MathePhysics_finite": {
+      "commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+      "sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b",
+      "blob": "d1075ef7e8036afefe237e1d6db302ab167bf6a4"
+    },
+    "MathePhysics_infinite": {
+      "commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+      "sha256": "dde7c9c356634d0e2077f36c7b3af93d3d04d4d5ca38bda4b55ac291611d4658",
+      "blob": "1f90d3340e607eba274b7e6bc28db0ae940a8c74"
+    }
+  },
+  "rough_controls": {
+    "geometry": [
+      {
+        "periods": [
+          4,
+          6,
+          4,
+          6
+        ],
+        "patches": 1,
+        "exterior_faces_per_patch": 20,
+        "cell_incidence": 4,
+        "dissemination_mark_exponent": "1/192"
+      },
+      {
+        "periods": [
+          8,
+          8,
+          4,
+          8
+        ],
+        "patches": 8,
+        "exterior_faces_per_patch": 20,
+        "cell_incidence": 4,
+        "dissemination_mark_exponent": "3/2048"
+      }
+    ],
+    "asymmetric_faces": [
+      {
+        "size": [
+          4,
+          6,
+          4
+        ],
+        "normal_axis": 0,
+        "disseminated_faces": 48
+      },
+      {
+        "size": [
+          4,
+          6,
+          4
+        ],
+        "normal_axis": 1,
+        "disseminated_faces": 48
+      },
+      {
+        "size": [
+          4,
+          6,
+          4
+        ],
+        "normal_axis": 2,
+        "disseminated_faces": 48
+      },
+      {
+        "size": [
+          6,
+          4,
+          8
+        ],
+        "normal_axis": 0,
+        "disseminated_faces": 96
+      },
+      {
+        "size": [
+          6,
+          4,
+          8
+        ],
+        "normal_axis": 1,
+        "disseminated_faces": 96
+      },
+      {
+        "size": [
+          6,
+          4,
+          8
+        ],
+        "normal_axis": 2,
+        "disseminated_faces": 96
+      }
+    ],
+    "patch": {
+      "exteriors": 25,
+      "ball_tests": 75,
+      "max_action_equivalence_error": 1.7763568394002505e-15,
+      "max_excess_cost": 0.0,
+      "max_excess_angle": 7.181671386988567e-16,
+      "upper_slope_times_cost": "164135488/56220723",
+      "lower_count_exponent": "4526681/56220723"
+    },
+    "charts": {
+      "open_link_checks": 768,
+      "max_face_angle": 0.12211081898629661,
+      "max_chart_link_angle": 0.23462223818748104
+    },
+    "rational": {
+      "strip": [
+        {
+          "width": 4,
+          "k": 1,
+          "relative_operator_error": "1695/4096",
+          "upper": "5/8"
+        },
+        {
+          "width": 4,
+          "k": 2,
+          "relative_operator_error": "225/4096",
+          "upper": "25/256"
+        },
+        {
+          "width": 4,
+          "k": 3,
+          "relative_operator_error": "29/4096",
+          "upper": "125/8192"
+        },
+        {
+          "width": 6,
+          "k": 1,
+          "relative_operator_error": "144495/262144",
+          "upper": "7/8"
+        },
+        {
+          "width": 6,
+          "k": 2,
+          "relative_operator_error": "10679/131072",
+          "upper": "49/384"
+        },
+        {
+          "width": 6,
+          "k": 3,
+          "relative_operator_error": "2689/262144",
+          "upper": "343/18432"
+        }
+      ],
+      "replicated_path_traces": 18,
+      "finite_chessboard_sizes": 25
+    },
+    "matrices": {
+      "comparisons": 60,
+      "normalized_fraction_of_ceiling": 0.1640193163551199,
+      "indefinite_symmetric_part": true
+    },
+    "flags": [
+      {
+        "n": 4,
+        "full": 2.6666666666666665,
+        "clear": 1.0
+      },
+      {
+        "n": 6,
+        "full": 2.6666666666666665,
+        "clear": 1.0
+      },
+      {
+        "n": 8,
+        "full": 2.6666666666666665,
+        "clear": 1.0
+      },
+      {
+        "n": 12,
+        "full": 2.666666666666667,
+        "clear": 1.0
+      },
+      {
+        "n": 16,
+        "full": 2.6666666666666674,
+        "clear": 1.0
+      }
+    ]
+  },
+  "dirichlet_controls": {
+    "geometry": [
+      {
+        "side": 2,
+        "faces": 216,
+        "boundary": 208,
+        "forest": 1,
+        "free": 7,
+        "max_curl_leverage": 0.29166666666666674,
+        "unit_flux_energy_twice": 36,
+        "fixed_flux_faces": 32,
+        "max_gauge_recovery_error": 2.220446049250313e-16,
+        "nontrivial_top_column_sine": 0.12286630839146336
+      },
+      {
+        "side": 3,
+        "faces": 864,
+        "boundary": 672,
+        "forest": 16,
+        "free": 80,
+        "max_curl_leverage": 0.47116402116402134,
+        "unit_flux_energy_twice": 144,
+        "fixed_flux_faces": 108,
+        "max_gauge_recovery_error": 6.661338147750939e-16,
+        "nontrivial_top_column_sine": 0.23676506058582536
+      },
+      {
+        "side": 4,
+        "faces": 2400,
+        "boundary": 1568,
+        "forest": 81,
+        "free": 351,
+        "max_curl_leverage": 0.4926748048447993,
+        "unit_flux_energy_twice": 400,
+        "fixed_flux_faces": 256,
+        "max_gauge_recovery_error": 9.992007221626409e-16,
+        "nontrivial_top_column_sine": 0.3365955213968281
+      }
+    ],
+    "tiling": {
+      "1": 384,
+      "2": 768,
+      "4": 384
+    },
+    "quadrature": {
+      "side": 2,
+      "proposal": "Dirichlet Maxwell",
+      "seed": 477651,
+      "samples": 1024,
+      "prescribed_flux_tau": 1,
+      "rows": [
+        {
+          "beta": 32,
+          "ZW_over_ZG_zero": 1.0115509900563837,
+          "ZW_over_ZG_flux": 1.0120247438198315,
+          "estimated_flux_cost": 0.4995317657113867,
+          "estimated_TV_zero": 0.01100262195545668,
+          "estimated_TV_flux": 0.020706077922215682
+        },
+        {
+          "beta": 128,
+          "ZW_over_ZG_zero": 1.002879361053891,
+          "ZW_over_ZG_flux": 1.0029191281661518,
+          "estimated_flux_cost": 0.4999603478490191,
+          "estimated_TV_zero": 0.0027497177456791613,
+          "estimated_TV_flux": 0.009250553001439314
+        },
+        {
+          "beta": 512,
+          "ZW_over_ZG_zero": 1.0007192838490302,
+          "ZW_over_ZG_flux": 1.0006880965719662,
+          "estimated_flux_cost": 0.5000311653463173,
+          "estimated_TV_zero": 0.0006873579029909342,
+          "estimated_TV_flux": 0.004486644575432391
+        }
+      ]
+    }
+  },
+  "two_face_controls": {
+    "geometry": [
+      {
+        "ell": 2,
+        "time_length": 2,
+        "k": 0.33333333333333326,
+        "cross_term": -0.23090000000000188,
+        "max_free_gradient": 2.498001805406602e-16
+      },
+      {
+        "ell": 3,
+        "time_length": 3,
+        "k": 0.20000000000000004,
+        "cross_term": -0.138539999999999,
+        "max_free_gradient": 1.6653345369377348e-16
+      },
+      {
+        "ell": 4,
+        "time_length": 4,
+        "k": 0.15649876102265764,
+        "cross_term": -0.10840669176039519,
+        "max_free_gradient": 2.220446049250313e-16
+      },
+      {
+        "ell": 2,
+        "time_length": 4,
+        "k": 0.009803921568627447,
+        "cross_term": -0.006791176470587246,
+        "max_free_gradient": 3.885780586188048e-16
+      },
+      {
+        "ell": 2,
+        "time_length": 6,
+        "k": 0.0002886002886002886,
+        "cross_term": -0.00019991341991243416,
+        "max_free_gradient": 5.551115123125783e-16
+      },
+      {
+        "ell": 3,
+        "time_length": 6,
+        "k": 0.0038461538461538485,
+        "cross_term": -0.0026642307692323897,
+        "max_free_gradient": 2.220446049250313e-16
+      }
+    ],
+    "seams": [
+      {
+        "ell": 2,
+        "slabs": 2,
+        "distinct_faces": 396,
+        "duplicated_spatial_faces": 36
+      },
+      {
+        "ell": 2,
+        "slabs": 3,
+        "distinct_faces": 576,
+        "duplicated_spatial_faces": 72
+      }
+    ],
+    "integrated_face": {
+      "free_seam_links": 6,
+      "one_colour_bulk_dimension": 13,
+      "mixed_log_ratio": 0.009803921568627416,
+      "determinant_identity_error": 3.552713678800501e-15
+    },
+    "pilot": {
+      "ell": 2,
+      "shape": "sin(pi x2/ell) sin(pi x3/ell)",
+      "samples": 512,
+      "seed": 187519,
+      "polar_nodes": 8,
+      "orientation_average_gaussian": 1.0186216717684504,
+      "gaussian_aligned": 1.3956124250860895,
+      "growing_block_limit_k": 0.1045286661769573,
+      "growing_block_orientation_excess": 0.0018220354573503794,
+      "readings": [
+        {
+          "beta": 32,
+          "aligned": 1.386188603394263,
+          "perpendicular": 1.0091415691901218,
+          "anti_aligned": 0.7284956181648841,
+          "orientation_average": 1.0255459867241645
+        },
+        {
+          "beta": 128,
+          "aligned": 1.3932557657279314,
+          "perpendicular": 1.0044601715228807,
+          "anti_aligned": 0.7210477130058114,
+          "orientation_average": 1.022203779225354
+        },
+        {
+          "beta": 512,
+          "aligned": 1.395023070547054,
+          "perpendicular": 1.0021840452239497,
+          "anti_aligned": 0.7184131053030569,
+          "orientation_average": 1.0204269676341835
+        }
+      ]
+    }
+  },
+  "spectator_and_holonomy": {
+    "holonomy": {
+      "fixed_holonomy": "81/25",
+      "neutral_trace": "25/17"
+    },
+    "free_coefficients": {
+      "2": 0.3796628587501034,
+      "3": 0.34634782020583793,
+      "4": 0.33430531418261383,
+      "6": 0.3255040118644337,
+      "8": 0.3223751258850306
+    },
+    "nonconvex_gap_floor": 1.3406400920712787,
+    "pilot": {
+      "individual_readings": 96,
+      "negative_fine_mixed": 5,
+      "fine_to_coarse": {
+        "5R-cold": 0.3527290610935536,
+        "5R-hot": 0.4454875926280188,
+        "6R-cold": 0.4237288212248959,
+        "6R-hot": 0.5570002458380333
+      }
+    }
+  },
+  "artifact_sha256": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "audit.md": "0812cbd4408444f09cba129cc6e5eb86ef1fb45ecedf4d2f9d46fb880025f9c9",
+    "audit_controls.py": "363bb8997aec8e8bdcc42bed7ad30cf931a5bc69a789d36863c74c002413c9c7",
+    "boundary-response.md": "1cf42303f2cd5feedb8cb10aeab53ad546fd7f8ee06a185becc6e2b876efb6c2",
+    "boundary_controls.py": "71f547d3cd1262c680e99318e93242b27df1cb8be61dd68ffb7fd80cd277bf3a",
+    "clusters.md": "610d19bf5f22ba056bebd201dec0b4d5fc8399e38906084a5ae2a8c0fd9bd4b5",
+    "controls.py": "213907e1f4e7135a1c8c04d6962df163a69c01c16cbcba76b84d79372ba216f9",
+    "dirichlet-mutations.json": "3bf3ef491fa66211d90d31c07053950102b742e9c3ad01241b4a0d6636b9bdec",
+    "DirichletComparison.lean": "f772db11ec99758b58ecbc201c6fb8ebb6aed211b7f810b01034ac7866e66a54",
+    "gaussian_controls.py": "5e52456a41e4725ae1344d913e29ef3b9bb27ae9833de7b10795c64d247cc78e",
+    "global-modes.md": "c4f292456d77d627ca45e9e512c0ea1c73a0065bc5e39e1ac6f8d1001e3e1179",
+    "local-gaussian.md": "7056a6b72710793763db3cf519d2be8429bd841b342b16409270310504f19ea2",
+    "measurements.json": "6ad164ef0f93235802e7838570346048c98e9ca7e58ae1750e8de3df343e9e12",
+    "mutations.json": "88460401be21718e0d5bbdc2959b5f207ec2de6807b97dc2ae2333502e57d356",
+    "README.md": "3c907eb9476923bffb40a6e52c051a63df7a6f0d2c97451707b6b48df6caede0",
+    "RoughTransfer.lean": "492a8e3052a58b9d06f9fdff60ee34432396815f92d18256511f6a6a673b1114",
+    "route.md": "75e9fc906bb47a321768bfdcade65c6be1a78daedcd0dec621b66edecc395674",
+    "transfer.md": "9b6b4b29ee8aff8cca9556d7444114ec4dce6c3a8f8d41472f3c647a26855d5e",
+    "wilson_readings.py": "b7b88da58fd74f01da247ad783ecdec3a2244a63d1a52d715385788c98801492"
+  }
+}

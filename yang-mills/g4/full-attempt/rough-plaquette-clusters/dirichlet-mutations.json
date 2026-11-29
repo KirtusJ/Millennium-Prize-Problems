@@ -1,0 +1,17 @@
+[
+  {
+    "label": "negative_missing_tail",
+    "find": "≤ eps+tW+tG := by",
+    "replace": "≤ eps+tW := by"
+  },
+  {
+    "label": "negative_harmonic",
+    "find": "‖F‖^2 ≤ ‖F+v‖^2",
+    "replace": "‖F‖^2 ≥ ‖F+v‖^2"
+  },
+  {
+    "label": "negative_flux_sign",
+    "find": "|(w1-w0)+tau^2/2|",
+    "replace": "|(w1-w0)-tau^2/2|"
+  }
+]

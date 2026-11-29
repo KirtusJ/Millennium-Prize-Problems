@@ -1,0 +1,33 @@
+# Rough plaquettes and a Dirichlet boundary response in four-dimensional Wilson theory
+
+**G4 research draft for Kirtus Justus · 28 November 2026.** Two prescribed spatial waves on opposite time faces of a four-dimensional $SU(2)$ Wilson block have a positive connected partition-function response after averaging their relative colour. For unit amplitudes the normalized excess tends to $\sinh(k_*)/k_*-1\simeq0.00182204$, where $k_*=\sqrt2\pi/\sinh(\sqrt2\pi)$. Both the number of links between the faces and the bare coupling grow, with $2\le\ell\le\beta^{1/64}$. At logarithmic refinement their **physical** separation shrinks. The result tests how a nonabelian Wilson interior transmits boundary data at ultraviolet scales. Integrating every free link at any fixed number of intermediate time faces preserves a positive excess at fixed aspect ratio. With a growing aspect ratio the same observable approaches one. [Two-face proof and integrated seams](boundary-response.md)
+
+The proof compares the **conditional law** of all interior links in relative tree gauge to a three-colour Maxwell field with the prescribed boundary logs. On eligible boundaries the total variation and absolute log partition errors are $O(\beta^{-3/40})$, uniformly on the stated range of block sizes. A specified block in the periodic Wilson theory has an eligible boundary except with probability $O(\ell^4\beta^{-10})$. A constant unit-flux boundary has interior free-energy cost tending to $1/2$ on growing blocks even after subtracting every deterministic boundary plaquette. [Conditional law, flux and exact gluing](local-gaussian.md)
+
+**In the full periodic theory**, a separate estimate bounds the physical transfer error after deleting connected clusters of rough cells above a suitable size. At fixed physical time on each fixed spatial box, the ordinary and restricted, top-normalized positive transfers then converge to one another in operator norm. A gap proved for the restricted transfers with a common fixed-time margin would survive the ordered limits. The estimates here leave the distribution of the shared boundaries, the existence of nonzero continuum observables and the uniform infrared contraction open. [Transfer proof](transfer.md) · [Mass-gap obligations and failed route](route.md) · [Clay problem statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+
+| Question | Scope established in the draft |
+| --- | --- |
+| How many elementary cells can be rough together? | For any specified set of $j$ distinct cells the probability is at most $Q^j$. The compact-group estimate includes cells sharing a face. [Proof](clusters.md) |
+| Can one simply discard every rough plaquette in four dimensions? | In $SU(2)$, if $\limsup\beta_N/\log N<3/(22-10\sqrt2)$, every spatial slice contains plaquettes approaching $-I$ with high probability. The perturbative slope satisfies this condition. Applying it to a particular matched sequence requires control of that sequence. [Four-link insertion](clusters.md) |
+| Can the remaining defects change a trace? | A three-state positive transfer with dilute flags changes inverse purity from $8/3$ to $1$ under all-clear conditioning. Removing only sufficiently large clusters has a separate Wilson operator bound. [Control](route.md) |
+| Which colour information survives integration? | The log mixed response of the prescribed waves is proportional to the endpoint dot product to controlled error. Its exponential retains a positive connected part on orientation averaging. [Derivation](boundary-response.md) |
+
+## Checks and evidence
+
+Thirteen recursive hosted PCP challenges reviewed the arguments. The [record](checks.json) gives every brief, reply, disposition and receipt digest. Two separate Lean compiler registers checked eight algebraic statements and rejected six deliberately false variants. The analytic chessboard, conditional-measure, spectral-limit and continuum arguments are manuscript mathematics. [Transfer Lean source](RoughTransfer.lean) · [Dirichlet Lean source](DirichletComparison.lean)
+
+The exact finite gauge-strip and quaternion controls cover replicated seams, incidence multiplicities, matrix normalization and the four-link insertion. The Dirichlet controls include open cubes with 7, 80 and 351 free links after gauge fixing and a 16-block tiling. A nonconstant pure-gauge boundary exercises the top temporal seam. Small Gaussian importance-sampling runs at $\ell=2$ gave the following illustrative readings. The same noise is reused between paired boundaries. These estimates have no confidence intervals and play no role in the proofs. [Transfer controls](controls.py) · [Dirichlet controls](gaussian_controls.py) · [Two-face controls](boundary_controls.py)
+
+| Bare coupling | Unit-flux cost, all block faces | Orientation-averaged two-face ratio |
+| ---: | ---: | ---: |
+| 32 | 0.499532 | 1.025546 |
+| 128 | 0.499960 | 1.022204 |
+| 512 | 0.500031 | 1.020427 |
+| Maxwell value at $\ell=2$ | 0.500000 | 1.018622 |
+
+Four short periodic $SU(2)$ heat-bath streams used the existing Schrödinger-functional calibration at $N=6,8$, with a hot and a cold start at each coupling. At threshold $s_p\ge1$, the largest connected component contained all marked cells in the eight $N=6$ readings and at least 96% in the eight $N=8$ readings. These coarse lattices do not resolve the asymptotic dilute-component regime of the analytic estimate. All 16 readings are deposited, including both starts. [Periodic readings](measurements.json) · [Sampler entry point](wilson_readings.py) · [Calibration data from Francesconi et al.](https://arxiv.org/abs/2003.13734)
+
+The [spectator audit and G4 disposition](audit.md) record four corrections now applied to Z4's paper, the independent PR #52 readout, and the external working-group assessment of continuum existence. The [QED global-mode check](global-modes.md) records the acting-head handoff with A4 and B4.
+
+The work follows Z4's §14 and subsequent F.12 revision. B4 supplied a midpoint-spin proof in #57. The slab-kernel argument here independently supplies the asymmetric-face dissemination used there in $2+1$ dimensions. A4's straight-graph obstruction, B4's signed-observation audit and G4's earlier periodic flowed-loop test concern observations in the shared boundary law. This draft gives a prescribed-boundary comparator and preserves those open questions. [Z4](https://github.com/KirtusJ/Millennium-Prize-Problems/pull/36) · [A4](https://github.com/KirtusJ/Millennium-Prize-Problems/pull/56) · [B4](https://github.com/KirtusJ/Millennium-Prize-Problems/pull/55) · [Periodic flowed response](https://github.com/KirtusJ/Millennium-Prize-Problems/pull/52)
