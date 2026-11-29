@@ -1,0 +1,187 @@
+{
+  "schema": "director-a4.publication-runtime.v1",
+  "unit": "continuum-survival-20261129",
+  "runtime": "run013",
+  "observed_at_utc": "2026-11-29T13:46:01.307257+00:00",
+  "observed_at_client": "2026-11-29T06:46:01.307257-07:00",
+  "fresh_recovery_started_at_utc": "2026-11-29T13:26:15.167814+00:00",
+  "initial_readiness_observed_at_utc": "2026-11-29T13:28:28.092755+00:00",
+  "scope": "Infrastructure continuity only; this record is not mathematical or scientific certification.",
+  "current_observation": {
+    "owner": "Director A4 / runtime_recovery",
+    "owned_execution_session": 67430,
+    "owned_empty_poll_succeeded": true,
+    "heartbeat_snapshot_at_utc": "2026-11-29T13:45:57.974683+00:00",
+    "heartbeat_age_seconds": 3.332574,
+    "ready_alive_hosted_pairs": 7,
+    "native_guest_qmp_running": true,
+    "owner_watch_samples": 18,
+    "all_sampled_owner_observations_healthy": true,
+    "controller_left_running": true
+  },
+  "topology": {
+    "kind": "Seven hosted Rust PCP/Qwen process pairs with parent-child control/readback; one separate model-free native QEMU guest.",
+    "children": {
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        4,
+        5
+      ],
+      "3": [
+        6,
+        7
+      ],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "ports": {
+      "1": 27601,
+      "2": 27602,
+      "3": 27603,
+      "4": 27604,
+      "5": 27605,
+      "6": 27606,
+      "7": 27607
+    },
+    "native_qemu_guests": 1,
+    "qwen_runs_inside_native_guest": false,
+    "seven_nested_native_vms": false
+  },
+  "startup": {
+    "model_calls": 14,
+    "calls_per_hosted_node": 2,
+    "tool_choices_correct": 7,
+    "event_count_readbacks_correct": 7,
+    "exact_parent_child_readbacks": 6,
+    "event_count_read_back_per_register": 6,
+    "additional_model_calls_during_owner_watch": 0,
+    "scientific_model_prompts": 0,
+    "scientific_jobs": 0,
+    "recovery_downloads": 0,
+    "recovery_builds": 0,
+    "scientific_programs_controls_arrays_or_formal_builds_executed": false
+  },
+  "source_pins_verified_during_recovery": {
+    "hosted_os": {
+      "repository": "https://github.com/KirtusJ/pcp-os",
+      "commit": "18b35b4f7101e9402a93dbd86356c970c4b62eea",
+      "tracked_worktree_clean": true
+    },
+    "method": {
+      "repository": "https://github.com/KirtusJ/pcp-os-claude",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e",
+      "tracked_worktree_clean": true
+    }
+  },
+  "method": {
+    "fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "manifest_listed": 58,
+    "present_and_equal": 42,
+    "absent": 16,
+    "differing": 0,
+    "absent_scope": "Packet programs and probes omitted from plugin.",
+    "all_module_user_contract_retained": true,
+    "selected_specifications": {
+      "acr.core": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+      "acr.mathematics": "8da02f39bd7f91a6f3768644695e6d51739ac9cd5216f606f32647eac5c03361",
+      "acr.science": "e1a3466816fb4b57e787ed91e51dd2f1c3a67eca5fb8d033900e31f07c5b417e",
+      "acr.engineering": "a7a9b21b2c73753510c9fa854fbd2c96cbec6c7f4ebdd5c69b783c1f5ef3b28e",
+      "acr.cryptography": "601502fa38d246c8c84a64ad5afd410023d3256f38ba56a1c3bc84683691efc7",
+      "acr.statistics": "da11d9702d69c2d168c60ac63801be6c78c208677dc5f153106d83ba04378643",
+      "acr.quality_assurance": "60f22e0318c87b5151f7498010fc9161b488568ac0d42b28050e0188e39c34c2"
+    },
+    "native_workspace_profile": "Unset; no native workspace selection recorded.",
+    "registers": {
+      "events_each": 6,
+      "all_chains_intact": true,
+      "guard_replay_problems": 0,
+      "verify_exit_code_each": 1,
+      "status_exit_code_each": 1,
+      "retained_attention": "One relayed/unobserved adoption attention per node; no claim of direct human-observed adoption."
+    }
+  },
+  "model": {
+    "name": "Qwen2.5-0.5B-Instruct Q4_K_M",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "llama_release": "b12387",
+    "llama_server_sha256": "300aed2e66448ac4379f34bd5f3945e8d1e51f33ddddef2a10c368be92b6580a",
+    "all_seven_nodes_share_model_lineage": true
+  },
+  "hosted_binary_identities": {
+    "pcpos": {
+      "current_sha256": "42d1d6a8f2563fc131ba7ed43678658a14673757f8841933a7e0ff131106b2c0",
+      "pre_run009_sha256": "137f30d0c6ac5ccee593ab38da8d8a2dedbbe7b4319deaacba14bc66f6cc706b",
+      "matches_pre_run009_bytes": false
+    },
+    "desk": {
+      "current_sha256": "2751d35844555fac431f98b5305821839603f8369bcd9dc47c47d270e790020a",
+      "pre_run009_sha256": "7c509bb37c45c2fa7baa288fff64b6a3b0921f49a1b098d9a8ca7d47ba84bafe",
+      "matches_pre_run009_bytes": false
+    },
+    "delegate": {
+      "current_sha256": "f1bb25837b89cb62970d78c5e329fb9ddd674f783aaff1ba82f050492e1ff3ed",
+      "pre_run009_sha256": "b92efcbc3800970b29ffdaec9d0aff3ca59c698f87abbe6be61d22123d4477c1",
+      "matches_pre_run009_bytes": false
+    }
+  },
+  "adapter_controller_identities": {
+    "original_adapter_sha256": "652fcf5b44b2ebe54f76a928e873581c0c341571f23af2d852df96790e33c3ed",
+    "run013_adapter_sha256": "76f11e29e1c6f8bd9189446d32201ecba9d2de1bb26acf1860d2f4fe90c6098a",
+    "adapter_change": "Only the port-base literal 23600 to 27600 changed.",
+    "run012_controller_sha256": "7b43ebf412c76fffeb9bdcf000d7c9f2986472550018094ef9b84279ea218e0c",
+    "run013_controller_sha256": "9cc24c6ea78d30998ad6b2ab31da7a942afead58b0d546801cc908857588c2f6",
+    "controller_change": "Only the BASE and RUN path literals changed from run012 to run013.",
+    "adapter_patch_sha256": "8896078ca16eaca25de7ca90c76d98fce513d2f4bccc2541e5e62364dce648bc",
+    "controller_patch_sha256": "5dcc99debd72fcba3c2a97f3cf53f8060d534bbc3a9df78bbd390948eb5eedcf"
+  },
+  "native_guest": {
+    "model_free": true,
+    "iso_sha256": "2e76936c78dccb2c269c898651f839b18dd9319b33a3d02b21f501325a741ab3",
+    "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+    "qemu_binary_sha256": "d3c1a558ad220e77a4412048c8d96b44f8c2b41c7ad2a4ecfe522a4b122fe067",
+    "firmware_code_sha256": "624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0",
+    "fresh_isolated_firmware_variables": true,
+    "boot_serial_sha256": "0c2bd844ffc22f5ac25675a2965ce67389ee6a08ad084cfb73a81b48ba7b2f59",
+    "serial_passes": 71,
+    "serial_failures": 0,
+    "readme_expected_passes": 72,
+    "count_discrepancy_resolved": false,
+    "desktop_reported_in_serial": "1920x1080 at 1x UI scale",
+    "network_enabled": false,
+    "data_disk_attached": false
+  },
+  "prior_interruption": {
+    "runtime": "run012",
+    "observed_at_utc": "2026-11-29T13:26:09.615984+00:00",
+    "owned_empty_poll_count": 1,
+    "exception": "write_stdin failed: Unknown process id 59451",
+    "retained_heartbeat_at_utc": "2026-11-29T12:20:48.330397+00:00",
+    "owned_stop_receipt_present": false,
+    "controller_exception_receipt_present": false,
+    "descendant_death_confirmed": false,
+    "idle_turn_cause_established": false,
+    "unidentified_processes_addressed": false
+  },
+  "receipt_sha256": {
+    "run012_interruption": "d33f5447209e6bcf50c3651f981997d55e176d9d3a57a3f6bb8f1a3f96f72830",
+    "run013_preparation": "a6d733db07b2fb5d9b36ccb6b111ca9b671eabcdfe98b10c71d5ebdb20058b41",
+    "run013_initial_observation": "06a695db24405de7889ba178952e7ef81e208893864b2b66bf2a76b144752b6a",
+    "run013_register_replay": "e3d19e64a3d147230e33c9b9161128a22757d1431500ca7cd621460d3fb20a61",
+    "run013_recovery": "3e7cba55ae9715a9db918c57792d2a3da0439b6b50b0ab47f9ac0c602368ca2b",
+    "publication_owner_observation": "4e8f3c65664441d9b81a4ac94004c23568b1e94e43af50a405f11191ecec7347"
+  },
+  "limits": [
+    "Fresh isolated recovery; no uninterrupted survival claim.",
+    "Prior descendant liveness and the cause of lost control remain unknown.",
+    "Point-in-time sampled health only; future runtime lifetime is unguaranteed.",
+    "All-module session contract is retained while the native workspace profile is unset and relayed/unobserved adoption attention remains.",
+    "Native serial 71/0 versus README 72 remains unresolved.",
+    "Hosted process pairs and one separate native guest do not constitute seven nested native VMs or independent scientific certification."
+  ]
+}
