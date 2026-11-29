@@ -1,6 +1,6 @@
 # S16: a criterion from partition functions alone
 
-Programs and outputs for the appendix "A criterion from partition functions alone" of the paper, and for one remark at the end of the appendix on calibrations. Each program fixes its predicates in its docstring, refuses to overwrite its result file, and was rerun in a fresh directory with a byte-identical result. Failed versions are kept.
+Programs and outputs for the appendix "A criterion from partition functions alone" of the paper, and for one remark at the end of the appendix on calibrations. Each historical test listed in the table fixes its predicates in its docstring, refuses to overwrite its result file, and was rerun in a fresh directory with a byte-identical result. Failed versions are kept.
 
 The docstrings refer to a working note by section and to its numbering. In the paper: G.1 is the lemma on the contraction of oscillation, G.2 and G.3 its two corollaries, G.5 the proposition on two partition functions, G.6 and G.7 the proposition on a chain with a bounded kernel. For compact U(1) with the Villain action (Proposition F.9 of the paper), the programs refer to section 10 and "Proposition G.12"; in the note these are §11, Lemma G.12 and Proposition G.13.
 
@@ -23,3 +23,9 @@ The docstrings refer to a working note by section and to its numbering. In the p
 | `rotor_slc_v2.py`, `rotor_slc_v2_result.txt` | the same from the exact Riccati identity; control met. Command: `python3 rotor_slc_v2.py OUT` |
 
 The Lean file for the algebraic steps is `../S7-lean/PartitionRatio.lean`.
+
+## Outward bounds for the compact Villain example
+
+At $\gamma=2\pi$, $t=2L$ and $N\ge96$, the sharper square-shell bound in the revised F.9 gives $Z(t)^2/Z(2t)<21/20$ and a fixed-box gap greater than $1.84/L$. Run `python villain3_bounds.py` from this directory. It uses rational arithmetic, outward Taylor enclosures and the integer-charge tail. The decimal display in the original version 3 remains in its archived output. Its former coarse majorant is approximately 0.11170354, which by itself supports a gap lower bound of 1.44095/L when rounded downward.
+
+The [verification record](villain3_verification.json) includes the scalar compiler checks, their rejected controls and the rational result. [S7 replay](../S7-lean/REPLAY.md) gives a portable Lake project and a shared-cache invocation.

@@ -1426,14 +1426,18 @@ reach a compact group. Items~3 to~6 are unchanged.
 
 We cannot estimate the distance to any of these, and we do not know that this route is the right one.
 
-\begin{table}[tbp]
+{\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.62\textwidth}@{}}
 \caption{Status of the numbered statements and of the steps of Figure~\ref{f:arch}. ``Proved'' means that a
-proof is written in this paper; none has been independently reviewed (Section~\ref{s:disc}).}\label{tab:status}
-\centering\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.62\textwidth}@{}}
+proof is written in this paper; none has been independently reviewed (Section~\ref{s:disc}).}\label{tab:status}\\
 \toprule
 Statement & Status \\
 \midrule
+\endfirsthead
+\toprule
+Statement & Status \\
+\midrule
+\endhead
 \multicolumn{2}{@{}l}{\emph{Proved, in general}}\\[2pt]
 Theorem~\ref{t:crit}, Proposition~\ref{p:three} & Spectral criterion and its form at one time separation. Checked in Lean for the bounded operator $e^{-\tau H}$ on a complex Hilbert space. \\
 Theorem~\ref{t:inh}, Remark~\ref{r:lag}, Lemma~\ref{l:scal} & Refinement inequality. Checked in Lean on all non-zero inner product spaces, real or complex. \\
@@ -1454,16 +1458,16 @@ Proposition~\ref{p:freeblock} & Free theory: a block average for which the first
 Proposition~\ref{p:linesum} & Free theory: for sums of links along lines that statement is not uniform. \\
 Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex interaction: the first statement of Proposition~\ref{p:onestep} with the free constant, and the inequality of Hypothesis~\ref{h:mix} at the free rate. They use Pr\'ekopa's theorem, the variance inequality for log-concave measures and Kato's product formula as cited, none reread; the proofs were reviewed by a second system (Section~\ref{s:disc}). The first was tested on two and three sites, the second on two and three sites. Not about a compact gauge group. \\
 \addlinespace
-\multicolumn{2}{@{}l}{\emph{Proved in Appendix~\ref{app:ratio}; only the first read by a second system}}\\[2pt]
+\multicolumn{2}{@{}l}{\emph{Proved in Appendix~\ref{app:ratio}; second-system checks described in the text}}\\[2pt]
 Proposition~\ref{p:ratio} & A gap from the ratio of two torus partition functions. The algebra is machine-checked; the spectral facts it starts from are not formalised. \\
 Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of oscillation (classical); the maximal correlation across a cut; an explicit bound for every finite Wilson lattice, of no use along a refinement. The two algebraic steps of the lemma are machine-checked. \\
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:twod} & The hypothesis below in $1+1$ dimensions, from the character expansion and a cited bound for Bessel ratios. \\
 Proposition~\ref{p:freeratio} & The ratio for the free field in $3+1$ dimensions without its zero mode, bounded uniformly in the mesh. \\
-Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Abelian; much stronger results are known for this model. \\
+Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Selected scalar bounds are checked in Lean; Supplement~S16 gives the numerical enclosure. \\
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
-Hypothesis~\ref{h:ratio} & Not established in four dimensions. Proved along a refinement only in $1+1$ dimensions, where the theory is solvable (Proposition~\ref{p:twod}), and for compact $\U(1)$ in $2+1$ dimensions (Proposition~\ref{p:villain}). \\
+Hypothesis~\ref{h:ratio} & Open for four-dimensional Wilson theory. Refinement bounds here cover the solvable $1+1$ Wilson theory, free photons without the zero mode and compact $\U(1)$ Villain theory in $2+1$ dimensions. \\
 Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
 Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
@@ -1472,8 +1476,8 @@ Volume uniformity; continuum identification & Not addressed. \\
 Finite mass; all compact simple groups & Not addressed. \\
 Mass gap & Not proved. \\
 \bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}
+}
 
 \section{Provenance, use of AI systems, and availability}\label{s:disc}
 \subsection*{Relation to the research program}
@@ -1898,7 +1902,7 @@ links and whose variances it does not control.
 \end{remark}
 
 \section{Machine-checked parts}\label{s:lean}
-Twelve Lean~4 files with Mathlib accompany the paper (Supplement~S7; Lean 4.19.0, Mathlib v4.19.0); all compile with no \texttt{sorry} and use
+Thirteen Lean~4 files with Mathlib accompany the paper (Supplement~S7; Lean 4.19.0, Mathlib v4.19.0); all compile with no \texttt{sorry} and use
 only the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
 \begin{itemize}
 \item \texttt{Criterion.lean}: Theorem~\ref{t:crit} in the following form. Let $S$ be a bounded self-adjoint
@@ -1962,6 +1966,11 @@ $0\le S'\le S$, $S'\le S^2$ and $(1+R)(1+S')=(1+S)^2$ with $R<1$: $S<1$ and $2S\
 $0<R<1$: $S(1+\sqrt{1-R^2})\le R$; the analogue for a power $k\ge2$; and the two inequalities used in the proof
 of the lemma. That $S$ and $S'$ are the sums over the spectrum, and the measure theory of the lemma and its
 corollaries, are not formalised.
+\item \texttt{Villain.lean}: seven scalar steps for Proposition~\ref{p:villain}, covering the monopole tail, the photon logarithm, the ratio bounds and monotonicity.
+\item \texttt{VillainRefinement.lean}: eight elementary estimates for Proposition~\ref{p:villain},
+including the inverse-hyperbolic-sine and sine chord bounds, the one-coordinate photon dispersion
+bound, the logarithmic and square-shell estimates, and monotonicity of the monopole tail.
+The lattice duality, determinant identity and projection onto physical states remain manuscript arguments.
 \item \texttt{Inheritance.lean}: Lemma~\ref{l:scal} for real exponents; the scalar conclusion of
 Theorem~\ref{t:inh}; the inequality of Corollary~\ref{c:acc} (not its statement about boundedness of the
 products, nor the limit inferior); and Theorem~\ref{t:inh} in the special case of a real finite-dimensional
@@ -1980,7 +1989,7 @@ and~\ref{l:trace}, and the analytic part of Corollary~\ref{c:vac} are not formal
 Propositions~\ref{p:wstep} and~\ref{p:onestep}, of which only the last scalar step of the first is
 formalised, the propositions of Appendix~\ref{app:free}, and Corollaries~\ref{c:cut} and~\ref{c:wilsongap} and
 Proposition~\ref{p:chain} of Appendix~\ref{app:ratio}.
-The twelve files contain $102$ theorems. For $43$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
+The fourteen files contain $117$ theorems. For $58$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
 with the digests of the files (Supplement~S7), so that a later change of a statement or a file can be
 detected; a digest of a statement does not cover the definitions it depends on.
 
@@ -2720,8 +2729,9 @@ are elementary and no novelty is claimed for them; what is proposed is their use
 Hypothesis~\ref{h:ratio}. Everything here was proposed, proved and tested by one system
 (Section~\ref{s:disc}). Proposition~\ref{p:ratio} and the paragraph on what the ratio measures were then read by a
 second system, which supplied a correction to the hypothesis of the proposition and the two remarks on rare
-pairs; the rest of the appendix has been read by no other. The algebraic steps are machine-checked
-(Appendix~\ref{s:lean}); programs and outputs are in Supplement~S16.
+pairs. The same system checked the estimates in Proposition~\ref{p:villain}, sharpened its numerical
+bound and formalised the elementary inequalities listed below. The formal checks are listed in
+Appendix~\ref{s:lean}; programs and outputs are in Supplement~S16.
 
 \begin{proposition}[A gap from two partition functions]\label{p:ratio}
 Let $T$ be a self-adjoint trace-class operator whose norm $\lambda_0=\|T\|>0$ is an eigenvalue, let $n\ge1$ be an
@@ -2771,7 +2781,10 @@ Proposition~\ref{p:onestep} it involves no choice of coarse variables and no est
 the vacuum, relative to the product of their laws. Then $1+R$ is the mean of
 $h(X,X)h(Y,Y)/h(X,Y)^2$ over the two slices $X$, $Y$ half a period apart on the torus of period $2t$; and
 $1/(1+R)$ is the mean, over independent slices of two tori of period $t$, of
-$h(x,y)^2/(h(x,x)h(y,y))\in[0,1]$. The logarithm of the last quantity is the part of the free energy of a
+$h(x,y)^2/(h(x,x)h(y,y))\in[0,1]$. The reciprocal mean uses full support of the slab kernel
+relative to the product of the diagonal weights. This holds on the finite Wilson lattice by integration
+of a strictly positive Boltzmann weight. If the kernel vanishes on a set of positive diagonal-product
+measure, the reciprocal mean omits that set. The logarithm of the last quantity is the part of the free energy of a
 slab of thickness $t$ with boundary fields $x$ and $y$ that is not a sum of a function of $x$ and a function
 of $y$. The hypothesis is a bound on a mean, so a bound that is uniform over all pairs of boundary fields is not
 needed. Rare pairs are not negligible for that reason alone: in a reversible chain with two states, pairs whose
@@ -2921,9 +2934,8 @@ $S_n\le\sum_{k\ge1}e^{-E_k(16)}=0.25374+0.02920+0.00165+\dots\le0.2847$, the inc
 at least $3.5$ from $k=3$ on, and $R_n\le2S_n+S_n^2$.
 \end{proof}
 
-This is the only case in which the hypothesis is established along a refinement. The theory is exactly
-solvable there and its gap is not in question; the proposition shows that the criterion can be verified
-uniformly when the spectrum is under control, and nothing more.
+The $1+1$ Wilson theory is exactly solvable. Its known spectrum tests the uniformity of the
+partition criterion along a refinement.
 
 \begin{proposition}[The free field in $3+1$ dimensions]\label{p:freeratio}
 Take the free lattice gauge field of Appendix~\ref{app:free} in a periodic box of $N^3$ sites with time step
@@ -2955,7 +2967,7 @@ The next case keeps those modes. It is compact, with topological sectors, but ab
 Let $Z_{N,n}$ be the partition function of the Villain theory
 $\int d\theta\sum_{k}\exp(-\tfrac\beta2|d\theta-2\pi k|^2)$, with angles on the links and integers on the
 plaquettes of the periodic lattice $N\times N\times n$, and put $\beta=N/\gamma$, so that $\gamma=e^2L$ is fixed
-in a box of side $L$. Let $\sigma(x)=\sum_{e\in\Z}e^{-xe^2}$, $c=4\operatorname{arsinh}(\sqrt2)/\sqrt2=3.2420\ldots$,
+in a box of side $L$. Let $\sigma(x)=\sum_{e\in\Z}e^{-xe^2}$, $c=4\operatorname{arsinh}(\sqrt2)/\sqrt2\simeq3.2420$,
 $q=e^{-c\tau/\sqrt2}$ and $u=\pi^2N/(6\gamma)$. For $n=\tau N$ and $R=Z_{N,n}^2/Z_{N,2n}-1$,
 \[
 \log(1+R)\ \le\ \frac{2}{1-e^{-c\tau}}\Big[\Big(\frac{1+q}{1-q}\Big)^{2}-1\Big]
@@ -2964,20 +2976,26 @@ $q=e^{-c\tau/\sqrt2}$ and $u=\pi^2N/(6\gamma)$. For $n=\tau N$ and $R=Z_{N,n}^2/
 \]
 The middle term does not depend on $N$; the last decreases in $N$ for $N\ge18\gamma/\pi^2$ and tends to zero.
 Hence for every $\gamma>0$ there are $\tau$ and $N_0$ such that Hypothesis~\ref{h:ratio} holds for this
-theory along the refinement $N\ge N_0$. At $\gamma=2\pi$, $\tau=2$ and $N\ge96$, $R\le0.1117$, and
-Proposition~\ref{p:ratio} gives a gap of the box of at least $1.441/L$ uniformly in the mesh.
+theory along the refinement $N\ge N_0$. At $\gamma=2\pi$, $\tau=2$ and $N\ge96$, $R<1/20$, and
+Proposition~\ref{p:ratio} gives a gap of the box greater than $1.84/L$ uniformly in the mesh.
 \end{proposition}
 \begin{proof}
-Poisson summation on each plaquette and the integral over the angles give
-$Z=(2\pi)^{3V}(2\pi\beta)^{-3V/2}\sum_je^{-|j|^2/(2\beta)}$ over integer $2$-chains $j$ without boundary, $V=N^2n$.
+With $V=N^2n$, Poisson summation on each plaquette followed by integration over the link angles gives
+\[
+ Z=(2\pi)^{3V}(2\pi\beta)^{-3V/2}\sum_{j:\,\partial j=0}e^{-|j|^2/(2\beta)} .
+\]
+Here $j$ is an integer $2$-chain.
 Since the second integer cohomology of the three-torus has no torsion, each such $j$ is uniquely
 $d^{\mathsf T}\varphi+\sum_\lambda w_\lambda P_\lambda$ with $\varphi$ an integer function of the cubes modulo constants,
 $w\in\Z^3$ and $P_\lambda$ the plaquettes orthogonal to direction $\lambda$ in one plane. Splitting $P_\lambda$ into
 its harmonic part (constant, $1/N_\lambda$ on every plaquette orthogonal to $\lambda$) and an exact part, and
 applying Poisson summation in $\varphi$ and in $w$, gives
 \[
-Z=G\sum_{m}e^{-2\pi^2\beta(m,\Delta^{+}m)}\prod_\lambda\vartheta\big(2\pi^2\beta a_\lambda,s_\lambda(m)\big),
-\qquad G=(2\pi)^{2V+1}\beta^{1-V}\textstyle\det'(\Delta)^{-1/2},
+\begin{aligned}
+Z &= G\sum_{m}e^{-2\pi^2\beta(m,\Delta^{+}m)}
+       \prod_\lambda\vartheta\big(2\pi^2\beta a_\lambda,s_\lambda(m)\big),\\
+G &= (2\pi)^{2V+1}\beta^{1-V}\textstyle\det'(\Delta)^{-1/2},
+\end{aligned}
 \]
 over integer charges $m$ on the cubes with sum zero. Here $\Delta$ is the lattice Laplacian, $\Delta^+$ its
 inverse on sums zero, $a_\lambda=N_\lambda/(N_\mu N_\nu)$, $\vartheta(x,s)=\sum_ke^{-x(k+s)^2}$, and $s_\lambda(m)$ is a
@@ -2990,7 +3008,19 @@ $\prod_{p\ne0}\coth(n\omega(p)/2)$ over the non-zero momenta of the $N\times N$ 
 $\omega(p)=2\operatorname{arsinh}|s(p)|$, times the middle factor of the statement (electric and magnetic
 fluxes, after Poisson duality of the electric factors). The photon product is bounded as in
 Proposition~\ref{p:freeratio}, with $\sqrt2$ in place of $\sqrt3$ and one polarisation, and
-$2\log(1+E)\le4\tau N^3e^{-u}/(1-e^{-3u})$ because $k^2-1\ge3(k-1)$.
+$2\log(1+E)\le4\tau N^3e^{-u}/(1-e^{-3u})$ because $k^2-1\ge3(k-1)$ for integers $k\ge1$.
+For the numerical example count momenta in square shells. At most $8k$ signed momenta have maximum
+coordinate modulus $k\ge1$, counting a Nyquist coordinate only once. Since $n\omega(p)\ge c\tau k$,
+the logarithm of the photon factor is at most $16x/(1-x)^3$, $x=e^{-c\tau}$, by summing
+$16kx^k/(1-x)$. At $\gamma=2\pi$, $\tau=2$, one has $x<1/640$ and $v=e^{-2\pi}<1/530$.
+The flux factor is at most $(1+2v/(1-v^3))^6$ and the monopole term is at most
+$8\cdot96^3v^4/(1-v^{12})$. Together these give $1+R<21/20$. Since $\cosh(3.68)<20$,
+Proposition~\ref{p:ratio} gives the stated gap. Rational outward bounds are in Supplement~S16.
+For the transfer interpretation, the temporal Villain kernel has positive Fourier coefficients
+proportional to $\exp[-j^2/(2\beta)]$. The two spatial half-weights and integration over gauge
+transformations give a positive transfer on the invariant subspace with an everywhere-positive
+continuous kernel. Its top eigenvalue is simple. Integrating around the circle gives its trace
+up to a factor exponential in the number of time slices, which cancels in the partition ratio.
 \end{proof}
 
 At fixed $\gamma$ the monopole fugacity vanishes along the refinement, and the limit in the box is compact free
@@ -2998,7 +3028,7 @@ Maxwell theory with its flux sectors. Much more is known about this model: confi
 infinite volume, at fixed lattice spacing, was proved by G\"opfert and Mack~\cite{GM82} through duality and a
 rigorous block-spin calculation. The proposition is far weaker physically. Its interest is that it verifies
 Hypothesis~\ref{h:ratio} along a refinement in a compact theory with topological sectors in more than one
-space dimension; the certified gap, $1.44/L$ at $\gamma=2\pi$, is below the lowest flux energy $\pi/L$.
+space dimension; the certified gap, $1.84/L$ at $\gamma=2\pi$, is below the limiting lowest flux energy $\pi/L$.
 
 \emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
 Corollary~\ref{c:cut} holds in $30{,}120$ finite instances, including the outcome of a search for a

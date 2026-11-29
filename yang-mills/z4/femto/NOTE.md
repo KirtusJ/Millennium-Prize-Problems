@@ -366,12 +366,12 @@ with `F = σ(τγ/2)⁴ σ(2π²τ/γ)² / (σ(τγ)² σ(4π²τ/γ))`.
 
 So **for every `γ > 0` there are `τ` and `N₀` such that `R < 1` for every `N ≥ N₀`**. Hypothesis Z holds, and Proposition G.5 gives a gap of the box that is uniform in the mesh.
 
-Example: at `γ = 2π`, `τ = 2` and `N ≥ 96`, `1 + R ≤ 1.1117`, and the gap is at least `1.441/L_s`. The lowest energies there are `π/L_s` (electric flux), `π/L_s` (magnetic flux) and `2π/L_s` (photon).
+At `γ = 2π`, `τ = 2` and `N ≥ 96`, counting square momentum shells gives `1 + R < 21/20` and gap greater than `1.84/L_s`. Shell k contains at most 8k signed momenta, including on an even grid. With x = exp(−cτ), the photon log is at most 16x/(1−x)³. The rational enclosure in Supplement S16 bounds x by 1/640 and exp(−2π) by 1/530. The preceding, coarser majorant at N = 96 is approximately 1.111703542 and gives 1.440959963/L_s. Its four-decimal display in the original replay was rounded to nearest. The lowest energies there are `π/L_s` (electric flux), `π/L_s` (magnetic flux) and `2π/L_s` (photon).
 
 *Proof.*
 - **Photons.** For `|p_i| ≤ N/2`, `nω(p) ≥ cτ|p|₂ ≥ cτ|p|₁/√2`. This uses `sin(πp/N) ≥ 2|p|/N` and the concavity of `arsinh` on `[0, √2]`. For `x ≥ cτ`, `log coth(x/2) ≤ 2e^{−x}/(1 − e^{−x}) ≤ 2e^{−x}/(1 − e^{−cτ})`. Finally `Σ_{p≠0} q^{|p|₁} = ((1 + q)/(1 − q))² − 1`.
 - **Fluxes.** Substitute `n = τN` and `β = N/γ` in the closed form.
-- **Monopoles.** `2 log(1 + E_n) = 2τN³ log θ(u, 0)`. Since `k² − 1 ≥ 3(k − 1)`, `Σ_{k≥1} e^{−uk²} ≤ e^{−u}/(1 − e^{−3u})`. For monotonicity: `d/dN [3 log N − π²N/(6γ)] ≤ 0` for `N ≥ 18γ/π²`, and the denominator also decreases. ∎
+- **Monopoles.** `2 log(1 + E_n) = 2τN³ log θ(u, 0)`. Since `k² − 1 ≥ 3(k − 1)`, `Σ_{k≥1} e^{−uk²} ≤ e^{−u}/(1 − e^{−3u})`. For monotonicity: `d/dN [3 log N − π²N/(6γ)] ≤ 0` for `N ≥ 18γ/π²`, and the positive denominator increases. ∎
 
 **Test** (`villain3_v3.py`, `villain3_v3_result.txt`). Predicates V0–V7 were fixed before the first run of version 1 and not changed afterwards. The result was rerun in a fresh directory on Windows (Python 3.14.7, numpy 2.5.5) and is byte-identical. The deposited outputs are normalised to LF line ends.
 
@@ -405,7 +405,9 @@ V8 is a table, with no predicate:
   - An earlier draft of the same file stopped on its own internal assertion before any predicate was evaluated: the first choice of the three 2-cycles (a line of plaquettes instead of a plane) was not closed. It was corrected in place, and nothing from the draft is kept.
 - `villain3_v2.py`, with `villain3_v2_log_crashed.txt`: V0–V7 were met, but it stopped on an overflow in the table V8 before writing its result file.
 
-**Machine check** (`Villain.lean`; also in S7 with pins; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): the monopole tail for every partial sum (`tail_le`, from `term_le` and `sq_sub_one_ge`), the photon step `log((1+x)/(1−x)) ≤ 2x/(1−x)` (`log_coth_le`), the two-sided bound of the ratio (`ratio_sandwich`), and the monotonicity of the monopole term (`cube_exp_antitone`, `denom_antitone`). Not formalised: Lemma G.12 itself (the Poisson summations and the integer kernel), the lattice sum `Σ q^{|p|₁}`, and the concavity bound for `arsinh`.
+**Lean replay.** Eight elementary inequalities, including the photon dispersion and shell estimate, integer charge bound and monotonicity of the full monopole tail, have been checked in the shared Lean 4.19 environment. The source and statement pins are in Supplement S7. The dual representation and spectral interpretation remain manuscript arguments.
+
+**Machine check** (`Villain.lean`; also in S7 with pins; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): the monopole tail for every partial sum (`tail_le`, from `term_le` and `sq_sub_one_ge`), the photon step `log((1+x)/(1−x)) ≤ 2x/(1−x)` (`log_coth_le`), the two-sided bound of the ratio (`ratio_sandwich`), and the monotonicity of the monopole term (`cube_exp_antitone`, `denom_antitone`). The independent `VillainRefinement.lean` supplies the concavity/chord and the square-shell sum used for the stronger constant. The duality and finite torus determinant remain manuscript arguments.
 
 **What this does and does not show.**
 - **What it shows.** This is the case §9 could not reach. The compact zero modes are present, and their contribution to the ratio is bounded uniformly in the mesh by an explicit factor `F` that does not depend on `N`. The monopole term vanishes along the refinement. So the criterion works along a refinement in a compact theory with topological sectors.
@@ -413,4 +415,4 @@ V8 is a table, with no predicate:
   - Göpfert and Mack proved confinement for all couplings in infinite volume, at fixed lattice spacing (Commun. Math. Phys. 82 (1982) 545–606). They treated the Villain model through duality, with a rigorous block-spin calculation.
   - The duality and the monopole representation go back to Polyakov (1977) and to Banks, Myerson and Kogut (1977). Those two papers are cited from memory and were not reread.
   - The present statement is much weaker physically. Its only interest is as a calibration of Hypothesis Z.
-- **Constants.** The certified constants are below the true gap: `1.44/L_s` against `π/L_s` at `γ = 2π`.
+- **Constants.** The certified constants are below the true gap: `1.84/L_s` against `π/L_s` at `γ = 2π`.
