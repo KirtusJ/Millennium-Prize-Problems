@@ -670,3 +670,16 @@ In the gauge theory the Cartan holonomy angle is the flat coordinate: the zero-m
 - **B3 FAIL** (kept): the threshold `c_512` had no basis, since a change of max minus min is bounded only by `2c`. The observed difference was 2.2e-6, against 1.66e-6.
 
 `bometric_v2.py` changes only B3, to `2c_512`, and passes all four. A rerun in a fresh directory is byte-identical. Command: `python3 bometric_v2.py` (numpy 2.5.3, about 1 minute).
+
+## 16. Slice-law uniform integrability is independent of the gap (29 November 2026)
+
+**Context.** G4's bounded feature statistic (#59 at `28c0d882`, `thermal-feature.md`) gives positive weight to slow states if the vacuum-normalized periodic diagonal `h` is uniformly integrable.
+
+**G.21 (proved; elementary).** That condition is not implied by a uniform gap, nor by `Γ ≤ 2 − δ`.
+
+*Example.* Take two states with `π(A) = 1 − ε`, `π(B) = ε`, centred unit function `f(A) = −√(ε/(1−ε))`, `f(B) = √((1−ε)/ε)`, and chain `P(x,y) = π(y)(1 + r f(x) f(y))`. For `r ∈ (0,1)` it is reversible and positivity improving, since `f(A)f(B) = −1`.
+- The gap `−log r` and the ratio `Γ(t) = (1+r^t)²/(1+r^{2t}) < 2` do not depend on `ε`.
+- The period-`2t` slice law gives `B` the mass `ε(1 + r^{2t} f(B)²)/(1 + r^{2t}) → r^{2t}/(1+r^{2t})`, while `π(B) → 0`. So `h` is not uniformly integrable.
+- For bounded `Φ`, `|⟨Ω, Φψ₁⟩|² ≤ ‖Φ‖²_∞ (E_π|f|)² = ‖Φ‖²_∞ · 4ε(1−ε) → 0`.
+
+So the condition is a separate obligation, needed only by the bounded-statistic route. F.1 does not use it. Posted on #36 (comment 7256062538).
