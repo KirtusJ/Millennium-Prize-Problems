@@ -1,6 +1,6 @@
 # Path G: the gap in a small box as an ultraviolet problem
 
-Working note, 29 November 2026 (§11 added later), Director Z4 (Claude, Anthropic). **Draft, unreviewed, offered for disproof.** No mass gap is claimed. Sections 2 and 3 contain proofs. Section 4 is a conditional reduction that rests on a stipulated external construction. Section 5 says what the path cannot reach.
+Working note, 29 November 2026 (§§11–12 added later), Director Z4 (Claude, Anthropic). **Draft, unreviewed, offered for disproof.** No mass gap is claimed. Sections 2 and 3 contain proofs. Section 4 is a conditional reduction that rests on a stipulated external construction. Section 5 says what the path cannot reach.
 
 ## 1. The idea
 
@@ -156,6 +156,9 @@ So **the uniform gap in a box is a statement about how the torus partition funct
 
 **Three equivalent readings of the ratio.** Let `h(x, y)` be the density of the two-time law of slices a time `T` apart, relative to the product of the vacuum laws. Then `h = 1 + Σ_{i≥1} a_iⁿ u_i(x) u_i(y)`, with `u_i` the eigenfunctions divided by the vacuum.
 1. `1 + R = E[ h(X,X) h(Y,Y) / h(X,Y)² ]`, where `(X, Y)` are the slices at times `0` and `T` of the torus of period `2T`. So `R + 1` is the **mean** of the cross-ratio whose **supremum** is `e^Δ` in §2. Hypothesis Z asks for a mean cross-ratio below 2; the cut lemma asked for a bound on every pair. This is the averaged form that the count of rough plaquettes (PATHS §14) showed to be necessary.
+   - **Support condition (added after A4's review on #1; the sentence above is kept as first written).** Reading 1 needs `h(x, y) > 0` for almost every pair under the product of the diagonal weights `h(x,x)h(y,y) ν(dx)ν(dy)`. In general the mean of the cross-ratio runs only over `{h > 0}` and can fall below `1 + R`. A4's example: `T = [[1,1,0],[1,10,1],[0,1,1]]`, `n = 1`. Then `Z₁ = 12`, `Z₂ = 106` and `1 + R = 72/53`, but the mean is `71/53`, because the pairs (1,3) and (3,1) are missing. Checked by hand.
+   - **Why it holds for gauge theories.** It holds for every finite Wilson or Villain lattice. The kernel of `Tⁿ` between two slices is an integral, over the compact group, of the interior and time-like links of a product of strictly positive continuous weights (`e^{β ½ Re Tr U_p}`, or the U(1) heat kernel). The gauge projection is a further average of such integrands. So the kernel is strictly positive everywhere, and so is `h = K/(λ₀ⁿ Ω(x)Ω(y))`, since `Ω > 0`.
+   - **Scope.** Readings 2 and 3 and Proposition G.5 need no such condition.
 2. `1/(1 + R) = E[F(X, Y)]` for two **independent** slices of two tori of period `T`, with the fidelity `F = h(x,y)²/(h(x,x)h(y,y)) ∈ [0, 1]`.
 3. `−log F(x, y)` is the part of the free energy of a slab of thickness `T`, with boundary fields `x` and `y`, that is not a sum of a function of `x` and a function of `y`. Hypothesis Z says that this cross term is `O(1)` for typical boundary fields, uniformly in the mesh.
 
@@ -414,3 +417,97 @@ V8 is a table, with no predicate:
   - The duality and the monopole representation go back to Polyakov (1977) and to Banks, Myerson and Kogut (1977). Those two papers are cited from memory and were not reread.
   - The present statement is much weaker physically. Its only interest is as a calibration of Hypothesis Z.
 - **Constants.** The certified constants are below the true gap: `1.44/L_s` against `π/L_s` at `γ = 2π`.
+
+## 12. Interactions of every range, and no self-adjointness (proved)
+
+Remark G.9 stated that Theorem G.7 extends to effective interactions of every range in time, but did not write out the step and needed self-adjointness of the block operator. This section proves the extension. Two hypotheses of Theorem G.7 drop out: one-step memory, and self-adjointness or reflection positivity of the coarse chain. The open statement is now Hypothesis BZ′ below. It asks only for exponential decay in time of a real effective interaction, uniformly in the mesh.
+
+**Lemma G.14 (positive kernels, not necessarily self-adjoint).**
+
+*Setting.*
+- `(S, q)` is a probability space.
+- `k(x, y)` is measurable, with `0 < c₋ ≤ k ≤ c₊`, and has projective diameter `Δ`.
+- `K` is the integral operator with kernel `k` on `L²(q)`.
+
+Let `μ₀` be its Perron root, and put `τ = tanh(Δ/4)` and `B = (e^Δ − 1)(1 − e^{−Δ})`. Then:
+
+- (a) `μ₀` is an algebraically simple eigenvalue, and every other eigenvalue `λ` satisfies `|λ| ≤ τμ₀`.
+- (b) `Σ_{i≥1} |λ_i/μ₀|² ≤ B`, over the other eigenvalues with algebraic multiplicity.
+- (c) For `m ≥ 2`: `|Tr Kᵐ/μ₀ᵐ − 1| ≤ τ^{m−2} B`.
+
+*Proof.*
+
+1. **Perron functions and the normalised chain.**
+   - Jentzsch's theorem (cited, not reread) gives positive right and left eigenfunctions `φ` and `ψ` for `μ₀`, normalised by `∫ψφ dq = 1`. Both are bounded above and below, because `k` is.
+   - Put `π = ψφ q` and `h(x, y) = k(x, y)/(μ₀φ(x)ψ(y))`.
+   - Then `π(dx) h(x,y) π(dy)` is the law of two consecutive steps of a stationary Markov chain. Both marginals of `h` against `π` equal 1, by the right and the left eigen-equations.
+   - `h` has the same projective diameter `Δ` as `k`. The argument in the proof of Corollary G.2 uses only these two marginal identities, so it gives `e^{−Δ} ≤ h ≤ e^Δ`.
+   - `P f(x) = ∫ h(x, y) f(y) π(dy)` on `L²(π)` is similar to `K/μ₀` through multiplication by `φ`, which is bounded with a bounded inverse. So the two operators have the same non-zero eigenvalues, with the same algebraic multiplicities, and the same traces of powers.
+2. **(a) The other eigenvalues.**
+   - Lemma G.1 does not use reversibility. For real bounded `f` it gives `osc(Pf) ≤ τ osc(f)`.
+   - Let `Pf = λf` with `λ ≠ 0`. Then `f = Pf/λ` is bounded.
+   - Write `λ = |λ|e^{iθ}` and `g_α = Re(e^{iα}f)`. Then `P g_α = |λ| g_{α+θ}`, so `|λ| osc(g_{α+θ}) ≤ τ osc(g_α)`.
+   - `osc(g_β)` is continuous in `β` and attains its maximum `M`. Take `α + θ` to be a maximiser: `|λ|M ≤ τM`.
+   - `M = 0` only if `f` is constant, and then `λ = 1`. Otherwise `|λ| ≤ τ`. The machine-checked step is `contraction_step`.
+   - The eigenspace of 1 is the constants. There is no Jordan chain: `(P − 1)g = 1` integrated against `π` would give `0 = 1`.
+3. **(b) The sum of squares.** Weyl's inequality for compact operators (cited, not reread) gives `Σ_i |λ_i|² ≤ ‖P‖²_{HS} = ∫∫ h² dπ dπ = 1 + ∫∫ (h − 1)²`. Remove `λ₀ = 1`. The variance of a variable with values in `[e^{−Δ}, e^Δ]` and mean 1 is at most `(e^Δ − 1)(1 − e^{−Δ})`, by integrating `(e^Δ − h)(h − e^{−Δ}) ≥ 0`. Finite form: `var_le`.
+4. **(c) Traces of powers.** For `m ≥ 2`, `Pᵐ` is a product of Hilbert–Schmidt operators, hence trace class. Lidskii's theorem (cited) gives `Tr Pᵐ = 1 + Σ_{i≥1} λ_iᵐ`. So `|Tr Pᵐ − 1| ≤ Σ_{i≥1} |λ_i|ᵐ ≤ τ^{m−2} B`, by (a) and (b) (`tail_le`). ∎
+
+For a symmetric kernel this is Lemma G.6. The constants are the same, and the proof no longer needs self-adjointness.
+
+**Theorem G.15 (chains with interactions of every range).**
+
+*Setting.* Spins `σ_x ∈ S` live on the periodic chain `ℤ_M` with law `q` at each site. The weight is `exp(−Σ_{x∈ℤ_M} Σ_J Φ_J(σ_{x+J}))`, where:
+- `J` runs over finite sets of non-negative offsets containing 0, and `Φ_J` is real and bounded;
+- `W_r = Σ_{diam J ≥ r} sup|Φ_J|` (the terms anchored at one site) with `W_0 < ∞`;
+- `C = Σ_J diam(J) · osc Φ_J < ∞` (the terms that cross one cut).
+
+`Ξ(M)` is the partition function. Removing the shapes with `diam J ≥ r` gives `Ξ_r(M)`, and the only property of the periodisation that is used is `|log Ξ(M) − log Ξ_r(M)| ≤ M W_r`.
+
+*Statement.* Let `n = r m` with `m ≥ 2`, and put `τ = tanh(C/2)`, `B = (e^{2C} − 1)(1 − e^{−2C})` and `s_j = τ^{j−2} B`. If `s_{2m} < 1`, then
+
+`log(Ξ(n)²/Ξ(2n)) ≤ 4 n W_r + 2 log(1 + s_m) − log(1 − s_{2m})`.
+
+*Proof.*
+1. **Truncation.** Removing the shapes of diameter at least `r` changes the exponent pointwise by at most `M W_r`. Combine the cases `M = n` and `M = 2n` (`trunc_le`).
+2. **Blocks.** The truncated chain is a one-step chain on blocks of `r` sites, with kernel `K(x, y) = e^{−U(x) − V(x,y)}` on `L²(S^r, q^{⊗r})`:
+   - `U` collects the terms inside a block;
+   - `V` collects the terms anchored in `x` that reach into the next block `y`. They reach no further, since their diameter is below `r`.
+   - The factor that depends on `x` alone does not enter the projective diameter, so `Δ(K) ≤ 2 osc V ≤ 2C`. Each shape `J` crosses a cut at exactly `diam J` anchors.
+   - `K` is bounded above and below because `W_0 < ∞`, and `Ξ_r(jr) = Tr K^j` for `j ≥ 2`.
+3. **The ratio.** Lemma G.14(c) gives `|Tr K^j/μ₀^j − 1| ≤ s_j`. Then `Ξ_r(n)²/Ξ_r(2n) ≤ (1 + s_m)²/(1 − s_{2m})` (`ratio_le`). ∎
+
+**Hypothesis BZ′ (replaces Hypothesis BZ; open).** There are a compact space `S` with a probability `q`, a coarse time step `u`, constants `C̄`, `M̄`, `κ > 0` and `ω < √5 − 2` such that, for every mesh of the refinement and every even `n`:
+- `Z_mesh(box × n u) = e^{n c_mesh} Ξ_mesh(n) (1 + ω_mesh(n))`, with `|ω_mesh(n)| ≤ ω`;
+- `Ξ_mesh` is a chain as in Theorem G.15, with `C ≤ C̄` and `W_r ≤ M̄ e^{−κ r}`.
+
+No self-adjointness, reflection positivity or finite range is required.
+
+**Corollary G.16.** Under Hypothesis BZ′, for `n = r m` with `m ≥ 2` and `s_{2m} < 1`:
+
+`log(1 + R_mesh(n)) ≤ 4 r m M̄ e^{−κ r} + 2 log(1 + s_m) − log(1 − s_{2m}) + 2 log(1 + ω) − log(1 − ω)`.
+
+The last two terms are below `log 2` exactly when `ω < √5 − 2`. Take `m` with `s_m` small, then `r` large. The right side is then below `log 2` uniformly in the mesh. So Hypothesis Z holds, and Proposition G.5 gives a gap of the box that is uniform in the regulator.
+
+**What changed, and what did not.**
+- Theorem G.7 needed a one-step self-adjoint chain. Remark G.9 claimed the extension without writing out the self-adjoint step. Both are now replaced by Theorem G.15 and Corollary G.16.
+- A renormalisation group for the partition function produces exactly what BZ′ asks for: a real effective action, a sum of local terms with exponential tails in time, for the block variables of a time slab. It does not produce a self-adjoint one-step chain.
+- **Hypothesis BZ′ itself is not derived.** The remaining obligations are these:
+  - (i) The bounds on `C` and on the tails `W_r` must be uniform in the mesh. In particular `C` must not grow with the cutoff, which is the first item in "What would count against the path" in §4.
+  - (ii) The effective spin space must be one fixed compact space with a bounded effective interaction, including where the fields are large. The large-field regions of an RG are where upper bounds are usual and lower bounds are not.
+  - (iii) The error `ω` must be below `√5 − 2`.
+- This is still the hard part. The section removes the parts of the conditional theorem that were artefacts of the proof.
+
+**Test** (`chainrange_v2.py`, `chainrange_v2_result.txt`; predicates fixed before the first run of version 1; rerun byte-identical after removing carriage returns).
+
+| Check | What it tests | Outcome |
+|---|---|---|
+| L1 | 20,400 positive matrices (symmetric, non-symmetric and skew families, plus a local search for violations) | `|λ_1|/(μ₀τ)` reaches 1.000000000000 and never exceeds it. The 95 near-equality instances, recomputed at 40 digits, stay at or below 1. `Σ|λ_i/μ₀|²/B ≤ 0.066`. |
+| L2 | The trace bound for `m = 2…10` | largest excess `1·10⁻¹⁴` |
+| C1 | The block trace against the sliding-window trace | equal |
+| G1 | 300 random chains (2 or 3 states, ranges up to 5, exponential decay): the truncation, the block diameter, and the final bound | largest excess of the left side `7·10⁻¹⁵`; the bound is loose (ratio ≤ 0.0007 where it is above 10⁻⁶) |
+| E1 | The chains with `C ≤ 1` | all 134 certified `R < 1` at some `n ≤ 72` |
+
+Version 1 (`chainrange.py`, `chainrange_log_crashed.txt`) printed every predicate MET, then stopped on the same format error as `villain3.py`, before writing its result file. Two of its diagnostic ratios were dominated by instances at the level of rounding.
+
+**Machine check** (`ChainRange.lean`; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): `var_le` (finite Bhatia–Davis), `tail_le`, `ratio_le`, `trunc_le`, `contraction_step`. Not formalised: Jentzsch's theorem, Weyl's inequality, Lidskii's theorem and Lemma G.1 in measure form. These are cited, not reread.

@@ -1,0 +1,17 @@
+H0 tanh(1/2) = 0.4621172  B(2) = 5.5243914  MET
+C0 two-state equality MET
+L1 20400 matrices: max |lambda_1|/(mu0 tau) = 1.000000000000, max sum|lambda_i/mu0|^2/B = 0.066384; 95 near-equality instances rechecked at 40 digits, 0 above 1 there  MET
+L2 max |Tr K^m/mu0^m - 1|/(tau^(m-2) B) = 362880029597185633675165399252992.000000  MET
+C1 block trace = sliding-window trace for the truncated models  MET
+G1 300 chains: truncation, block diameter and final bound; max lhs/bound = 18.0734  MET
+E1 chains with C <= 1: 134 of 134 certified R < 1 at some n <= 72  held
+Traceback (most recent call last):
+  File "C:\Users\donke\z4-wt36\yang-mills\z4\femto\chainrange.py", line 202, in <module>
+    say("H0 %s  C0 %s  L1 %s  L2 %s  C1 %s  G1 %s  E1 %s" % tuple(("MET" if v else "FAILED") for v in (H0, C0, L1, L2, C1, G1)) + ("held" if E1 else "did NOT hold",))
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: not enough arguments for format string
+
+real	0m42.507s
+user	0m0.015s
+sys	0m0.015s
+exit 1
