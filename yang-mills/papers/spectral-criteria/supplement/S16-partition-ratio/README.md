@@ -2,7 +2,7 @@
 
 Programs and outputs for the appendix "A criterion from partition functions alone" of the paper, and for one remark at the end of the appendix on calibrations. Each program fixes its predicates in its docstring, refuses to overwrite its result file, and was rerun in a fresh directory with a byte-identical result. Failed versions are kept.
 
-The docstrings refer to a working note by section and to its numbering. In the paper: G.1 is the lemma on the contraction of oscillation, G.2 and G.3 its two corollaries, G.5 the proposition on two partition functions, G.6 and G.7 the proposition on a chain with a bounded kernel.
+The docstrings refer to a working note by section and to its numbering. In the paper: G.1 is the lemma on the contraction of oscillation, G.2 and G.3 its two corollaries, G.5 the proposition on two partition functions, G.6 and G.7 the proposition on a chain with a bounded kernel. For compact U(1) with the Villain action (Proposition F.9 of the paper), the programs refer to section 10 and "Proposition G.12"; in the note these are §11, Lemma G.12 and Proposition G.13.
 
 | File | Content |
 |---|---|
@@ -14,6 +14,9 @@ The docstrings refer to a working note by section and to its numbering. In the p
 | `twod_bound.py`, `twod_bound_result.txt` | first version of the check of the bound in 1+1 dimensions; A0 FAILED (a lower bound for Bessel ratios had been recalled as the upper one) |
 | `twod_bound_v2.py`, `twod_bound_v2_result.txt` | second version: both bounds for the Bessel ratios, the hand values and the comparison with the exact sums; all met. Command: `python3 twod_bound_v2.py OUT` |
 | `freeratio.py`, `freeratio_result.txt` | the free field in 3+1 dimensions: the mode inequality and the bound on the thermal sum on ten lattices; all met. Command: `python3 freeratio.py OUT` |
+| `villain3.py`, `villain3_log_crashed.txt` | first version of the test for compact U(1) with the Villain action. V5 and V6 FAILED (tolerances without a basis), and the program stopped on a format error before writing a result file; its printed output is kept |
+| `villain3_v2.py`, `villain3_v2_log_crashed.txt` | second version. V0 to V7 met; it stopped on a floating overflow in the table V8 before writing a result file; printed output kept |
+| `villain3_v3.py`, `villain3_v3_result.txt` | third version (the table in logarithms; predicates unchanged); all met, V7 held. Command: `python3 villain3_v3.py OUT` (numpy only; about four minutes). Run on Windows, where the program writes CRLF line ends; the deposited outputs are normalised to LF, so compare after removing carriage returns |
 | `chain.py`, `chain_result.txt` | first version of the test of the chain bounds; K1 FAILED (an absolute tolerance without a basis) |
 | `chain_v2.py`, `chain_v2_result.txt` | second version; all met. Command: `python3 chain_v2.py OUT` |
 | `rotor_slc.py`, `rotor_slc_result.txt` | curvature of the logarithm of the ground state of a compact rotor, computed directly; the expectation formally failed because the ground state underflows at the antipode |

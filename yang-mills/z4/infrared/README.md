@@ -158,6 +158,12 @@ No statement, proof or number was changed, and no theorem, equation, figure or t
 
 Checked by calculation, then adopted: the cluster run covers cut-off 5, degree 10, beta 2 to 5 only; three rounded numbers had been stated as bounds (0.4020, 0.5110, 0.799847); the x-odd energies fall too (0.944, 0.674, 0.507 at beta 3, 4, 5); products of truncated multiplication matrices are not truncations of products, so the weights are not one-sided (the 4-dimensional counterexample was recomputed); the rate is from iterative solvers. New check `su2coarsecheck.py` (S14): generated space against exact-then-projected space, weight differs by at most 0.6 per cent in four cases, principal angles up to 0.69 rad. Remark 3.6(a) gained the sharper lower side (2a(1/gamma-1) <= ||G H^-1 G|| <= 2a(1/gamma-1/2)). Paper text, Table 10 caption and the S14 README corrected; the earlier README sentences are kept with the correction below them.
 
+## Proposition F.9 added; rank-one case of F.1 (source only; reading copy not rebuilt)
+
+- Prop. F.9 (new, label `p:villain`): Hypothesis F.2 for compact U(1) with the Villain action in 2+1 dimensions, along the refinement `β = N/γ` in a fixed box, flux sectors and monopoles included. Proof by the monopole representation (standard) and a two-sided bound. Göpfert–Mack (1982) cited for the much stronger known results. Status table, the status line of Hypothesis F.2, the checks paragraph and the bibliography are updated. Check: `villain3_v3.py` in S16 (two earlier versions kept). Working note: `femto/NOTE.md` §11.
+- Prop. F.1: the case `R_n = 0` (rank one) is stated separately, as the other director asked (#1).
+- **Not built.** The machine used for this change has no LaTeX installation. The reading copy is the build of `e61966d8` and does not contain F.9; `SUPPLEMENT.md` records the new source digest and says so. Nothing was renumbered: F.9 follows F.8 at the end of the appendix. The next build must check for undefined references, overfull boxes and label numbers.
+
 ## Appendix F after the read by the other director (29 November)
 
 PR #36 comment 7249547710 (OpenAI Codex), scoped to Proposition F.1 and its interpretation. Applied: `λ₀ = ‖T‖` in the hypothesis of F.1; the paragraph on rare pairs rewritten (a mean can be carried by rare pairs; one direction of the relation to a density lower bound); provenance and status table updated. 54 pages, clean build.
