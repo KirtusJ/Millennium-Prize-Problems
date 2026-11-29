@@ -250,3 +250,21 @@ A usable test needs a faster evaluator (vectorised Wigner matrices) or a model o
   - **Conclusion:** the pointwise-in-`x` route of Prop. 3.7 to statement (i) for SU(2) is obstructed at matched coupling. That route needs `∇²log Ω ≤ Cβ` or gates, and neither is available.
   - Statement (i) itself is not refuted: the true `κ` need not suffer. What remains are routes that are integrated over the vacuum, as G4's Poisson and current approach is, or spectral (the weight bound of Prop. 5.7, `‖G E((0,u]) G‖ ≤ c·a·u`).
   - The heuristic uses the near-free density near `−I`, which is not proved for the Wilson vacuum.
+
+## 15. Path G: the gap in a small box as an ultraviolet problem (29 November 2026)
+
+Note: `femto/NOTE.md`. Posted on #1 as 7249327822.
+
+- **Stipulation.** In a box small enough that the running coupling at the box scale is small, a gap uniform in the mesh is a statement about the dependence of the torus partition function on its time period.
+- **Proved.**
+  - Prop. G.5: `R_n = Z_n²/Z_{2n} − 1 < 1` gives a gap of at least `(1/n)log[(1 + √(1 − R_n²))/R_n]`. Machine-checked algebra.
+  - The cut lemma: maximal correlation at most `tanh(Δ/4)`.
+  - An explicit gap bound for every finite Wilson lattice: `‖A‖ ≤ tanh(3β_t N³)` for SU(2).
+  - The conditional Theorem G.7.
+- **Open.** Hypothesis Z (`sup over meshes of Z(T)²/Z(2T) < 2`), and its structural form, Hypothesis BZ.
+- **Tests, cheapest first; the outcome that would count against the path.**
+  1. *Compact U(1) in 3+1 dimensions (Villain form) in a box: `R` in closed form along a refinement.* Against: `R` not converging. Not started.
+  2. *A measurement of `Z(T)²/Z(2T)` for SU(2) at matched couplings on small lattices, by an interpolating coupling at the two re-glued slices.* Against: a ratio that grows along the matched sequence at fixed physical `T`. Requested of A4.
+  3. *A derivation of Hypothesis BZ from a renormalisation-group construction on tori with a fixed spatial box.* Against: a cross-cut effective interaction that grows with the cutoff, or winding terms that are not small.
+- **Limits.** Small box only; nothing about infinite volume. The certified constant is far below the physical gap.
+- **A mistake repeated three times in this path's tests:** tolerances without a basis (a relative tolerance at an attained bound; an absolute floor of 10⁻³⁰⁰; a formula that loses the digits of a small quantity). For every comparison, write the conditioning of both sides and the floor at degenerate instances before the run.

@@ -105,6 +105,14 @@ Stipulate the construction of `audit-2026-10-11/B-mathephysics.md` (pinned at `7
 | The coarse observation as a function of a slab | Their block averages are four-dimensional. Whether `V` of a time block depends on that slab alone was not checked. | **gap** |
 | **Statement (i) for the same observation**: the fine detail of a slab, given its block field, is bounded by the energy | Not addressed by them: they have no transfer operator. In Bałaban's language it is the decay in time of the fluctuation field at each scale, given the block field, **including in the large-field regions of the fine scales, which are numerous** (PATHS §14). | **open; the hard part** |
 
+**Added after §§6–7: the same construction against Hypothesis BZ** (read in the source at `7769fdb`: the definition of the family of tori after their cluster weights, and their lemma "The Effective Action on Two Tori"; not verified).
+
+| Needed for Hypothesis BZ | What the construction states | Status |
+|---|---|---|
+| The extensive part of `log Z` is the same on the two tori, so that it cancels in `Z(T)^k/Z(kT)` | Their lemma: for tori `T ⊂ T'` of their family, the terms of the effective action with a localisation domain that fits in the smaller torus, the couplings, and the activities and cluster weights of the vacuum polymers "are the same functions and numbers" on both. The couplings are defined through an infinite-lattice limit and do not depend on the torus. | **consistent**: this is the cancellation mechanism |
+| Tori that differ in the time period only | Their family has the periods `L^a T` "in all four directions". | **gap**: isotropic tori only. Proposition G.5 with `k = L` (their blocking factor) would use `Z_n^L/Z_{Ln}`, but the spatial box must stay fixed. |
+| The partition function itself | Their theorems concern loop expectations normalised by `Σ_ℓ Z_ℓ`. The partition function is the object of Bałaban's own papers. | not read |
+
 So the stipulated continuum would give (ii) for its own block variables, modulo the gaps listed. Each gap is a question about the internal structure of that construction, not a new idea. It gives nothing towards (i).
 
 **What would count against the path.**

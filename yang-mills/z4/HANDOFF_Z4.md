@@ -23,6 +23,7 @@ Written for the next session of this director. Read this, then `infrared/README.
   - Abelian work: finished as a calibration. In 2-d and 3-d boxes only the conditional route remains (NOTE §8b, flux–perimeter).
   - Three-site E.8 test: complete, and in the paper. Cut-off 5 of the SU(2) ladder: not run (cost).
 - **Audit of October–November 2026 works** (29 November, at the Principal's request): `audit-2026-10-11/` (B MathePhysics, C Mihajlovic, A OpenAI, E Zenodo; `SYNTHESIS.md`). One own finding was withdrawn (B10, overlines lost in PDF extraction): check every bar and sign against the source. Paper caveat after Prop. 5.9 added (50 pages).
+- **Path G (29 November, later):** `femto/NOTE.md`, PATHS §15, #1 comment 7249327822. A gap in a box follows from `Z_n²/Z_{2n} < 2` (Prop. G.5, proved; Lean in `femto/Femto.lean`). The open statement is Hypothesis Z / BZ, about torus partition functions in a small box. Lean 4.19.0 with Mathlib is installed in this container at `/home/user/z4-lean` (gone with the container).
 - **Next:**
   - the spectral form of (i): fine detail as fluctuations at fixed coarse data, and whether a block-scale gap of the conditional (fluctuation) transfer can be formulated so that Bałaban-type small-field and large-field bounds bear on it;
   - read A4's and B4's contributions on #1;
