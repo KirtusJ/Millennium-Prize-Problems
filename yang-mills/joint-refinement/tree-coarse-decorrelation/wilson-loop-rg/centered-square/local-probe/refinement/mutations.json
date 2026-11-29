@@ -1,0 +1,20 @@
+[
+  {
+    "label": "negative_occupancy",
+    "find": "2*xs.length = xs.sum → ∀ n ∈ xs, n=2",
+    "replace": "2*xs.length ≤ xs.sum → ∀ n ∈ xs, n=2",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_count",
+    "find": "(hl : 2*layers < order)",
+    "replace": "(hl : 2*layers ≤ order)",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_cell",
+    "find": "≤ p*δ := by",
+    "replace": "≤ p*δ/2 := by",
+    "diagnostic": "error:"
+  }
+]
