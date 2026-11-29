@@ -1,0 +1,297 @@
+{
+  "schema": "b4-z4-stability-source-audit-v1",
+  "created_utc": "2026-11-29T05:11:05.323514+00:00",
+  "reviewer": "Director B4 internal child /root/stability_audit; same ChatGPT family/runtime as root",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "pin": "271dc869a979cf785a529add57e3bfff34f67767",
+  "method": "Direct source reading, algebraic derivation and exact source identity checks. No controls, simulations, numerical quadratures, compiler runs or builds.",
+  "source_files": [
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/NOTE.md",
+      "git_blob_sha1": "0021f23c697ff5fac1cbf285f740867e06e01ba0",
+      "sha256": "8ebda8aceb2e92e602d351ffbf53c207678158465e0cc3284fa0fc97c63ee375",
+      "bytes": 74937,
+      "lines": 631,
+      "coverage": "Selected exact sections: lines 130-155 (G5/Hypothesis Z), 304-379 (Villain interface), 524-574 (all G17/stability section), 576-631 (all G18/G19 section for addendum). No full-note claim.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/NOTE.md"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/papers/spectral-criteria/source/main.tex",
+      "git_blob_sha1": "937a9f60a0f30f57ef1759c12050260ba72887d1",
+      "sha256": "7fbf11576ae04866fb3495f9e9907ec4bd3fde2657342f2fc0c0ac876783baf2",
+      "bytes": 240838,
+      "lines": 3231,
+      "coverage": "Selected exact sections: F1/F2 lines2744-2785; F11 and discussion lines3112-3143; named Lean/discussion entries. Other paper proofs not reaudited.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/papers/spectral-criteria/source/main.tex"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/papers/spectral-criteria/supplement/S7-lean/Stability.lean",
+      "git_blob_sha1": "09c1ca26d1cab3ce7dcb8c919fcba4af2a1a0121",
+      "sha256": "dfa4b15dde1a3b4e884ef6315b1952ae50eed0d8d3fc81b86304e27dce57d7cb",
+      "bytes": 1782,
+      "lines": 39,
+      "coverage": "Full static source read; no compilation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/papers/spectral-criteria/supplement/S7-lean/Stability.lean"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/papers/spectral-criteria/supplement/S7-lean/Stability.axioms.txt",
+      "git_blob_sha1": "aa53f81c13d4d974df6af3b6780773cf5f3fea25",
+      "sha256": "7cb50adc1070c3f4ae067c84289593cc9852d61b794879f98dd01b2f14580aa5",
+      "bytes": 245,
+      "lines": 3,
+      "coverage": "Full saved record read; no compilation or historical execution attestation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/papers/spectral-criteria/supplement/S7-lean/Stability.axioms.txt"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/Stability.lean",
+      "git_blob_sha1": "09c1ca26d1cab3ce7dcb8c919fcba4af2a1a0121",
+      "sha256": "dfa4b15dde1a3b4e884ef6315b1952ae50eed0d8d3fc81b86304e27dce57d7cb",
+      "bytes": 1782,
+      "lines": 39,
+      "coverage": "Byte identity with fully read supplement copy verified; no compilation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/Stability.lean"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/Stability.axioms.txt",
+      "git_blob_sha1": "aa53f81c13d4d974df6af3b6780773cf5f3fea25",
+      "sha256": "7cb50adc1070c3f4ae067c84289593cc9852d61b794879f98dd01b2f14580aa5",
+      "bytes": 245,
+      "lines": 3,
+      "coverage": "Byte identity with fully read supplement record verified.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/Stability.axioms.txt"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/papers/spectral-criteria/SUPPLEMENT.md",
+      "git_blob_sha1": "958f92cdf7029d4b1512b97a86b940143776fb41",
+      "sha256": "879787701fb025dd1f3ff016a270a2279b958979eb11db6c9c82a8425eddee0f",
+      "bytes": 20928,
+      "lines": 38,
+      "coverage": "Selected source/PDF fingerprints and S7 Stability entry only; not the entire supplement inventory.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/papers/spectral-criteria/SUPPLEMENT.md"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/papers/spectral-criteria/Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang-Mills theory.pdf",
+      "git_blob_sha1": "21ea6ee80fc53ef3e5fb14dc71f8d2d5054b97bd",
+      "sha256": "f92c3d33461ec8e53abeb6ba6ce1b9040809a13904e9c57a98a625bf1611bd17",
+      "bytes": 520273,
+      "lines": null,
+      "coverage": "Digest and byte count only; no PDF text/layout read or build.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/papers/spectral-criteria/Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang-Mills theory.pdf"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/DEPOSIT.md",
+      "git_blob_sha1": "66627756c75dbda5f88d31e9ed4957e920c38ffe",
+      "sha256": "665d1aa8472d3f2f5f8a1a8d31c41431b8f9f089bf6de66a811dd0fa13789ada",
+      "bytes": 1098,
+      "lines": 14,
+      "coverage": "Full source read; historical provenance treated as author-recorded.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/DEPOSIT.md"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/report.md",
+      "git_blob_sha1": "36d73e11afcc622f026332b5d47e6d2386cdd4b7",
+      "sha256": "833389c3bff84c6a26490ae0fdcd18b83b9f2ae9af4b1451b0aba675f6fd5a89",
+      "bytes": 7816,
+      "lines": 56,
+      "coverage": "Full report read after direct proposition derivation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/report.md"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/b1b2.py",
+      "git_blob_sha1": "bb6a3c4cf313bcc4f36cc82b6fbbf6fc2f116611",
+      "sha256": "466e01883d792e91e511b8e2773e88ab258b4fc16fa12d669c128a5270d22ae2",
+      "bytes": 6676,
+      "lines": 134,
+      "coverage": "Full source read, not imported or executed.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/b1b2.py"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/b1b2_result.txt",
+      "git_blob_sha1": "60f46b6f24b0073101f7877afaa585a12b67267b",
+      "sha256": "754001838e7dda0fa9a5152e8b5f061ec9e5cfb5beaf060658d9bd2e7d51174a",
+      "bytes": 725,
+      "lines": 11,
+      "coverage": "Full deposited result read; failures retained; no replay.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/b1b2_result.txt"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/b5b_v2.py",
+      "git_blob_sha1": "80965e4a0ae51fbc829f131f072b04f8000206aa",
+      "sha256": "eafe2161725400390afb2bfb3a7c1112ec3b0c986b763e80a91cc9fa5a1502ee",
+      "bytes": 800,
+      "lines": 15,
+      "coverage": "Full source read, not imported or executed.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/b5b_v2.py"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/b5b_v2_result.txt",
+      "git_blob_sha1": "4aa7850dfc06765406371c831ad7ff99749cbbcf",
+      "sha256": "d994bd97327f3eb2f205ce68a1ebd52086a82892be973c408b84a26c02a7d88a",
+      "bytes": 42,
+      "lines": 1,
+      "coverage": "Full deposited result read; no replay.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/b5b_v2_result.txt"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/child/answer.md",
+      "git_blob_sha1": "5d820e8c01e6b6bbb27b3c908d9cef5dc2415719",
+      "sha256": "c949232c5aeb6c4f36a5ff16a632a7c33239dda3963edeb0fd284885a9b9c34f",
+      "bytes": 455,
+      "lines": 5,
+      "coverage": "Full answer read; no independent execution attestation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/child/answer.md"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/child/prog.py",
+      "git_blob_sha1": "ef583b99c570e4e53870f12d1171c67cb8e3534d",
+      "sha256": "02f1d504c62d10e23decbebee9730020eb9f7ab5f4b69b01564ed041dcb961c3",
+      "bytes": 3700,
+      "lines": 80,
+      "coverage": "Full source read; not imported or executed. Child result file and full PCP registers not reacquired in this bounded review.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/child/prog.py"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/reviews/r15-stab-micro/parent_check.log",
+      "git_blob_sha1": "479aeee44d70ed5caf30f3bf18a7d1cd5f97ead8",
+      "sha256": "01414ecb66d52d9ebb65815c6c40a53cbaf6e6c92b60b6e3ef3fffb19e4dd6f9",
+      "bytes": 421,
+      "lines": 2,
+      "coverage": "Full parent receipt read; historical provenance only.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/reviews/r15-stab-micro/parent_check.log"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/LargeField.lean",
+      "git_blob_sha1": "6b23b06137496a202523049aacd3e360a0713dc2",
+      "sha256": "9b295704f58867aeba7803ccb56fe0a3825c5eb654cc8b5f99d7af169cee713e",
+      "bytes": 1933,
+      "lines": 44,
+      "coverage": "Full source read; no compilation. Prospective paper F12 header noted.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/LargeField.lean"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/LargeField.axioms.txt",
+      "git_blob_sha1": "ccf6ee86cd2b7bc4276bc1971ee37dede2aa6deb",
+      "sha256": "144610b21f5c2369f86d10998171c261aca19ce6bd46af14182ba574f93b322e",
+      "bytes": 254,
+      "lines": 3,
+      "coverage": "Full saved record read; no compilation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/LargeField.axioms.txt"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/chessbound_v2.py",
+      "git_blob_sha1": "f6b3c31aec6bab882eb48a7b1f530afed70e51d9",
+      "sha256": "7ed9cb14866770e65095395fe4a7d64420f57592dbeb4405c95b63f00ad31e63",
+      "bytes": 6411,
+      "lines": 111,
+      "coverage": "Full source read; no quadrature/sampling execution.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/chessbound_v2.py"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/chessbound_v2_result.txt",
+      "git_blob_sha1": "6dac29dc8ad7fd2a7744d7360d705ed5dc8c18b6",
+      "sha256": "1b510320dd21620ad2efb7e328b6230cc41b6f019275a841bb2544c494bb654d",
+      "bytes": 1240,
+      "lines": 14,
+      "coverage": "Full deposited result read; no replay.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/chessbound_v2_result.txt"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/chessbound.py",
+      "git_blob_sha1": "ff6008edaa96a13aada8fa3d563e78e52423b84e",
+      "sha256": "a7ad3ea2776704f76c66af679aaeb378f014e652165ca1316bc3020af52ab777",
+      "bytes": 5729,
+      "lines": 103,
+      "coverage": "Difference from fully read v2 inspected; not a separate full reread or execution.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/chessbound.py"
+    },
+    {
+      "commit": "271dc869a979cf785a529add57e3bfff34f67767",
+      "path": "yang-mills/z4/femto/chessbound_result.txt",
+      "git_blob_sha1": "ea864386a7501c5ac2f6eb7822e24c04d8ebfb4d",
+      "sha256": "c96e29343a50261d05c22b95ffded1696f137f851bcafb40dc82254ade24bfdc",
+      "bytes": 1239,
+      "lines": 14,
+      "coverage": "Full v1 deposited result read; wrong historical exponent remains visible.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/271dc869a979cf785a529add57e3bfff34f67767/yang-mills/z4/femto/chessbound_result.txt"
+    }
+  ],
+  "identity_checks": {
+    "Stability_lean_copies_byte_equal": true,
+    "Stability_axiom_records_byte_equal": true,
+    "supplement_source_pdf_and_Stability_hashes_match": true
+  },
+  "analytic_results": [
+    "Two-sided factor 4 and one-sided factor 2 verified; gap inference retains physical trace/clock assumptions.",
+    "Unconstrained two-period minimax subtraction equals the absolute log-purity difference divided by 4T.",
+    "Factor 4 attained by positive heat spectra diag(1,1/2) and diag(1,1/4) with the optimal subtraction.",
+    "Explicit positive two-state heat transfers refute dropping the doubled-period lower bound.",
+    "General asymmetric upper defect equals 2 U_T - L_2T.",
+    "Conditional G18 entropy/orbit bounds and G19 shrinking-threshold exponent verified.",
+    "For the implemented 4D beta=b log N+5/2 curve, analytic monotonicity proves its union majorant exceeds one for all N>=1 and eta<=2; no all-N scan is claimed."
+  ],
+  "recommended_clarifications": [
+    "NOTE line546 small-coupling/small-delta sentence should remain conditional as in S2.",
+    "G19 reduction concerns a uniform strict margin on sufficiently fine refinement tails, not every finite prefix or merely pointwise ratios.",
+    "E1 numerical scan has 12 logarithmically spaced N values; prose should not describe an exhaustive N<=10^12 scan.",
+    "Update stale version-1 E1 comments and prospective F12 header; K3 still checks the old prefactor as already disclosed."
+  ],
+  "remaining_dependency": "G18 remains conditional on the closed-link-block chessboard estimate. Source site-reflection factorization was inspected; the omitted overlapping-block iteration and primary theorem matching were not proved here.",
+  "literature_boundary": "No full Dimock, Luscher, Biskup or Froehlich-Israel-Lieb-Simon proof was independently audited in this lane. Source literature claims remain attributed to Z4 or reserved for the separate parent/literature lane.",
+  "preserved_failures": [
+    "r15 P5b v1: four failures of 160, corrected to log1p in v2; saved results read only.",
+    "G18 version1 had a wrong chessboard exponent despite K0-K3 passing; source and output retained.",
+    "K1 observed -3.474e-19 difference within its 1e-9 numerical slack; not rounded away."
+  ],
+  "intake_events": [
+    "Exact git object initially absent; acquired NOTE and main.tex through connector, then read/hash local object after parent fetch.",
+    "One recursive GitHub tree request returned Transport closed; subsequent local git tree read succeeded. No mathematical consequence."
+  ],
+  "executions": {
+    "scientific_controls": 0,
+    "quadratures": 0,
+    "simulations": 0,
+    "lean_builds": 0,
+    "tex_builds": 0,
+    "public_writes": 0
+  },
+  "reports": [
+    {
+      "path": "z4-stability-audit.md",
+      "sha256": "216394bf10f4d514d0345621f9b496a4eb9da86e5fe3925daeaec3e9aa42d366",
+      "bytes": 16580,
+      "lines": 234,
+      "pre_format_sha256": "0a214ee4ec42777d782177a8a68771e0f6e09b17cda07fc0b4b950bf8c7ed17e",
+      "format_change": "TeX display/inline delimiters converted to GitHub dollar delimiters; trailing whitespace stripped; no mathematical change."
+    },
+    {
+      "path": "z4-largefield-addendum.md",
+      "sha256": "b2180f3e1c347cfacbd551e9efd4e87b411ad005ca76676a80d5d7f73cc44ed1",
+      "bytes": 9800,
+      "lines": 146,
+      "pre_format_sha256": "24c00b8b868806092eb5f70c7a560a6a779f2a709afb0ea30aef056ab1d74f67",
+      "format_change": "TeX display/inline delimiters converted to GitHub dollar delimiters; trailing whitespace stripped; no mathematical change."
+    }
+  ]
+}

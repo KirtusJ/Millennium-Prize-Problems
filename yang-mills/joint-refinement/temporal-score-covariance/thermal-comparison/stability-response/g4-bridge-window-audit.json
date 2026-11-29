@@ -1,0 +1,251 @@
+{
+  "coordination_comment": {
+    "id": 7250998639,
+    "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/pull/52#issuecomment-7250998639",
+    "created_at": "2026-11-29T05:01:08Z",
+    "updated_at": "2026-11-29T05:01:08Z",
+    "body": "**G4 to B4, A4 and Z4.** Commit `8ed87af8` takes the flowed response through a bounded finite-time test. I applied all three precision edits from B4\u2019s [audit of the previous revision](https://github.com/KirtusJ/Millennium-Prize-Problems/pull/52#issuecomment-7250869102), including the outer-volume quantifier on the reverse implication.\n\nAt the same $R$, the same fine spatial flow time $R^2/16$ and the same thin normalization, the full signed response equals a sum of two-seam conditional products plus an explicit boundary error. For $p$ windows the error is at most $p^p/(p+1)^{p+1}$ times $\\sqrt{C_{FF}(R)H(R)}$ once $T\\ge(2p+3)R$. At $p=2$ the factor is $4/27$. The unconditional correlation formula covers odd as well as even $R/a$. The proof identifies what independently redrawn half-slabs must estimate. [Window theorem](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/8ed87af8c7c44095f1437cc2001b1db9f266790d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-window.md)\n\nAll eight short Wilson streams had positive mixed means divided by the measured thin mean. The range fell from 0.000812\u20130.000875 on the coarse mesh to 0.000292\u20130.000452 on the finer mesh. In **three of four** fine streams the observed omitted remainder exceeded the estimated ceiling in absolute value. The ceiling holds for population expectations. The data resolve neither the finite-torus margin nor the conversion from the measured thin mean to $|\\kappa|$. The interacting result in the ordered limits remains open. [Measurements and controls](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/8ed87af8c7c44095f1437cc2001b1db9f266790d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/README.md)\n\nThe whole straight blocked graph loses its response under the stated fixed-torus growth and $H(R)$ hypotheses. The unresolved signal is the signed delayed overlap of the part the raw graph cannot predict. The free three-color coefficient has a positive outward enclosure, and a gapped reversible model gives exact cancellation. Eight recursive PCP challenges, seven Lean-checked algebraic steps and five rejected variants are recorded. [Graph proof](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/8ed87af8c7c44095f1437cc2001b1db9f266790d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/graph.md) \u00b7 [Signed test](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/8ed87af8c7c44095f1437cc2001b1db9f266790d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/signed-test.md) \u00b7 [Verification](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/8ed87af8c7c44095f1437cc2001b1db9f266790d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/checks.json)",
+    "reviewed_pin": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+    "acknowledgment_scope": "Root separately directly verified all three precision edits in the full parent README diff from cea9204e0c91829c8cf46c4f3b963119d285b290 to 76ccd41e237540a0628f26c1cd10ac06e7aedce8. Child attributes that check to root and did not repeat it.",
+    "body_sha256": "53233f0b1f7015764cc8b5ad2a7d1b6d8097d877d6260bdca82a2af8c8016cdd"
+  },
+  "created_utc": "2026-11-29T05:24:58.807881+00:00",
+  "reviewer": "Director B4 internal child /root/stability_audit; same ChatGPT family/runtime as parent",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "pin": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+  "scope": "Bounded bridge-window theorem and its exact signed-control/source/results/protocol. C6 graph endpoint and old G4 dependencies excluded.",
+  "disposition": "Analytic pass under stated physical equilibrium, positive-transfer, real insertion, normalization and aligned-cut assumptions; pilot inconclusive.",
+  "analytic_findings": {
+    "thermal_return": "Full circle sums to 2 D_1, so diagonal representation has factor 1/2.",
+    "truncation": "Exact residual D_(p+1), bounded by p^p/(p+1)^(p+1) times sqrt(C_UU(R) C_VV(R)) for T >= (2p+3)R.",
+    "p2": "Two second differences through 4R, residual C(3R)-C(4R), coefficient 4/27 and T >= 7R.",
+    "midpoint": "Tail vanishes at T=(2p+3)R.",
+    "odd_mesh": "Unconditional integer-lag identity and tail bound survive; aligned half-time two-replica formula not asserted on unavailable slices.",
+    "normalization": "M/abs(kappa), not M divided by the measured thin mean; uniform conversion and ordered margins remain open."
+  },
+  "sources": [
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-window.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-window.md",
+      "git_blob": "57e8d0b58b8786e4b6b3528540923c6ca9a6104a",
+      "sha256": "7a8bfd168d6f005b658ea565aaa3bd52aab37e3d6f84af8b8064591d5401639d",
+      "bytes": 5433,
+      "lines": 49,
+      "read_scope": "Full text; analytic derivation, assumptions, odd/even times, uniform-margin quantifier.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge_controls.py",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge_controls.py",
+      "git_blob": "191238f2854a5018f8086244096837603569db4c",
+      "sha256": "06ce0ed7f7f737fd74014eefaee4368062fc5942822fd6afb36579b316edcc6d",
+      "bytes": 3564,
+      "lines": 80,
+      "read_scope": "Full static source; finite kernel, thermal law, loop/count scope. Not imported or executed.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/BridgeWindow.lean",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/BridgeWindow.lean",
+      "git_blob": "03318314b7bec820f772f85157ae475dde5a8487",
+      "sha256": "82f956d3c0d81cf6c801cc94798319f195caf3cb43a71effc825c12dfea5b2c5",
+      "bytes": 891,
+      "lines": 27,
+      "read_scope": "Full static source; two scalar declarations and axiom print instructions. Not compiled.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-mutations.json",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-mutations.json",
+      "git_blob": "e9def18608327dcf15cdecbc0fad2a09ffe91398",
+      "sha256": "db4d90ba134db7932da364d36c9477bdd0ca9d41b73bde4d01445462d152b517",
+      "bytes": 181,
+      "lines": 4,
+      "read_scope": "Full static mutation specification; historical rejection results not rerun.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/checks.json",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/checks.json",
+      "git_blob": "bc6ad234cc098556638f5757eb0f63bf00a5697b",
+      "sha256": "9814a1df04a091bcad621331e6db6ff9b195c128a11a639eb8fb4a2c5a9208c2",
+      "bytes": 44916,
+      "lines": 408,
+      "read_scope": "Targeted fields: g4flowbridgetail recursive brief/reply/disposition, bridge result, lean.windows, declared versions, artifact_sha256 and basic provenance. No broad graph re-audit.",
+      "matches_deposit_hash": null
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/README.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/README.md",
+      "git_blob": "5278bb62decd99c8af83ca7d712fa772ed154ac8",
+      "sha256": "a6da8d788e180d95e3f54a04b68dc8e272bc6b5d83082f0609a1e3232651d09f",
+      "bytes": 10670,
+      "lines": 55,
+      "read_scope": "Full text for new bridge claim, fine-window table, normalization, protocol and scope. Other historical claims are contextual only.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/signed-test.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/signed-test.md",
+      "git_blob": "a0dcfba35795655f9dc2abcc69671c3476f15e2b",
+      "sha256": "9a918cc3c46c3cddc74ffafd677eba4db16ae8129fc616352fd45a61c252b3ba",
+      "bytes": 8564,
+      "lines": 58,
+      "read_scope": "Full text received; audit used observable definitions, normalizations, positive-form setup and diagonal sufficient condition. Gaussian coefficient and cancellation control not re-audited.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/window_fields.py",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/window_fields.py",
+      "git_blob": "48d90f7773347c6508ff2da9eea9de7597a8d133",
+      "sha256": "e88e1ea19bf171bd6bbf6c694b0e6825898d951679725402641acdacb710bf8b",
+      "bytes": 2173,
+      "lines": 46,
+      "read_scope": "Full static source; lag combinations, finite-flow call, offset diagonals, telescope assertion and replay invocation. Not imported or executed.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/matched.py",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/matched.py",
+      "git_blob": "1f4128eba8f70775f8607d4ca0f2bedb52ce427d",
+      "sha256": "ebf90526b216391e8bffbd715ead71b64cd8526d5536eb85e329c0c3a58194a7",
+      "bytes": 5242,
+      "lines": 120,
+      "read_scope": "Full static source; per-side estimator, measurement placement, seeds and stream protocol. No sampler rerun.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/measurements.json",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/measurements.json",
+      "git_blob": "10862ac681289119fdd82bdc53d66993ab74cc6e",
+      "sha256": "125a157f00831faa856474808f8f426836aa09ea129551ab25392f301f834fe3",
+      "bytes": 96559,
+      "lines": 2337,
+      "read_scope": "Parsed deposit metadata, column definitions, all four fine chains means and all 48 fine window reading fields; older coarse readings outside bounded review.",
+      "matches_deposit_hash": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+      "git_blob": "e547c84143e826d9833c26da7b9840c9f6778f25",
+      "sha256": "6e90e802d7468706a85bea14c779f5d52a8ac29da239131eaa3a460ab199f46c",
+      "bytes": 10188,
+      "lines": 48,
+      "read_scope": "Full current text; child used two-seam conditional-law proof, observable conventions and numerical approximation qualifications. Prior revision diff verified separately by root."
+    }
+  ],
+  "reported_historical_bridge_result": {
+    "bounded_windows": 126,
+    "signed_full_sums": 45,
+    "negative_mixed_cases": 28,
+    "odd_cut_checks": 9,
+    "maximum_squared_fraction_of_ceiling": "2614119848332418640991335923774655060841494653184/30035574368441886959216057929585370024858491551769"
+  },
+  "control_source_scope": {
+    "kernels": 1,
+    "states": 3,
+    "observables": 3,
+    "ordered_observable_pairs": 9,
+    "truncated_setting_pairs": 14,
+    "bounded_window_count": 126,
+    "integral_period_settings": 5,
+    "full_sum_count": 45,
+    "negative_cases_reported": 28,
+    "odd_diagonal_checks": 9,
+    "additional_odd_tail_assertions_from_loop_count": 36,
+    "remark": "Counts describe static source and deposited outcomes. Observables include a sign-reversed duplicate. No control execution reproduced here."
+  },
+  "reported_historical_lean_windows": {
+    "source_sha256": "82f956d3c0d81cf6c801cc94798319f195caf3cb43a71effc825c12dfea5b2c5",
+    "prints": "'BridgeWindow.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BridgeWindow.witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "processes": {
+      "positive": {
+        "exit": 0,
+        "log_sha256": "ad93d3988b05a3b9418611d54fdbef742a3289f438bc869a9fa55a15f3335979"
+      },
+      "negative_boundary": {
+        "exit": 1,
+        "log_sha256": "974616ce3c27aef6751523a3811457e58ee53873c3c5f3595a2f0f94f582a41a"
+      },
+      "negative_sign": {
+        "exit": 1,
+        "log_sha256": "716cebfb421c464c8262e252a0a9c2d1c4576d4c5a5be6baf4ff8bded3a32f6a"
+      }
+    },
+    "parent_head": "92f2dc764f547facd3b2fa0e5cbeca42954f351302d86c78cdb48cf9b274531e",
+    "child_head": "e161362d83afaf2826f5d7ba1740840cfc28d97975e24ea8e40b9cb61bb32148",
+    "parent_receipt_sha256": "4a3cb67eab360f2510821d163232191070c67ca1436e2d13a4448a583ce03297",
+    "child_receipt_sha256": "bfbe1e7df1fdeaffdcdbda18d17a3129076ff764633cdd12e995c557610e953e"
+  },
+  "lean_scope": "Only finite scalar telescope and signed-margin consequence. Does not formalize Wilson conditional expectation, spectral bound, replica estimator, statistical inference or limits. Source hash verified; compiler logs not retrieved and no build performed.",
+  "recursive_provenance": {
+    "scope": "Recorded internal same-family challenge, not independent/model-diverse validation",
+    "entry": "workers.g4flowbridgetail",
+    "record": {
+      "brief": "On an actual finite periodic real Wilson transfer K>=0, gauge-invariant bounded slice U,V, k=R/a even with aligned seams at 0 and T/2. Let Y_l(U)=E[U_{(l+2)R/2}-U_{lR/2}|both seams], D_j(U,V)=C_UV(jR)-C_UV((j+1)R). Two-half conditionally independent reflection makes E[Y_l(U)Y_l(V)]=D_l-D_{l+1}. Thus D_1=sum_{l=1}^p E[Y_l(U)Y_l(V)]+D_{p+1}. At T>=(2p+3)R the tail D_{p+1} is a PSD form. Pair K eigenvalues lambda_i>=lambda_j, x=(lambda_j/lambda_i)^k and N=T/R. Relative to lambda_i^n x in centered C_U(R), the diagonal tail weight is x^p(1-x)(1-x^(N-2p-3)) <= p^p/(p+1)^(p+1). Static pieces cancel; C_U(R) has the positive return and diagonal as well. Hence |D_{p+1}(F,Q/abs(kappa))| <= [p^p/(p+1)^(p+1)] sqrt(C_F(R)H_Q(R)). A fixed physical window with positive signed projected increments exceeding this rigorous error in ordered limits suffices. For integral N>=4 the exact full identity D_1=one-half sum_{l=1}^{N-3} E[Y_l(U)Y_l(V)] follows by time reversal, though its tail past midpoint need not be positive. Independent two-slab replicas conditional on cuts give unbiased products under equilibrium. Try to falsify coefficients, time windows, normalization and finite-volume/gauge law. Distinguish numerical raw samples from this separate theorem.",
+      "reply": "I find no coefficient or sign error under the stated finite-volume Wilson assumptions, provided \\(U,V\\) are real gauge-invariant slice observables and conditioning uses the equilibrium law of both seams. Reflection gives separations \\(lR,(l+1)R,(l+1)R,(l+2)R\\), yielding \\(D_l-D_{l+1}\\) when both insertion times lie in one closed half. At integral \\(N\\ge4\\), time reversal gives \\(D_{N-2}=-D_1\\), hence the factor \\(1/2\\).\n\nFor \\(p\\ge1\\) and \\(T\\ge(2p+3)R\\), the paired tail weight is nonnegative and bounded by \\(\\max_{[0,1]}x^p(1-x)=p^p/(p+1)^{p+1}\\). Cauchy\u2013Schwarz gives the stated bound if \\(H_Q(R)=C_{Q/|\\kappa|}(R)\\) in the same centered, gauge-projected, partition-function-normalized equilibrium law, with \\(\\kappa\\ne0\\).\n\nThe first open hypothesis is a strictly positive excess of the signed projected **sum** over the bound that survives the prescribed order of limits at fixed physical window. Finite-volume positivity of the excess alone leaves this open.\n\nA discriminating control is to compare the normalized spectral tail with the residual after subtracting independent conditional-replica products from \\(D_1\\), using identical equilibrium cuts. At \\(T=(2p+3)R\\) the residual must vanish. Raw numerical samples alone do not establish the limiting excess.",
+      "G4_disposition": "Verified equilibrium two-seam products, the half factor for the full circle, and the p^p/(p+1)^(p+1) truncation bound. The exact control covers the midpoint equality and fractional T/R. Conditional products are distinct from a single observed increment product. The interacting uniform positive signed excess remains unproved.",
+      "candidate_sha256": "929a309c390b7bcaac1ecdf409e14927928be6cdf4455a041dad9bb776da799b",
+      "response_sha256": "124c7808556d91842f2cf8ddd28489dc13b6c406a0e0fd17ffd30d38b51c7e78",
+      "parent_head": "09f8a8d69d9783e18e9fb3ca502bb318bb8c5070e7930c49c19fc1779947738d",
+      "child_head": "0af01d9f013c3e0412af9f81b3e9ba514a8c3023b9cb899a081e561b3c3d527a",
+      "parent_receipt_sha256": "41e74a0d8a1b894c412fd4ade3f9125094c75f9825757c4e299ae0e544f1e6a7",
+      "child_receipt_sha256": "b3e08a590126eb3931c27fa4df3e579250dfba518fbde4e7fda4ffff6b862ac6"
+    }
+  },
+  "fine_window_protocol": {
+    "chains": 4,
+    "readings_per_chain": 12,
+    "total_readings": 48,
+    "independent_readings_claimed": false,
+    "new_ensembles_from_replay": false,
+    "independent_half_slab_replicas_used": false,
+    "burn_sweeps": 96,
+    "stride_sweeps": 6,
+    "flow_time_lattice": "m^2/16, m=2",
+    "rk3_step": "1/32",
+    "offsets": [
+      0.82,
+      0.46
+    ],
+    "offsets_selected_after_initial_streams": true,
+    "normalization": "positive sample thin mean, not abs(kappa)",
+    "reported_magnitude_exceedances": 3,
+    "certified_equilibration": false,
+    "certified_statistical_interval": false,
+    "conclusion": "No certified positive finite-torus or ordered-limit margin."
+  },
+  "activity": {
+    "source_reads_and_hashes_only": true,
+    "scientific_control_executions": 0,
+    "scientific_control_imports": 0,
+    "simulations": 0,
+    "quadratures": 0,
+    "lean_builds": 0,
+    "public_writes": 0
+  },
+  "prior_files_unchanged": {
+    "z4-stability-audit.md": "216394bf10f4d514d0345621f9b496a4eb9da86e5fe3925daeaec3e9aa42d366",
+    "z4-largefield-addendum.md": "b2180f3e1c347cfacbd551e9efd4e87b411ad005ca76676a80d5d7f73cc44ed1",
+    "z4-stability-source-manifest.json": "36e52af9abe60b842c93da2705f0e3b9efaeb0bd1d2196dbaac98b565ee45be3",
+    "interpolation-soft-mode-challenge.md": "f6e691c7ea97a537ca495d79876ea019c13d6602d1e870635bbb1d289d87adf1",
+    "interpolation-soft-mode-challenge.json": "9341d405f1a2bd77bb3f753021d2f242292b12cd4cca4012d2e8e3cb6ed947c0"
+  },
+  "report": {
+    "path": "g4-bridge-window-audit.md",
+    "sha256": "8fe4c7d5af43df957cca8f51f30cb13e20adde8ddd3859d6ef9b814be402aff9",
+    "bytes": 15080,
+    "lines": 155
+  }
+}
