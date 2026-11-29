@@ -984,6 +984,13 @@ $G$; with $B$ built from gates the return bound of Section~\ref{s:ret} can be us
 $\kappa$ is the constant that bounds the fine detail by the energy and $\kappa'$ is the return weight, which
 Theorem~\ref{t:inh} calls $\kappa$. Figure~\ref{f:onestep} shows the plain form.
 
+\emph{What the gap of the proposition is.} It is the gap of the whole lattice transfer operator in the box, uniform in
+the regulator. That is sufficient for a gap of a continuum theory constructed from the same lattices, but it
+may be stronger than needed: states that disappear from the continuum representation can close the lattice gap
+while the limit has one. An abstract example, with one state of energy $1/k$ at cutoff $k$ absent from the
+limiting observables, is given in~\cite[\S53.3]{Mih26}. Proposition~\ref{p:onestep} characterises the
+lattice gap, not the continuum one.
+
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[node distance=7mm and 9mm,
@@ -2704,6 +2711,8 @@ J. Funct. Anal. \textbf{256} (2009), 2211--2221. Read: the statement and its set
 \bibitem{Lu77} M.~L\"uscher, \emph{Construction of a selfadjoint, strictly positive transfer matrix for
 Euclidean lattice gauge theories}, Comm. Math. Phys. \textbf{54} (1977), 283--292. Referred to for positivity
 of the temporal-gauge transfer operator; not reread by the author.
+\bibitem{Mih26} A.~Mihajlovic, \emph{SU(2) Yang--Mills: spectral bounds, vacuum concentration, and criteria for the
+continuum limit}, arXiv:2611.11534v1 (8 November 2026); read: \S\S1, 24, 35, 46, 51--53.
 \bibitem{OAI} OpenAI, Lean formalisation of a construction of continuum Yang--Mills theory, submitted
 28 October 2026, repository \texttt{yang-mills-group/OpenAI-YM-20261028} (GitHub). Cited through~\cite{YMG}; of the
 sources only the README, the two declarations named in Section~\ref{s:ext} and the proof of the first were read, and nothing was built.
