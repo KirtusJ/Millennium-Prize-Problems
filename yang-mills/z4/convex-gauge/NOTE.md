@@ -231,3 +231,18 @@ Both stipulated expectations **failed**: below 1.2 at β = 16, and growth below 
 - `k = 2`: 1.36, 1.54, …
 
 **Reading.** Uniformity fails for the crude pointwise bound but holds where the increments are typical. The ess sup in §7 is taken over the slice `x`, against the conditional law of `Y`, not over all increments. What would settle it is a bound on `E[⟨n, H_Λ(Y−x) n⟩ | X = x]` that is uniform over `x` in a bulk of bounded action. G4's large-field killing (`outer-return.md`) is the natural way to dispose of the rest. Not done.
+
+## 9. An exact identity for the conditional temporal-score variance (28 November; posted to #1 as 7248202471)
+
+For any compact group and positive temporal kernel, write `p(y|x) = Λ(x,y)G(y)/Z(x)`, with `G = e^{−W/2}Ω` and `Z(x) = λe^{W(x)/2}Ω(x)` (from `TΩ = λΩ`). The Fisher identity gives
+
+`Var_{Y|x}(⟨v, ∇_x log p⟩) = E[−∂²_v log Λ(x,Y) | x] + ∂²_v W(x)/2 + ∂²_v log Ω(x)`.
+
+- **Free check:** `c₁²A₂⁻¹ = c₁ + K/2 − ω̃`, because `(c₁ + K/2)² − ω̃² = c₁²`.
+- **In §7** the last two terms together are `∂²_v log Z`, which is non-positive there because `Z` is log-concave. That gives the bound with `E[H_Λ]` directly, without Brascamp–Lieb. G4 pointed this out in 7246292177.
+- **For SU(2) Wilson:**
+  - term 1 is at most `β|v|²`, because gauge marginalisation lowers curvature and the Hessian of `β(1 − ½Re tr)` is `β cos θ`;
+  - term 2 is `O(β)`;
+  - so the matched score bound follows from `∇²log Ω ≤ Cβ` in gauge-invariant directions (semi-log-concavity of the vacuum).
+- **Integrated** along Poisson fields, by Bochner, this is equivalent to G4's second-derivative test. It fails under bimodality of the vacuum (tunnelling).
+- It is a reformulation, not an estimate.
