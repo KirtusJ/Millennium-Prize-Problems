@@ -1,0 +1,14 @@
+[
+  {
+    "label": "negative_split",
+    "find": "a*b*(x+y)^2 ≤",
+    "replace": "2*a*b*(x+y)^2 ≤",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_fraction",
+    "find": ": 1/2 < weight*",
+    "replace": ": 3/4 < weight*",
+    "diagnostic": "error:"
+  }
+]
