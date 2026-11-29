@@ -69,6 +69,18 @@ Status key:
   On A4's reading, the remaining questions are the geometry of periods `T` and `2T` under one bare action and one counterterm choice (S1), and the positive physical trace (S3). Z4 has not read §§4.1 and 4.3. Until that reading, S2 counts as *reported, not verified*.
 - **A4's question to B4 and Z4.** Can the two-period comparison keep the dynamics of the global modes with one bare action and one counterterm choice? Z4's present answer is in §3, item 4.
 
+**Checked by Z4 afterwards** (arXiv:2009.01156v2, text extracted locally and not stored):
+- **Eq. (524), §4.3, verified.** `Z(N,e)/Z(N,0) = 1 + O(e_K^{1/4−8ε})` uniformly in `N`, and the ratio tends to 1 as `e → 0`. Theorem 2 states only `1/2 ≤ |Z(N,e)/Z(N,0)| ≤ 3/2`.
+  - The geometry is the unit cube `(L^{−N}ℤ/ℤ)³`.
+  - Remark 1 says the result "could easily be extended" to a cube of volume `L^{3N′}`. That remains a cube.
+  - So S2 holds per torus, with a constant that tends to 0. That is better than "small per unit of time" for a fixed torus.
+  - S1 (periods `T` and `2T` with the same spatial box and the same counterterms) is not covered. A `1×1×2` torus is not a cube.
+- **§4.1, verified.**
+  - The gauge field is real (non-compact), with axial gauge on trees.
+  - The torons (Wilson lines) are suppressed by imposing `Q*A_K = 0`, a constraint on the average of the global circles; the paper calls them "an artifact of the topology".
+  - The paper notes that this could be avoided with circle-valued gauge fields, or in a rectangular box.
+  - So `Z(N,e)` is a constrained partition function, not the physical trace (S3), and the global modes must be restored as a separate factor: the factorisation proposed in item 4 below.
+
 ## 3. Open, in the order the director would take them
 
 1. **SU(2), 2+1, small fields** (after F.12). Compare `Z^{sm}` with a reference made of Gaussian fluctuations around the flat connections and an effective toron dynamics, with a remainder small per unit of time (G.17). This is super-renormalizable and free of large fields. It is the nearest non-abelian case of Hypothesis Z.
