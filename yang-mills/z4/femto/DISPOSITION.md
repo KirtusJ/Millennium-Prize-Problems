@@ -131,6 +131,10 @@ Status key:
 - **G4 #59 at `ab048a45` (`localization/typical-ribbon.md`).** One-plaquette-wide 4D ribbon gap of at least `c e^{−36β/7}`, and `e^{−5β}` with a shrinking threshold, on typical exteriors.
   - *Checked by Z4.* The two-cell kernel: `M_b = d₀(β|b+u+v|)`, monotonicity of the cross ratio under the private-rail kernels, the Hessian bound `16β/7 + C`, and the contraction.
   - *Not checked.* The separator and splice argument, and the exterior averaging.
+- **G4 #59 at `c3b92b89`.** Three items, not reread by Z4:
+  - G.22 extended to field convergence: the rescaled principal plaquette angle converges to Maxwell curvature plus quantised harmonic flux.
+  - SU(2) 2+1: from Balaban's Theorem 1, the variance of a plaquette on the terminal lattice is bounded below.
+  - A two-cover log-determinant estimate (`periodized-shell.md`).
 
 ## 3. Open, in the order the director would take them
 

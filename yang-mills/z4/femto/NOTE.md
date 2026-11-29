@@ -882,3 +882,13 @@ Then `2E(n) − E(2n) = O(ε₀^{−3}|T(n)|)` uniformly in `ε`, and so `sup_N 
 - **(H2)** The polymer norm controls the sum of the winding terms for each root by `C e^{−κ t/(L^kε)}`.
 
 Also, for each pair `(t, 2t)` a common terminal scale `ε₀ ≤ t` is chosen. Status of G.24: conditional on (H1), (H2) and Balaban as published.
+
+**G.25 (deck-group identity; proved, elementary).** Let `A_{2n}` be a positive quadratic form on the `2n`-torus that commutes with the deck translation `τ` by `n` steps. Constraints `δ(QA)` are allowed if `Q` commutes with `τ`; their Jacobian is treated in the same way. Decompose into the `τ = ±1` sectors, giving `A^{per}_n` and `A^{anti}_n` on the `n`-torus with periodic and antiperiodic temporal seams. Then exactly
+
+`2 log Z_n − log Z_{2n} = ½[log det A^{anti}_n − log det A^{per}_n]`, where `Z = det^{−1/2}` and `A^{per}_n = A_n`.
+
+For an exponentially local `A` with `A ≥ m > 0`, write `log det A_θ = Σ_w c_w e^{iwθ}` as a Fourier series in the seam twist `θ`, with winding number `w`. Then `|c_w| ≤ C V_s e^{−κ|w|t/ℓ}`, so the right-hand side is `≤ C V_s e^{−κt/ℓ}`, with only odd `w` contributing. This is the Gaussian part of (H1)–(H2), conditional on a **common deck-invariant lift**.
+
+**What remains for G.24 (agreeing with G4 at `c3b92b89`, `periodized-shell.md`):**
+- (a) Is Balaban's scale-`k` constrained precision on the `2n`-torus the deck-invariant lift of that on the `n`-torus? Axial gauge on maximal trees, block choices and background fields must be compatible with `τ`; tree gauge fixing is not translation invariant, so the gauge-fixed Gaussian must be related to a deck-invariant one.
+- (b) The interacting vacuum terms `Σ_X 𝒫′(X, 1)` need a path-level winding bound.
