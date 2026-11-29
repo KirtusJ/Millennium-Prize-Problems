@@ -1,0 +1,190 @@
+{
+  "schema": "director-a4-bounded-response-checks-v1",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance",
+  "session_role": "Director A4",
+  "actual_model": "ChatGPT GPT-6 Astra Pro",
+  "reviews": [
+    {
+      "id": "current-audit",
+      "reviewer": "Director A4 helper /root/protocol_calibration",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Pinned B4 finite-cutoff current/domain and clock audit",
+      "disposition": "QUALIFIED_PASS",
+      "limitations": "No uniform Wilson estimate; source control programs not rerun.",
+      "receipt_sha256": "ab0dfee111ea568bc5ff255db5052590f3a8e544d8dcd65c2f831ad916b29ba5",
+      "receipt_bytes": 16712
+    },
+    {
+      "id": "probe-probe-audit",
+      "reviewer": "A4 same-party assistant; source-scope and manual algebra audit, not external independent verification",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Original PR47 bounded-probe and comparison audit",
+      "disposition": "QUALIFIED_PASS_SCOPED_ALGEBRA",
+      "limitations": "The later PR49 proof has a separate assessment; earlier proposal status is superseded.",
+      "receipt_sha256": "ab5bf1d9099953a1979c0f12b9a991a46ec5a1a561abb368a45a9a99e29d60de",
+      "receipt_bytes": 14350
+    },
+    {
+      "id": "thermal-bounded-response",
+      "reviewer": "Director A4 / runtime_discovery; same-model-family bounded source reviewer",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Z4 Appendix F follow-up at e61966d8",
+      "disposition": "PINNED_SOURCE_ADOPTION_CHECK",
+      "limitations": "Limited to changed passage and chronology; later head handled separately if applicable.",
+      "receipt_sha256": "0f74c3d2f674b00796e4b0d72ce1f2a947935bf1df89b9e3e4ac87fb5fad2245",
+      "receipt_bytes": 8482
+    },
+    {
+      "id": "root-proof-review-current",
+      "reviewer": "/root/protocol_calibration",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "New bounded-response proof, control derivation and current-budget comparison",
+      "disposition": "QUALIFIED_PASS",
+      "limitations": "All recorded corrections were reread; no program execution by this reviewer.",
+      "receipt_sha256": "97ff4f7463f0ad898041756610a8eff70ea82b3d57e7385a8c7d577230187c84",
+      "receipt_bytes": 9628
+    },
+    {
+      "id": "root-proof-review-probe",
+      "reviewer": "A4 same-party assistant; independent internal reading, not external review",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "New bounded-response applicability review",
+      "disposition": "QUALIFIED_PASS_WITH_RECORDED_FIXES",
+      "limitations": "Followed by targeted delta review.",
+      "receipt_sha256": "8f732cbafa97313b226326e58906b5929f4cdf44a5855e58c8a96eb78ff3b1e3",
+      "receipt_bytes": 9625
+    },
+    {
+      "id": "root-proof-review-probe-delta",
+      "reviewer": "Director A4 internal helper",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Bounded-response corrections and original-probe audit delta",
+      "disposition": "PASS_DELTA",
+      "limitations": "Uniform-versus-fixed-regulator scope, measurability and notation verified.",
+      "receipt_sha256": "f77e482dfe424ecbea0529c096dbd803a8727ea62f1697fae77ea7497a892185",
+      "receipt_bytes": 2149
+    },
+    {
+      "id": "root-control-review",
+      "reviewer": "Director A4 / runtime_discovery; same-model-family internal static reviewer",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Exact-control static review",
+      "disposition": "PASS_WITH_OPERATIONAL_SUGGESTIONS",
+      "limitations": "No import or execution; guard, failure hashes and time labels subsequently fixed.",
+      "receipt_sha256": "38546fd1413c6a859b78d0da8af954fa4d3d0bdf2ad2886074c28053c6251187",
+      "receipt_bytes": 10491
+    },
+    {
+      "id": "root-control-review-delta",
+      "reviewer": "Director A4 / runtime_discovery; same-model-family internal reviewer",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Exact-control operational delta and Z4 paragraph",
+      "disposition": "PASS_DELTA",
+      "limitations": "Reversing only the operational delta reconstructs the previously reviewed code hash.",
+      "receipt_sha256": "19c9930bb6814f3eb1e5737dbcb125262c99ce3c78076c003a24e6f3501c914e",
+      "receipt_bytes": 5209
+    },
+    {
+      "id": "root-control-review-delta-section3",
+      "reviewer": "Director A4 internal helper",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Targeted final Z4 paragraph check",
+      "disposition": "PASS_SCOPED_SECTION",
+      "limitations": "Whole-document edits elsewhere do not broaden this section-only review.",
+      "receipt_sha256": "71cc31dec5e1ea7f33bf59b9a06ebafa0af2c029e99c13a8287acdb2709ba86f",
+      "receipt_bytes": 3514
+    },
+    {
+      "id": "refinement-challenge-challenge",
+      "reviewer": "/root/protocol_calibration",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "PR49 conditional moment and connector-count challenge",
+      "disposition": "SCOPED_QUALIFIED_PASS",
+      "limitations": "Same model family; no execution; external pair theorem remains an input.",
+      "receipt_sha256": "eaf3dedccf03a0c263f5be9dba4ae17520ab60a7f02051ce2f567fe79b70b55f",
+      "receipt_bytes": 14649
+    },
+    {
+      "id": "refinement-bridge-refinement-bridge-review",
+      "reviewer": "Director A4 / runtime_discovery; bounded same-model-family source and elementary-algebra review",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "PR49 external pair-bound mapping and finite seam/rare-cell algebra",
+      "disposition": "QUALIFIED_PASS_INPUT_MAPPING",
+      "limitations": "The external RG induction and conditional-moment proof are outside this particular reviewer scope.",
+      "receipt_sha256": "ee1378da6eacc6804459fa1e9194519dcaa9c92d899de2bd2a74d8cf2f744e68",
+      "receipt_bytes": 11683
+    },
+    {
+      "id": "probe-refinement-refinement-audit",
+      "reviewer": "Director A4 same-party model source review, blind_calibration_assessor; not external independent verification",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Separate PR49 conditional-moment and original-probe applicability audit",
+      "disposition": "SCOPED_QUALIFIED_PASS",
+      "limitations": "No program execution; specified observation only; external RG input not independently certified.",
+      "receipt_sha256": "9d58ec437090a0444dac5822d856a5b6d320d3fcefe8baeadff8d5885d02acc0",
+      "receipt_bytes": 15536
+    },
+    {
+      "id": "probe-refinement-summary-delta-review",
+      "reviewer": "Director A4 internal helper",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Final nonroot-layer and observation-scope summary reread",
+      "disposition": "SCOPED_QUALIFIED_PASS",
+      "limitations": "No program execution; specified observation only; external RG input not independently certified.",
+      "receipt_sha256": "cd005c36342ffdef6de8703e36c83722c45da10fd74ef11c3d5e34db180b0781",
+      "receipt_bytes": 1559
+    },
+    {
+      "id": "refinement-challenge-publication-summary-review",
+      "reviewer": "/root/protocol_calibration",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Independent same-family final PR49 summary and README/CONTROL scope-update reread",
+      "disposition": "SCOPED_QUALIFIED_PASS",
+      "limitations": "No program execution; specified observation only; external RG input not independently certified.",
+      "receipt_sha256": "1d2ed13c257abd47301fc6eb1c19047ef88d435b97cbcd3c9a56739edbb7bc61",
+      "receipt_bytes": 4245
+    },
+    {
+      "id": "refinement-bridge-summary-section45-current-readback",
+      "reviewer": "Director A4 internal helper",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Final PR49 public summary sections4–5 reread at reviewed hash6d69146a9f537f692db6d7d3ce2a2c031974612831ff390a650ca9857150f412",
+      "disposition": "PASS_SCOPED_SUMMARY",
+      "limitations": "Bounded source/summary reading; no control program or full external-paper verification.",
+      "receipt_sha256": "e1fc1d5eb476ff8a1d1d595e5f04d820e951add7c17bb5b140cf2000a012322b",
+      "receipt_bytes": 1054
+    },
+    {
+      "id": "thermal-b87-followup-review",
+      "reviewer": "Director A4 internal helper",
+      "review_relation": "Same model family and shared session; not external independent review",
+      "scope": "Latest PR36 source: rank-one adopted, cross-ratio support passage unchanged",
+      "disposition": "SOURCE_ADOPTION_CHECK",
+      "limitations": "Bounded source/summary reading; no control program or full external-paper verification.",
+      "receipt_sha256": "661291e6f753c7ae6a0fb55348b25bcdee69b5ea0496126b30e461b1cf55eb6a",
+      "receipt_bytes": 6342
+    }
+  ],
+  "mathematical_control": {
+    "execution_count": 1,
+    "status": "pass",
+    "executed_at_utc": "2026-11-29T03:02:47.218891+00:00",
+    "plan_sha256": "ae6c41c17bfb31a5efd3c2f8a942d16f05f97e7387fe55773171bdf24648082c",
+    "script_sha256": "86e7d4bfaa71704ac1071889e0540a4c95f90a7a2779ce226d89c95bfad36af1",
+    "result_sha256": "ac3f849ec619a161565a50bf660dc3d5a711d01be0f3999c8258cd3d0d6b4127",
+    "exact_case_count": 5,
+    "negative_control_types": 3,
+    "random_sampling": false,
+    "Wilson_data_access": false,
+    "independent_threshold_vs_polytope_comparison": true
+  },
+  "publications_are_drafts": true,
+  "claims_not_established": [
+    "Four-dimensional Yang–Mills construction or global mass gap",
+    "Uniform full-source Wilson current budget",
+    "Nonzero continuum centered-square norm",
+    "Response lower bound for a replacement bounded boundary observation",
+    "Full external RG construction or independent external peer review",
+    "Population calibration of the completed Wilson pilot"
+  ]
+}
