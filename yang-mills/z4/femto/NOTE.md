@@ -793,3 +793,40 @@ Here `z_∞(t)` is the vacuum-normalised trace `Tr e^{−t(H−E₀)}` of free M
 - The longer thermalization shows no systematic shift. The quoted errors are underestimated by a factor of about 2, probably through autocorrelation within each node.
 - For this lattice at `t = L`, `Γ ≈ 1.6 ± 0.2`.
 - This closes the seam Monte Carlo thread (the direction is now the continuum, §18). The other §17 readings should be read with doubled errors.
+
+## 19. From ultraviolet stability to continuum spectral limits in a box (29 November 2026)
+
+**Notation.** At regulator `N`, with lattice spacing `a = L_s/N`, let `z_N(t) = Tr(T^n)/λ₀^n` with `t = na`. Let `μ_N = Σ_i δ_{E_i}` be the spectral measure of energies above the vacuum, `E_i = −a^{−1} log(λ_i/λ₀)`, so that `z_N(t) = ∫ e^{−tE} dμ_N(E)`. Write `Γ_N(t) = z_N(t)²/z_N(2t)` for the partition ratio.
+
+**Lemma G.23a (dyadic identity; proved; Lean `Dyadic.lean`, `dyadic_telescope`).** At each fixed regulator,
+
+`log z_N(t) = Σ_{k≥0} 2^{−k−1} log Γ_N(2^k t)`.
+
+*Proof.* Telescoping gives `Σ_{k≤K} 2^{−k−1}(2 log z(2^k t) − log z(2^{k+1} t)) = log z(t) − 2^{−K−1} log z(2^{K+1} t)`. The last term tends to 0 because `1 ≤ z ≤ z(t)` for times `≥ t`. ∎
+
+So the partition ratios at all dyadic multiples of `t` determine `z_N(t)`. In particular, bounds `sup_N Γ_N(s) ≤ G(s)` with `Σ_k 2^{−k} log G(2^k t) < ∞` bound `z_N(t)` uniformly in `N`.
+
+*Lean* (core, Lean 4.19.0; exit 0; axioms `propext`, `Quot.sound`). The theorem proves the integer-scaled finite identity `Σ_{k≤K} 2^{K−k}(2a_k − a_{k+1}) = 2^{K+1}a₀ − a_{K+1}`. Dividing by `2^{K+1}` gives the finite telescoping above.
+
+**Hypothesis U (ultraviolet stability, in the form used here).** There are a reference family with `sup_N z^ref_N(t) < ∞` for every `t > 0`, real numbers `A_N`, and a constant `c` such that, for all `n` and `N`,
+
+`|log Z_N(n) − log Z^ref_N(n) − n A_N| ≤ c(1 + t)`, with `t = na`.
+
+Any divergence that is extensive in time is absorbed in `n A_N`, and it cancels in `z_N` exactly.
+
+**G.23 (proved, given Hypothesis U).**
+- (i) `z^ref_N(t) e^{−c(1+2t)} ≤ z_N(t) ≤ z^ref_N(t) e^{c(1+2t)}` for every `t`, uniformly in `N`.
+- (ii) Consequently the measures `μ_N` are vaguely precompact. Along a subsequence `μ_N → μ_*`, and `z_N(t) → z_*(t) = ∫ e^{−tE} dμ_*` for every `t > 0`: a continuum spectral limit point in the box exists.
+- (iii) If moreover `μ_N((0, Δ)) = 0` for all `N`, for instance from Hypothesis Z through F.1, then `μ_*((0, Δ)) = 0`. Every limit point then has a gap of at least `Δ` above its vacuum atom, of mass at least 1.
+
+*Proof.*
+- (i) `log λ₀^N = lim_m m^{−1} log Z_N(m)`, so `n log λ₀^N = n log λ₀^ref + n A_N + ε`. The error obeys `|ε| ≤ lim_m n·c(1 + ma)/m = c t`. Subtract this from the hypothesis at `n`.
+- (ii) `μ_N([0, E]) ≤ e^{tE} sup_N z_N(t)`, and the tails obey `∫_{E>M} e^{−tE} dμ_N ≤ e^{−(t−t′)M} sup_N z_N(t′)` for `t′ < t`. These give Helly selection and convergence of the Laplace transforms.
+- (iii) A vague limit of measures that vanish on an open interval vanishes there. ∎
+
+**What this does and does not give.**
+- It turns the continuum question for the spectrum in a box into one estimate, Hypothesis U, of the kind ultraviolet-stability theorems provide.
+- Balaban's ultraviolet stability for three-dimensional lattice pure gauge theories (Comm. Math. Phys., 1984–85) is reported to give two-sided bounds `e^{±c|Λ|}` with `|Λ|` the physical volume, relative to a Gaussian reference with counterterms. Whether its normalisation, its reference (zero modes and torons) and its uniformity in the time extent match Hypothesis U has not been checked against the source. Not reread.
+- If they match, SU(2) in 2+1 dimensions in a box has continuum spectral limit points.
+- It gives spectra only: no continuum Hilbert space, observables or uniqueness of the limit. The recent literature reports the finite-volume construction of the pure 3D YM measure as open (Chandra–Chevyrev–Hairer–Shen; Chevyrev–Shen, arXiv:2503.03060), consistent with this.
+- Next step: read Balaban's 3D statement and the reference measure he uses, and match it to Hypothesis U, including torons. That is the continuum step on this side.
