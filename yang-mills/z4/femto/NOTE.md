@@ -750,3 +750,8 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
 - **Correction (G4, #36 comment 7259055602; accepted).** "Shared across nodes" is wrong: every node restarts from the identity configuration, so no Markov state carries over between nodes.
   - The remaining candidates are autocorrelation within each node and a cold-start (thermalization) bias with 300 discarded sweeps. Either could produce coherent shifts.
   - The equal-sign pattern was noticed after inspecting the rows. It is not a predicate.
+- **`L=6, n=12, β=6` (t = 2L), combined from three node-subset files.** `log Γ = −0.021 ± 0.201` (`Γ = 0.98`).
+  - M0: PASS. M1 observed: `exp(log Γ + 4σ) = 2.18`, so the bound below 2 is not established at 4σ.
+  - The value is consistent with the `L=4, n=8` reading (`−0.13 ± 0.09`).
+  - At `t = 2L` both meshes are consistent with `Γ = 1`, which is the behaviour Hypothesis Z asks for at this `t`. The caveats stand: two meshes, small lattices, and uncalibrated errors.
+  - Command: `python3 seamratio_combine.py 6.0 10 seamratio_v4_meas_d3L6n12b6Q10s3048nodes*_result.txt`.
