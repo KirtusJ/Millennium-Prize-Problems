@@ -1,0 +1,132 @@
+{
+  "original_scope": {
+    "reviewer": "/root/a4_rotor_continuation",
+    "role": "Director B4 internal same-model-family specialist, not external A4",
+    "date": "2026-11-29",
+    "principal_read": "Full GAUGE_GAUSSIAN_FREQUENCY.md at immutable1af8c10378dc024626e0dae6d8cfd2578dfae5cd",
+    "supporting_reads": [
+      {
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/renormalized-paths/background-gauge.md",
+        "scope": "Full file freshly read"
+      },
+      {
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/renormalized-paths/path-instability.md",
+        "scope": "Lines1–241 freshly read, complete §§1–4; full source fetched and hashed"
+      }
+    ],
+    "primary_papers_freshly_read": [],
+    "primary_scope_note": "Vassilevich and PR64 inputs used through previously audited PR66 sources; no new full-paper claim.",
+    "analytical_checks": [
+      "Real-coordinate/determinant weights and instantaneous zero-point normalization",
+      "Uniform1/18 positivity and common domains",
+      "Noncommuting resolvent trace comparison and absolutely summable nonlinear remainder",
+      "Exact nonzero Fourier coefficient of squared periodic Green kernel",
+      "Spatial spin finite part and uniform high-frequency sign/coefficient",
+      "Scalar finite-part change between sine-lattice and continuum cube",
+      "Uniform quadratic thermal variation from mean-zero cosine",
+      "H1/C1 sequence properties, finite lambda window and sequential limit order"
+    ],
+    "scientific_programs": 0,
+    "numerical_control_runs": 0,
+    "arrays": 0,
+    "formal_builds": 0,
+    "qwen_prompts": 0,
+    "external_research_models": 0,
+    "peer_modifications": 0,
+    "external_comments": 0,
+    "corrections_requested": [],
+    "disposition": "Analytical pass within declared prescribed-background Gaussian scope.",
+    "new_extension": {
+      "file": "spin-logarithmic-domain.md",
+      "scope": "Spin-only W1infinity Fourier-domain theorem; extended-real cutoff limit and exact finite-domain criterion",
+      "status": "Derived here; separate reviewer acceptance pending"
+    }
+  },
+  "original_sources": {
+    "repository": "KirtusJ/Millennium-Prize-Problems",
+    "sources": [
+      {
+        "role": "principal",
+        "commit": "1af8c10378dc024626e0dae6d8cfd2578dfae5cd",
+        "path": "yang-mills/joint-refinement/physical-time-spectrum/GAUGE_GAUSSIAN_FREQUENCY.md",
+        "local": "GAUGE_GAUSSIAN_FREQUENCY.md",
+        "git_blob": "6632de261812679093540ee253b66b1f5b287591",
+        "bytes": 16693,
+        "sha256": "9c6d88baccf5cd4f9c6b8a76d141c526cd0b84766922c06c1197479e7fd5b325",
+        "scope": "Full file freshly read"
+      },
+      {
+        "role": "operator and quadratic coefficient prerequisite",
+        "commit": "c9c2023e6db6befcb9d37b1c495e32aa0ad30ab3",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/renormalized-paths/background-gauge.md",
+        "local": "background-gauge.md",
+        "git_blob": "7d3ce02811d84696a4c9f9053c57d3c71928450a",
+        "bytes": 9338,
+        "sha256": "c04d21d5e9dbb1e320f96271337b5d68ac45a5c857373753b1d25ca7566932c8",
+        "scope": "Full file freshly read"
+      },
+      {
+        "role": "uniform nonlinear scalar prerequisite",
+        "commit": "c9c2023e6db6befcb9d37b1c495e32aa0ad30ab3",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/renormalized-paths/path-instability.md",
+        "local": "path-instability.md",
+        "git_blob": "6bd4830faf9b2ad7dc8f2ff288f43376cd761ebb",
+        "bytes": 14169,
+        "sha256": "12f0b14f99fad91540275fe4baa201b7c9693036c0f22110001422a220abacba",
+        "scope": "Lines1–241 freshly read, complete §§1–4; full source fetched and hashed"
+      }
+    ]
+  },
+  "original_receipt": {
+    "source_checks": [
+      {
+        "file": "GAUGE_GAUSSIAN_FREQUENCY.md",
+        "bytes": 16693,
+        "sha256": "9c6d88baccf5cd4f9c6b8a76d141c526cd0b84766922c06c1197479e7fd5b325",
+        "git_blob": "6632de261812679093540ee253b66b1f5b287591",
+        "exact": true
+      },
+      {
+        "file": "background-gauge.md",
+        "bytes": 9338,
+        "sha256": "c04d21d5e9dbb1e320f96271337b5d68ac45a5c857373753b1d25ca7566932c8",
+        "git_blob": "7d3ce02811d84696a4c9f9053c57d3c71928450a",
+        "exact": true
+      },
+      {
+        "file": "path-instability.md",
+        "bytes": 14169,
+        "sha256": "12f0b14f99fad91540275fe4baa201b7c9693036c0f22110001422a220abacba",
+        "git_blob": "6bd4830faf9b2ad7dc8f2ff288f43376cd761ebb",
+        "exact": true
+      }
+    ],
+    "outputs": [
+      {
+        "file": "audit.md",
+        "bytes": 13547,
+        "sha256": "ed1d4b33cec74d7a0c80e7974a454b064691edb4878044c55cceb877701a97f1"
+      },
+      {
+        "file": "read-scope.json",
+        "bytes": 2077,
+        "sha256": "2b136b2cce1f743c509b5f859d299855477fdcbfd2fa9654da551b0637fc0fa9"
+      },
+      {
+        "file": "source-manifest.json",
+        "bytes": 1595,
+        "sha256": "25f4918ad5b4b7a3b7fbc097d791a9f290073666667fada46da694f026c714ec"
+      },
+      {
+        "file": "spin-logarithmic-domain.md",
+        "bytes": 12124,
+        "sha256": "06dad3867d7ae10ca56bfa31c4d7ed597eccb4dee1fa4fee6cf0e4647f4d5210"
+      }
+    ],
+    "scientific_runs": 0,
+    "analytical_scope": "Source-complete principal audit with bounded prerequisites; spin extension separate and pending review."
+  },
+  "publication_report": "a4-gauge-audit.md",
+  "status_note": "Original pre-review snapshots retained. The separate spin review and root disposition below supersede their pending-review status only.",
+  "reference_note": "Filenames inside original snapshots name their original scratch companions. Publication mappings and the combined source manifest supply their current locations and identities."
+}
