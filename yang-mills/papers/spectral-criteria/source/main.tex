@@ -422,6 +422,15 @@ $G_i=Q_i-B_i$. Then there are numbers $\gamma_i>0$ such that
 \]
 \end{hypothesis}
 
+For the return allowance in Remark~\ref{r:ret}(a), fix the same $c$ and let $\chi_i$ indicate
+the union of all coarse plaquette gates of radius $\theta_i=c(1+6\beta_i)^{-1/2}N_i^{-4/3}$.
+This union is coarse measurable, so $\chi_i$ commutes with $P_i$. Here $B_i=\chi_i Q_i$ and
+$G_i=(I-\chi_i)Q_i$. If $C_i$ is the coarse field of the present slice $X$, the squared
+norm on the right is the vacuum expectation of
+$(1-\chi_i)\operatorname{Var}(f(X)\mid C_i)$. The form on the left is tested on \emph{every}
+centred gauge-invariant $f$, including sums of coarse and fine functions. Testing only vectors
+in the range of $G_i$ bounds a compression of the form and does not establish the hypothesis.
+
 \begin{hypothesis}[Coarse comparison; open]\label{h:coarse}
 Fix a physical time $t$ that is a positive integer multiple of $a_0$, and let $m_i=t/a_i$. For $i\ge1$ let $P_i$ be the
 conditional expectation given the coarse links (of mesh $2a_i$) of the lattice of mesh $a_i$, on the centred
@@ -443,12 +452,11 @@ that $\|B_iA_i^{j_i}B_i\|\le\kappa_i$ for some integer $1\le j_i\le m_i$. Then t
 \]
 \end{hypothesis}
 
-\emph{What is and is not known about them.} At a fixed finite lattice each $A_i$ is compact and, on the
-centred functions, has norm below one (the eigenvalue one of the full operator is simple and belongs to the
-constants; the largest eigenvalue on the centred functions may be degenerate). So some $\gamma_i>0$ and some
-deficit exist, with no uniformity; and at strong coupling there are estimates of this kind (working notes,
-Supplement~S8; not used here). What is not proved is the three statements together, with the stated sums, on
-one trajectory of matched couplings tending to weak coupling.
+\emph{Available rates.} On a single finite Wilson lattice simplicity of the vacuum gives
+$\|A_i\|<1$ on centred functions. Thus $1-\|A_i\|^2$ is an admissible $\gamma_i$ for any
+choice of gates. Positivity at each mesh gives no estimate for the sum in Hypothesis~\ref{h:mix}.
+By Corollary~\ref{c:acc}, boundedness of $M_n$ is equivalent to convergence of this sum.
+Quantitatively, $M_n\le\exp\big((2/t)\sum_{i=1}^n a_i/\gamma_i\big)$.
 
 At step $i$, Theorem~\ref{t:inh} uses the return estimate only as the additive loss $\kappa_i$. Thus
 $K_i d_i\ge d_{i-1}-\varepsilon_i-\kappa_i$. Iteration therefore charges $M_{i-1}\kappa_i$
@@ -460,12 +468,30 @@ and bounded $M_i$ give a positive deficit in the fixed physical box
 Volume uniformity and continuum identification remain open.
 
 \subsection{Two ways one might approach Hypothesis~\ref{h:mix}}
-Hypothesis~\ref{h:mix} is about the transfer semigroup. One route to it uses the local updates of
-Section~\ref{s:set}. A derivation in the working notes (Supplement~S8), not reproduced or checked here, bounds
-$\langle f,(I-A^2)f\rangle$ from below by the expected loss of $f$ under those updates. Given that, it would
-suffice to bound the local quotient $\mathcal J(F)/\mathcal V(F)$ from below for every function $F$ on every
-background outside the gates. We call this the \emph{auxiliary local mixing statement}. It is stronger than
-Hypothesis~\ref{h:mix}: a function that the local updates relax slowly may still decay quickly in time.
+The local comparison in Supplement~S8 uses the $24$ coarse-preserving updates from
+Section~\ref{s:set}. At lattice lag two, freeze the exterior of the updated links on the two
+endpoint slices. Their conditional updates have disjoint action factors. The conditional expectation of the squared
+difference of $f$ at the endpoints is at least the sum of its two conditional variances.
+Stationarity, division by two and averaging over colours bound the physical form
+$\langle f,(I-A^2)f\rangle$ below by the mean local loss. Thus a lower bound for the local
+quotient for every gauge-invariant slice function of nonzero conditional variance, at almost every coarse field
+outside the gates, suffices. The physical inequality itself only asks for an integrated bound.
+
+For the isotropic $\SU(2)$ Wilson measure on an even spatial side $N\ge6$, S8 derives the
+full-complement rate $(1-18\tanh\beta)/48$ when $18\tanh\beta<1$. Its block comparison first
+conditions on the individual links of the coarse skeleton in an even time period $T\ge6$,
+then takes the time-vacuum limit at fixed $N,\beta$. For gauge-invariant slice functions the
+conditional mean on this skeleton agrees with that on the full coarse orbit algebra.
+The resulting bound is $I-A^2\ge\gamma Q$ on the centred physical space.
+Since $G\le Q$, this rate also applies outside the prescribed gates. It is bounded away from
+zero on any interval $18\tanh\beta\le1-\delta$ with fixed $\delta>0$.
+For arbitrary finite $\beta>0$, S8 gives $e^{-36\beta N^3}/24$. On a refining sequence with
+$\beta_i$ bounded below by a positive constant, inserting this latter rate gives terms
+$24a_i e^{36\beta_i N_i^3}$ that grow under dyadic refinement. This tests the available
+lower bound only. The optimal rate outside the gates may be larger. Proposition~\ref{p:freemix}
+gives a mesh-independent rate greater than $0.195$ in the free transverse Gaussian theory.
+The finite-spin Wilson estimates in Supplement~S17 concern restricted observables under local
+updates. Extending either estimate to the full interacting physical form remains open.
 
 There is also a sufficient condition that involves only the physical time step. It asks how well the next
 time slice predicts the fine detail of the present one when the coarse field of the present slice is known.
@@ -476,7 +502,7 @@ $A=S_1$, so that $(Af)(x)=\E[f(Y)\mid X=x]$, and let $C$ be the coarse field of 
 $\varrho(c)$ be the maximal correlation of $X$ and $Y$ given $C=c$, that is, the supremum of the absolute value of the correlation
 of $f(X)$ and $g(Y)$ under the conditional law, over square-integrable complex $f$ and $g$ (centred under
 that law and of non-zero variance there; $\varrho(c)=0$ if there are none). Let $\mathcal G$ be a
-measurable set of coarse fields, invariant under gauge transformations of the coarse lattice, and $G=\mathbf 1_{\mathcal G}(C)\,(I-P)$. If $\varrho(c)^2\le1-\gamma$ for
+measurable set of coarse fields, invariant under gauge transformations of the coarse lattice, and $G=\mathbf 1_{\mathcal G}(C)\,(I-P)$. If $0<\gamma\le1$ and $\varrho(c)^2\le1-\gamma$ for
 almost every $c\in\mathcal G$, then $\langle f,(I-A^2)f\rangle\ge\gamma\|Gf\|^2$ for every $f$.
 \end{proposition}
 \begin{proof}
@@ -490,36 +516,40 @@ over $c\in\mathcal G$ and discarding the rest gives
 $\gamma\,\E[\mathbf 1_{\mathcal G}(C)\operatorname{Var}(f(X)\mid C)]=\gamma\|Gf\|^2$.
 \end{proof}
 
-So Hypothesis~\ref{h:mix} would follow from a bound on the conditional maximal correlation outside the
-gates, with $\sum_ia_i/\gamma_i<\infty$. We have no such bound for the Wilson measure at weak coupling; the
-proposition replaces one open estimate by another and proves nothing about the theory.
+Here the law of the coarse field is the vacuum marginal. At each mesh take $\mathcal G_i$
+to be the complement of the gate union fixed above. An essential supremum of $\varrho_i(c)^2$
+over $\mathcal G_i$ at most $1-\underline\gamma_i$ would supply an admissible rate. To use this
+certificate along the chain one needs $\sum_i a_i/\underline\gamma_i<\infty$.
 
-It does say what the measurement of Appendix~\ref{s:time} is a trial for. A correlation between a function
-of one slice and a function of the next, given the coarse field of the first, is, in the population, a lower
-value for the conditional maximal correlation on that coarse field. Three reservations apply.
-\begin{itemize}
-\item Here $g$ must be a function of the next slice alone.
-\item The measurement is on a periodic lattice with one slice frozen, so the quantity concerned is the
-analogue $\varrho_T(c)$ for period $T$, not the vacuum quantity $\varrho(c)$ of the proposition, and we have
-no estimate of their difference.
-\item A Monte Carlo estimate at one coarse field is neither a certified bound there nor a statement about
-almost every field.
-\end{itemize}
+The next-slice prediction experiment in Appendix~\ref{s:time} used only background \textsf{A}.
+Three coarse holonomies there equal $-I$, so \textsf{A} belongs to the excluded union for every
+positive radius. The experiment used a periodic lattice with a frozen slice and finitely many
+predictors. Even on a good coarse field, the absolute population correlation of an admissible
+pair of trial functions is a \emph{lower} bound on maximal correlation. The predictor must be a
+function of the later slice alone. Background \textsf{B} in Appendix~\ref{s:local} does lie
+outside the union when $\theta_i\le\pi/4$, by its selection rule. Its reported quotients concern
+local updates on one fixed background. Neither study supplies the required upper bound on
+vacuum predictability over the good coarse fields.
 A small mutual information of $X$ and $Y$ given $C$ would not be enough either, since $\varrho$ is a
 supremum over normalised functions, including those concentrated on rare configurations.
 
 \begin{remark}[How weak the mixing rate may be]\label{r:rate}
-Hypothesis~\ref{h:mix} asks only for $\sum_ia_i/\gamma_i<\infty$. Suppose that along the trajectory the
-couplings grow at most logarithmically in the mesh, $\beta_i\le s\log(1/a_i)+\text{const}$. Then a rate
-$\gamma_i\ge Ce^{-c\beta_i}$ with $c<1/s$ is enough, because $a_i/\gamma_i$ is then at most a constant times
-$a_i^{1-cs}$, which is summable over dyadic meshes. Logarithmic growth is what asymptotic freedom predicts:
-at one loop $s=11/(3\pi^2)\approx0.37$ for $\SU(2)$, and the matched couplings of
-Appendix~\ref{app:meas} give $s\approx0.43$ between sides $5$ and $10$. We do not prove the growth
-condition; for the trajectory of the external construction it is reported in its assessment
-(Section~\ref{s:ext}). The remark says that the difficulty of Hypothesis~\ref{h:mix} is not the size of the rate, for
-which a bound exponentially small in $\beta$ would do if the growth condition holds, but its uniformity in
-the volume and in the coarse field. (The measured slope is an illustration, not a bound on the trajectory;
-and any $\gamma_i$ with $\sum_ia_i/\gamma_i<\infty$ would do, for instance $\gamma_i=a_i\,i^{1+\delta}$.)
+The budget allows $\gamma_i$ to tend to zero. For example, a lower bound proportional to
+$(a_i/a_0)i^{1+\delta}$, $\delta>0$, for all sufficiently large $i$ makes $a_i/\gamma_i$
+summable. Using a lower bound proportional to $a_i/a_0$ alone gives only a constant upper
+bound for each term. Even when the series converges, the weighted losses in
+Hypothesis~\ref{h:budget} must still total less than $d_0$.
+
+Suppose $\beta_i\le s\log(a_0/a_i)+O(1)$ for some $s>0$. A bound
+$\gamma_i\ge C e^{-\lambda\beta_i}$ for $\lambda\ge0$ with $\lambda s<1$ suffices, since then
+$a_i/\gamma_i=O(2^{-i(1-\lambda s)})$. The strict inequality matters for this comparison;
+at $\lambda s=1$ the stated bounds alone do not ensure summability.
+The external tuning in Section~\ref{s:ext} has limiting slope $s_*=11/(3\pi^2)$ in the
+stated $\SU(2)$ normalization and hence admits any upper slope $s>s_*$. The matched
+side-five and side-ten couplings in Appendix~\ref{app:meas} give a two-mesh slope of about
+$0.43$. Neither slope estimates $\gamma_i$. The rate is needed along the fixed physical
+box trajectory for these gates. Uniformity as the physical volume increases is a further
+requirement.
 \end{remark}
 
 \begin{remark}[An exact form and a sufficient form of Hypothesis~\ref{h:mix}]\label{r:forms}
@@ -531,12 +561,14 @@ for a projection $G\ne0$ the best constant in $I-A^2\ge\gamma G$ is
 \gamma_{\mathrm{opt}}=\big\|G(I-A^2)^{-1}G\big\|^{-1},\qquad
 \gamma_{\mathrm{opt}}^{-1}=\sup_{h\in\operatorname{ran}G,\ \|h\|=1}\ \sum_{n\ge0}\langle h,A^{2n}h\rangle .
 \]
-Indeed the inequality is equivalent to $I\ge\gamma(I-A^2)^{-1/2}G(I-A^2)^{-1/2}$, and the operator on the
-right has the norm of $G(I-A^2)^{-1}G$. So Hypothesis~\ref{h:mix} is the statement that
+Indeed, conjugation by $(I-A^2)^{-1/2}$ gives $I\ge\gamma D^*D$ with
+$D=G(I-A^2)^{-1/2}$. The norms of $D^*D$ and $DD^*=G(I-A^2)^{-1}G$ agree. So Hypothesis~\ref{h:mix} is the statement that
 $\sum_ia_i\|G_i(I-A_i^2)^{-1}G_i\|<\infty$: the fine detail off the gates must not retain too much
-correlation summed over time. It does not ask for more. In terms of the Hamiltonian, $A_i=e^{-a_iH_i}$ on the
+correlation summed over time. A unit trial $h\in\operatorname{ran}G$ gives a lower bound on this supremum.
+A rate certificate needs an upper bound over its full domain. If $G_i=0$ the form imposes no rate
+restriction at that mesh (one may take $\gamma_i=1$). In terms of the Hamiltonian, $A_i=e^{-a_iH_i}$ on the
 centred gauge-invariant functions and $1/x\le1/(1-e^{-x})\le1+1/x$ give
-$\tfrac12\|GH^{-1}G\|\le a\,\|G(I-A^2)^{-1}G\|\le a+\tfrac12\|GH^{-1}G\|$. (The left side can be raised by
+$\tfrac12\|GH^{-1}G\|\le a\,\|G(I-A^2)^{-1}G\|\le a+\tfrac12\|GH^{-1}G\|$. (For $G\ne0$ the left side can be raised by
 $a/2$, since $1/(1-e^{-x})\ge1/x+\tfrac12$; so with $\gamma$ the best rate at one mesh,
 $2a(1/\gamma-1)\le\|GH^{-1}G\|\le2a(1/\gamma-\tfrac12)$.) Since the meshes are summable,
 Hypothesis~\ref{h:mix} holds for some choice of the $\gamma_i$ if and only if
@@ -548,18 +580,19 @@ $\phi(x)\mathsf C(x,y)\phi(y)/\Lambda_0$, which is symmetric, and this process h
 gauge-invariant functions as the transfer step, so Proposition~\ref{p:pred} may be applied to it and its
 conclusion restricted to those functions. For a function $g$
 of $Y$ and $h(x)=\E[g(Y)\mid X=x]$, the derivative of $h$ along a tangent vector $v$ is
-$\beta\Cov(g(Y),\sum_ev_e\cdot Y_e\mid X=x)$. Suppose that on a coarse field $c$ the covariance of $Y$ given
-$X=x$ has operator norm at most $L_c$, and that the law of $X$ given $C=c$ satisfies a Poincar\'e inequality
+$\beta\Cov(g(Y),\sum_ev_e\cdot Y_e\mid X=x)$. Suppose that for almost every good coarse field $c$ the covariance of $Y$ given
+$X=x$ has operator norm at most $L_c$ for almost every $x$ on that fibre, and that the law of $X$ given $C=c$ satisfies a Poincar\'e inequality
 $\operatorname{Var}(h)\le P_c\,\E|\nabla h|^2$ with the gradient along the fibre (the variations of the
 links that keep the coarse links fixed). Then
 $\operatorname{Var}(h(X)\mid C=c)\le\beta^2P_cL_c\,\E[\operatorname{Var}(g(Y)\mid X)\mid C=c]$, and by the
 law of total variance
 \[
 \varrho(c)^2\le\frac{\beta^2P_cL_c}{1+\beta^2P_cL_c},\qquad\text{so that}\qquad
-\gamma\ge\frac1{1+\beta^2\operatorname*{ess\,sup}_{c\in\mathcal G}P_cL_c}
+\gamma=\frac1{1+\beta^2\operatorname*{ess\,sup}_{c\in\mathcal G}P_cL_c}
 \]
-in Proposition~\ref{p:pred}. With Remark~\ref{r:rate}, bounds $P_c\le C_1e^{p\beta}$ and
-$L_c\le C_2e^{q\beta}$, uniform in the volume, would suffice when $p+q<1/s$.
+is admissible in Proposition~\ref{p:pred} when this essential supremum is finite. With Remark~\ref{r:rate}, bounds $P_c\le C_1e^{p\beta}$ and
+$L_c\le C_2e^{q\beta}$, with constants uniform over the good fibres along the fixed-box refinement, would suffice when
+$p+q<1/s$. The strict inequality absorbs the factor $\beta_i^2$.
 
 The displayed bound on
 $\varrho(c)$, which is a supremum over all functions, uses the Poincar\'e inequality for all functions on the
@@ -567,10 +600,12 @@ fibre. If the inequality is assumed only for gauge-invariant functions, that bou
 conclusion of Proposition~\ref{p:pred} for gauge-invariant $f$ does (Proposition~\ref{p:dir}); and the
 restriction is forced if $P_c$ is to be small (Remark~\ref{r:gaugedir}).
 
-Neither bound is known for the Wilson measure at weak coupling. In the free theory the reduction loses little: along the lowest axial momentum
-$\beta P_c$ tends to $0.6176$ and $\beta L_c$ to $1$ as the side grows, which gives $\gamma\ge0.6182$ where the
-value along that momentum tends to $0.6749$; at every side computed, $4$ to $64$, that momentum carries the
-largest $\beta P_c$ and the smallest $\gamma$ (Appendix~\ref{app:free}, Supplement~S11).
+The fibre estimates with such rates remain open on the matched Wilson trajectory. In the free
+calibration, the limiting values of $\beta P_c$ and $\beta L_c$ along the lowest axial momentum
+are about $0.6176$ and $1$. They give a limiting lower bound of about $0.6182$ for the rate in
+that momentum sector, whose computed limiting value is about $0.6749$. Among the momenta tested
+at sides $4$ to $64$, that sector has the largest $\beta P_c$ and smallest $\gamma$
+(Appendix~\ref{app:free}, Supplement~S11).
 \end{enumerate}
 Both forms were proposed by an OpenAI GPT model used as reviewer.
 \end{remark}
@@ -679,10 +714,13 @@ why Proposition~\ref{p:dir} is stated for them. Counting dimensions per coarse c
 $63$, of which $21$ are these gauge directions (seven vertices) and $42$ remain, three times the $14$
 fine-detail modes that the free theory has at each coarse momentum. (In the free theory the gauge directions carry no
 probability law at all, and Appendix~\ref{app:free} works with the transverse potential from the start.)
-\item[(b)] \emph{Constants of order $1/\beta$ are not needed.} If $J_c\le J$ on $\mathcal G$, uniformly in
-the volume and along the trajectory, then $\gamma_i\ge1/(1+J\beta_i^2)$, and under the growth condition of
-Remark~\ref{r:rate} the sum $\sum_ia_i(1+J\beta_i^2)$ converges. Bounded constants would do, and so would
-constants growing like $e^{p\beta}$ with $p<1/s$.
+\item[(b)] \emph{The rates from the fibre inequality.} On mesh $i$ let $J_i$ be the essential
+supremum of $J_c$ over the complement of the prescribed gates. When finite, it gives the
+admissible rate $(1+\beta_i^2J_i)^{-1}$ in Proposition~\ref{p:dir}. Its contribution
+$a_i/\gamma_i$ is $a_i(1+\beta_i^2 J_i)$ for this choice. Since the dyadic $a_i$ sum,
+$\sum_i a_i\beta_i^2J_i<\infty$ suffices. Under the logarithmic growth condition of
+Remark~\ref{r:rate}, either bounded $J_i$ or $J_i=O(e^{p\beta_i})$ with $0\le p<1/s$ meets
+this test. The required $J_i$ have yet to be bounded for the matched Wilson vacuum.
 \end{enumerate}
 Part (a) and the observation (b) are due to an OpenAI GPT model used as reviewer.
 \end{remark}
@@ -939,20 +977,14 @@ first two hypotheses of~\eqref{e:hyp}
 \[
 d\ \le\ b^*\ \le\ \Big(1+\frac2{m\gamma}\Big)d+\kappa .
 \]
-With $\gamma$ and $\kappa$ as in Hypotheses~\ref{h:mix} and~\ref{h:budget} the two deficits therefore agree up
-to a factor tending to one and a summable error, and Hypothesis~\ref{h:coarse}, read for the true $b^*_i$,
-says nothing other than that the deficit of the lattice of mesh $a_i$ is at least that of the lattice of
-mesh $2a_i$ up to the losses $\varepsilon_i$. That is the persistence of the gap under refinement at matched
-coupling, which is the conclusion.
-
-So the first hypothesis and the return bound do not carry the infrared
-problem. What they supply is a reduction of the class of functions: it is enough to bound the correlations
-over the time $t$ of functions of the \emph{coarse} field in the fine theory, and all of the comparison
-between the two lattices is then a comparison of two laws on histories of the same coarse field, the image
-of the fine measure and the Wilson measure of the coarse lattice. Hypothesis~\ref{h:coarse} is useful only if
-$b_i$ is bounded by such a comparison and not through $d_i$; no estimate of that kind is known to us, and
-the infrared difficulty of the problem is there. The first hypothesis concerns one step at the scale of the
-mesh, where the coupling is weak; its difficulty is uniformity in the volume and in the coarse field.
+If the short-time rates are admissible on the chosen gates and the return allowances satisfy
+the weighted budget, then $K_i\to1$ and $\sum_i\kappa_i<\infty$. The two deficits are close in
+the sense of the displayed inequality. To obtain a lower bound at the next mesh, one must
+still compare the fine compression $b_i^*$ with the \emph{preceding} deficit $d_{i-1}$ at
+matched coupling. Both involve correlations over physical time $t$ of coarse variables,
+respectively under the projected fine history and the preceding Wilson law. The short-time
+estimate is itself open in four dimensions. Although it concerns one time step, the inverse
+in Remark~\ref{r:forms}(a) can detect low-energy states with fine components.
 
 In the free theory $b^*\ge d$ is visible in Table~\ref{tab:free}, where $b$ exceeds the deficit of the same
 lattice in every row (for instance $0.9670$ against $0.9550$ at $N=16$). There the comparison of the two laws
@@ -1439,9 +1471,10 @@ of fixed size and then the size to infinity along a subsequence. This paper take
 first, at a fixed spatial lattice. The two orders are not known to agree.
 \item \emph{The growth of the coupling.} On its own trajectory the construction has the limit
 $\beta_{n,p}/\log(1/a_n)\to11C_{\mathfrak g}/(24\pi^2)$, uniformly in the volume index
-\cite[Theorem~4.1, eq.~(7)]{YMG}, which is the growth condition of Remark~\ref{r:rate} there. For
-$\SU(2)$ its action~\cite[eq.~(3)]{YMG} has the weight $\exp(\beta\sum_p\tfrac12\operatorname{Re}\Tr U_p)$
-up to a constant, as here, and with its inner product $-\tfrac12\operatorname{Re}\Tr(XY)$ the matrices
+\cite[Theorem~4.1, eq.~(7)]{YMG}. This implies the upper growth condition of
+Remark~\ref{r:rate} for every larger slope. For $\SU(2)$ the plaquette convention
+in~\cite[eq.~(3)]{YMG} agrees with our Wilson weight up to a field-independent factor.
+With its inner product $-\tfrac12\operatorname{Re}\Tr(XY)$ the matrices
 $i\sigma_a$ are orthonormal with structure constants $-2\epsilon_{abc}$, so $C_{\mathfrak g}=8$ and the limit
 is $11/(3\pi^2)$ in that convention. This translates the coefficient in the assessment.
 Applying it to a particular sequence of lattice insertions also requires the same bare tuning and a
@@ -1476,9 +1509,9 @@ its relation to the sequence of~\cite{OAI} remains open.
 Table~\ref{tab:status} records the principal results and open hypotheses. To turn
 Figure~\ref{f:arch} into a proof of a mass gap by this route one would need, at least, the following.
 \begin{enumerate}
-\item Hypothesis~\ref{h:mix}, with gates wide enough to contain whatever backgrounds, if any, have slow decay
-in time, and still within the budget of Hypothesis~\ref{h:budget}. No such background has been identified:
-Appendix~\ref{s:local} concerns the local updates only, on two backgrounds.
+\item Hypothesis~\ref{h:mix} on the same gate sequence used in Hypothesis~\ref{h:budget}.
+The conditional prediction and local-update comparisons are sufficient routes. The required
+physical inequality averages the off-gate conditional variance in the vacuum.
 \item Hypothesis~\ref{h:coarse}.
 \item Estimates uniform in the physical volume.
 \item The identification of the limiting semigroup with the Hamiltonian of a continuum theory satisfying the
@@ -1543,7 +1576,7 @@ Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the 
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Continuum inputs and open estimates}}\\[2pt]
 Hypothesis~\ref{h:ratio} & Open for four-dimensional Wilson theory. Refinement bounds here cover the solvable $1+1$ Wilson theory, free photons without the zero mode and compact $\U(1)$ Villain theory in $2+1$ dimensions. \\
-Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
+Hypothesis~\ref{h:mix} & A full-complement bound holds at strong coupling (S8). On the matched weak-coupling sequence a rate with $\sum_i a_i/\gamma_i<\infty$ for the specified gates remains open. The next-slice test used an excluded background. \\
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
 Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
 Hypothesis~\ref{h:budget} & The all-plaquette return allowance is bounded in Remark~\ref{r:ret}(a). The mixing weights, the coarse errors and a strict total below $d_0$ remain open. \\
@@ -2338,9 +2371,10 @@ $\operatorname{diag}(1/\!\operatorname{arcosh}3,1/\!\operatorname{arcosh}3,1/\!\
 which is $1.4522$ (Supplement~S11). So Proposition~\ref{p:wstep} applies in the free theory, on the whole
 space of functions and not only on linear ones. In general the inequality $G\le\kappa H$ between a projection
 and the Hamiltonian is the same as $\|GH^{-1}G\|\le\kappa$, so by Remark~\ref{r:forms}(a)
-Hypothesis~\ref{h:mix} is the statement that $G_i\le\kappa_iH_i$ with $\sum_i\kappa_i<\infty$: the variance of
-a function given the coarse field, off the gates, is bounded by its energy. The free theory has
-$\kappa_i=c\,a_i$.
+Hypothesis~\ref{h:mix} is equivalent to $G_i\le u_i H_i$ as quadratic forms with
+$\sum_i u_i<\infty$. These $u_i$ bound the off-gate conditional variance by physical energy.
+The free theory gives $u_i=c\,a_i$. The return allowances $\kappa_i$ in the refinement
+budget concern a different operator.
 
 \subsection*{The free theory: blocking in one step}
 For Proposition~\ref{p:onestep} the relevant constant is that of $I-P_r\le c_r\,a\,H$ when the coarse
