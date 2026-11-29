@@ -1081,3 +1081,11 @@ So, if the construction is sound, it supplies (C1) and (C3) **at fixed volume, w
 - *Defect bound `κ ≤ 12 f_S V/P`.* It rests on their Lemma 7.31(ii), Lemma 7.44 (`ζ` nonincreasing) and Proposition 7.45(ii): a tube deficit per unit length is at most the thermal correction of the torus `(B, C, 2T)` at time `T`, divided by `T`, which uses the exchange of axes. **These three were not read.**
 
 So the 4Y-M ascent (B*) ⇒ gap on all large tori ⇒ Theorem F is checked, except for those three lemmas. Its inputs are positivity, axis symmetry and finite-volume transfer matrices, all elementary. Together with the OpenAI continuum (W), this makes the remaining obligation for a Clay-type statement a single lattice bound, (B*), at weak coupling. That is consistent with their own and this side's assessment that this bound is the hard part.
+
+**4Y-M Lemmas 7.31(ii), 7.44(ii) and Proposition 7.45(ii) read and checked.**
+- 7.31(ii): `E₀(ℓ) − E₀(ℓ′) − E₀(ℓ″) = ζ(ℓ′) + ζ(ℓ″) − ζ(ℓ)`. The terms linear in `ℓe` cancel, and the bound follows by dropping `−ζ(ℓ) ≤ 0`, using `ζ(ℓ) = lim M^{−1} log Z^{(1)}(ℓ)`.
+- 7.44(ii): `ζ` is nonincreasing because `Z^{(1)}(ℓ) = Σ r_i^ℓ` with `r_i ∈ [0, 1]`.
+- 7.45(ii): cutting the third direction gives `Z(b, c, kℓ, τ) ≤ Z(b, c, ℓ, τ)^k`, hence `ζ(τ) ≤ ℓ^{−1} log Z_{(b,c,ℓ)}(τ) + (τ/ℓ)ζ(ℓ) ≤ … + (τ/ℓ)ζ(τ)`, and so `ζ(τ) ≤ log Z_{(b,c,ℓ)}(τ)/(ℓ − τ)`.
+- With `ℓ = 2T`, `τ = T` this gives the per-cut cost `4 f_S BC` and the total `12 f_S V/P` in Lemma 7.51.
+
+**Verdict.** The 4Y-M ascent, (B*) ⇒ gap on all large tori ⇒ Theorem F (iii) given (W), holds as written. Its inputs are positivity of the transfer matrices in all four directions (their Lemmas 7.3 and 7.27, which are standard) and the axis symmetry of `Z`. Same-family check, not independent. Not checked by Z4: (W) (the OpenAI construction), and the identification steps of their Theorem E used in Theorem F (iii).
