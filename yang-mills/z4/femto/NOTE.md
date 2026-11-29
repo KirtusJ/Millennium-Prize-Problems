@@ -683,3 +683,34 @@ In the gauge theory the Cartan holonomy angle is the flat coordinate: the zero-m
 - For bounded `Φ`, `|⟨Ω, Φψ₁⟩|² ≤ ‖Φ‖²_∞ (E_π|f|)² = ‖Φ‖²_∞ · 4ε(1−ε) → 0`.
 
 So the condition is a separate obligation, needed only by the bounded-statistic route. F.1 does not use it. Posted on #36 (comment 7256062538).
+
+## 17. A direct Monte Carlo reading of the partition ratio, SU(2) in 1+1 and 2+1 (29 November 2026)
+
+**Program** `seamratio.py`, `seamratio_v2.py`. It interpolates the two temporal seams of the `2n`-torus into two `n`-tori. With `S_α = bulk + (1−α)S_orig + αS_rew`, `log Γ = −β∫₀¹⟨S_rew − S_orig⟩_α dα`. Quadrature: Gauss–Legendre. Updates: heatbath plus 3 overrelaxation sweeps. Errors: 20 bins. Predicates were fixed in the docstring before each run.
+
+**Controls (1+1, exact character sums).**
+- v1: C0 PASS. The exact values `log Γ = 3·10⁻⁶` and `2.5·10⁻³` are too small to be sensitive; this tests absence of bias only.
+- v2: `(L,n,β) = (4,2,8)` gives `0.426 ± 0.050` against exact `0.354` (1.44σ). `(2,2,8)` gives `0.726 ± 0.034` against exact `0.736` (0.28σ). C0 PASS.
+
+**2+1 readings.** `γ = g²L = 4`, so `β = N`. The errors are statistical only. The quadrature error is not estimated: the integrand runs from `+45` to `−45` (`L=4`) and from `+114` to `−114` (`L=6`), and only its asymmetric part survives. M0 passes in all three runs.
+
+| `N = L` | `n` | `t/L` | `log Γ` | `Γ` |
+|---|---|---|---|---|
+| 4 | 4 | 1 | `0.585 ± 0.063` | 1.79 |
+| 6 | 6 | 1 | `0.937 ± 0.241` | 2.55 |
+| 4 | 8 | 2 | `−0.134 ± 0.095` | 0.87 (consistent with the bound `Γ ≥ 1`) |
+
+**Reading.**
+- At `t = L` the ratio is near or above 2 and rises from `N = 4` to `N = 6` (1.4σ). That is consistent with electric-flux states of energy `E` with `Et ≈ 1–2` (§16 handoff heuristic).
+- At `t = 2L` the ratio is consistent with 1 on the coarse lattice.
+- None of this bears on Hypothesis Z along the refinement: two meshes, small lattices, and an unestimated quadrature error.
+- The midpoint values interpolated from the central nodes are about `+0.6` (`L=6, n=6`), `+0.66` (`L=4, n=4`) and `−0.11 ± 0.08` (`L=4, n=8`). G4's theorem (`c801cc96`) requires a positive value. At `n = 8` it should be tiny, so the last value is consistent with zero, but it is noted.
+
+**Commands.**
+- `python3 seamratio.py control`
+- `python3 seamratio_v2.py control`
+- `python3 seamratio_v2.py meas 3 4 4 4.0 10 300 12000`
+- `python3 seamratio_v2.py meas 3 6 6 6.0 10 300 3000`
+- `python3 seamratio_v2.py meas 3 4 8 4.0 10 300 6000`
+
+Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 21, 22 for the controls. Not yet rerun in a fresh directory.
