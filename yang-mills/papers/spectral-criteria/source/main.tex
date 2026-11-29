@@ -12,18 +12,19 @@ Models}~\cite{Prog}, as part of its study of the Millennium Prize problems. It h
 \begin{document}
 \noindent{\small\sffamily From Prephysical Hypotheses to Physical Models\hfill Millennium Prize Problems: Yang--Mills\par}
 \begin{abstract}
-Suppose a Yang--Mills theory in four dimensions is known only through its correlation functions. How could a
-mass gap be recognised in it, and what would let the gaps of the lattice theories survive when the lattice is
-refined? For the first question we prove a spectral criterion. For the second we prove an inequality that
-reduces one refinement step to three estimates. One of the three is proved here for $\SU(2)$, for
-exceptional sets of a particular kind; the other two are open, and so is a further condition needed to chain
-the steps. We also show that a gap in a box, uniform in the regulator, is equivalent to two statements on a
-single fine lattice, for coarse variables of one's choice: the part of a function that the coarse variables
-do not determine is bounded by its energy, and the coarse variables decorrelate in time. Both statements
-hold for the free theory in a box, and the first is proved, with the constant of the free field, for scalar
-fields with a convex interaction; neither is known for the Wilson measure. The criterion, in its form for the
-bounded operator $e^{-\tau H}$, and the refinement inequality are machine-checked in Lean. No mass gap is
-proved.
+For a nonnegative Hamiltonian, the decay of successive differences of Euclidean correlations detects
+a spectral gap above zero. The decay rate must be common to a family of vectors with dense linear span.
+For lattice refinement at fixed spatial volume we prove an inequality that separates the loss of gap
+in one step into coarse comparison, decay of fine fluctuations and return to an exceptional set.
+For the four-dimensional $\SU(2)$ Wilson measure we bound the return to specified plaquette events.
+The other two estimates and the budget for iterating them remain open. On one lattice, a uniform
+fixed-box gap is equivalent to control of unresolved fluctuations by their energy and decorrelation
+of the retained variables at a fixed physical time. Free-field and convex scalar examples distinguish
+the roles of these conditions. A second sufficient test uses only the partition functions at two
+time periods. For compact $\U(1)$ Villain theory in $2+1$ dimensions it gives an explicit
+refinement-uniform box gap with all flux sectors included. Lean checks the bounded-operator
+spectral criterion and the abstract refinement inequality. A positive lower energy on the physical
+vacuum complement of four-dimensional continuum Yang--Mills theory remains open.
 \end{abstract}
 \maketitle
 \setcounter{tocdepth}{1}
@@ -49,13 +50,13 @@ open, and reports measurements of the quantities that the open statements concer
 here are modest. Their use is to say precisely what a proof along one route would have to supply, and which
 parts of that are already in hand.
 
-The first question has recently become more concrete. A construction of a continuum theory, as a scaling
-limit of Wilson lattice gauge theory for every simple compact gauge group, was submitted in formal form in
-October 2026~\cite{OAI}. Its assessors judge that it satisfies the Wightman axioms, and state that it proves
-neither a mass gap nor uniqueness of the infinite-volume limit~\cite[p.~1]{YMG}. The problem of Jaffe and
-Witten~\cite[\S4]{JW} asks for existence and a gap. Whether that construction is accepted as existence is not
-for us to say, and it has further conditions (Section~\ref{s:ext}); if it is, a gap is what would still be
-missing.
+The October 2026 submission~\cite{OAI} gives a candidate continuum theory to which the first
+question can be addressed. Its assessors report a subsequential scaling limit with reconstructed
+component theories and leave the mass gap and uniqueness of the limit open~\cite{YMG}.
+Their subsequent statement distinguishes that assessment from later material released pending
+review~\cite{Committee}. We use the assessment to identify the Hamiltonian and observables that a
+comparison would have to reach. The lattice results below use their own hypotheses and physical
+units. Section~\ref{s:ext} spells out what is known about matching the two constructions.
 
 \subsection{The first question}
 Here the answer is an elementary fact about self-adjoint operators, worth stating because it fits a theory
@@ -215,6 +216,9 @@ Remark~\ref{r:where} explains why the chain does not separate the infrared probl
 box and computes them in two small interacting gauge models. Its last two propositions prove the bound of
 the fine detail by the energy, with the constants of the free field, for a scalar field with a convex
 interaction.
+\item \emph{Two periods.} Proposition~\ref{p:ratio} uses the traces of the same transfer operator
+at times $t$ and $2t$. A ratio uniformly below two suffices for a gap in the spatial box.
+Proposition~\ref{p:villain} verifies this condition along a refinement with compact flux sectors.
 \item \emph{One link.} Proposition~\ref{p:haar} in Appendix~\ref{s:haar} gives an explicit lower bound for
 the conditional variance of a single link. It bounds one term of the auxiliary statement of
 Section~\ref{s:arch} and is not an input of Theorem~\ref{t:inh}.
@@ -222,18 +226,18 @@ Section~\ref{s:arch} and is not an input of Theorem~\ref{t:inh}.
 
 \subsection{What is not claimed}\label{s:not}
 \begin{enumerate}
-\item No mass gap is proved in infinite volume or in the continuum, and no lower bound uniform along a
-refinement, for any gauge group. (At a fixed finite lattice a gap exists for elementary reasons and is not
-the issue.)
-\item No continuum theory is constructed. We have not examined the construction~\cite{OAI} beyond two
-declarations; we rely on its assessment~\cite{YMG} for what it does and does not contain, and we have not
-shown that any object of this paper belongs to it (Section~\ref{s:ext}).
+\item For four-dimensional interacting Yang--Mills theory the fixed-box regulator-uniform gap and the
+infinite-volume continuum gap are both open. The uniform gaps in Appendix~\ref{app:ratio} concern
+the stated calibrations. Their constants depend on the spatial box.
+\item Continuum existence enters through the external assessment~\cite{YMG}. Section~\ref{s:ext}
+compares its order of limits and its observables with ours. Identifying a common physical semigroup
+requires further estimates.
 \item Theorem~\ref{t:inh} is conditional. Of its three hypotheses the second is proved for $\SU(2)$
 (Corollary~\ref{c:vac}). The first and the third are open (Hypotheses~\ref{h:mix} and~\ref{h:coarse}), and so
 is the budget that chaining the steps needs (Hypothesis~\ref{h:budget}); none is proved on any trajectory of
 matched couplings. Even with all of them the conclusion concerns a fixed physical box and is not a gap in
 infinite volume.
-\item Theorem~\ref{t:ret} and all measurements are for $\SU(2)$. The gate around $-I$ and the constant $p_{6\beta}(\theta)$
+\item Theorem~\ref{t:ret} and the measurements of Section~\ref{s:evid} are for $\SU(2)$. The gate around $-I$ and the constant $p_{6\beta}(\theta)$
 are special to it; that constant is the largest value over the conditional laws that one link can have, and
 is not shown to be attained on any Wilson background. For other groups only a cruder return bound is available (Remark~\ref{r:ret}(d)), and
 whether a useful exceptional set exists is open.
@@ -241,9 +245,9 @@ whether a useful exceptional set exists is open.
 in the working notes (Supplement~S9) are stated on the smaller space that is also neutral under the centre of the group. A
 result on one of these spaces is not a result on the other, and which space matters depends on the domain of
 the continuum theory one compares with.
-\item The measurements of Section~\ref{s:evid} are Monte Carlo estimates on lattices of side $5$ to $10$,
+\item The three studies in Table~\ref{tab:meas} are Monte Carlo estimates on lattices of side $5$ to $10$,
 one coupling each, with statistical errors. The exact value of a trial function limits a constant from one
-side; an estimate of it is not a bound. The estimates are statistical evidence about the functions tried; they do
+side; its sampled value has statistical uncertainty. The estimates are statistical evidence about the functions tried; they do
 not certify an inequality over all functions or its limit, and none is
 used in a proof.
 \item The examples of Appendix~\ref{app:free} are calibrations. The free theory is not Yang--Mills theory and
@@ -364,7 +368,9 @@ Theorem~\ref{t:crit} enters only at the bottom: it says what would have to be ch
 
 This would be one sufficient route to a gap in a box, if the three hypotheses held. A direct estimate of
 the differences $d_{v,n}$ in the continuum theory would meet the criterion of Theorem~\ref{t:crit} without
-it. A second route, on a single lattice, is Proposition~\ref{p:onestep} with Figure~\ref{f:onestep}.
+it. Proposition~\ref{p:onestep} tests the fine detail and the retained variables on a single lattice
+(Figure~\ref{f:onestep}). Appendix~\ref{app:ratio} gives a different sufficient test in the box using
+two traces of the physical transfer operator.
 
 \begin{figure}[htbp]
 \centering
@@ -1269,7 +1275,7 @@ between links, and all that is unknown, sits in $\phi$.
 \end{remark}
 
 \section{Measurements: a summary}\label{s:evid}
-Three sets of Monte Carlo estimates for $\SU(2)$, on lattices of side $5$ to $10$, accompany the paper.
+The three primary Monte Carlo studies use $\SU(2)$ lattices of side $5$ to $10$.
 Appendix~\ref{app:meas} reports them in full: the designs, the rules fixed before each run, the checks that
 failed and what the numbers do not show. Nothing in them is used in a proof. Each tries particular test
 functions in an inequality that an open statement would need for all functions, so the estimates are
@@ -1307,13 +1313,21 @@ is inherited. \\
 \end{tabular}
 \end{table}
 
-Some thermalisation checks failed, one reduction program had an error that was found and repaired, the
+A separate pilot compared a flowed spatial loop with a thin-loop difference at two physical
+separations. Across its eight streams the mixed estimates were positive on average in each stream,
+yet five of the 48 finer-mesh readings were negative. Each finer normalized estimate was
+35--56 percent of its paired coarser estimate. The normalization used the measured thin-loop mean.
+An identification with a continuum counterterm and a positive limiting response remain open
+(Supplement~S17).\par\smallskip
+In the three studies of Table~\ref{tab:meas}, some thermalisation checks failed, one reduction program had an error that was found and repaired, the
 result files of the second measurement were not kept, and one disagreement between two programs is
 unexplained. Each is named in Appendix~\ref{app:meas} at the number it bears on.
 
 \section{The external construction and what compatibility would require}\label{s:ext}
-We summarise the construction~\cite{OAI} as its assessors describe it~\cite[pp.~1, 3]{YMG}; apart from the two
-declarations named below we have not examined it ourselves.
+We distinguish the assessors' findings about the October submission~\cite[pp.~1, 3]{YMG} from
+our comparison with its physical transfer. The source inspection for the two low-energy bounds is
+specified below. The committee later recorded that the submission passed its stronger identification
+tests and that further released material awaited assessment~\cite{Committee}.
 \begin{itemize}
 \item \emph{Scaling limit.} Continuum correlation functions are obtained as a scaling limit of Wilson lattice correlation
 functions at a fixed physical volume, followed by an infinite-volume limit along a subsequence, which is not
@@ -1360,9 +1374,11 @@ theory given by correlation functions: a common exponential rate for the differe
 vectors with dense span, for instance those generated from the vacuum by the smeared fields.
 
 \emph{What compatibility would require.} For anything in this paper to bear on that statement, the following
-would have to be fixed and matched to the construction. None of it is done here.
+must agree. Some conventions can be matched at a single regulator. The uniform comparisons and the
+passage to the physical vacuum still require proof.
 \begin{itemize}
-\item \emph{The group and the lattice action.}
+\item \emph{The group and the lattice action.} Our quantitative return theorem uses the fundamental
+trace of $\SU(2)$. At a fixed cutoff the plaquette convention can be compared explicitly, as below.
 \item \emph{The sequence of meshes and couplings, and the physical units.} The construction uses meshes
 $a_n=1/D_n$ with $D_n=\prod_{k<n}b_k$, the $b_k\ge3$ odd and non-decreasing with $\log b_n/\log D_n\to0$
 (appendix of~\cite{YMG}, entry on the lattice spacings). No two of these meshes differ by a power of two, so the dyadic sequence of this paper is
@@ -1378,8 +1394,10 @@ $\beta_{n,p}/\log(1/a_n)\to11C_{\mathfrak g}/(24\pi^2)$, uniformly in the volume
 $\SU(2)$ its action~\cite[eq.~(3)]{YMG} has the weight $\exp(\beta\sum_p\tfrac12\operatorname{Re}\Tr U_p)$
 up to a constant, as here, and with its inner product $-\tfrac12\operatorname{Re}\Tr(XY)$ the matrices
 $i\sigma_a$ are orthonormal with structure constants $-2\epsilon_{abc}$, so $C_{\mathfrak g}=8$ and the limit
-is $11/(3\pi^2)$, the one-loop value of Remark~\ref{r:rate}. So on that trajectory, by the assessment's
-account, the growth condition holds for every $s>11/(3\pi^2)$.
+is $11/(3\pi^2)$ in that convention. This translates the coefficient in the assessment.
+Applying it to a particular sequence of lattice insertions also requires the same bare tuning and a
+common physical length unit. A fixed rescaling of the length leaves the leading logarithmic coefficient
+unchanged.
 \item \emph{The blocking.} The detailed theorem of the construction is stated for every positive value of a
 penalty in a blocking kernel (its README). In this paper the coarse field is the ordered product of fine
 links and $P$ is the conditional expectation given it. Matching the action and the couplings does not match
@@ -1394,15 +1412,18 @@ estimate. It does not prove that averaged block variables are necessary for the 
 theory; it makes an average of parallel transports, of the kind used in renormalisation-group
 constructions, the motivated candidate for the one-step form of Proposition~\ref{p:onestep}, in preference
 to the product of links along one line.
-\item \emph{The class of observables} on which convergence holds, and the component theory selected.
+\item \emph{Observables and phases.} The test in Proposition~\ref{p:three} needs all linear
+combinations in a dense physical domain. For a mixed continuum law, matching its correlations
+requires a common limiting subsequence for all entries of each finite Gram matrix. An assertion
+about an individual phase also requires control of the phase decomposition.
 \item \emph{The Hamiltonian.} The relation between the lattice transfer semigroup at fixed regulator, to which
 Theorems~\ref{t:inh} and~\ref{t:ret} refer, and the Hamiltonian of the limit.
 \end{itemize}
-The lattices of Section~\ref{s:evid} are matched to one another by a renormalised coupling (Supplement~S6);
-they are not known to lie on the sequence of~\cite{OAI}.
+The pair of lattices compared in Appendix~\ref{s:cross} is matched by a renormalised coupling (Supplement~S6);
+its relation to the sequence of~\cite{OAI} remains open.
 
 \section{What remains}\label{s:rem}
-Table~\ref{tab:status} lists the numbered statements and the steps of Figure~\ref{f:arch} with their status. To turn
+Table~\ref{tab:status} records the principal results and open hypotheses. To turn
 Figure~\ref{f:arch} into a proof of a mass gap by this route one would need, at least, the following.
 \begin{enumerate}
 \item Hypothesis~\ref{h:mix}, with gates wide enough to contain whatever backgrounds, if any, have slow decay
@@ -1424,12 +1445,12 @@ interaction (Appendix~\ref{app:free}). What the corresponding variables are for 
 averaging needs parallel transport, is not settled here, and the argument for convex interactions does not
 reach a compact group. Items~3 to~6 are unchanged.
 
-We cannot estimate the distance to any of these, and we do not know that this route is the right one.
+\input{comparison}
 
 {\footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.62\textwidth}@{}}
 \caption{Status of the numbered statements and of the steps of Figure~\ref{f:arch}. ``Proved'' means that a
-proof is written in this paper; none has been independently reviewed (Section~\ref{s:disc}).}\label{tab:status}\\
+proof is written in this paper. Section~\ref{s:disc} describes internal reviews and the scope of the formal checks.}\label{tab:status}\\
 \toprule
 Statement & Status \\
 \midrule
@@ -1446,7 +1467,7 @@ Theorem~\ref{t:ret}, Lemma~\ref{l:cap} & Return bound; $\SU(2)$, periodic time. 
 Lemma~\ref{l:trace}, Proposition~\ref{p:vac}, Corollary~\ref{c:vac} & Passage to the vacuum, $\beta>0$. The algebra of $B=\chi(I-P)$ checked in Lean. \\
 Proposition~\ref{p:haar} & One-link covariance. Scalar steps checked in Lean. \\
 \addlinespace
-\multicolumn{2}{@{}l}{\emph{Proved reductions between open estimates (they bound nothing in the theory)}}\\[2pt]
+\multicolumn{2}{@{}l}{\emph{Reductions whose Wilson hypotheses remain open}}\\[2pt]
 Proposition~\ref{p:pred} & From a conditional maximal correlation to Hypothesis~\ref{h:mix}. Hilbert-space core checked in Lean. \\
 Proposition~\ref{p:dir} & From a weighted inequality on the fibres to Hypothesis~\ref{h:mix}. Exact in the free theory; two algebraic steps checked in Lean. \\
 Proposition~\ref{p:wstep} & A refinement step from the weight bound~\eqref{e:wlin}. Last step checked in Lean. \\
@@ -1464,10 +1485,10 @@ Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of o
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:twod} & The hypothesis below in $1+1$ dimensions, from the character expansion and a cited bound for Bessel ratios. \\
 Proposition~\ref{p:freeratio} & The ratio for the free field in $3+1$ dimensions without its zero mode, bounded uniformly in the mesh. \\
-Proposition~\ref{p:largefield} & $\SU(2)$ in $2+1$ dimensions: plaquettes far from the identity disappear along the refinement, so Hypothesis~\ref{h:ratio} reduces to small fields. Uses the chessboard estimate as cited. \\
+Proposition~\ref{p:largefield} & $\SU(2)$ in $2+1$ dimensions. At a fixed positive threshold the all-box rough probability is superpolynomially small. At the stated logarithmically shrinking threshold it tends to zero for $K>3/2$. The small-field partition ratio remains to be bounded. \\
 Proposition~\ref{p:stability} & Hypothesis~\ref{h:ratio} from a stability bound with a small constant per unit of time relative to a reference satisfying it; Proposition~\ref{p:villain} is an instance. No four-dimensional bound of this kind is available. \\
 Proposition~\ref{p:allrange} & Proposition~\ref{p:chain} without self-adjointness and for effective interactions of every range in time; conditional on a form of the partition function that is not derived. \\
-Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Selected scalar bounds are checked in Lean; Supplement~S16 gives the numerical enclosure. \\
+Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Selected scalar steps have Lean checks. The sharper $2.236/L$ enclosure uses charge neutrality and exact rational bounds (S16). \\
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
 Hypothesis~\ref{h:ratio} & Open for four-dimensional Wilson theory. Refinement bounds here cover the solvable $1+1$ Wilson theory, free photons without the zero mode and compact $\U(1)$ Villain theory in $2+1$ dimensions. \\
@@ -1475,9 +1496,9 @@ Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combinati
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
 Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
 Hypothesis~\ref{h:budget} & No estimate. \\
-Volume uniformity; continuum identification & Not addressed. \\
+Volume uniformity and continuum identification & A common four-dimensional vacuum estimate in the ordered limits is open (Section~\ref{s:rem}). \\
 Finite mass; all compact simple groups & Not addressed. \\
-Mass gap & Not proved. \\
+Four-dimensional continuum mass gap & Open on the full physical vacuum complement. \\
 \bottomrule
 \end{longtable}
 }
@@ -1512,8 +1533,8 @@ and~\ref{p:freeblock} and the lower inequality of Remark~\ref{r:weight}, wrote t
 Appendix~\ref{s:lean}, and designed, ran and reported the computations of Appendix~\ref{app:free}, including
 those whose predicates failed. It proposed, proved and tested the statements of Appendix~\ref{app:ratio}. OpenAI Codex read
 Proposition~\ref{p:ratio} and its interpretation, corrected its hypothesis for even powers, recompiled the formal
-file, and supplied the relation to a lower bound on the two-time density and an example on rare pairs; the other
-statements of that appendix have been read by no other system, and none by a person other than the author. It proposed and proved Propositions~\ref{p:convex} and~\ref{p:convexstep};
+file, and supplied the relation to a lower bound on the two-time density and an example on rare pairs; the fixed-box Villain estimate and the large-field reduction received subsequent internal
+checks, as recorded in Appendix~\ref{app:ratio}. Claude also proposed and proved Propositions~\ref{p:convex} and~\ref{p:convexstep};
 these two were then reviewed by OpenAI Codex, which found the displayed estimates sound and corrected the
 statement about the gap with a time step and the scope of the indicator and quotient extensions; no person
 other than the author has read them. The present forms and proofs of Propositions~\ref{p:wstep}
@@ -1522,10 +1543,11 @@ appear.
 \end{itemize}
 
 \subsection*{Status of verification}
-The machine-checked parts are listed in Appendix~\ref{s:lean}; nothing else is machine-checked. No person
-other than the author has read the paper, and there has been no independent human mathematical review.
-Agreement among language models, within one family or across two, is not peer review. The records of the
-internal reviews are in Supplement~S10.
+The machine-checked parts are listed in Appendix~\ref{s:lean}; nothing else is machine-checked. The recorded compiler runs cover the listed statements under their displayed hypotheses.
+The revised numerical bound in Proposition~\ref{p:villain} has a separate exact-arithmetic check in
+Supplement~S16. The revised comparison of the physical vacuum, the literature and the limits was
+prepared with OpenAI Codex assistance. Supplement~S10 records the earlier internal reviews.
+The paper has received no independent human mathematical peer review.
 
 \subsection*{Data and code availability}
 Programs, seeds, summary files, the formal proofs and the review records are public in the supplementary
@@ -2001,13 +2023,12 @@ and~\ref{l:trace}, and the analytic part of Corollary~\ref{c:vac} are not formal
 Propositions~\ref{p:wstep} and~\ref{p:onestep}, of which only the last scalar step of the first is
 formalised, the propositions of Appendix~\ref{app:free}, and Corollaries~\ref{c:cut} and~\ref{c:wilsongap} and
 Proposition~\ref{p:chain} of Appendix~\ref{app:ratio}.
-The seventeen files contain $128$ theorems. For $69$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
+The seventeen proof files contain $129$ theorem or lemma declarations. For $69$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
 with the digests of the files (Supplement~S7), so that a later change of a statement or a file can be
 detected; a digest of a statement does not cover the definitions it depends on.
 
 \section{Catalogue of the supplementary material}\label{app:supp}
-The supplementary material is in the repository~\cite{Supp}. Its file \texttt{SUPPLEMENT.md}, in the folder
-named there, gives for every item below the exact location and, for single files, SHA-256 digests. Items are cited
+The supplementary material is in the repository~\cite{Supp}. Its \texttt{SUPPLEMENT.md} locates each item and records file digests. Items are cited
 in the text as ``Supplement S$n$''.
 
 \begin{table}[htbp]
@@ -2033,6 +2054,7 @@ S13 & Random finite-dimensional tests of Propositions~\ref{p:wstep} and~\ref{p:o
 S14 & Programs and outputs for the non-abelian example, with finite subgroups of $\SU(2)$ and with $\SU(2)$ in a spin-network basis, with the expectations written before the runs & Appendix~\ref{app:free} \\
 S15 & Programs and outputs for the scalar field with a convex interaction (Propositions~\ref{p:convex} and~\ref{p:convexstep}), with the predicates that failed and the log of a run that was interrupted & Appendix~\ref{app:free} \\
 S16 & Programs and outputs for the criterion from partition functions (Appendix~\ref{app:ratio}) and for the curvature of the ground state of a compact rotor, with the versions whose predicates failed & Appendices~\ref{app:free}, \ref{app:ratio} \\
+S17 & Source revisions for the vacuum comparison, thin loops, local estimates and fixed-box traces & Sections~\ref{s:ext}, \ref{s:rem}, Appendix~\ref{app:ratio} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -2742,11 +2764,10 @@ of the small-field region aim at; the vacuum density is a different object.
 This appendix is separate from the architecture of the main text. It gives a criterion for a gap that uses
 no coarse variables, no vacuum and no observable: only the partition functions of two tori. The statements
 are elementary and no novelty is claimed for them; what is proposed is their use, in
-Hypothesis~\ref{h:ratio}. Everything here was proposed, proved and tested by one system
-(Section~\ref{s:disc}). Proposition~\ref{p:ratio} and the paragraph on what the ratio measures were then read by a
-second system, which supplied a correction to the hypothesis of the proposition and the two remarks on rare
-pairs. The same system checked the estimates in Proposition~\ref{p:villain}, sharpened its numerical
-bound and formalised the elementary inequalities listed below. The formal checks are listed in
+Hypothesis~\ref{h:ratio}. The first derivations were prepared with Claude. Subsequent review corrected the spectral-radius
+hypothesis of Proposition~\ref{p:ratio} and the interpretation of its kernel diagonal, sharpened the
+Villain bound, and distinguished fixed and shrinking thresholds in Proposition~\ref{p:largefield}.
+The second research audit supplied the neutral-charge and first-shell improvement used below. The formal checks are listed in
 Appendix~\ref{s:lean}; programs and outputs are in Supplement~S16.
 
 \begin{proposition}[A gap from two partition functions]\label{p:ratio}
@@ -2789,9 +2810,10 @@ $\sup Z(t)^2/Z(2t)<2$, the supremum being over the lattices of the refinement.
 
 By Proposition~\ref{p:ratio}, Hypothesis~\ref{h:ratio} implies a gap in the box, uniform in the regulator,
 of at least $t^{-1}\log\big((1+\sqrt{1-R^2})/R\big)$ with $R$ the supremum minus one. Conversely a uniform
-gap implies the hypothesis for large $t$ if $S$ is bounded uniformly at one time. So a uniform gap in a box
-is a statement about the dependence of the torus partition function on its time period. Unlike
-Proposition~\ref{p:onestep} it involves no choice of coarse variables and no estimate of the fine detail.
+gap implies the hypothesis for large $t$ if $S$ is bounded uniformly at one time. The trace bound controls multiplicities as well as the lowest excitation. For example,
+$M$ independent two-level systems with $e^{-t\Delta}=1/3$ have gap $\Delta$ and ratio $(8/5)^M$.
+Thus even a volume-independent gap can coexist with a ratio growing exponentially in the volume.
+The requirement here is at fixed spatial volume.
 
 \emph{What the ratio measures.} Use a real symmetric slab kernel $h(x,y)$ for the joint vacuum law at
 lag $t$, relative to the product of its marginals. Use its trace diagonal: for a positive trace-class
@@ -2879,7 +2901,7 @@ $-\log\tanh z\ge2e^{-2z}$.
 \end{proof}
 
 The corollary needs no positivity of $A$, no restriction on the coupling and nothing of the spatial weight.
-Its bound is exponentially small in the number of links and is of no use along a refinement, like every
+Its bound is exponentially small in the number of links and deteriorates along a refinement, like every
 bound for a fixed lattice (compare the explicit bound of~\cite[\S24]{Mih26} for the Hamiltonian in a box).
 It is stated because the same two steps apply to any chain whose interaction across a cut is bounded, which
 is the case of interest.
@@ -2991,16 +3013,16 @@ Let $Z_{N,n}$ be the partition function of the Villain theory
 $\int d\theta\sum_{k}\exp(-\tfrac\beta2|d\theta-2\pi k|^2)$, with angles on the links and integers on the
 plaquettes of the periodic lattice $N\times N\times n$, and put $\beta=N/\gamma$, so that $\gamma=e^2L$ is fixed
 in a box of side $L$. Let $\sigma(x)=\sum_{e\in\Z}e^{-xe^2}$, $c=4\operatorname{arsinh}(\sqrt2)/\sqrt2\simeq3.2420$,
-$q=e^{-c\tau/\sqrt2}$ and $u=\pi^2N/(6\gamma)$. For $n=\tau N$ and $R=Z_{N,n}^2/Z_{N,2n}-1$,
+$q=e^{-c\tau/\sqrt2}$ and $u=\pi^2N/(6\gamma)$. For positive integers $n,N$, set $\tau=n/N$. With $R=Z_{N,n}^2/Z_{N,2n}-1$,
 \[
 \log(1+R)\ \le\ \frac{2}{1-e^{-c\tau}}\Big[\Big(\frac{1+q}{1-q}\Big)^{2}-1\Big]
 +\log\frac{\sigma(\tau\gamma/2)^4\,\sigma(2\pi^2\tau/\gamma)^2}{\sigma(\tau\gamma)^2\,\sigma(4\pi^2\tau/\gamma)}
 +\frac{4\tau N^3e^{-u}}{1-e^{-3u}} .
 \]
 The middle term does not depend on $N$; the last decreases in $N$ for $N\ge18\gamma/\pi^2$ and tends to zero.
-Hence for every $\gamma>0$ there are $\tau$ and $N_0$ such that Hypothesis~\ref{h:ratio} holds for this
-theory along the refinement $N\ge N_0$. At $\gamma=2\pi$, $\tau=2$ and $N\ge96$, $R<1/20$, and
-Proposition~\ref{p:ratio} gives a gap of the box greater than $1.84/L$ uniformly in the mesh.
+Hence for every $\gamma>0$ one can choose a positive integer $\tau$ and then $N_0$ so that Hypothesis~\ref{h:ratio} holds for this
+theory along the refinement $N\ge N_0$. At $\gamma=2\pi$, $\tau=2$ and $N\ge96$,
+$R<0.0228231$, giving a gap greater than $2.236/L$ uniformly in the mesh.
 \end{proposition}
 \begin{proof}
 With $V=N^2n$, Poisson summation on each plaquette followed by integration over the link angles gives
@@ -3032,13 +3054,26 @@ $\omega(p)=2\operatorname{arsinh}|s(p)|$, times the middle factor of the stateme
 fluxes, after Poisson duality of the electric factors). The photon product is bounded as in
 Proposition~\ref{p:freeratio}, with $\sqrt2$ in place of $\sqrt3$ and one polarisation, and
 $2\log(1+E)\le4\tau N^3e^{-u}/(1-e^{-3u})$ because $k^2-1\ge3(k-1)$ for integers $k\ge1$.
-For the numerical example count momenta in square shells. At most $8k$ signed momenta have maximum
-coordinate modulus $k\ge1$, counting a Nyquist coordinate only once. Since $n\omega(p)\ge c\tau k$,
-the logarithm of the photon factor is at most $16x/(1-x)^3$, $x=e^{-c\tau}$, by summing
-$16kx^k/(1-x)$. At $\gamma=2\pi$, $\tau=2$, one has $x<1/640$ and $v=e^{-2\pi}<1/530$.
-The flux factor is at most $(1+2v/(1-v^3))^6$ and the monopole term is at most
-$8\cdot96^3v^4/(1-v^{12})$. Together these give $1+R<21/20$. Since $\cosh(3.68)<20$,
-Proposition~\ref{p:ratio} gives the stated gap. Rational outward bounds are in Supplement~S16.
+For the numerical example write $k$ for the maximum absolute coordinate of a reduced momentum.
+There are at most $8k$ modes in shell $k$. For $k=1$, $n\omega\ge4N\operatorname{arsinh}(\sin(\pi/N))>12$:
+both $\sin z$ and $\operatorname{arsinh}z$ are at least $z-z^3/6$ for $0\le z\le1/30$, and
+$\pi/N<1/30$. For $k\ge2$, $n\omega\ge c\tau k$. Put $x=1/640$ and $v=1/535$, upper bounds on
+$e^{-c\tau}$ and $e^{-2\pi}$. Since $e^{12}>160000$, summing
+$\log((1+y)/(1-y))\le 2y/(1-y)$ over the two parts gives a photon logarithm at most
+\[
+ h=\frac{16}{159999}+\frac{16x^2(2-x)}{(1-x)^3}.
+\]
+For the charges put $s=\sum_{j\ne0}e^{-uj^2}$. A nonzero neutral charge occupies at least two
+sites, so its total relative weight is at most
+$(1+s)^V-1-Vs\le (Vs)^2 e^{Vs}/2$. The monotonicity above gives
+$Vs\le w=4\cdot96^3 v^4/(1-v^{12})<1$. Counting the two numerator periods and using the
+zero-charge lower bound in the denominator gives
+\[
+ R\le\frac{(1+2v/(1-v^3))^6}{1-h-w^2/(1-w)}-1<0.0228231 .
+\]
+Supplement~S16 checks the positive denominator and that the rational upper bound times
+$\cosh(4.472)$ is less than one. Proposition~\ref{p:ratio} at $t=2L$ gives the claimed gap.
+The earlier $1.84/L$ certificate and its scalar Lean checks remain in the supplement.
 For the transfer interpretation, the temporal Villain kernel has positive Fourier coefficients
 proportional to $\exp[-j^2/(2\beta)]$. The two spatial half-weights and integration over gauge
 transformations give a positive transfer on the invariant subspace with an everywhere-positive
@@ -3046,12 +3081,31 @@ continuous kernel. Its top eigenvalue is simple. Integrating around the circle g
 up to a factor exponential in the number of time slices, which cancels in the partition ratio.
 \end{proof}
 
-At fixed $\gamma$ the monopole fugacity vanishes along the refinement, and the limit in the box is compact free
-Maxwell theory with its flux sectors. Much more is known about this model: confinement for all couplings in
-infinite volume, at fixed lattice spacing, was proved by G\"opfert and Mack~\cite{GM82} through duality and a
-rigorous block-spin calculation. The proposition is far weaker physically. Its interest is that it verifies
-Hypothesis~\ref{h:ratio} along a refinement in a compact theory with topological sectors in more than one
-space dimension; the certified gap, $1.84/L$ at $\gamma=2\pi$, is below the limiting lowest flux energy $\pi/L$.
+\emph{What survives in the box.} With a unique vacuum, the ratios at all positive integer periods determine the fixed-box excitation energies with multiplicity. In units of $1/L$, let $h_{N,i}=L(E_{N,i}-E_{N,0})$ and
+$A_N(t)=\sum_i e^{-t h_{N,i}}$, including the unique vacuum. For each positive integer $t$ the
+preceding charge sandwich at $n=tN,2tN$ gives
+$\Gamma_N(t)=A_N(t)^2/A_N(2t)\to A(t)^2/A(2t)$, where
+\[
+ A(t)=\sigma(t\gamma/2)^2\,\sigma(2\pi^2t/\gamma)
+       \prod_{p\in\Z^2\setminus\{0\}}(1-e^{-2\pi t|p|})^{-1}.
+\]
+Indeed $tN\omega(p)\to 2\pi t|p|$ at each fixed momentum, the square-shell bound dominates the
+logarithm of the photon product by a summable series, and the flux factors are independent of $N$.
+The normalization follows by iterating $\log A_N(t)=\tfrac12\log\Gamma_N(t)+\tfrac12\log A_N(2t)$.
+After $J$ iterations the remainder lies between zero and $2^{-J}\log\Gamma_N(t)$, since
+$1\le A_N(2^Jt)\le A_N(t)\le\Gamma_N(t)$. The same identity for $A$ gives $A_N(t)\to A(t)$.
+
+The finite measures $\sum_i e^{-h_{N,i}}\delta_{\exp(-h_{N,i})}$ on $[0,1]$ therefore converge
+weakly by convergence of all integer moments and polynomial approximation. On bounded energy
+intervals with endpoints off the limiting spectrum one can undo the positive weight. The resulting
+integer counts eventually agree, including on intervals containing the vacuum when the lower
+endpoint is taken below zero. The lowest excitation tends to
+$L^{-1}\min(\gamma/2,2\pi^2/\gamma)$. At $\gamma=2\pi$ the four unit electric fluxes and the
+two unit magnetic fluxes give six excitations tending to $\pi/L$. These are fixed-box spectral
+statements. Identification of field correlations would also require observable insertions.
+G\"opfert and Mack~\cite{GM82} establish confinement of static quarks for the three-dimensional
+Villain lattice action at every coupling and study a continuum scaling holding the Debye mass fixed.
+Here the scaling holds $\gamma=e^2L$ fixed.
 
 The form required by Proposition~\ref{p:chain} is a one-step chain with a self-adjoint transfer operator. A
 renormalisation group for the partition function does not produce that: it produces an effective action that is a
@@ -3139,17 +3193,18 @@ one-sided form uses only the upper bound at $n_0$ and $E\ge0$ at $2n_0$. Then Pr
 Proposition~\ref{p:villain} is an instance of the one-sided form: there $Z_0$ is the photon and flux factor,
 $1\le Z/Z_0\le1+E$, and $2\log(1+E)$ is at most the monopole term. The proposition asks for no structure
 (no chain, compact spin space, self-adjointness or locality), only for a remainder that is small per unit of
-time relative to a reference that satisfies Hypothesis~\ref{h:ratio}. For quantum electrodynamics in three
-dimensions such a stability bound has been proved on a torus of unit volume, uniformly in the lattice spacing,
-with constants that are not stated in the overview we read~\cite{Di22}; there the small-field remainders are
-bounded, in a norm on the coefficients of their expansion in the fermion fields and for small gauge fields, by a
-power of the running coupling times an exponentially decaying factor, which is the form needed here but not yet a
-bound on the partition function per unit of time. The gauge there is a hierarchical axial gauge. Using it here would require the bound on two tori with time periods $t$
-and $2t$, the same spatial box and the same bare action, a remainder small per unit of time, an interpretation of
-the gauge-fixed partition function as a trace, and a reference with the photon's constant modes treated. For
-$\SU(2)$ the free theory is not a suitable reference: in a small box the flat connections have dynamics of their
-own~\cite{Lu83}, and the reference must include an effective Hamiltonian for them. None of this is supplied
-here.
+time relative to a reference that satisfies Hypothesis~\ref{h:ratio}. Fitting $c$ to just the two periods gives no independent control.
+Indeed, for $d_j=\log(Z(j)/Z_0(j))$, the best maximum error per step equals
+$\inf_c\max_{j=n,2n}|d_j/j-c|=|2d_n-d_{2n}|/(4n)$, half the distance between the two values of $d_j/j$.
+A useful estimate must control the remainder from the action or from a comparison that is known separately.
+
+For three-dimensional QED, Dimock obtains
+$Z(N,e)/Z(N,0)=1+O(e_K^{1/4-8\epsilon})$ on the unit cubic torus, uniformly in the cutoff at
+small coupling~\cite[\S4.3, Eq.~(524)]{Di21}. The overview is~\cite{Di22}. Section~4.1 imposes a constraint on the averaged winding
+lines of a real-valued gauge field. To apply Proposition~\ref{p:stability} one needs the physical
+trace on both a torus and its time-doubled partner, with one bare action, including the global modes
+removed by that constraint. For a small $\SU(2)$ box the flat connections have dynamics of their
+own~\cite{Lu83}. A comparison with its physical trace needs an effective Hamiltonian for those modes.
 
 For $\SU(2)$ in $2+1$ dimensions the large fields can be removed from the problem. There the coupling has the
 dimension of a mass, and in a box of side $L$ with $\gamma=g^2L$ fixed the lattice coupling is $\beta=4N/\gamma$
@@ -3166,7 +3221,7 @@ P(s_p\ge\eta)\le e^{-\beta\eta/2}\,e^{24c}\Bigl[\tfrac2\pi\bigl(\tfrac{\rho^3}3-
 Along the refinement $\beta=4N/\gamma$ on the tori $N\times N\times n$ and $N\times N\times2n$ with $n=\tau N$, the
 probabilities $p_n,p_{2n}$ that some plaquette has $s_p\ge\eta$ decay faster than every power of $N$
 for fixed $\eta>0$. For $\eta_N=K\gamma\log N/N$ they are $O(N^{15/2-2K})$, and also $O(N^{3-4\alpha K})$ for
-every $\alpha<1/2$; they tend to zero when $K>3/2$. With $Z^{\rm sm}$ the partition function restricted to
+every fixed $0<\alpha<1/2$. For $K>3/2$ one can choose $3/(4K)<\alpha<1/2$, giving convergence to zero. With $Z^{\rm sm}$ the partition function restricted to
 $\{s_p<\eta$ for all $p\}$,
 \[
 \frac{Z(n)^2}{Z(2n)}=\frac{Z^{\rm sm}(n)^2}{Z^{\rm sm}(2n)}\cdot\frac{1-p_{2n}}{(1-p_n)^2}.
@@ -3187,8 +3242,8 @@ permutation of sites, and the closed cube is a closed block of side $2$ whose sh
 $V/2$ plaquettes of the same orientation in alternate planes, each reached from two cubes, so
 $\langle\prod_tf^{(t)}\rangle\le e^{-\beta\eta V/2}/Z$. If every link is within distance $\rho$ of the identity,
 $s_p\le8\rho^2$, and the Haar measure of such a link is at least $\tfrac2\pi(\rho^3/3-\rho^5/15)$, which gives
-$Z\ge v^{3V}e^{-24V\beta\rho^2}$. The union over $3\tau N^3$ and $6\tau N^3$ plaquettes and the identity, which is
-$Z^{\rm sm}=Z(1-p)$, complete the upper estimates and the ratio identity.
+$Z\ge v^{3V}e^{-24V\beta\rho^2}$. The union over $3\tau N^3$ and $6\tau N^3$ plaquettes and the identity
+$Z^{\rm sm}=Z(1-p)$ give the first upper estimate and the ratio identity.
 The rate $N^{3-4\alpha K}$ uses a two-coupling bound instead of the entropy bound. In axial gauge the
 nonseam mixed plaquettes of each transverse edge are successive ratios of its layer variables, independent Haar
 given the bottom slice; seam plaquettes along a spanning tree of the bottom slice determine the seam links one
@@ -3214,8 +3269,12 @@ So for $\SU(2)$ in $2+1$ dimensions, Hypothesis~\ref{h:ratio} is a statement abo
 coupled, super-renormalizable theory near the flat connections of the torus. By Proposition~\ref{p:stability} it
 would follow from a comparison with a reference made of the Gaussian fluctuations around the flat connections and
 an effective dynamics of the flat connections themselves, with a remainder small per unit of time. That comparison
-is not attempted here. In $3+1$ dimensions at matched coupling $\beta$ grows only like $\log N$, and the same
-argument gives no bound below one. The chessboard estimate is used as cited; the encoding in the proof reduces the link
+is open. In $3+1$ dimensions the distinction between one plaquette and the entire box is decisive.
+On even fixed-aspect tori with $\beta_N/\log N\to 11/(3\pi^2)$, a plaquette of nonpositive trace
+occurs somewhere with probability tending to one. Yet with probability tending to one each connected
+cluster of such plaquettes has physical diameter $O(a)$. The separate bounds on occurrence and
+cluster size, and the connectivity convention, are given in Supplement~S17. They leave open the
+effect of those clusters on renormalised observables. The chessboard estimate is used as cited; the encoding in the proof reduces the link
 variables to the site setting of~\cite{Bis06}.
 
 \emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
@@ -3253,8 +3312,10 @@ outputs are kept.
 Pr\'ekopa--Leindler theorems, including inequalities for log concave functions, and with an application to
 the diffusion equation}, J. Funct. Anal. \textbf{22} (1976), 366--389. Cited for the weighted inequality on
 $\R^n$, for Pr\'ekopa's theorem and for the log-concavity of ground states; not reread for this paper.
+\bibitem{Di21} J.~Dimock, \emph{Ultraviolet stability for QED in d=3},
+\href{https://arxiv.org/abs/2009.01156v2}{arXiv:2009.01156v2} (2021), \S\S4.1, 4.3.
 \bibitem{Di22} J.~Dimock, \emph{Stability for QED in d=3: an overview}, arXiv:2204.07201 (2022); full proofs in
-arXiv:2009.01156 and the papers cited there (the overview was read, the proofs were not).
+the article~\cite{Di21} and the works cited there.
 \bibitem{DLMF} \emph{NIST Digital Library of Mathematical Functions}, \S10.29, \url{https://dlmf.nist.gov/10.29}.
 \bibitem{Bis06} M.~Biskup, \emph{Reflection positivity and phase transitions in lattice spin models},
 arXiv:math-ph/0610025 (2006), Thm.~5.2.
@@ -3263,8 +3324,7 @@ arXiv:math-ph/0610025 (2006), Thm.~5.2.
 positivity. I. General theory and long range lattice models}, Commun.\ Math.\ Phys.\ 62 (1978) 1--34 (cited for the
 chessboard estimate; not reread).
 \bibitem{GM82} M.~G\"opfert and G.~Mack, \emph{Proof of confinement of static quarks in $3$-dimensional $\U(1)$ lattice
-gauge theory for all values of the coupling constant}, Commun.\ Math.\ Phys.\ 82 (1982) 545--606 (cited for its
-result; not reread).
+gauge theory for all values of the coupling constant}, Commun.\ Math.\ Phys.\ 82 (1982) 545--606. See the abstract and introduction for the scaling at fixed Debye mass.
 \bibitem{GOVW09} N.~Grunewald, F.~Otto, C.~Villani and M.~G.~Westdickenberg, \emph{A two-scale approach to
 logarithmic Sobolev inequalities and the hydrodynamic limit}, Ann. Inst. H. Poincar\'e Probab. Stat.
 \textbf{45} (2009), 302--351. Read: Sections 2.1, 2.2 and 3 (the criterion and its proof).
@@ -3292,11 +3352,17 @@ by its own account generated by language models and not yet verified by its main
 of the main theorem and its corollaries, the lemma on the effective action on two tori, and parts of four sections.
 \bibitem{OAI} OpenAI, Lean formalisation of a construction of continuum Yang--Mills theory, submitted
 28 October 2026, repository \texttt{yang-mills-group/OpenAI-YM-20261028} (GitHub). Cited through~\cite{YMG}; of the
-sources only the README, the two declarations named in Section~\ref{s:ext} and the proof of the first were read, and nothing was built.
+sources only the README, the two declarations named in Section~\ref{s:ext} and the proof of the first were read for the original comparison. The external development was not rebuilt for this edition.
 \bibitem{OS78} K.~Osterwalder and E.~Seiler, \emph{Gauge field theories on a lattice}, Ann. Physics
 \textbf{110} (1978), 440--471. Cited for the lattice framework; not reread for this paper.
 \bibitem{PS26} J.~Piazza and H.~Shen, \emph{Log-Sobolev inequality for 2D $\mathrm{SU}(N)$ lattice gauge theory at
 all couplings}, preprint, arXiv:2610.35286 (26 October 2026). Read in full; not peer reviewed as far as we know.
+\bibitem{BB26} D.~Bhattacharjee et al., \emph{Lattice Yang--Mills at weak coupling},
+\href{https://doi.org/10.20944/preprints202611.1282.v2}{version 2} (20 November 2026),
+Lemma~14 and Proposition~4. The \href{https://www.preprints.org/manuscript/202611.1282/v3}{26 November version}
+is a separate revision.
+\bibitem{Committee} M.~R.~Douglas, D.~J.~Gross, A.~Jaffe, I.~R.~Klebanov and N.~Nekrasov,
+\href{https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf}{Fourth statement of the shepherding committee}, 25 November 2026.
 \bibitem{YMG} Yang--Mills group, \emph{Validation of the OpenAI Yang--Mills construction}, release of
 10 November 2026, \url{https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf}. Read:
 p.~1, Part~I \S\S1--2 (requirements; what the construction provides), the paragraph on the independent

@@ -253,4 +253,4 @@ The algebra of Proposition F.12 (large fields in 2+1 dimensions): the identity b
 | `LargeField.ratio_bounds` | `539319c2786b66ec60caa758eedb80ee1342f05abe0f159422984ed5d30cc287` | exit 0 | exit 1 |
 | `LargeField.eight_rho` | `fcc814fab940de94e62f424fe06e6d8383ea488a4354e51f0b253f5630ba4d17` | exit 0 | exit 1 |
 
-Totals across S7 are seventeen proof files, 128 declarations and 69 statement pins.
+The seventeen proof files listed in Appendix C contain 129 theorem or lemma declarations. All 69 distinct statement digests in this inventory match their deposited sources. The count excludes auxiliary copies and the Lake configuration.
