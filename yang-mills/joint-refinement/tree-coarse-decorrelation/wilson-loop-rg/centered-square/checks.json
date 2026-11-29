@@ -1,0 +1,277 @@
+{
+  "scope": "Fixed-regulator Wilson arguments are manuscript mathematics. Scalar Lean lemmas and bounded controls cover the claims specified in the notes. The interacting UV-first lower bound is open.",
+  "sources": {
+    "external_rg_commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+    "external_blobs": {
+      "main.txt": "d1075ef7e8036afefe237e1d6db302ab167bf6a4",
+      "infinite.txt": "1f90d3340e607eba274b7e6bc28db0ae940a8c74",
+      "supp.txt": "c6f0aa396fb7c30b366d83d6322c921ab44b9dbe",
+      "pair-nonvanish.md": "17ee41995c3792336a43b60b2003783afbd42fbf"
+    },
+    "z4_audit_commit": "4a5583b253480822beda8be2dbcd7d52cabb2c1d",
+    "pr46_base": "cefae791e5a09613e2b072b9a68561a584f1b376",
+    "a4_interface_commit": "7ba05d171f6005f27c3c71cff1648addc669b46a",
+    "b4_review_commit": "df2a84990cbfdfe8e107c116848dc8a64aa64e84",
+    "external_rg_induction_independently_reproduced": false
+  },
+  "pcp_execution": "Director, hosted Python PCP OS coordinator, child supervisor and same-family model worker. Challenge responses are advisory. Their scope and corrections are in each disposition.",
+  "method_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+  "worker_readbacks": {
+    "normelectric": {
+      "disposition": "The inverse transfer is interpreted as a quadratic form. Spectator kernels and the gauge-projector trace weight are retained.",
+      "worker_response": "The lower bound survives at fixed finite \\(\\beta>0\\), uniformly in volume and period for the stated distinct-link loop. I find no fatal error. The first step needing justification is the inverse: interpret the identity as a Gram form using \\(T^{-1/2}\\). At finite volume, \\(W\\) is boundedly invertible and \\(T=(WK^{1/2})(WK^{1/2})^*\\). The Bessel estimate puts \\(FKWf\\) in the domain of \\(K^{-1/2}\\), giving the claimed form.\n\nThe kernel comparison is pointwise. Haar gauge averaging preserves the nonnegative trace weight, including the projected identity at \\(M=1\\), where the weight is a measure. Haar-normalized convolution has \\(r_0=1\\). The DLR tilt costs at most \\(e^{-12\\beta}\\), and Haar variance of the normalized defining trace is \\(1/4\\). With weights \\(\\lambda_l^M|F_{lm}|^2/(ZC_0)\\), the ratio is \\(\\lambda_l/\\lambda_m\\); convexity of \\(x^{-j}\\) gives the stated direction for \\(j\\ge0\\). No limit exchange is needed.\n\nA discriminating control is the \\(M=1\\) trace with the gauge projector explicit. To retain more UV information, use the actual centered Gram kernel in that trace comparison before taking a uniform supremum. The fixed-\\(\\beta\\) estimate alone gives no continuum scaling bound.",
+      "candidate_sha256": "ce55ed1d7ba4093e7000fed90c4ac60cab596a249c9bb10c4e581b6454e58972",
+      "response_sha256": "15ccc8d67863c7efcad7c3ed86dddafe1f48f977f873bc4dd185a94cfdea5c16",
+      "coordinator_receipt_sha256": "01ae66caa2839b50843d68ae6191b364e34dae8231329609b7dcdc779ffb103f",
+      "child_receipt_sha256": "f322ed7f2c8424f30288d074f56ca26626115c155e81b49f1d4dc81d775011a6",
+      "coordinator_register": "0c9e52f05c3ff10eefa2e22f946101686bf32f7b62121a4d6f49fdc4833918df",
+      "child_register": "91fd18bff11e00eef920df276eb54c2f2e3f8f601c3b85dde071c9ff2f55620d",
+      "exited_and_read_back": true
+    },
+    "normsquare": {
+      "disposition": "Used the separated contraction with three Pauli colors only in the trivial-connection quadratic comparison.",
+      "worker_response": "The stated \\(g^4\\) coefficient survives for the normalized fundamental trace, with \\(\\tau>0\\) the distance between the loops. The quadratic trace is \\(-g^2|X|^2/2\\) because \\(\\tfrac12\\operatorname{tr}(\\sigma^a\\sigma^b)=\\delta^{ab}\\) makes the traced second-order integrand symmetric, so path ordering gives the factor \\(1/2\\). The closed-loop current is conserved, so longitudinal propagator terms drop out. Time reflection preserves the spatial current. Wick contraction gives \\(2\\cdot3\\,d^2/4\\), and the four parallel side pairs give the stated integral and bound. At \\(\\tau=R\\), the bound is \\(1/(24\\pi^4)\\).\n\nThe first open step is identifying this coefficient with the leading term of a matched continuum vacuum covariance. At fixed regulator, multiplicative counterterms \\(1+O(g^2)\\) leave the connected \\(g^4\\) term unchanged. Its cutoff limit is finite at fixed positive \\(R,\\tau\\), although the unregularized single-loop flux has UV-divergent variance. Taking the coefficient before removing the cutoff does not establish a weak-coupling remainder after cutoff removal.\n\nA discriminating control is a reflection-positive lattice calculation with matched coupling and loop normalization at fixed physical \\(R,\\tau\\). Test whether the continuum-extrapolated connected covariance divided by \\(g_{\\rm ren}^4\\) approaches \\(3d^2/2\\) at weak coupling. Reflection positivity alone gives nonnegativity and leaves the coefficient undetermined.",
+      "candidate_sha256": "a9d5397f66a169c6415709537c8fc87c4a5ea3d407f87f4f989b9b87b93f91b6",
+      "response_sha256": "5c73c9a9d82656c799e790487087f1a07309fe40606a8f4b4c2ad96339b0180a",
+      "coordinator_receipt_sha256": "43d79729f1cc24bc6471ac23b0dad76ef1baf9cdb25c1d44a8876384c308908e",
+      "child_receipt_sha256": "1ec9052d24bb3cde9d37e356374dadcfd13a5b66b7e37cadda44aeece90bac15",
+      "coordinator_register": "09136b2789e88b9ee5f64dc5a7a20ceccfc5c102623c75a1488d96739d818ec2",
+      "child_register": "4dbfb5385cd93f511ec260c6716758634bd708c2ed2dc3bfd3059fad61e29303",
+      "exited_and_read_back": true
+    },
+    "normother": {
+      "disposition": "The external statements allow a null centered state. Neither the torus one-point lower bound nor a nonzero uncentered pair settles its norm.",
+      "worker_response": "**What survives.** Reflection positivity gives a nonnegative centered mirror covariance. A positive spectral shift can propagate spectral weight already present in the centered, gauge-invariant loop state. The fourth-order witness rules out the stated scalar Gaussian model within its scope.\n\n**First error.** A lower bound on \\(|\\langle W\\rangle|\\) gives no lower bound on the centered norm. The flat \\(SU(2)\\) configuration has \\(W=\\tfrac12\\operatorname{tr}U=1\\) on every loop and zero centered covariance. This is a counterexample to the inference from the mean and positivity alone. The coincident identity \\(W^2=(1+\\chi_1)/4\\) gives no separated mirror bound after centering. A threshold depending on \\(T/u\\) also gives no uniform estimate along the volume subsequence without control of that ratio.\n\n**Discriminating control.** After the UV limit at each volume, keep the loop and its mirror separation fixed in physical units. Find a centered gauge-invariant probe with reflection-positive norm at most one and absolute reflection-positive overlap with the loop at least \\(\\epsilon>0\\) eventually along the subsequence. Cauchy–Schwarz then gives a mirror covariance of at least \\(\\epsilon^2\\). Establishing such an overlap, or an equivalent lower bound, remains open on the supplied evidence.",
+      "candidate_sha256": "05fff4c91626778a8760bd6d85b1b2b49a4cc7f571c1f1a84941280e59d1f4e9",
+      "response_sha256": "3f8a185eae24fcf689486968ce7571d6e4493fd14497072dee6fd8094d67e525",
+      "coordinator_receipt_sha256": "dd94de5c0de86c09bc7b9536c3a283ed4e5d9f6b61dbecb15b92e4c03235c766",
+      "child_receipt_sha256": "9010b931609bf976e6984700053c5481ad72225164d888df64ad65e2e903e043",
+      "coordinator_register": "6749a0af7d4c4ed59d85e9c7770d42c3442466f206cc15cbff8b38db114c2585",
+      "child_register": "22914140aa7ff40a94693a47eaa1aa9872362720bc4b49df41d9f533299d3993",
+      "exited_and_read_back": true
+    },
+    "normphoton": {
+      "disposition": "Checked the free periodic momentum cube, return kernel and both limits. The abelian comparison does not control nonabelian flat sectors.",
+      "worker_response": "The bound survives for integer \\(m\\ge1\\), \\(N\\ge8m\\), and \\(0\\le j\\le N\\), with unit link current and the stated free propagator. Each momentum interval has length \\(N/(4m)\\) in mode indices and contains at least \\(N/(8m)\\) integers. Each nonzero current component contributes at least \\(4m^2/\\pi^2\\). Keeping the forward exponential and using the upper bound on \\(\\sinh\\eta\\) gives the stated \\(1/(256\\sqrt3\\,\\pi^3)\\) prefactor.\n\nThe closed current is lattice-transverse with the appropriate link phases, so gauge projection preserves its norm. The contractible square has zero winding and decouples from flat connections. The normalization is dimensionless: \\(aJ\\) tends to the physical line current, while \\(N^{-3}\\) and \\(1/(2\\sinh\\eta)\\) supply compensating powers of \\(a\\).\n\nFor fixed \\(0<\\tau<T\\), exponential decay controls the ultraviolet in the mesh limit. Taking \\(T\\to\\infty\\) afterward uses the physical current’s \\(O(|k|)\\) vanishing at small momentum. Coincident periodic times require separate ultraviolet analysis.\n\nThe first open hypothesis is a volume-uniform comparison between the actual Wilson observable and this quadratic covariance, with the observable and coupling specified. This bound alone supplies no such comparison. A discriminating control would track their ratio at fixed physical geometry and coupling across increasing volumes and decreasing mesh sizes.",
+      "candidate_sha256": "0ec6c4e7e7e7e83fac751a9425e74703fb059e40adbe282d9e59a571457a1bdf",
+      "response_sha256": "6d0fd2fa3516374406023ce107407f6ca2e5929faba6a66e953de64678d2e3b1",
+      "coordinator_receipt_sha256": "7d38126eaaf06e31c1e9275fc94ab346300423bc4dc9e2bc1ae5e1f6da3d7c93",
+      "child_receipt_sha256": "c1cac9f4f5d18b4c3646ab47d12819ec8780512a24c30eb7dab5108c62916ba7",
+      "coordinator_register": "da7572f044e6d01c955c69a3317506e714a3e6239b18373667214f5def48489e",
+      "child_register": "99a4543afe58beb7b26d7dd469fc8d948411375ad2f082c73ecbfdb26f512aca",
+      "exited_and_read_back": true
+    },
+    "normlocal": {
+      "disposition": "Conditioning on both seams gives an actual squared norm. Local events produce a lower test with their actual Wilson probabilities.",
+      "worker_response": "The first open hypothesis is that a positive conditional overlap on a physical shell gives a cutoff-uniform overlap in the centered vacuum Hilbert space. Conditional covariance has a second term, the covariance of conditional means, which can cancel the averaged local overlap. Exact reflection positivity gives a squared norm, but gives no uniform lower bound on it.\n\nFor a gauge-invariant, vacuum-centered square with a specified normalization, let \\(\\psi\\) be its state in the physical transfer-matrix Hilbert space. At physical separation \\(t\\), the reflected correlator is \\(C(t)=\\|e^{-tH/2}\\psi\\|^2\\), with vacuum energy subtracted. A concrete test is a positive lower bound on \\(\\|\\mathbf1_{(0,E]}(H)\\psi\\|^2\\) for fixed physical \\(E\\), surviving the UV limit first and then the volume limit. This gives \\(C(t)\\ge e^{-tE}\\|\\mathbf1_{(0,E]}(H)\\psi\\|^2\\) without a mass gap.\n\nThe discriminating control is to track spectral weight near both endpoints. If bounded-energy weight vanishes and \\(C(t_0)\\) stays uniformly bounded for some \\(0<t_0<t\\), the high-energy tail cannot sustain \\(C(t)\\). Conversely, positive-energy weight can collapse into a zero-energy atom in the limits. Decay requires excluding that atom in the limiting centered spectral measure.",
+      "candidate_sha256": "3e1c7e46bf2102050c06c307c69a8b516d65e5e6bff6c3bec480c9c6ca3b6ac0",
+      "response_sha256": "5e9cdfa0596e9704a0466425e53bdad2b1727a48d811132b97a824521772e88f",
+      "coordinator_receipt_sha256": "05cff794da3e13cfe10f914ea58d96734f998aa95c7f0273ba8f5e4ebb6a0b1e",
+      "child_receipt_sha256": "84fb928fed702256ba1587513f730f0625f0a206fdefefd618534546547a6ecb",
+      "coordinator_register": "28a0d0c0ff7d595eda539bb485be74595f44038d1d5b706a0e661db73c1c8095",
+      "child_register": "248cb7301e3b9b3e3268fed2ce8cf0d5249c1a2a9ddfbda95d6a4fd45135c4ab",
+      "exited_and_read_back": true
+    },
+    "normdrop": {
+      "disposition": "Used the tilted measure for the two separations, including possible endpoint atoms. Strict positive continuum drop remains an assumption.",
+      "worker_response": "The spectral bounds survive if \\(S\\) is a positive contraction on the physical, gauge-projected space, and \\(\\mu\\) is the positive centered measure tilted by the transfer over \\(R/2\\). The tilt gives the powers \\(1,3\\). One-point products cancel if the two offsets have identical one-point factors under a common renormalization. Jensen gives \\(C(2R)/C(R)\\ge[C(R)/B]^2\\), and subtraction gives the claimed upper bound. Outside the stated interval, \\(x(1-x^2)\\le2\\alpha\\), so the interior mass bound follows. Endpoint atoms are allowed by these inequalities, and the moment ratio alone gives no upper bound on the operator norm.\n\nThe quadratic coefficient checks out. The first open hypothesis is a positive lower bound for the **full** renormalized difference that survives UV removal at fixed volume and then the volume limit. A positive perturbative coefficient supplies no such bound without remainder control. At fixed cutoff, the Jensen bound follows if the shifted positive measure representing \\(C_{-1}\\) has mass at most \\(A\\) and the projected observable satisfies the stated DLR bound. The resulting estimate can vanish as \\(j\\sim R/\\epsilon\\) grows.\n\nDiscriminating control: check \\(\\Delta\\) and \\(C(R/2)\\) in a common normalization on the gauge-projected space, extrapolating cutoff at each fixed physical volume before increasing volume.",
+      "candidate_sha256": "717afd1a2d1f6ab53ae0805e773aa829f53d40de601cbcf24450af869de42e37",
+      "response_sha256": "ac0a8f9c53c8021022ad015262cd9fa0a35c21f38657cff879717eb3d4175d35",
+      "coordinator_receipt_sha256": "bbfc162a5c6c79b59a9b74875a753107fb078c38447778006256f0cf2d470055",
+      "child_receipt_sha256": "b92941187f0bdcface1f78d76ea4d6fcc26d554b449bd8176e44ff49e5784c8e",
+      "coordinator_register": "a954c3aeb47c5026a823336da0401636673180fb12134917805de081c3d1059c",
+      "child_register": "172ed135d84c41b893e79cf876afabbd7859b9b7cc6b5576acec91078ab547b4",
+      "exited_and_read_back": true
+    },
+    "normframe": {
+      "disposition": "The scalar response sums the two-point contractions and the signed fourth cumulant. A fixed-radius example gives exact cancellation.",
+      "worker_response": "The finite-cutoff identity survives. Common adjoint invariance gives zero vector means and \\(E[X_iY_j]=b_t\\delta_{ij}\\). The two cross pairings give \\(6b_t^2\\), and stationarity cancels the disconnected term in the uncentered drop.\n\nThe first invalid inference is that positive transported contraction implies a positive drop. Even strict decay in \\(b_t^2\\) is insufficient. For fixed \\(q\\), the spherical-axis chain with \\(0<\\lambda<1\\) has \\(b_t=|X|^2\\lambda^t/3\\) and \\(L_t=-6b_t^2\\) when the axes are compared in a common frame. An independent Haar transporter sets \\(b_t=0\\) while preserving the scalar covariance, which then lies entirely in \\(L_t\\).\n\nA discriminating control checks whether \\(L_{2R}-L_R<6(b_R^2-b_{2R}^2)\\) in the same connector convention. For strict positivity after cutoff removal, establish a positive liminf of the combined gap divided by \\(4|\\kappa|^2\\) along the intended limit. Separate convergence is unnecessary.\n\nWith \\(U=qI+i\\,u\\cdot\\sigma\\), the normalized Pauli trace gives a minus sign for each selected pair and \\(+u_a\\cdot(u_b\\times u_c)\\) for each triple in path order. For complex \\(\\kappa\\), \\(|\\kappa|^2\\) requires conjugating one renormalized factor. The bilinear quotient uses \\(\\kappa^2\\) and need not be real.",
+      "candidate_sha256": "8a74dd4d6d491ea40e768dc6a956c19f6b1dd0489e9c19c49b2dec4e1a12e5c2",
+      "response_sha256": "28eaf5babf1e8711cda3bd67121218c162fb32e196d02b89c3d430018378b1f2",
+      "coordinator_receipt_sha256": "e38fb5d13975b8715d161fd45bee846a4ed2f9727101e22a6bd2cded5808ec94",
+      "child_receipt_sha256": "aa510ec0919761e09afed2fbd9998eeabe90cd0c464a0c8c6e61ff3c103747df",
+      "coordinator_register": "c51c0d29f57962a6162341fe739068a4c368fff227ebd30c3f75c61be1c2974b",
+      "child_register": "e72f07ba882f44b146df9055f43fe225de0770e4b9d0c64bcc7a03d37b3ff362",
+      "exited_and_read_back": true
+    },
+    "normcircle": {
+      "disposition": "Separated the spectral inverse moment from the periodic negative-time covariance. Proved injectivity at positive beta and included both orientations of each thermal eigenvalue ratio.",
+      "worker_response": "The paired spectral formula and concavity bound hold for a positive self-adjoint transfer matrix on the gauge-invariant Hilbert space, with weights divided by \\(Z_M=\\operatorname{Tr}_{\\rm phys}T^M\\). Equal positive eigenvalues, including degeneracies, contribute a constant that cancels in the drop. Zero modes can contribute at contact and need separate treatment. Centering removes the thermal mean. Center symmetry restricts matrix elements only according to the observable’s center charge and the sectors included in the trace.\n\nThe DLR step requires \\(v\\) to lower-bound the averaged conditional variance of \\(Q\\) when the entrance link is resampled with the other slice fixed, since \\(2D_0=\\mathbb E[(Q_0-Q_1)^2]\\). The first actual error, if \\(C_{-1}\\) denotes the periodic correlator, is the inverse-moment bound. Periodicity gives \\(C_{-1}=C_1\\). Jensen needs a separate bound on \\(\\int x^{-1}d\\eta\\). With that bound, the stated finite-circle estimate and telescoping direction follow.\n\nA two-level control with eigenvalues \\(1,\\epsilon\\) and \\(Q=\\sigma_x\\) makes \\(C_1\\to0\\) while the inverse moment diverges for fixed \\(M\\ge3\\). A strictly positive renormalized UV drop requires convergence and a positive lower bound after renormalization along the physical-separation scaling.",
+      "candidate_sha256": "fe6e0468743fa5ca284de2e202e4641cb8a294d9517a539f96eeee8d7faf21fe",
+      "response_sha256": "d5a0e3aa7acdbf21d768d3b64860347a58dbf15e13166e95812ebb2dccb1a290",
+      "coordinator_receipt_sha256": "e9a36030f52002201025fd65bca19758ac5074c6b4b46892c768839a18ddacdd",
+      "child_receipt_sha256": "3b8162a9338dcecbee9f9044d457d0e3c276bf23d67ead71befc2efd606d7dbb",
+      "coordinator_register": "0e22584fdcfacff451ac78378255ab20772fdffd4b3a5d2a1423ec72008fabff",
+      "child_register": "1cdb751c756c427a59ff1f58db348f8560cb059899e72a41fcbb9d0a403d6d9a",
+      "exited_and_read_back": true
+    }
+  },
+  "lean": {
+    "compiler": "Lean 4.19.0 and Mathlib",
+    "checker": "yang-mills/g4/site/check_site.py",
+    "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+    "source_sha256": "ff22bf407e5b3b1d30bf0f2cc0973ea6c9322ec93bb8dc09a38d1ae3f0919fce",
+    "mutations_sha256": "7e75ec583dcb20d71508d59973e7f8e584de512f41846ca92cbaf73448934686",
+    "supervisor_register": "36e030b5b5200708a1b74aecc276393238c4ddefe5ae0f979b351453497c67d1",
+    "child_register": "dbeecfc557d0f9916ea9bead0a9214dbe145ed4faafdcf881421bac556ef370d",
+    "supervisor_receipt_sha256": "ebb72bab1e70f40ac1f1b050fcfd31908d488c10dd6d7db0ec0cdad6429d7e04",
+    "child_receipt_sha256": "23d0836dceb3c5948d80042c2156a085d92689f67e8e62a6ef90ce2d780fbcbf",
+    "positive_log": "'Millennium.G4.CenteredSquare.commonCenter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.CenteredSquare.dropFloor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.CenteredSquare.wickDrop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.CenteredSquare.middleWeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.CenteredSquare.radialFloor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "runs": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "log_sha256": "4f841d880b90dcf554785480801e383573163eeb7f0f5ad21d35bcfd97dcd229"
+      },
+      {
+        "label": "negative_wick",
+        "exit_code": 1,
+        "log_sha256": "ecd3fa8a1c4fb52c866f63a10939d391203abd340406322f75b3d54ce8f2bb49"
+      },
+      {
+        "label": "negative_window",
+        "exit_code": 1,
+        "log_sha256": "47f2669d2ddf71d4fcb53069e8bc42eeb65aea724c2ffcf13876408a7e8b87d3"
+      },
+      {
+        "label": "negative_loss",
+        "exit_code": 1,
+        "log_sha256": "ad35398183bfc8dc9c9ca2f5e59adc1a8b63770173c3171bee6c14ea7904a63f"
+      }
+    ]
+  },
+  "controls": {
+    "certify.py": {
+      "electric": [
+        {
+          "beta": "3196581051/1000000000",
+          "perimeter": 4,
+          "lag": 2,
+          "S_upper_below": "6207/500",
+          "covariance_above": "1e-42"
+        },
+        {
+          "beta": "3493705679/1000000000",
+          "perimeter": 8,
+          "lag": 4,
+          "S_upper_below": "3279/250",
+          "covariance_above": "1e-154"
+        }
+      ],
+      "photon_drop_over_g4": [
+        "2587/1000000",
+        "2591/1000000"
+      ],
+      "photon_ratio": [
+        "6391/500000",
+        "2563/200000"
+      ]
+    },
+    "finite_cycle.py": {
+      "period": 8,
+      "mean": "800533635178441067326029529421560263702310728598460356095/2097545157492007887335669772427446469785292622223021900289",
+      "inverse_moment": "8664694446699249171426974960988527220760395136514777404456743416250960522703303575758554647653082915441722672014979388687906304/629394729614998364416584109554406408470088974247615284813591405609289409110783386529599170038461689686472674414412467089350625",
+      "lag_zero": "1238120326518981937561070166838633262787773207369591775620590726551238900318942133104506747940109721664200902170624/4399695687718172171815543290213474073186046532074296357478312808019508026146678514310316048814481503524516658283521",
+      "lag_two": "586619629904944557782289454198352509854731231793114726010868320337739202999020682253985255114190946680079155200/4399695687718172171815543290213474073186046532074296357478312808019508026146678514310316048814481503524516658283521",
+      "lag_four": "557429803906596912348647899682829353494000669383540980698572652688942583359738370597916553752982353679155200/4399695687718172171815543290213474073186046532074296357478312808019508026146678514310316048814481503524516658283521",
+      "local_event_lower": "10036931835269009480448325314281316475246851349879330411449942234445165484086713079668484352010076449715129697930681217089484558860626900799756078397210828416544128561697140999344880688389788167139765644401049600000000/289572187286789932962115594044826236037500770267071450980385384070319910974274969963925081646809079958227007680672997381850134057246858115712779562271055178391619243211261798503839829347244382820981302021022920040772682169",
+      "vanishing_norm_comparator": [
+        {
+          "fine_steps": 2,
+          "near": 0.0056530827,
+          "far_over_near": 0.1847907529
+        },
+        {
+          "fine_steps": 4,
+          "near": 0.0006457114,
+          "far_over_near": 0.2621480758
+        },
+        {
+          "fine_steps": 8,
+          "near": 9.63888e-05,
+          "far_over_near": 0.393413375
+        },
+        {
+          "fine_steps": 16,
+          "near": 2.31963e-05,
+          "far_over_near": 0.3857688524
+        },
+        {
+          "fine_steps": 32,
+          "near": 5.7133e-06,
+          "far_over_near": 0.379795766
+        }
+      ]
+    },
+    "signed_channel.py": {
+      "constant": {
+        "drop": "0",
+        "tensor_drop": "96/625",
+        "cumulant_drop": "-96/625",
+        "twirled_covariance": "0"
+      },
+      "variable": {
+        "drop": "25/1152",
+        "tensor_drop": "3991/10000",
+        "cumulant_drop": "-56213/180000",
+        "twirled_covariance": "25/384"
+      }
+    },
+    "photon.py": [
+      {
+        "m": 1,
+        "n": 8,
+        "near": 0.0687686019,
+        "far": 0.0110992811,
+        "wick_drop": 0.0069088899
+      },
+      {
+        "m": 2,
+        "n": 16,
+        "near": 0.0613337004,
+        "far": 0.006153777,
+        "wick_drop": 0.0055859307
+      },
+      {
+        "m": 4,
+        "n": 32,
+        "near": 0.0467371582,
+        "far": 0.004947108,
+        "wick_drop": 0.0032398321
+      },
+      {
+        "m": 2,
+        "n": 32,
+        "near": 0.061438618,
+        "far": 0.006217437,
+        "wick_drop": 0.0056040709
+      },
+      {
+        "m": 4,
+        "n": 64,
+        "near": 0.0468432284,
+        "far": 0.0050137712,
+        "wick_drop": 0.0032537252
+      },
+      {
+        "m": 8,
+        "n": 64,
+        "near": 0.0427544354,
+        "far": 0.0047247446,
+        "wick_drop": 0.0027084278
+      }
+    ]
+  },
+  "artifact_sha256": {
+    "CenteredSquare.lean": "ff22bf407e5b3b1d30bf0f2cc0973ea6c9322ec93bb8dc09a38d1ae3f0919fce",
+    "certify.py": "7d86e60eb28f29dab4a3394f13ba12da65f1ed2b3c4fdc05bc49a0bbd8c0bc59",
+    "finite_cycle.py": "d5637d7e3a24690551f11caad4b9ea8f3964d4ddf36e29768d09a026014f69c3",
+    "fixed-cutoff.md": "b8b4093f5ff03267c09f7b3e285309630717ff91912739f55ab9d53d07649b5a",
+    "mutations.json": "7e75ec583dcb20d71508d59973e7f8e584de512f41846ca92cbaf73448934686",
+    "photon.py": "75792648da751a3a09d49155cf4476c36ba3ff422d085782ae8ca37151b06268",
+    "quadratic.md": "9b1778161182440543034f4d739cf039649f55a512aedd3feee82153a3a9140c",
+    "README.md": "c2ab354b3c9ca31d8b2734aecca5ed3f3e3edbe18c5f165b0b8d918084a82a88",
+    "seam.md": "93c458d3ae254445b6f0d500a873cc2aa10f27446e47bf261933a96bd81d629b",
+    "signed_channel.py": "4617f7512305a273610e77663e1bf9587c1af7278d62b2dfe2fa945d6a15c993"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "label": "negative_wick",
+    "find": "91/2400 ≤",
+    "replace": "92/2400 ≤",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_window",
+    "find": "δ/2 ≤ inside",
+    "replace": "δ ≤ inside",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_loss",
+    "find": "δ + eEarly + eLate ≤ prediction",
+    "replace": "δ + eEarly ≤ prediction",
+    "diagnostic": "error:"
+  }
+]

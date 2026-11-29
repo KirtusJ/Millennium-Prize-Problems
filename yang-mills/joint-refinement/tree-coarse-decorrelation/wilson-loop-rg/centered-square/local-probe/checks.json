@@ -1,0 +1,596 @@
+{
+  "scope": "The Wilson inequalities hold at finite cutoff. The positive signed UV-first response in the four-dimensional isotropic measure is open. The cycle enclosures use a single spatial face.",
+  "pcp": "Hosted PCP OS Python, director -> coordinator -> child supervisor -> model. These are internal same-family challenges.",
+  "method_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+  "worker_readbacks": {
+    "g4poissonpatch": {
+      "disposition": "The threshold is three times the truncated per-color variance. Contact is centered at the cutoff. The constants and projection direction survived.",
+      "candidate_sha256": "64323cf694092da7fe808712df9524bf9d1349186eff679815ad7efec26fc578",
+      "response": "The continuum Gaussian benchmark survives if \\(v_L=\\operatorname{Var}(Y_a)\\) for one color of the unnormalized truncated predictor. If \\(3vL\\) means \\(3v\\cdot L\\), the first error is the threshold normalization. The chi-square calculation requires \\(3v_L\\).\n\nThe closed loop current is transverse, so gauge projection leaves it unchanged. With temporal separation \\(2\\tau=R\\), the four parallel-edge pairs give\n\\[\nv=\\pi^{-2}\\int_0^1\\!\\int_0^1\n\\frac{dx\\,dy}{[1+(x-y)^2][2+(x-y)^2]}\n\\ge (6\\pi^2)^{-1}.\n\\]\nThe low-frequency covariance integral is \\(1/(8\\pi^2L^2)\\). Above \\(1/L\\), the multiplier \\(1/(2|k|)\\le L/2\\). These give the stated tail constants and \\(e^2/v<1/30\\). Projection gives \\(\\rho^2\\ge1-e^2/v\\), and squaring the quadratic correlation gives the norm fraction \\(\\rho^4\\). At \\(s=3\\), the total retained fraction is at least \\((29/30)^2\\,36/(\\pi e^3)>1/2\\).\n\nThe remaining step is cutoff removal. At fixed \\(R\\) and \\(L=4R\\), the Fourier bounds control convergence of the smeared predictors. The positive-time Wick square needs its cutoff-dependent contact subtraction before taking the limit in the reflection-positive norm. A discriminating control is to check that the regulated positive-time and reflected one-color loops have cross-covariance tending to \\(v\\) at separation \\(2\\tau\\), while the standardized seam gate has probability \\(\\Pr(\\chi_3^2\\ge3)\\).",
+      "response_sha256": "ed51a8d7476f43cd3047aa4a722f0380802993ab4651c2097fd3dfed7f29107c",
+      "supervisor_register": "fbf7cb49d3d8eb9da3c446686d6d9f244c15ab89e8ba354ea7e3b3c04dd9060d",
+      "child_register": "a0ea5b1512d9b37f0b63be5e178d0ccbc97f3591588ba21aad8f4d4c06a331fe",
+      "supervisor_receipt_sha256": "b9a55cf036f8fe1a40ecfc16698765817c5d50ee160c0ac5a470fcf1c97207a0",
+      "child_receipt_sha256": "718b10cdc38e589cd01a1ccec6fcbf18bd4fc01497f50d65aabe6535bd6b5e2b",
+      "post_exit_readback": true
+    },
+    "g4poissonwilson": {
+      "disposition": "Both seams give the conditional square. Only the projected test uses one seam. The connectors enter the observable on that slice. Positivity of the Wilson response is open.",
+      "candidate_sha256": "e5b65251195ccfd2ba393a4a8a26c028c8914dd707dfa7ef84b024e0861cbb7b",
+      "response": "The bound survives if the observable on the reflected half is the reflection conjugate of \\(Q_\\tau\\), and the positive-lag norm is the corresponding centered correlator divided by \\(|\\kappa|^2\\). Given the full separating data \\(S\\), reflection and conditional independence give the squared \\(L^2\\) norm of \\(\\mathbb E[Q_\\tau-\\mathbb E Q_\\tau\\mid S]/\\kappa\\). Projecting onto \\(A-p\\) gives the stated bound for \\(0<p<1\\), provided \\(A\\) is \\(S\\)-measurable.\n\nThe first open step is the return seam. Independence given both seams generally disappears when the shared return seam is integrated out. If the norm has a bare connector insertion, the argument also needs an identity matching that insertion and its normalization to the conditional square.\n\nCommon-basepoint transport makes \\(B\\) gauge invariant by conjugation. Its fixed-mesh linearization around identity does not control the continuum threshold covariance. Even in a Gaussian model, a centered gauge-invariant quadratic \\(Q_\\tau\\) built from an independent flux has zero covariance with the threshold of \\(|Y|^2\\). Integer block geometry alone cannot exclude this.\n\nDiscriminating control: at fixed physical patch and lag, check conditional factorization with both seams and then with the entrance seam alone. Track \\(|h|\\) under mesh refinement with the same connector normalization.",
+      "response_sha256": "d48691131d4ea55c125707372064b01aef6196c0d5e9f2ef16abe5aaa30ecefd",
+      "supervisor_register": "edbbced071d6750591b8c7eb9769bb838981020b74934d9b17ff7710520e137c",
+      "child_register": "bb77cdc3f0d044d5970b0928041942db2b3fced24c4c6c6d7caf176cf129ebe8",
+      "supervisor_receipt_sha256": "74401ae7cbc1c2eaa24e54c9871fb34e7c7ebcec0a372a438104c6f84a0d1186",
+      "child_receipt_sha256": "d6136a4b39eab78f074aba8e10aa3763b96ba56c085936452837687d8a3b33e8",
+      "post_exit_readback": true
+    },
+    "g4poissongrid": {
+      "disposition": "Used the lattice prefactor a/(2 sinh eta), physical link current and periodic return. A single seam is not thermally sufficient.",
+      "candidate_sha256": "177c9a627b0783ac5214a2fb70f3ba7f2d6c8479e19be327092489cfdfd49d26",
+      "response": "The first error, if the displayed kernels are intended at nonzero lattice spacing, is the normalization. For the nearest-neighbor time action with physical time step \\(a\\), use \\(\\omega=\\eta/a\\) in the exponentials and \\(a/(2\\sinh\\eta)\\) as the prefactor. The prefactor cancels in the mixed/equal ratio, so the stated one-seam multiplier survives.\n\nA contractible closed contour has zero constant current and is transverse for the matching lattice divergence. Closure alone does not exclude winding or establish transversality for a mismatched discretization. Gauss projection removes longitudinal modes and leaves the second thermal seam relevant for transverse modes.\n\nFor fixed smooth compact weight, alias decay holds uniformly on the fundamental momentum zone. Removing the UV cutoff and taking infinite volume at fixed \\(L\\) still gives the truncated multiplier. Exact vacuum recovery requires removing the spatial truncation and taking the temporal vacuum limit. The separated Wick contraction can give a finite reflection-positive norm at positive separation after subtracting the divergent self-contraction.\n\nA discriminating control uses one transverse mode. For \\(0<\\tau<T/2\\), the thermal kernel satisfies\n\\[\nC(2\\tau)-C(\\tau)^2/C(0)\n=C(0)\\frac{\\sinh^2(\\tau\\omega)}{\\cosh^2(T\\omega/2)}>0.\n\\]\nThe gap vanishes in the vacuum limit.",
+      "response_sha256": "6cf0e6b3b1a4acd826166d7dcf0749267a14a766582887838c9cc0fbf2b4c201",
+      "supervisor_register": "01d4800ca2c6d574516707f32d506bdaee42fce7265b100fbed16ee35efa3348",
+      "child_register": "f7831a45ff6959f9770cf7c4c806a76cc4339cdaa338112385b5236d8613e8f7",
+      "supervisor_receipt_sha256": "2fde640f491238837bd29d0f78e9d95e46b809cd2df2c95cf52cff5f61a172dc",
+      "child_receipt_sha256": "d3654b56c756ee58d9f6848e410b42e05a37dd3f1f4cf340b14382287ce0f135",
+      "post_exit_readback": true
+    },
+    "g4poissoncenter": {
+      "disposition": "The periodic center flip erases the soft-amplitude response in the electric vacuum, while the sign projection survives. The layer-cake guarantee is cutoff dependent.",
+      "candidate_sha256": "6fb4f08240378fb33dcb240799fc6d423b5fa4405438243d57ddc5c6679979df",
+      "response": "The electric-vacuum argument survives. Each length-\\(m\\) horizontal side crosses one selected link, and the two sides acquire opposite signs, including across the periodic boundary since \\(2m\\mid N\\). Product Haar measure is invariant under the sign change. Based loop vectors flip together, while central connector signs cancel in the adjoint action. The gate is gauge invariant when the connectors transport all vectors to a common basepoint. Its centered indicator is orthogonal to \\(Q_j\\) by the stated electric conditional expectation.\n\nFor \\(Q=\\tfrac12\\operatorname{Tr}U\\), Haar gives \\(E|Q|=4/(3\\pi)\\) and \\(EQ^2=1/4\\). The sign fraction is \\(64/(9\\pi^2)\\) whenever the mirror norm is nonzero.\n\nThe finite-volume threshold bound also survives. With \\(p_z=P(Q_0>z)\\), layer cake and Jensen give \\(\\int_{-1}^1\\sqrt{p_z(1-p_z)}\\,dz\\le\\sqrt{1-(EQ_0)^2}\\). The joint partition refines both binary gates, so its squared projection dominates each separately.\n\nThe open hypothesis is uniform control for any isotropic limit. The bound requires connected \\(C_j\\), nonconstant \\(Q_0\\), and nonzero \\(\\kappa\\) for renormalization. It supplies no common threshold or uniform positive limit. A discriminating control is to track the optimized four-cell projection and the renormalized lower bound along the proposed isotropic scaling sequence.",
+      "response_sha256": "f69120188ad6f830f8bff7cac4f68914cccd91d43fae4340da25fac4584d03fe",
+      "supervisor_register": "4f2adf5c2d4947a50cd98ac5bd846591e6d1d55bc1ac0eb557bb80798174455f",
+      "child_register": "952127b9b3d8b28275924efce1231e664216c9a61b05337639ccc204c7af1c0d",
+      "supervisor_receipt_sha256": "8038bb84b6614c4298856c02bdb2828063d2d2785dc61128b092d337cf0dc5a9",
+      "child_receipt_sha256": "c6e43678f1ded732b941a4e1fecf889b3a6f5658d053fe3ad80fab30dd551799",
+      "post_exit_readback": true
+    },
+    "g4poissoncycle": {
+      "disposition": "The required trace-excess bound below 0.3 was checked at the specified couplings. The electric control, exact threshold and nonzero denominator tests were run.",
+      "candidate_sha256": "abbd7766c7481f715706f300db1c8fe922e78a1cff5ec0308b86533dfbf64a0e",
+      "response": "The comparator survives for a graph consisting of one four-edge cycle, with Haar gauge projection, \\(q=\\tfrac12\\operatorname{Tr}U\\), and electric link weight \\(e^{bq}\\). Gauge fixing leaves one holonomy up to conjugation. The normalized single-link character eigenvalue is \\(I_{n+1}(b)/I_1(b)\\), and four links give its fourth power. With \\(Z_s=\\int e^{sq}\\,dU\\), the \\(n=0\\) term is a unit rank-one projector, so \\(\\lambda_1\\ge1\\). The tail trace bound, normalized telescoping bound and finite pair-trace formula survive for \\(J\\ge0\\) and \\(1\\le h<M\\).\n\nThe first open hypothesis is \\(\\operatorname{Tr}T-1<0.3\\) at the coupling tested. It fails as a uniform claim in \\(b\\), since even \\(d_1\\to1\\). At fixed coupling satisfying the hypothesis, the uncentered error is bounded by \\(0.3^{M-h}+0.3^M\\), and centering requires separate mean bounds. The vacuum fraction lies in \\([0,1]\\) by Cauchy–Schwarz when its denominator is positive. An absolute correlator error controls the ratio only with a denominator bounded away from zero.\n\nA discriminating control is \\(s=0\\) with \\(b>0\\). The vacuum has \\(C_{2j}=d_1^{2j}/4\\) and \\(\\operatorname{Cov}(S_0,Q_j)=4d_1^j/(3\\pi)\\), testing Haar normalization, the four-link power and the separation convention.",
+      "response_sha256": "3c2a99282a61a794557fd6d586d27316197ebc0608b8ae06eeb1564b72a71204",
+      "supervisor_register": "155b54c2281e957f80b33c15e6857266b2e5e0c80a7449f52e241c58a2bd773c",
+      "child_register": "bbf7c425f8b6c3fd63d8ef9b676be0bd33f1c3f5a263bb931061b7c0e337e016",
+      "supervisor_receipt_sha256": "212ac3411e816dcb1d0cae0086824b2ebf8beed35822b437ea5291b99e994673",
+      "child_receipt_sha256": "afed113e3d3f58382c801f1cde2aa4dd04a37fbab9ebc699a73b63644445a266",
+      "post_exit_readback": true
+    },
+    "g4poissontilt": {
+      "disposition": "The normalized tilt has bounded second moment. The target is the normalized defining trace with quadratic term MINUS g²|X|²/2, so decreasing the conditional flux variance increases its mean. Reweighting supplies no Wilson lower bound.",
+      "candidate_sha256": "e99884cb17c77c78cb2990b7876b951fdc63346792b32c3cfd6e535ee039aa4b",
+      "response": "Jensen gives \\(EL=1\\), \\(L\\le\\sqrt e\\), and \\(\\operatorname{Var}(L)\\le\\sqrt e-1\\). The reflection bound follows if \\(L-1\\) is gauge invariant, belongs to the reflection-seam algebra, and \\(H\\) is the centered reflected norm of \\(Q_\\tau/|\\kappa|\\). The seam transports must bring every plaquette to a common gauge frame.\n\nFor a centered isotropic three-color Gaussian, \\(b=3g^2v_Y\\), and the tilt reduces each \\(Y\\)-variance by a factor \\(3/4\\). The signed tilted-minus-original shift for \\(Q_\\tau/|\\kappa|=(g^2/2)|X|^2\\) is \\(-3g^2c^2/(8v_Y)\\). The stated constant follows for the **magnitude**, assuming the alignment bound in the gauge-projected covariance.\n\nThe first open hypothesis for a Wilson-limit lower bound is control of the fixed-cutoff expansion through the ordered UV and volume limits, including flat sectors and the running-coupling normalization. Bounded density transfers upper bounds on nonnegative expectations. It gives no absolute lower bound. The finite-cutoff inequality needs no tilted limit, but a positive limiting bound requires a positive \\(\\liminf |D|\\) in that order.\n\nAs a control, use an electric-odd observable with an even seam weight under an exact Haar-preserving symmetry. Its tilt vanishes. Independently check that its reflected norm is positive.",
+      "response_sha256": "95fd52b45be7881c04340f57f0974ff00fdd39f059a477c89b6199aeaab2f381",
+      "supervisor_register": "64e4ffc030d51bb85660d212e7dd0e58b046f98799d7788a7b8f975cae96f23b",
+      "child_register": "b50daeaef4cd3857b113d174e75d32246882b9aead5b8430d88125e18a5176e1",
+      "supervisor_receipt_sha256": "f15ddb494eb0fe82fa72f3ed12eb66ef3041b43ad3aac754f8a7e1a8936d53d8",
+      "child_receipt_sha256": "568dfc920632d3035d0843520591db90c6129d98d27a84ba4fbc662f4ab257db",
+      "post_exit_readback": true
+    },
+    "g4puritybulk": {
+      "disposition": "The abstract even-power claim needs spectral-radius normalization. Used the physical positive transfer. The rare-pair calculation uses the period-2n ring endpoint law. Coarse conditioning uses a product vacuum reference.",
+      "candidate_sha256": "e0de8808734022fca2abcb703b4992cfd1736fbfc8811ac14ba10c857f73336c",
+      "response": "The forward estimate survives for a positive semidefinite transfer on the physical, gauge-projected space, with vacuum eigenvalue normalized to 1 and nonvacuum eigenvalues in \\([0,1]\\). Conditional averaging gives the coarse density under the product vacuum law of independent endpoints. Jensen and Markov give exceptional mass at most \\(b^k/u\\). The killed-norm bound uses \\(\\delta\\) equal to the vacuum mass of the set on which the compression acts.\n\nThe first open hypothesis is whether G.5 actually has that spectral normalization after gauge projection. If G.5 assumes only self-adjointness and normalizes by the largest algebraic eigenvalue, \\(\\operatorname{diag}(1,-2)\\) at even lag gives a nonvacuum weight \\(2^n>1\\) and defeats the small-root inference. The finite-set minorization counterexample survives at fixed lag as \\(N\\to\\infty\\). The rare-pair claim needs the averaging measure and cross-ratio definition. Under the product vacuum law, the rare diagonal alone contributes order-one mass to the normalized squared kernel.\n\nA discriminating control is to compute the projected, vacuum-normalized spectrum and both trace moments at each cutoff, then check \\(S_{kn}\\le b^k\\) at a common lag before taking the cutoff limit.",
+      "response_sha256": "22a04321b609711f96fb85179ea7a1e9d0e5b990fdf559805e1732b86b16555c",
+      "supervisor_register": "19dbdac91dfc7bd4c7068540913a667a0a1ba7383b987166817f1d00cc30a0cf",
+      "child_register": "ddc541642c76fbb3e4d085498df3322b671e1f83d8a108e00b06c4dabd9dad30",
+      "supervisor_receipt_sha256": "4ad2b076f39ac4152a4beb70d6a8b72b1947ad25cbfb6792bc06911017d03b64",
+      "child_receipt_sha256": "f8e7059f0fc90373aada43a43fc5f6c14ae435800a6c87cd0aef494dd02ca3ed",
+      "post_exit_readback": true
+    }
+  },
+  "compiler": "Lean 4.19.0/Mathlib; scalar checks, not the analytic manuscript proofs",
+  "lean": {
+    "local": {
+      "passed": true,
+      "source_sha256": "0d8a3532f975e6872208384a07a7025e2721449242472ab8e97b9ba44692855d",
+      "mutations_sha256": "990b8ed55caf9100108f52cd7ece1177d0eba1a645dd8a003c39caea85d5f886",
+      "runs": {
+        "positive": {
+          "exit_code": 0,
+          "log_sha256": "45d4b52ec560bc55cec75f41ba4fa05475fdb17e99aac13f3d6dd6c18d83a242"
+        },
+        "negative_split": {
+          "exit_code": 1,
+          "log_sha256": "d2eafe18e210ee2acc9efd2a1dd490b84fea9896b3091d61b2c4ab39c21b9d50"
+        },
+        "negative_fraction": {
+          "exit_code": 1,
+          "log_sha256": "7d7d10ec4900beb7153de86b188f3b3701813ded0d4afbfc2588c41698f60844"
+        }
+      },
+      "positive_log": "'Millennium.G4.LocalProbe.refineCell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.LocalProbe.majority' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.LocalProbe.witnessFloor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.LocalProbe.tiltFloor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "supervisor_register": "e3d186d096a57cb8917a46225b4648e6941008c9ccb0b8c9aa404a7b769aff80",
+      "child_register": "3622bb44221a48f3001461e93eeb2ec5d9121a6e81d48ecc8c65a65f78dc916c",
+      "supervisor_receipt_sha256": "36ad8b785a2cd326dfba4489336445577753fec10ed89491ac7cc1ee39a9efef",
+      "child_receipt_sha256": "ba8fafb6e28e4f46e58282d8a5777d85983c7693e30b009b51707d94d2295346"
+    },
+    "z4_original": {
+      "passed": false,
+      "source_sha256": "1606ec9d4aec84f961a683907952adfc361ef71ed0a7dab4cca6d6327bfaf4cc",
+      "mutations_sha256": "e05d868dc30c777ab68be1757fd31a9214ed97f068476d14187d0f866379058d",
+      "runs": {
+        "positive": {
+          "exit_code": 1,
+          "log_sha256": "0de70f052d771e0c3dcb373c0025610623f44940164097630002d2234c5c8391"
+        }
+      },
+      "positive_log": "Object file of Mathlib.Tactic does not exist in this cache.",
+      "supervisor_register": "a92f8eca22967cd8337fc8f56f78ae0aa2f5c5f7d525f3884c11102ce0d5f64b",
+      "child_register": "d409b701ee3cc1fd6d0ce722ec77d9606859d95d174f89ab8e4e220abc91eead",
+      "supervisor_receipt_sha256": "b87ead71565bf17149c4c1f96f6d30d514bf2cc7c69140293c908e782e7f7769",
+      "child_receipt_sha256": "3837d6bab9333df2b50f6c94a8ec4c81d0578557ca78f0d9c70f9ee10271c1b5"
+    },
+    "z4_reduced_import": {
+      "passed": true,
+      "source_sha256": "67299a98c84358676b1e3d7aa9c6ce252f75d94c8ef2380d441c1fcc58f80c8c",
+      "mutations_sha256": "e05d868dc30c777ab68be1757fd31a9214ed97f068476d14187d0f866379058d",
+      "runs": {
+        "positive": {
+          "exit_code": 0,
+          "log_sha256": "3ab37a84dd41bfc0d49d14a7b8b850497af1a42249836bb85edf2d2b0f1c7146"
+        },
+        "negative_spectral": {
+          "exit_code": 1,
+          "log_sha256": "e027d98c3822a202267ebc4e238cad02cf0fdbe0cfc8fa6c0e9fa7e2b6357ac9"
+        }
+      },
+      "positive_log": "'PartitionRatio.tv_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.abs_chord' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.ratio_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.ratio_two_solved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.ratio_k' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "supervisor_register": "841dc03fc2f2d5d7a69fa697f86d6176cd7d750141b814e42e2df520d5075b6e",
+      "child_register": "0b452d81193e3ff1c428579dd46508ec3998677b6dddb3a388eed46e5886a035",
+      "supervisor_receipt_sha256": "569534d43b3f2a6ffb9bd653bbbe6d01f93c6ed9ea0d366665978e2413d20342",
+      "child_receipt_sha256": "17b0beb23d21cbf9d228e19e38ae631b7e7a65e520191da4a0dd0180c2094cdc"
+    }
+  },
+  "source_pins": {
+    "base_pr47": "05168e472cb56713cb8e0617a805705d2c71bc11",
+    "external_rg": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+    "z4_paper": "42d8d5e3cc1b97ee54f95e5a497a722829662956",
+    "z4_later_paper": "9dbe7506c379420394b65939194591b87b17e4d8",
+    "z4_femto": "9321dccab3e0eee6057acd694bdaef3650fec517",
+    "z4_blobs": {
+      "z4-paper.tex": "f398b44ec78770d3dfb1e61f49933f436a6a5e99",
+      "z4-paper-live.tex": "c82895dbecb6a070b79c70a5e8d01372bd015d17",
+      "z4-femto-note.md": "1ef2ad03598a2369c5c8accdb2a9d9f0102145c8",
+      "PartitionRatio.lean": "45d602fe0fb2ad464ae6f67fb0f206ec12fcadc1"
+    },
+    "bessel_helper_sha256": "7d86e60eb28f29dab4a3394f13ba12da65f1ed2b3c4fdc05bc49a0bbd8c0bc59"
+  },
+  "controls": {
+    "cycle_certificate.py": [
+      {
+        "electric": "3196581051/1000000000",
+        "magnetic": "0",
+        "character_cutoff": 10,
+        "time_period": 32,
+        "absolute_trace_cut": [
+          "249999999999999910984587964347286711343378513293/500000000000000000000000000000000000000000000000",
+          "100000000000000035606164814261418268533512957921/200000000000000000000000000000000000000000000000"
+        ],
+        "thermal_purity_by_period": {
+          "1": [
+            "16032337/20000000",
+            "40080843/50000000"
+          ],
+          "2": [
+            "19438971/20000000",
+            "12149357/12500000"
+          ]
+        },
+        "excited_ratio_bound": [
+          "6246863/50000000",
+          "12493727/100000000"
+        ],
+        "rows": [
+          {
+            "lag_from_seam": 1,
+            "mixed": [
+              "2547361/50000000",
+              "5094723/100000000"
+            ],
+            "mirror": [
+              "360249/100000000",
+              "1441/400000"
+            ],
+            "sign_projection": [
+              "259561/100000000",
+              "129781/50000000"
+            ],
+            "fraction": [
+              "72050619/100000000",
+              "3602531/5000000"
+            ],
+            "four_cell_projection": [
+              "33241/10000000",
+              "332411/100000000"
+            ],
+            "four_cell_fraction": [
+              "1441757/1562500",
+              "92272449/100000000"
+            ],
+            "normalized_tilt_shift": [
+              "-1/100000000",
+              "1/100000000"
+            ],
+            "squared_tilt_fraction": [
+              "0",
+              "1/100000000"
+            ]
+          },
+          {
+            "lag_from_seam": 2,
+            "mixed": [
+              "305789/50000000",
+              "611579/100000000"
+            ],
+            "mirror": [
+              "5191/100000000",
+              "649/12500000"
+            ],
+            "sign_projection": [
+              "187/5000000",
+              "3741/100000000"
+            ],
+            "fraction": [
+              "72050619/100000000",
+              "3602531/5000000"
+            ],
+            "four_cell_projection": [
+              "479/10000000",
+              "4791/100000000"
+            ],
+            "four_cell_fraction": [
+              "1441757/1562500",
+              "92272449/100000000"
+            ],
+            "normalized_tilt_shift": [
+              "-1/100000000",
+              "1/100000000"
+            ],
+            "squared_tilt_fraction": [
+              "0",
+              "1/100000000"
+            ]
+          }
+        ]
+      },
+      {
+        "electric": "3196581051/1000000000",
+        "magnetic": "3196581051/1000000000",
+        "character_cutoff": 10,
+        "time_period": 32,
+        "absolute_trace_cut": [
+          "698632968272320721756479766690399689367541076897/1000000000000000000000000000000000000000000000000",
+          "139726593654464195316776300355269234803748988293/200000000000000000000000000000000000000000000000"
+        ],
+        "thermal_purity_by_period": {
+          "1": [
+            "92581379/100000000",
+            "4629069/5000000"
+          ],
+          "2": [
+            "99700673/100000000",
+            "49850337/50000000"
+          ]
+        },
+        "excited_ratio_bound": [
+          "11218043/50000000",
+          "22436087/100000000"
+        ],
+        "rows": [
+          {
+            "lag_from_seam": 1,
+            "mixed": [
+              "129613/50000000",
+              "259227/100000000"
+            ],
+            "mirror": [
+              "5989/50000000",
+              "11979/100000000"
+            ],
+            "sign_projection": [
+              "4719/100000000",
+              "59/1250000"
+            ],
+            "fraction": [
+              "39400193/100000000",
+              "19700097/50000000"
+            ],
+            "four_cell_projection": [
+              "9267/100000000",
+              "2317/25000000"
+            ],
+            "four_cell_fraction": [
+              "15474717/20000000",
+              "38686793/50000000"
+            ],
+            "normalized_tilt_shift": [
+              "243981/100000000",
+              "121991/50000000"
+            ],
+            "squared_tilt_fraction": [
+              "13802547/20000000",
+              "269581/390625"
+            ]
+          },
+          {
+            "lag_from_seam": 2,
+            "mixed": [
+              "1257/12500000",
+              "10057/100000000"
+            ],
+            "mirror": [
+              "17/100000000",
+              "9/50000000"
+            ],
+            "sign_projection": [
+              "7/100000000",
+              "1/12500000"
+            ],
+            "fraction": [
+              "19775343/50000000",
+              "9887673/25000000"
+            ],
+            "four_cell_projection": [
+              "13/100000000",
+              "7/50000000"
+            ],
+            "four_cell_fraction": [
+              "241803/312500",
+              "7737697/10000000"
+            ],
+            "normalized_tilt_shift": [
+              "9433/100000000",
+              "4717/50000000"
+            ],
+            "squared_tilt_fraction": [
+              "6880371/10000000",
+              "68803719/100000000"
+            ]
+          }
+        ]
+      },
+      {
+        "electric": "3493705679/1000000000",
+        "magnetic": "3493705679/1000000000",
+        "character_cutoff": 10,
+        "time_period": 32,
+        "absolute_trace_cut": [
+          "719464977813924817028049037955400447444197560179/1000000000000000000000000000000000000000000000000",
+          "719464977813926250442057680867840023368795658659/1000000000000000000000000000000000000000000000000"
+        ],
+        "thermal_purity_by_period": {
+          "1": [
+            "3696267/4000000",
+            "23101669/25000000"
+          ],
+          "2": [
+            "3115291/3125000",
+            "99689313/100000000"
+          ]
+        },
+        "excited_ratio_bound": [
+          "28813241/100000000",
+          "14406621/50000000"
+        ],
+        "rows": [
+          {
+            "lag_from_seam": 1,
+            "mixed": [
+              "185923/100000000",
+              "46481/25000000"
+            ],
+            "mirror": [
+              "10473/100000000",
+              "5237/50000000"
+            ],
+            "sign_projection": [
+              "881/25000000",
+              "141/4000000"
+            ],
+            "fraction": [
+              "33656297/100000000",
+              "16828149/50000000"
+            ],
+            "four_cell_projection": [
+              "1947/25000000",
+              "7789/100000000"
+            ],
+            "four_cell_fraction": [
+              "3718233/5000000",
+              "74364661/100000000"
+            ],
+            "normalized_tilt_shift": [
+              "47713/20000000",
+              "119283/50000000"
+            ],
+            "squared_tilt_fraction": [
+              "7203619/10000000",
+              "72036191/100000000"
+            ]
+          },
+          {
+            "lag_from_seam": 2,
+            "mixed": [
+              "3677/50000000",
+              "1471/20000000"
+            ],
+            "mirror": [
+              "1/6250000",
+              "17/100000000"
+            ],
+            "sign_projection": [
+              "1/20000000",
+              "3/50000000"
+            ],
+            "fraction": [
+              "33850319/100000000",
+              "1354013/4000000"
+            ],
+            "four_cell_projection": [
+              "3/25000000",
+              "13/100000000"
+            ],
+            "four_cell_fraction": [
+              "74361327/100000000",
+              "3718067/5000000"
+            ],
+            "normalized_tilt_shift": [
+              "587/6250000",
+              "9393/100000000"
+            ],
+            "squared_tilt_fraction": [
+              "35887701/50000000",
+              "35887707/50000000"
+            ]
+          }
+        ]
+      }
+    ],
+    "probe_replay.py": {
+      "chi_gate_fraction": 0.5986422358493968,
+      "angular_cycle": [
+        [
+          {
+            "four_cell_fraction": 0.9227244894676576,
+            "normalized_tilt_shift": -1.0842021724855044e-18
+          },
+          {
+            "four_cell_fraction": 0.9227244894676575,
+            "normalized_tilt_shift": -2.439454888092385e-18
+          }
+        ],
+        [
+          {
+            "four_cell_fraction": 0.7737358565355261,
+            "normalized_tilt_shift": 0.0024398167089393513
+          },
+          {
+            "four_cell_fraction": 0.7737696541685617,
+            "normalized_tilt_shift": 9.433007849362127e-05
+          }
+        ],
+        [
+          {
+            "four_cell_fraction": 0.7436466025518218,
+            "normalized_tilt_shift": 0.002385651597959513
+          },
+          {
+            "four_cell_fraction": 0.7436133393421355,
+            "normalized_tilt_shift": 9.392462026547198e-05
+          }
+        ]
+      ],
+      "center_flipped_squares": 1456,
+      "grids": [
+        {
+          "fine_links_per_side": 2,
+          "period_in_sides": 12,
+          "grid": 24,
+          "wick_fraction": 0.9513933251,
+          "binary_fraction": 0.5695442273,
+          "one_seam_optimal_wick_fraction": 0.9999838988
+        },
+        {
+          "fine_links_per_side": 4,
+          "period_in_sides": 12,
+          "grid": 48,
+          "wick_fraction": 0.9623350928,
+          "binary_fraction": 0.5760944316,
+          "one_seam_optimal_wick_fraction": 0.9999794477
+        },
+        {
+          "fine_links_per_side": 6,
+          "period_in_sides": 12,
+          "grid": 72,
+          "wick_fraction": 0.9922846608,
+          "binary_fraction": 0.5940235079,
+          "one_seam_optimal_wick_fraction": 0.999978114
+        },
+        {
+          "fine_links_per_side": 2,
+          "period_in_sides": 16,
+          "grid": 32,
+          "wick_fraction": 0.9514198544,
+          "binary_fraction": 0.5695601089,
+          "one_seam_optimal_wick_fraction": 0.9999971853
+        },
+        {
+          "fine_links_per_side": 4,
+          "period_in_sides": 16,
+          "grid": 64,
+          "wick_fraction": 0.962367338,
+          "binary_fraction": 0.5761137349,
+          "one_seam_optimal_wick_fraction": 0.9999963645
+        }
+      ]
+    },
+    "purity_controls.py": {
+      "abstract_even_power_R": "8/17",
+      "false_modulus_bound": "1/4",
+      "actual_modulus_squared": 4,
+      "increasing_multiplicity": [
+        {
+          "states": 8,
+          "doeblin": "2/3",
+          "ring_mean": "25/4"
+        },
+        {
+          "states": 64,
+          "doeblin": "2/3",
+          "ring_mean": "121/2"
+        },
+        {
+          "states": 512,
+          "doeblin": "2/3",
+          "ring_mean": "66049/130"
+        },
+        {
+          "states": 4096,
+          "doeblin": "2/3",
+          "ring_mean": "466489/114"
+        }
+      ],
+      "rare_pairs": [
+        {
+          "rare_mass": "1/4",
+          "ring_offdiagonal_mass": "3/20",
+          "cross_ratio": "5",
+          "excess": "3/5"
+        },
+        {
+          "rare_mass": "1/32",
+          "ring_offdiagonal_mass": "31/1280",
+          "cross_ratio": "799/31",
+          "excess": "3/5"
+        },
+        {
+          "rare_mass": "1/256",
+          "ring_offdiagonal_mass": "51/16384",
+          "cross_ratio": "16469/85",
+          "excess": "3/5"
+        },
+        {
+          "rare_mass": "1/4096",
+          "ring_offdiagonal_mass": "819/4194304",
+          "cross_ratio": "4195669/1365",
+          "excess": "3/5"
+        }
+      ],
+      "coarse_feature_check": true
+    }
+  },
+  "artifact_sha256": {
+    "cycle.md": "d5de715d5aa5c8a8268cca4ef9f8b68f841466a760161cea4a69d397391d52d4",
+    "cycle_certificate.py": "c0a0cc0c3dd2a87ed65ba97e2b14b932baa1295ab24fc30e53fe8f02abbc4aac",
+    "LocalProbe.lean": "0d8a3532f975e6872208384a07a7025e2721449242472ab8e97b9ba44692855d",
+    "mutations.json": "990b8ed55caf9100108f52cd7ece1177d0eba1a645dd8a003c39caea85d5f886",
+    "partition-review.md": "6eb4114fa34c34656d2e1c58c2f8237d0f883e92efc10f49d9c9bf72c536cd5a",
+    "poisson.md": "d27c1ea996942ae43d2dbf741dae3d98327ee0f70bf6165cd5403b937e9affcc",
+    "probe_replay.py": "2d00f38ec5424e15651e9d4f4c685c746abe6a782dd563142b3bf4fd0e9c9d28",
+    "purity_controls.py": "b31a328da49060ab7318bdb5066d66af2b6f0146541febd20505039d03129cf4",
+    "README.md": "75db816be58d2bbc18c56fc5c89a0ff8b317b7e3ac9209c9d059c9f5cddc60b4"
+  }
+}
