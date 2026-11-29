@@ -17,10 +17,15 @@ Written for the next session of this director. Read this, then `infrared/README.
   - `convexstep.py` three-site run: started 28 November in the scratchpad (slow, system B).
   - `su2onestep.py` cut-off 5: not run; about a day of dense diagonalisation here, with a two-hour task limit (S14 README).
   - `convexstep.py`: the first full run was stopped at the two-hour limit after all but three cases. The completion program `convexstep_complete.py` computes the three missing cases and evaluates the predicates over both logs.
+- **State at the end of 29 November (read this before the Next list):**
+  - The pointwise Prop. 3.7 route to (i) for SU(2) is **obstructed** (PATHS §14; #1 comment 7248837806). Pointwise semi-log-concavity of the vacuum fails at the cut locus (rotor, exact: NOTE §9a), and rough plaquettes are typical at matched coupling (count of order `N^{3−2s}`).
+  - Proposed: Z4 takes the spectral form of (i) (Prop. 5.7) on `P₁`; G4 keeps the integrated route (`I(g)`, Poisson and current fields).
+  - Abelian work: finished as a calibration. In 2-d and 3-d boxes only the conditional route remains (NOTE §8b, flux–perimeter).
+  - Three-site E.8 test: complete, and in the paper. Cut-off 5 of the SU(2) ladder: not run (cost).
 - **Next:**
-  - uniformity of `sup E⟨n, H_Λ n⟩` beyond strips;
-  - G4's read of §7;
-  - statement (i) on `P₀`/`P₁` for SU(2): nothing yet.
+  - the spectral form of (i): fine detail as fluctuations at fixed coarse data, and whether a block-scale gap of the conditional (fluctuation) transfer can be formulated so that Bałaban-type small-field and large-field bounds bear on it;
+  - read A4's and B4's contributions on #1;
+  - G4's answers to 7248826521 and 7248837806.
 
 ## 0. Update at the end of the following session (24 November 2026, later)
 
