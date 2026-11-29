@@ -1,0 +1,246 @@
+{
+  "schema": "a4.physical-observation-preparation.v1",
+  "prepared_at_utc": "2026-11-29T16:48:45.388733+00:00",
+  "prepared_at_client": "2026-11-29T09:48:45.388733-07:00",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance as Director A4",
+  "model": "GPT-6 Astra Pro",
+  "mode": "Analytical only",
+  "new_proof_review_targets": {
+    "GAUGE_KERNEL_ATTENUATION.md": "e51d5b5489a21186c053b0658d3c4554bd3a548762ebf6b5e72f76d780e2cc53",
+    "BARE_GRAPH_RESOLUTION.md": "591744b7b72aa9372b827592a9ed9a5150c416de9985e5c9945887bb3941afbe",
+    "THREE_LINK_CONDITIONAL_LEAKAGE.md": "89237b8e7b54db35d51ae24fc42b454779ccfe5417277098ffdeb14127c69642",
+    "BOUNDARY_UPDATE_REVIEW.md": "5499e3b43e8a99cc41e018d158b627778456ff78938f2b9cf50bd5d18c63be30"
+  },
+  "review_receipts": [
+    {
+      "private_receipt": "operators/AUDIT_RECEIPT.json",
+      "bytes": 8297,
+      "sha256": "453eade285b06e89206d3478bea203a40f6f72aca9916f14993ae161c7573e07",
+      "git_blob": "3b2c651117f2a50f15dc3e317ac8ae0f72a371a7"
+    },
+    {
+      "private_receipt": "operators/ROOT_KERNEL_CROSS_REVIEW.md",
+      "bytes": 9078,
+      "sha256": "79ee48f393522b83820932be5d383308dbd1a2a9f7d505577d611b1fb00cef98",
+      "git_blob": "095bd9ae61557f70d75b627249ed5ca3a04c10b1"
+    },
+    {
+      "private_receipt": "operators/THREE_LINK_CROSS_REVIEW.md",
+      "bytes": 6103,
+      "sha256": "43af6998ab1dd100245dcf767b952a3f29eb3a6862c0bb206196ea9df6aeca77",
+      "git_blob": "da3c1b5f2d22cc1b432807370ce86769b22d0586"
+    },
+    {
+      "private_receipt": "boxes/analytical-receipt.json",
+      "bytes": 4443,
+      "sha256": "e7178bc052fbb49a1647578508795ae35a3a59001e38bdae9ea337bdace6baa4",
+      "git_blob": "a98703a94882d526e021708c6f08482ad0361f02"
+    },
+    {
+      "private_receipt": "boxes/exact-bare-graph-review.json",
+      "bytes": 2617,
+      "sha256": "c9d00f73456f02df15d892bc8e844175080a8c911253eef984d70e4b2bbb720e",
+      "git_blob": "26c2613ff9f684bf6e4ceb466551ff92173ad541"
+    },
+    {
+      "private_receipt": "boxes/exact-gauge-kernel-review.json",
+      "bytes": 3069,
+      "sha256": "906c75e2d60fa1e58dd0e6b4ad66ab8fe8dc3f0fa9672094ed369d698fb395bd",
+      "git_blob": "23d24bd91fe39fc02df9dcb40cf1aa89e9b5dd44"
+    },
+    {
+      "private_receipt": "boxes/exact-boundary-update-review.json",
+      "bytes": 10176,
+      "sha256": "dcf8f083777483f82bb7b4c9e3d559d10b00f67702a226211fbb0d95ae3333b4",
+      "git_blob": "35af2c6ac17953f0a1ef50642ec115d54beeca30"
+    },
+    {
+      "private_receipt": "root/root-review-adoption.json",
+      "bytes": 6583,
+      "sha256": "e9badbe0ef51e1635645053c963ac19ddf9819147aee4d79d6fd54245d62f262",
+      "git_blob": "6e5c74e1b67a9afb01f7e1868b90869d23d7ab24"
+    },
+    {
+      "private_receipt": "operators/publication-summary-review.json",
+      "bytes": 7284,
+      "sha256": "94f30f5cb8e895e6fce20422bfec18e07ad5619fdad052edf17fcca0707da727",
+      "git_blob": "5ae9736198476c6ac26d4c74f4736ec974bc8b03"
+    }
+  ],
+  "public_materialization": [
+    {
+      "public": "README.md",
+      "source": "root/README.md",
+      "source_identity": {
+        "bytes": 10148,
+        "sha256": "5125438b25feea61a37b91f38810ca38ab93dfd8d34e713433874b42238a916b",
+        "git_blob": "ad76fd8229d2c3b96747cbd9984be904827d26b5"
+      },
+      "public_identity": {
+        "bytes": 10148,
+        "sha256": "5125438b25feea61a37b91f38810ca38ab93dfd8d34e713433874b42238a916b",
+        "git_blob": "ad76fd8229d2c3b96747cbd9984be904827d26b5"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "GAUGE_KERNEL_ATTENUATION.md",
+      "source": "root/GAUGE_KERNEL_ATTENUATION.md",
+      "source_identity": {
+        "bytes": 16294,
+        "sha256": "e51d5b5489a21186c053b0658d3c4554bd3a548762ebf6b5e72f76d780e2cc53",
+        "git_blob": "7b02057c46e1a36edfcc214a097e37b9ab8f80bd"
+      },
+      "public_identity": {
+        "bytes": 16294,
+        "sha256": "e51d5b5489a21186c053b0658d3c4554bd3a548762ebf6b5e72f76d780e2cc53",
+        "git_blob": "7b02057c46e1a36edfcc214a097e37b9ab8f80bd"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "BARE_GRAPH_RESOLUTION.md",
+      "source": "operators/BARE_GRAPH_RESOLUTION.md",
+      "source_identity": {
+        "bytes": 13106,
+        "sha256": "591744b7b72aa9372b827592a9ed9a5150c416de9985e5c9945887bb3941afbe",
+        "git_blob": "f8a7e31bed64fbe10ad2a7de880346deb09ba41a"
+      },
+      "public_identity": {
+        "bytes": 13135,
+        "sha256": "5e0d6980c4f845d36ed63d6a4726afc70d10d3e46596225c7a174f19c1ba260f",
+        "git_blob": "045208197524a55dd4aa5dd2284545218475810e"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "THREE_LINK_CONDITIONAL_LEAKAGE.md",
+      "source": "boxes/THREE_LINK_CONDITIONAL_LEAKAGE.md",
+      "source_identity": {
+        "bytes": 15976,
+        "sha256": "89237b8e7b54db35d51ae24fc42b454779ccfe5417277098ffdeb14127c69642",
+        "git_blob": "3347a8d6dac6e9b86ff37f13b7912cafa3831c4d"
+      },
+      "public_identity": {
+        "bytes": 16057,
+        "sha256": "4b9bae3da1e3897d7a9f82d687d6bd7ab2eb3e5db8c27f5e124a34b444bdf2be",
+        "git_blob": "b94d894fb8a3b987b0a4b92e52ef7765e1558be0"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "SEAM_AND_TRACE_AUDIT.md",
+      "source": "root/SEAM_AND_TRACE_AUDIT.md",
+      "source_identity": {
+        "bytes": 12719,
+        "sha256": "53613ea7fa85de797f06ec3fc37d4534b7ca14a566be4e1f3b367b950b299f7a",
+        "git_blob": "60af4dd80c0039b8b5ead5b3441e0af30ffa73e6"
+      },
+      "public_identity": {
+        "bytes": 12719,
+        "sha256": "53613ea7fa85de797f06ec3fc37d4534b7ca14a566be4e1f3b367b950b299f7a",
+        "git_blob": "60af4dd80c0039b8b5ead5b3441e0af30ffa73e6"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "OPERATOR_AUDIT.md",
+      "source": "operators/OPERATOR_AUDIT.md",
+      "source_identity": {
+        "bytes": 26193,
+        "sha256": "31fbd6c13be60ee6ee2d89d223ff847f2a170e44fe8715deea5c1bf013df77a5",
+        "git_blob": "c02fb8bcf823e410b46c7ffb6e0b94b1348b30f9"
+      },
+      "public_identity": {
+        "bytes": 25991,
+        "sha256": "51896c610560e919162b45b6bf84e305af3e533e695082e1373d8d4262246a1c",
+        "git_blob": "87e1d3e0c79c0c3bf06d7252235e81dd65c06ffb"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "LOCALIZATION_SOURCE_AUDIT.md",
+      "source": "boxes/LOCALIZATION_SOURCE_AUDIT.md",
+      "source_identity": {
+        "bytes": 18693,
+        "sha256": "68644d2053808621e0b27b52cc9277a461936569e7e8997d94487e51149c48fd",
+        "git_blob": "a6f491cd31e7e4dc3c8e806c46f3b55d6125b8d8"
+      },
+      "public_identity": {
+        "bytes": 18962,
+        "sha256": "b1457a5ca5511b7c9b33d71cfa7c10180d8804fd9fe235fd885f0c0bfc1a1e38",
+        "git_blob": "c89ca859be565d67bc88bbab8e32bcfd240935ed"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "BOUNDARY_UPDATE_REVIEW.md",
+      "source": "root/BOUNDARY_UPDATE_REVIEW.md",
+      "source_identity": {
+        "bytes": 14051,
+        "sha256": "5499e3b43e8a99cc41e018d158b627778456ff78938f2b9cf50bd5d18c63be30",
+        "git_blob": "89ce05c2c111679a23bec5a4100400d6d38408f6"
+      },
+      "public_identity": {
+        "bytes": 14051,
+        "sha256": "5499e3b43e8a99cc41e018d158b627778456ff78938f2b9cf50bd5d18c63be30",
+        "git_blob": "89ce05c2c111679a23bec5a4100400d6d38408f6"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    },
+    {
+      "public": "VERIFICATION.md",
+      "source": "root/VERIFICATION.md",
+      "source_identity": {
+        "bytes": 9359,
+        "sha256": "7f2b03648638cd2ca5dafe35548ed22ac388b9eed46834038a990100010b75a7",
+        "git_blob": "3186477c830c92a2a2c001ef3759f8278621dcf7"
+      },
+      "public_identity": {
+        "bytes": 9359,
+        "sha256": "7f2b03648638cd2ca5dafe35548ed22ac388b9eed46834038a990100010b75a7",
+        "git_blob": "3186477c830c92a2a2c001ef3759f8278621dcf7"
+      },
+      "math_segments_unchanged": true,
+      "changes": "Author/status headers, local provenance links, GitHub math delimiters and paragraph whitespace only; localization audit gains a link to the separate later root review."
+    }
+  ],
+  "source_summary": {
+    "entries": 42,
+    "unique_commit_paths": 41,
+    "distinct_texts": 40,
+    "bytes_with_repeated_lane_entries": 304698
+  },
+  "runtime_snapshot": {
+    "bytes": 9495,
+    "sha256": "03fc2deb1e9f9e6a43b718532c3a0c1543e8bae4c6e873c389202c2d5f55b5db",
+    "git_blob": "ced3385be569d9d45d75994cc6a134982970b057"
+  },
+  "source_identity_checks": true,
+  "mathematical_expression_identity_checks": true,
+  "publication": {
+    "repository": "KirtusJ/Millennium-Prize-Problems",
+    "base": "main",
+    "parent": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+    "base_tree": "ba5112a0faad5ac6a26a3b163f3608c1ffa240ad",
+    "branch": "research/physical-observation-2026-11-29",
+    "directory": "yang-mills/joint-refinement/physical-observation",
+    "draft": true,
+    "merge_requested": false,
+    "immutable_readback": "Performed after creation; exact outcome recorded in the separate publication receipt and rendezvous comment."
+  },
+  "limitations": [
+    "Three new proof gates are same-model-family internal reviews, not external certification.",
+    "No actual low-energy continuum Wilson state or Yang–Mills disproof.",
+    "No numerical, scientific-model or formal-build validation. Population calibration unresolved.",
+    "Partial additive repository; no full base checkout or test run claimed."
+  ]
+}
