@@ -207,9 +207,19 @@ where:
 
 `R_mesh(n) ≤ (1 + s_n)² (1 + ω)²/(1 − ω) − 1`.
 
-If the right side is below 1 for some `n`, then the transfer operator of the box has a gap, in units of the coarse step `u`, of at least `(1/n') log[(1 + √(1 − R²))/R]`, uniformly in the mesh, where `n'` is the number of **fine** steps in `n u` divided by the number in `u` (that is, the gap per coarse step is this with `n' = n`).
+If the right side is below 1 for some `n`, call it `R̄`. Then the transfer operator of the box has a gap of at least
+
+`(1/(n u)) · log[(1 + √(1 − R̄²))/R̄]` in physical units,
+
+uniformly in the mesh. (Apply Proposition G.5 to the fine transfer operator with the number of fine steps in the time `n u`.)
 
 *Proof.* `Z(n)²/Z(2n) = [Tr Kⁿ]²/Tr K^{2n} · (1 + ω(n))²/(1 + ω(2n))`. The first factor is `(1 + S_n^K)²/(1 + S_{2n}^K) ≤ (1 + s_n)²` by Lemma G.6. Then Proposition G.5 for the fine transfer operator, whose torus partition functions are the `Z`. ∎
+
+**Remark G.9 (interactions of every range).** Suppose instead that `Tr Kⁿ` is replaced by the partition function `Ξ(N)` of a translation-invariant chain on `N` coarse sites, with interaction terms `Φ_I` such that the terms containing a given site and of diameter at least `r` have total sup norm at most `W_r`.
+- Dropping the terms of diameter at least `r` changes `log Ξ(N)` by at most `N W_r`. So it changes `log[Ξ(N)²/Ξ(2N)]` by at most `4N W_r`.
+- The truncated chain is a one-step chain on blocks of `r` sites. Its kernel is positive, and its projective diameter is at most twice the total oscillation of the terms that cross one cut. That bound does not depend on `r`.
+- With `W_r ≤ M e^{−κ r}`, taking `r` of order `(1/κ) log(N M)` makes `4N W_r` small while the number of blocks `N/r` still exceeds the number of steps that Lemma G.6 needs.
+- Self-adjointness of the block operator is not automatic. With a time-reflection symmetry and reflection positivity its eigenvalues are real, and Lemma G.6 applies. This step is stated, not written out.
 
 **What is proved and what is not.**
 - Proved here: Lemma G.1, Corollaries G.2 and G.3, Proposition G.4, Proposition G.5, Lemma G.6, and the implication of Theorem G.7. The algebra of G.1 and G.5 is machine-checked.
