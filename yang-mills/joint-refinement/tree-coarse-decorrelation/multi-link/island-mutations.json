@@ -1,0 +1,20 @@
+[
+  {
+    "label": "negative_cross_term",
+    "find": "lpm + rpm - lp * rm - rp * lm =",
+    "replace": "lpm + rpm + lp * rm - rp * lm =",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_strict_mixture",
+    "find": "w i * v i ≤ c := by",
+    "replace": "w i * v i < c := by",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_truncation",
+    "find": "(hPlus : iPlus ≤ wPlus)",
+    "replace": "(hPlus : wPlus ≤ iPlus)",
+    "diagnostic": "error:"
+  }
+]
