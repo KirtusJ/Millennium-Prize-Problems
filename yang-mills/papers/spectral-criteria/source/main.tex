@@ -173,8 +173,8 @@ lattice that is elementary (Section~\ref{s:not}), and the question is what survi
 
 \begin{theorem}[Return to a coarse plaquette gate]\label{t:ret}
 Consider the Wilson measure with weight $\exp\big(\beta\sum_p\tfrac12\Tr U_p\big)$, $\beta\ge0$, for the gauge
-group $\SU(2)$ on a periodic lattice with even spatial side $N\ge6$ and $T\ge2$ time slices. Fix a spatial
-plaquette of side two (a coarse plaquette) and $0\le\theta\le\pi$. Let $x$ and $y$ be the spatial links of
+group $\SU(2)$ on a periodic $N^3\times T$ lattice with even $N\ge6$ and $T\ge2$. Fix a spatial
+plaquette of the coarse lattice (side two in fine links) and $0\le\theta\le\pi$. Let $x$ and $y$ be the spatial links of
 two time slices that are distinct modulo $T$. For the spatial links of a time slice let $\Gamma_\theta$ be the
 event that the holonomy around that plaquette (the ordered product of its eight fine links) lies within round
 distance $\theta$ of $-I$ (the angle between the two as points of $S^3$); we call $\Gamma_\theta$ a
@@ -188,18 +188,18 @@ p_k(\theta)=\frac{\int_0^\theta\sin^2\!\varphi\,e^{k(\cos\varphi-1)}\,d\varphi}{
 and $p_k(\theta)\le\min\{1,\ \tfrac{\pi^2\sqrt e}{4}(1+k)^{3/2}\theta^3\}$.
 \end{theorem}
 
-In words: whatever the field is at one time, the conditional probability that the chosen plaquette is within
-$\theta$ of $-I$ at another time is at most $p_{6\beta}(\theta)$, which is of order $\theta^3$. Three remarks
-on its reach.
+Given almost every spatial slice $x$, the conditional probability of the gate at a distinct time
+is at most $p_{6\beta}(\theta)$. This is a bound for one prescribed plaquette.
 \begin{itemize}
-\item The order $\theta^3$ is for fixed $\beta$; the bound is small only for $\theta$ well below
-$(6\beta)^{-1/2}$.
-\item The bound does not depend on the spatial volume, on the time separation or on the rest of the field.
+\item The envelope is cubic in $\theta$ at fixed coupling. It gives a small return bound
+when $\sqrt{1+6\beta}\,\theta$ is small.
+\item The single-plaquette bound is independent of spatial volume and holds at each nonzero lag.
+It gives the same upper bound at every such lag; no decay rate in the lag is asserted.
 \item The gate is centred at $-I$ because the smallest local quotients we measured are on a background with
 three plaquettes at $-I$ (Appendix~\ref{s:local}: two backgrounds, one lattice, one coupling); this is a
 choice suggested by those trials, not a result.
 \end{itemize}
-Corollary~\ref{c:vac} carries the bound to the vacuum on an infinite time axis, where it becomes the second
+For $\beta>0$, Corollary~\ref{c:vac} carries the bound to the vacuum on an infinite time axis, where it becomes the second
 inequality of~\eqref{e:hyp}.
 
 Besides the three theorems the paper proves the following.
@@ -232,15 +232,15 @@ the stated calibrations. Their constants depend on the spatial box.
 \item Continuum existence enters through the external assessment~\cite{YMG}. Section~\ref{s:ext}
 compares its order of limits and its observables with ours. Identifying a common physical semigroup
 requires further estimates.
-\item Theorem~\ref{t:inh} is conditional. Of its three hypotheses the second is proved for $\SU(2)$
-(Corollary~\ref{c:vac}). The first and the third are open (Hypotheses~\ref{h:mix} and~\ref{h:coarse}), and so
-is the budget that chaining the steps needs (Hypothesis~\ref{h:budget}); none is proved on any trajectory of
-matched couplings. Even with all of them the conclusion concerns a fixed physical box and is not a gap in
-infinite volume.
-\item Theorem~\ref{t:ret} and the measurements of Section~\ref{s:evid} are for $\SU(2)$. The gate around $-I$ and the constant $p_{6\beta}(\theta)$
-are special to it; that constant is the largest value over the conditional laws that one link can have, and
-is not shown to be attained on any Wilson background. For other groups only a cruder return bound is available (Remark~\ref{r:ret}(d)), and
-whether a useful exceptional set exists is open.
+\item For $\SU(2)$, Corollary~\ref{c:vac} supplies the second hypothesis of Theorem~\ref{t:inh}
+for the specified exceptional projections. Decay off those gates, coarse comparison and a strict
+margin in the weighted budget remain open on a common matched trajectory
+(Hypotheses~\ref{h:mix}, \ref{h:coarse} and~\ref{h:budget}). Together they would give a gap in
+a fixed physical box.
+\item In Theorem~\ref{t:ret}, $p_{6\beta}(\theta)$ maximizes the cap probability when the tilt
+can range up to $6\beta$ and the cap centre can be chosen independently of its direction.
+The proof bounds an actual Wilson conditional law by this larger class. For other groups
+Remark~\ref{r:ret}(d) gives a coarser bound.
 \item The refinement step is stated on the centred gauge-invariant functions of a slice. Related hypotheses
 in the working notes (Supplement~S9) are stated on the smaller space that is also neutral under the centre of the group. A
 result on one of these spaces is not a result on the other, and which space matters depends on the domain of
@@ -423,15 +423,15 @@ $G_i=Q_i-B_i$. Then there are numbers $\gamma_i>0$ such that
 \end{hypothesis}
 
 \begin{hypothesis}[Coarse comparison; open]\label{h:coarse}
-Fix a physical time $t$ that is a multiple of $a_0$, and let $m_i=t/a_i$. For $i\ge1$ let $P_i$ be the
+Fix a physical time $t$ that is a positive integer multiple of $a_0$, and let $m_i=t/a_i$. For $i\ge1$ let $P_i$ be the
 conditional expectation given the coarse links (of mesh $2a_i$) of the lattice of mesh $a_i$, on the centred
 gauge-invariant functions, and let $d_{i-1}=1-\|A_{i-1}^{m_{i-1}}\|$ be the deficit of the lattice of mesh
 $2a_i$ at matched coupling. Then
 \[
 \|P_iA_i^{m_i}P_i\|\le1-b_i\qquad\text{with}\qquad b_i\ge d_{i-1}-\varepsilon_i ,
 \]
-for real numbers $b_i$ and $\varepsilon_i\ge0$ that are constrained only through
-Hypothesis~\ref{h:budget}.
+for real $b_i$ and nonnegative errors $\varepsilon_i$. Hypothesis~\ref{h:budget} constrains the
+weighted sum of the errors.
 \end{hypothesis}
 
 \begin{hypothesis}[Weighted budget; open]\label{h:budget}
@@ -450,10 +450,14 @@ deficit exist, with no uniformity; and at strong coupling there are estimates of
 Supplement~S8; not used here). What is not proved is the three statements together, with the stated sums, on
 one trajectory of matched couplings tending to weak coupling.
 
-If all three held on one trajectory, Corollaries~\ref{c:acc} and~\ref{c:vac} would give a positive lower
-limit of the deficits in a fixed physical box. Summability of the $\kappa_i$ and $\varepsilon_i$ alone would
-not: the budget is a separate condition (Remark~\ref{r:budget}). Uniformity in the volume and the
-identification of the limit with a continuum theory would remain.
+At step $i$, Theorem~\ref{t:inh} uses the return estimate only as the additive loss $\kappa_i$. Thus
+$K_i d_i\ge d_{i-1}-\varepsilon_i-\kappa_i$. Iteration therefore charges $M_{i-1}\kappa_i$
+against the initial deficit $d_0$. Remark~\ref{r:ret}(a) evaluates this charge for a specified
+family of gates. The decay rate $\gamma_i$ enters the weights, and $\varepsilon_i$ comes from
+a separate comparison of the matched lattices. A positive margin in Hypothesis~\ref{h:budget}
+and bounded $M_i$ give a positive deficit in the fixed physical box
+(Corollary~\ref{c:acc}). Equality with $d_0$ can exhaust the deficit (Remark~\ref{r:budget}).
+Volume uniformity and continuum identification remain open.
 
 \subsection{Two ways one might approach Hypothesis~\ref{h:mix}}
 Hypothesis~\ref{h:mix} is about the transfer semigroup. One route to it uses the local updates of
@@ -1122,7 +1126,7 @@ $\tfrac2\pi\sin^2\varphi\,d\varphi$, which gives the formula for $p_k$. Finally 
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{t:ret}]
-Let $U$ be one of the eight fine links of the coarse plaquette in the slice of $y$. Condition on all other
+Choose a fine link traversed once in its positive orientation by the coarse plaquette in the slice of $y$, and call it $U$. Condition on all other
 links of the lattice; these include every link of the slice of $x$, because the two slices are distinct. The
 holonomy is $XUY$ with $X,Y$ fixed, and $\operatorname{dist}(XUY,-I)=\operatorname{dist}(U,-X^{-1}Y^{-1})$ by
 invariance of the round distance, so the event $y\in \Gamma_\theta$ is a cap of radius $\theta$ for $U$. The
@@ -1223,14 +1227,32 @@ lies in those of $\chi$ and of $I-P$, and $BS_nB=B\,(\chi S_n\chi)\,B$.
 \begin{remark}\label{r:ret}
 \leavevmode
 \begin{enumerate}
-\item[(a)] \emph{Many gates.} For a union of $n_{\mathrm g}$ gates of radius $\theta$ the same proofs give
-\[\min\big(1,\,n_{\mathrm g}\,p_{6\beta}(\theta)\big)\]
-in place of $p_{6\beta}(\theta)$; no independence between plaquettes is used. Take all the
-$n_{\mathrm g}=3(N/2)^3$ coarse plaquettes and the radius $\theta=c(1+6\beta)^{-1/2}N^{-4/3}$, with $c>0$ such that
-$\theta\le\pi$. Then the bound is at most $\tfrac{3\pi^2\sqrt e}{32}\,c^3/N$, which is summable over dyadic $N$. Summability of the return weights is not the budget of
-Hypothesis~\ref{h:budget}, and gates this narrow need not contain the fields that Hypothesis~\ref{h:mix}
-would have to exclude.
-\item[(b)] \emph{Numbers.} At $\beta=3.399810242$ (the matched coupling of the lattice of side $8$) the bound $p_{6\beta}(\theta)$ is $0.00307$, $0.156$ and $0.935$ for
+\item[(a)] \emph{The return contribution to the budget.} For a union of $n_{\mathrm g}$
+coarse plaquette gates of radius $\theta$, let $\chi_i$ be the indicator multiplier of their union
+and $B_i=\chi_i(I-P_i)$, with $P_i$ the coarse conditional expectation. Condition on the earlier
+slice and apply the union bound. The conditional probability is at most $\min(1,n_{\mathrm g}p_{6\beta}(\theta))$, even for
+overlapping plaquettes. Applying the two-slice argument to the union and taking the fixed-lattice
+vacuum limit gives the same bound, for $\beta_i>0$, on $\|B_iA_i^{j_i}B_i\|$ at any $1\le j_i\le m_i$.
+
+On a dyadic refinement at these couplings, let $N_i=2^iN_0$ be the fine spatial side and
+take all $3(N_i/2)^3$ coarse plaquettes at each step $i\ge1$, with even $N_i\ge6$. Choose $c>0$ so that
+$\theta_i=c(1+6\beta_i)^{-1/2}N_i^{-4/3}\le\pi$ at every step. With $C=3\pi^2\sqrt e/32$,
+one admissible return allowance is
+\[
+ \kappa_i=\min\{1,\,3(N_i/2)^3p_{6\beta_i}(\theta_i)\}
+ \ \le\ Cc^3/N_i .
+\]
+The cubic envelope in Theorem~\ref{t:ret} cancels the factor $(1+6\beta_i)^{3/2}$ and leaves
+$N_i^3N_i^{-4}=N_i^{-1}$. If Hypothesis~\ref{h:mix} holds for these same gates, then
+$M_\infty=\sup_i M_i<\infty$. Since $\sum_{i\ge1}1/N_i=1/N_0$, the return contribution satisfies
+\[
+ \sum_{i\ge1}M_{i-1}\kappa_i\ \le\ Cc^3 M_\infty/N_0 .
+\]
+Adding $\sum_{i\ge1}M_{i-1}\varepsilon_i$ to this upper bound and obtaining a value strictly
+below $d_0$ would suffice. The Wilson return theorem supplies neither the $\gamma_i$ determining
+$M_\infty$ nor the coarse errors. Shrinking $c$ enlarges the subspace $G_i=Q_i-B_i$ on which
+the short-time decay estimate must hold. Its constants must be justified for that choice of $c$.
+\item[(b)] \emph{Numbers.} At $\beta=3.399810242$ (the matched coupling of the lattice of side $8$) the single-gate upper bound $p_{6\beta}(\theta)$ is approximately $0.00307$, $0.156$ and $0.935$ for
 $\theta=0.05$, $0.2$ and $0.6$. The gates it controls usefully are narrow.
 \item[(c)] \emph{Use in Theorem~\ref{t:inh}.} Corollary~\ref{c:vac} is the second inequality
 of~\eqref{e:hyp} with $A=S_1$ and any $j\ge1$. The bound restricts to the gauge-invariant functions without change: $S_n$ and $\chi$ commute with gauge
@@ -1492,7 +1514,7 @@ Statement & Status \\
 Theorem~\ref{t:crit}, Proposition~\ref{p:three} & Spectral criterion and its form at one time separation. Checked in Lean for the bounded operator $e^{-\tau H}$ on a complex Hilbert space. \\
 Theorem~\ref{t:inh}, Remark~\ref{r:lag}, Lemma~\ref{l:scal} & Refinement inequality. Checked in Lean on all non-zero inner product spaces, real or complex. \\
 Corollary~\ref{c:acc} & Accumulation along a refinement. Its inequality checked in Lean. \\
-Theorem~\ref{t:ret}, Lemma~\ref{l:cap} & Return bound; $\SU(2)$, periodic time. Not formalised. \\
+Theorem~\ref{t:ret}, Lemma~\ref{l:cap} & Four-dimensional $\SU(2)$ Wilson return bound for a prescribed coarse plaquette at distinct periodic times. The probability estimate is a manuscript proof. \\
 Lemma~\ref{l:trace}, Proposition~\ref{p:vac}, Corollary~\ref{c:vac} & Passage to the vacuum, $\beta>0$. The algebra of $B=\chi(I-P)$ checked in Lean. \\
 Proposition~\ref{p:haar} & One-link covariance. Scalar steps checked in Lean. \\
 \addlinespace
@@ -1524,7 +1546,7 @@ Hypothesis~\ref{h:ratio} & Open for four-dimensional Wilson theory. Refinement b
 Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
 Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
-Hypothesis~\ref{h:budget} & No estimate. \\
+Hypothesis~\ref{h:budget} & The all-plaquette return allowance is bounded in Remark~\ref{r:ret}(a). The mixing weights, the coarse errors and a strict total below $d_0$ remain open. \\
 Volume uniformity and continuum identification & A common four-dimensional vacuum estimate in the ordered limits is open (Section~\ref{s:rem}). \\
 Positive spectrum at finite energy & Conditional stress-trace witness in the selected component and the mixture of the external construction (Section~\ref{s:ext}). Its spectral infimum may be zero. \\
 All compact simple groups & The quantitative four-dimensional Wilson return bound here is for $\SU(2)$. \\
