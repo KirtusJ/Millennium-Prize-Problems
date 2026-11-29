@@ -8,7 +8,7 @@
     "files": 58,
     "matches_required": true
   },
-  "execution": "Hosted enterprise-method PCP compatibility implementation. Thirteen recursive internal challenges: director, coordinator, supervisor, model. Two recursive compiler registers, post-exit readback. No external referee sign-off or native Rust execution is represented.",
+  "execution": "Hosted enterprise-method PCP compatibility implementation. Fourteen recursive internal challenges: director, coordinator, supervisor, model. Two recursive compiler registers, post-exit readback. No external referee sign-off or native Rust execution is represented.",
   "workers": {
     "lower": {
       "brief": "Disprove or validate this four-dimensional SU(2) Wilson result. Condition on all except four perimeter links of a target plaquette. All 20 outside touching plaquettes contain exactly one perimeter link (periods >=4), so action is central half trace plus four linear fields of quaternion norms <=5. Select preferred oriented links h_j maximizing each exterior field (arbitrary at zero). Let W*=product h_j. Move the product to -I by distributing a geodesic of length <=pi in four equal rotations conjugated by the prefixes, each modified link distance <=pi/4 from h_j. On four radius-delta Haar balls about the new values, the product distance to -1 <=4delta. Relative to the conditional partition upper exp[beta(1+sum t_j)], probability >= v_delta^4 exp[-beta(2+20(1-cos(pi/4+delta)))]. Choose disjoint plaquette blocks on the spacing-four grid of a single spatial slice (or four-volume); conditioned on the complement the patch laws factor because no plaquette touches two patches. delta_N=1/log N. At fixed aspect ratios, beta/log N limsup c<3/(22-10sqrt2), Chernoff and union over O(N) slices show on every time slice at least N^{3-c(22-10sqrt2)-o(1)} spatial plaquettes near -I with high probability (precise upper slope plus slack). Challenge constants, simultaneous disintegration, configuration dependence, and bare/physical inference.\n",
@@ -152,6 +152,17 @@
       "child_head": "fca1a0c80fb8f0a280feedab01bf069a85e687ac568835d96de077121e5174db",
       "supervisor_receipt_sha256": "68e708057c540acf40262a0e1bd66d16518c16e681ff78fa64081f3851477506",
       "child_receipt_sha256": "7d15b48839217581cd38a5a55ef6b3d4afcc00af15725fc4b4ba9a46471f1658"
+    },
+    "background": {
+      "brief": "Try to falsify the actual random-boundary extension. 4D SU2 Wilson even periodic torus containing an open rectangle of maximal side M<=beta^(1/64). On its boundary call a gauge frame admissible if all logs < b0/2, b0=beta^(-9/20). Actual Wilson probability of no such frame <= C M^4 beta^-10 by chart witnesses at 64 log(beta)/beta with slack. Draw a successful boundary frame with Haar restricted/normalized to the open set of such frames (or integrate over them), covariant in changing representatives. Let Y be its boundary logs. Define real physical Dirichlet partitions on U'=exp(Y+S_top+S_bot), etc, only changing the specified tangential face waves, lateral fields untouched, bounded source amplitudes O(1/(l sqrt beta)). Every shifted log < b0. The log four-point partition ratio at fixed Y equals k tau dot sigma + O(beta^-3/40) uniformly in all Y and frames: in the quadratic log partition functional every background cross term cancels by polarization. Conditional one-end denominators depend on orientation when Y !=0, so average the ratio with each orientation's OWN top-only denominator, not a fixed ratio of averages. Define value 1 on bad exterior. Average good-frame Haar and relative colour Haar; exact resulting observable is gauge-invariant on the original periodic Wilson exterior, uniformly bounded on all backgrounds for large beta and tends in mean (and probability) to sinh(k*)/k* at growing side and fixed aspect. No change in the unperturbed exterior measure. This measures normalized conditional response at shrinking physical time; does not imply ratio of averaged full source partition functions nor flowed-loop bound. Control with random exterior log samples in three colours and an exact Gaussian example where E of fibre ratios differs from ratio after averaging. Check values/sign, measure selections, uniform error, attainable boundaries. 180 words.\n",
+      "reply": "Polarization cancels every \\(Y\\)-dependent term for an exactly quadratic log partition. The fibre ratio uses both one-end denominators at the same \\(Y\\) and orientations. Restricted Haar is well defined on a nonempty open set of frames. Gauge invariance requires equivariance of the frame selection and source insertion, including the residual colour action. For independent Haar unit colours, the dot product is uniform on \\([-1,1]\\), giving \\(\\sinh(k)/k\\), with value \\(1\\) at zero. This average cannot check the sign of \\(k\\).\r\n\r\nThe first open step is the uniform \\(O(\\beta^{-3/40})\\) bound on the mixed finite difference of the nonquadratic remainder over all attainable admissible boundaries. Small shifted logs and quadratic cancellation alone give no such estimate. The chart-witness probability bound and convergence \\(k\\to k_*\\) along growing fixed-aspect rectangles also need support.\r\n\r\nControl: for \\(Y\\sim N(0,1)\\) and \\(Z(x)=e^{-x^2/2}\\), the averaged fibre ratio is \\(e^{-st}\\), while averaging the four partitions first gives \\(e^{-st/2}\\). At \\(s=t=1\\), these are \\(0.368\\) and \\(0.607\\).",
+      "disposition": "The Dirichlet comparison provides a uniform absolute error for each of the four log partitions over every eligible boundary and bounded source. Gauge transformations right-translate the set of successful frames, leaving the framed arrays identical. The full Wilson expectation is of conditional ratios with each rotated top-only denominator. A Gaussian shared field cancels the entire response on interchanging averaging and normalization.",
+      "brief_sha256": "5588d6463e6a178412b553190508bdedf2e1024bf79f5765e3639623dd35f94e",
+      "reply_sha256": "66509add7d7cdfaa15683d51c89391bfc8becb109967f5283787d105698dc4be",
+      "supervisor_head": "05d31986b73952038b88e4ed23619db427885c08946fe192609c46ecaf002ebe",
+      "child_head": "da6a13232a66a6e52a8f7bf7f76cbd64d3fa8f7ed7b55f5aefe6bcd09adea017",
+      "supervisor_receipt_sha256": "0d4b56911de2f6ae0e9683f8523c8fa7c233e075418ddb0315284addb57f6185",
+      "child_receipt_sha256": "5ea8b9c5cbaedcac038598213ff3b2dc56b967ba8df9928179cd913b90c82c10"
     }
   },
   "lean_version": "4.19.0",
@@ -690,10 +701,65 @@
       }
     }
   },
+  "random_boundary": {
+    "geometry": {
+      "prescribed_backgrounds": 24,
+      "max_polarization_error": 6.328271240363392e-14
+    },
+    "Wilson": {
+      "description": "One prescribed synthetic background, all links in the exact finite Wilson likelihood, paired Gaussian proposals. No statistical coverage; this is not periodic exterior sampling.",
+      "seed": 187531,
+      "samples": 384,
+      "side": 2,
+      "readings": [
+        {
+          "beta": 64,
+          "colour_cosine": -1.0,
+          "mixed_log_ratio": -0.3295061824053477,
+          "Maxwell": -0.33333333333333326
+        },
+        {
+          "beta": 512,
+          "colour_cosine": -1.0,
+          "mixed_log_ratio": -0.332852677018729,
+          "Maxwell": -0.33333333333333326
+        },
+        {
+          "beta": 64,
+          "colour_cosine": 0.0,
+          "mixed_log_ratio": 0.001692915819246299,
+          "Maxwell": 0.0
+        },
+        {
+          "beta": 512,
+          "colour_cosine": 0.0,
+          "mixed_log_ratio": 0.0006527649179025562,
+          "Maxwell": 0.0
+        },
+        {
+          "beta": 64,
+          "colour_cosine": 1.0,
+          "mixed_log_ratio": 0.33037483998121087,
+          "Maxwell": 0.33333333333333326
+        },
+        {
+          "beta": 512,
+          "colour_cosine": 1.0,
+          "mixed_log_ratio": 0.33296312567080005,
+          "Maxwell": 0.33333333333333326
+        }
+      ]
+    },
+    "gaussian_counterexample": {
+      "after_averaging_max_error": 6.661338147750939e-16,
+      "fixed_background_unit_ratio": 1.6160744021928934
+    }
+  },
   "artifact_sha256": {
     ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
     "audit.md": "0812cbd4408444f09cba129cc6e5eb86ef1fb45ecedf4d2f9d46fb880025f9c9",
     "audit_controls.py": "363bb8997aec8e8bdcc42bed7ad30cf931a5bc69a789d36863c74c002413c9c7",
+    "background_controls.py": "02ef8df7e687aac667b5de98b78b16e01c100e70220cd235a9e6f47e0489544f",
     "boundary-response.md": "1cf42303f2cd5feedb8cb10aeab53ad546fd7f8ee06a185becc6e2b876efb6c2",
     "boundary_controls.py": "71f547d3cd1262c680e99318e93242b27df1cb8be61dd68ffb7fd80cd277bf3a",
     "clusters.md": "610d19bf5f22ba056bebd201dec0b4d5fc8399e38906084a5ae2a8c0fd9bd4b5",
@@ -705,7 +771,8 @@
     "local-gaussian.md": "7056a6b72710793763db3cf519d2be8429bd841b342b16409270310504f19ea2",
     "measurements.json": "6ad164ef0f93235802e7838570346048c98e9ca7e58ae1750e8de3df343e9e12",
     "mutations.json": "88460401be21718e0d5bbdc2959b5f207ec2de6807b97dc2ae2333502e57d356",
-    "README.md": "3c907eb9476923bffb40a6e52c051a63df7a6f0d2c97451707b6b48df6caede0",
+    "random-boundary.md": "4dc6ecef98b4fbac736ea554a1516a05fb13bf1a09901f04f8eda84282d69913",
+    "README.md": "ac270ca738ff85c6c492da8b1ae4ee24cab4abb83b189149d850d3496707e083",
     "RoughTransfer.lean": "492a8e3052a58b9d06f9fdff60ee34432396815f92d18256511f6a6a673b1114",
     "route.md": "75e9fc906bb47a321768bfdcade65c6be1a78daedcd0dec621b66edecc395674",
     "transfer.md": "9b6b4b29ee8aff8cca9556d7444114ec4dce6c3a8f8d41472f3c647a26855d5e",
