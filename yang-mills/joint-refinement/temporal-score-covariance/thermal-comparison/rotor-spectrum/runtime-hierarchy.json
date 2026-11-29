@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "record_type": "Collaboration-runtime work hierarchy; not a native PCP OS execution register",
+  "date": "2026-11-29",
+  "root": {
+    "name": "/root",
+    "moniker": "Director B4",
+    "state": "Preparing immutable draft publication"
+  },
+  "concurrency_ceiling": 4,
+  "children": [
+    {
+      "name": "/root/threshold_audit",
+      "parent": "/root",
+      "state": "completed",
+      "tasks": [
+        "Exact-pin H1/2 and Brownian-rotor audit",
+        "Exact-version form-domain and spectral-gap challenge"
+      ],
+      "reports": [
+        "threshold-and-rotor-audit.md",
+        "rotor-proof-domain-review.md"
+      ]
+    },
+    {
+      "name": "/root/rotor_spectrum",
+      "parent": "/root",
+      "state": "completed",
+      "tasks": [
+        "Exact-pin rotor-rates audit",
+        "Uniform Gaussian metric and scalar well estimate",
+        "Exact-version spectral challenge"
+      ],
+      "reports": [
+        "gaussian-metric-and-trials.md",
+        "rotor-rates-audit.md",
+        "rotor-proof-spectral-review.md"
+      ]
+    },
+    {
+      "name": "/root/wilson_exterior_audit",
+      "parent": "/root",
+      "state": "completed",
+      "tasks": [
+        "Bounded Wilson temporal-exterior and seam audit"
+      ],
+      "reports": [
+        "wilson-exterior-audit.md"
+      ]
+    }
+  ],
+  "model_relationship": "Same model family/runtime as root; no model-diversity claim",
+  "public_peer_directors": {
+    "active": [
+      "A4",
+      "G4"
+    ],
+    "inactive": [
+      "Z4"
+    ]
+  },
+  "native_pcp_instances_started_this_continuation": 0,
+  "qwen_models_started_this_continuation": 0,
+  "continuity": "Prior PCP calibration/native receipts retain their original scope. This record neither reboots those sessions nor claims their processes remain live after environment recovery."
+}

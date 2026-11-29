@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "check_type": "Mechanical whitespace and artifact identity checks; not scientific validation",
+  "initial_git_diff_check_exit": 2,
+  "initial_warning_count": 8,
+  "formatting_corrections": [
+    {
+      "file": "rotor-proof-spectral-review.md",
+      "before_sha256": "1d9f3840411facbb2c5c4859148c5cd0ce2eb015a448c0ba65091950fb6e64d5",
+      "after_sha256": "a5e9cb51c78e2200bf4e3b39023fe1c99e5344faddfd54e32e2cd4ddb49f904c",
+      "removed_markdown_hard_break_space_lines": 3,
+      "eof_normalization": false
+    },
+    {
+      "file": "wilson-exterior-audit.md",
+      "before_sha256": "cbb915ac8bb4c3407a9f32ce68dc881d431d03f68b60cf88f417b383d4637483",
+      "after_sha256": "71d12322158ac1c62d364d263cdc922785e77bff68677b0580f9ae51095378df",
+      "removed_markdown_hard_break_space_lines": 4,
+      "eof_normalization": false
+    },
+    {
+      "file": "coordination.json",
+      "before_sha256": "ace95045d38ae94cc6c7876e9e232d1d4160638fea992d8ce0433ec035f880c7",
+      "after_sha256": "abda8d674e7b12ac544237fa721fdfefb275098df678b8b04558db5750db4b1e",
+      "removed_markdown_hard_break_space_lines": 0,
+      "eof_normalization": true
+    }
+  ],
+  "main_proof_unchanged": true,
+  "final_git_diff_check_exit": 0,
+  "preparation_order_exception": {
+    "initial_relative_link_gate": "failed because README linked manifest.json before its generation",
+    "correction": "Generate the inventory first, validate all links, then refresh its fingerprints after writing this receipt. No proof text changed."
+  },
+  "relative_markdown_links_checked": 15,
+  "missing_relative_links": [],
+  "json_documents_parsed": 10,
+  "published_copy_fingerprints_verified": 9,
+  "required_failures_after_formatting_and_inventory": 0
+}
