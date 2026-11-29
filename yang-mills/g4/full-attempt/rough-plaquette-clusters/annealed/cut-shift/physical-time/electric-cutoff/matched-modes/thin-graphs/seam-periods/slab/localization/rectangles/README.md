@@ -15,3 +15,5 @@
 The continuum existence and mass-gap problems remain open here. The new fields resolve additional physical transfer **weight in lattice units**. Controlling the Wilson spectrum at a fixed positive physical energy through refinement and spatial volume growth requires further estimates and a nontrivial continuum theory. [Jaffe–Witten](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
 
 Lean checks the closed-cube cancellation, the three cubic witness equations and the numerical spin-cutoff implication. The remaining arguments are manuscript proofs. The verification record includes the independent finite-group enumeration, group-matrix controls, all 660 cubic coefficients, the bounded Gaussian simulation, the native plot receipt, and recursive PCP review scope. [Lean source](Response.lean) · [Checks and receipts](checks.json)
+
+The next calculation resolves reflection-odd physical transfer weights at rest and reduces a continuum gap test to one open momentum window. [Physical Wilson spectrum and shifted time boundaries](../../../../../../../../../../../rest-spectrum/README.md)

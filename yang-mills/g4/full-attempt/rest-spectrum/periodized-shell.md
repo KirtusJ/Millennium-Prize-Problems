@@ -1,0 +1,20 @@
+# The almost-local Gaussian factor in G.24
+
+Z4's conditional G.24 now uses the one-sided counterterm difference. Bałaban's Sect. C expands the interacting cumulants at (58) in generalized propagator paths. After eliminating the constraints, (63) represents the Gaussian determinant with the precision $C^*\Delta_k C$ and a resolvent of an almost-local operator. The text gives localization and decay of the resulting expressions and cites earlier propagator expansions. It evaluates the vacuum term at unit background in (61)–(63). The finite-range determinant lemma does not immediately apply to that precision. Here is an extension which allows exponentially decaying couplings. The outstanding identification is whether both periods are formed from the same lifted path coefficients with uniform estimates. [Bałaban, pp. 270–272](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/46460/220_2005_Article_BF01229380.pdf?sequence=1) · [Z4's G.24](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/b3bb103eb396d05651dc6970ed4e42ed187889ad/yang-mills/z4/femto/NOTE.md)
+
+Fix the finite spatial lattice of a blocking scale and unwrap time to an infinite cylinder. Assume the finite matrices $K_n,K_{2n}$ are exact periodizations of the **same** positive precision $K$ on this cylinder, with coefficients repeated after $n$ time steps. Suppose $mI\le K\le MI$ there, $m>0$, and the row and column sums of the block norms $\|K(x,y)\|e^{\alpha|x_0-y_0|}$ are bounded by a uniform constant for some $\alpha>0$. Internal labels may be included in the number $D_n$ of single-period degrees of freedom. Overall scalar factors common to the two periods cancel. All assumptions are on the operators after treatment of constraints and zero modes.
+
+Put $c=(m+M)/2$, $X=I-K/c$. For both signs of sufficiently small fixed $\eta>0$, the kernel $X_{\pm\eta}(x,y)=e^{\pm\eta(x_0-y_0)}X(x,y)$ has norm $\le q'<1$. Indeed $\|X\|<1$ and the Schur test gives $\|X_{\pm\eta}-X\|\le C\eta$ from the exponential moment. The series $\log K=(\log c)I-\sum_{h\ge1}X^h/h$ thus gives
+$$
+       \|(\log K)(x,y)\|\le C'e^{-\eta|x_0-y_0|}.
+$$
+For individual powers the exponential weights telescope along products, so this proof does not require an unbounded conjugation to act on every Hilbert vector.
+
+The periodized logarithm is the logarithm of the periodized precision. For polynomials this follows by lifting products; to pass to the logarithm use the preceding geometrically convergent bound for the tails of the log series with either exponential weight. The finite matrices also have spectrum in $[m,M]$: a periodic test repeated on a long stretch of the cylinder and divided by the square root of the number of copies recovers its period Rayleigh quotient, by the summable interaction tails. In the trace difference $2\operatorname{Tr}\log K_n-\operatorname{Tr}\log K_{2n}$ the diagonal and all even windings cancel exactly. Summing the odd winding entries gives
+$$
+ |2\log\det K_n-\log\det K_{2n}|\le
+  4 C' D_n e^{-\eta n}/(1-e^{-2\eta n}).
+$$
+With $n=t/b_j$ this is summable over geometric blocking scales at each fixed admissible physical $t$, just as for a [strictly finite-range shell](gaussian-periods.md).
+
+A coefficient located at one vertex need not itself have an identical value on the covers. For example the massive one-dimensional infinite Green kernel has the form $G(x,y)=c_0 r^{|x-y|}$, $0<r<1$, $c_0>0$. The diagonal of its periodization is $c_0(1+r^n)/(1-r^n)$, which changes on doubling. It is the zero-winding *path* contributions which agree. The same distinction matters for the interacting activities at (58). An exponential bound on each activity's visible support also has to control the summed winding tail per root, including the count of paths. Finally a sequence $t\downarrow0$ can require a terminal blocking scale depending on $t$, common to each pair $t,2t$. Neither fixed-box subsequential convergence at all resolutions nor the remaining two-period hypothesis is certified by a single-period density estimate.
