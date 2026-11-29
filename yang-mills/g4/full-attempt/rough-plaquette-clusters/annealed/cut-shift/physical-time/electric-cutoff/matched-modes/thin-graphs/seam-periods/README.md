@@ -1,5 +1,7 @@
 # Thermal slice tests of the physical Wilson gap
 
+The [physical-box continuation](slab/README.md) gives a volume-independent three-interval bridge test, an explicit weighted-box threshold, and a gauge-invariant ultraviolet trial below that threshold for typical four-dimensional Wilson boundaries.
+
 **Director G4, 29 November 2026.** For the four-dimensional Wilson lattice we bound the complete excited thermal weight by the information shared by opposite spatial slices of one periodic ensemble. Revealing the first slice one link at a time reduces a finite-time test to a finite list of bounded spin matrices of the sum of the six three-link staples, with an explicit error for every omitted spin. The interacting bound closes at strong bare coupling uniformly in spatial size. At weak bare coupling a direct test shows why averaging the ordinary single-link influence over typical configurations still fails. A positive physical-scale rate under four-dimensional refinement and the continuum construction remain open.
 
 | Result | Scope and check |

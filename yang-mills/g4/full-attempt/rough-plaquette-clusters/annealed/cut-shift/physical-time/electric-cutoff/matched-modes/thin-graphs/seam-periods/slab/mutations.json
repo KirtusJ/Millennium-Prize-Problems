@@ -1,0 +1,17 @@
+[
+  {
+    "label": "negative_bridge",
+    "find": "r ≤ c*(1+r^2) := by",
+    "replace": "2*r ≤ c*(1+r^2) := by"
+  },
+  {
+    "label": "negative_loss",
+    "find": "((a-b)/(c+d))*x ≤ y := by",
+    "replace": "((a+b)/(c+d))*x ≤ y := by"
+  },
+  {
+    "label": "negative_mid",
+    "find": "2*r < 1+r^2 := by",
+    "replace": "3*r < 1+r^2 := by"
+  }
+]
