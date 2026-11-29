@@ -152,7 +152,7 @@ Let \(\Pi\) average the spatial vertex gauge group and write
 \[
  T_0(x,y)=W(x)e^{\beta\langle x,y\rangle}W(y),
  \qquad T=T_0\Pi=\Pi T_0,
- \qquad W(x)=e^{(\beta/2)\sum_{p\ {m spatial}}s_p(x)}.
+ \qquad W(x)=e^{(\beta/2)\sum_{p\ {\rm spatial}}s_p(x)}.
 \]
 
 Let \(T\Psi=\lambda_0\Psi\), with \(\Psi>0\), invariant, and

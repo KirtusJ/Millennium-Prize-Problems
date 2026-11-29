@@ -4,6 +4,11 @@
   "self_exclusion": "This manifest is not self-hashed; its exact bytes are identified by the Git commit.",
   "files": [
     {
+      "path": "ERRATA.md",
+      "bytes": 2127,
+      "sha256": "1ff16504543070da79cf3a7a943b835c803e59a90ad1af23a0462a4373a3f37e"
+    },
+    {
       "path": "README.md",
       "bytes": 16363,
       "sha256": "23390ce9329806672fa8806e8fc46044f341855fec706a50ac79b6bd3a408944"
@@ -25,8 +30,8 @@
     },
     {
       "path": "STRONG_COUPLING.md",
-      "bytes": 10003,
-      "sha256": "e139f5e86fd11aedb663bfe65129d50a45a097ee4e55ae42a3b4298ae69a7f34"
+      "bytes": 10004,
+      "sha256": "c48dd46e60f1870b26ead07a601245e39ace3d0ea37581d992957a18d9ea31b3"
     },
     {
       "path": "checks/replay-receipt.json",
@@ -68,5 +73,15 @@
       "bytes": 3072,
       "sha256": "765964cff88a872136ba79214b0ab8d0bbd7470de6bbc983b73cb87dcba5f0e6"
     }
-  ]
+  ],
+  "updated_at_utc": "2026-11-29T01:36:28.011980+00:00",
+  "historical_review_scope": {
+    "historical_commit": "f11c753e1633412e690e2a14008e6aac535278df",
+    "preserved_records": [
+      "review.json",
+      "verification.json"
+    ],
+    "erratum": "ERRATA.md",
+    "note": "review.json and verification.json are unchanged historical records at f11c753e1633412e690e2a14008e6aac535278df. Their exact manuscript hashes and manuscript references retain that historical scope; they are not rewritten as a review or verification of the corrected bytes. ERRATA.md supplies the postpublication typesetting-only byte correction to STRONG_COUPLING.md. The files entries in this manifest identify the current package bytes."
+  }
 }
