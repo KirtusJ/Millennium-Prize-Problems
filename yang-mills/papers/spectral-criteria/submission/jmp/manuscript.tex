@@ -1,0 +1,146 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amssymb,mathtools,microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\E}{\mathbb E}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\title[Return to small plaquette sets]{Return to small plaquette sets for the\\ four-dimensional $\SU$ Wilson measure}
+\author{Kirtus Justus}
+\makeatletter
+\g@addto@macro\@setauthors{\begin{center}\small Independent researcher, Port Coquitlam, British Columbia, Canada\\
+\href{mailto:kirtusjustus@gmail.com}{\texttt{kirtusjustus@gmail.com}}\end{center}}
+\makeatother
+\date{29 November 2026}
+\hypersetup{pdfauthor={Kirtus Justus},pdftitle={Return to small plaquette sets for the four-dimensional SU(2) Wilson measure}}
+\begin{document}
+\begin{abstract}
+For the Wilson measure on a periodic four-dimensional lattice, we bound the conditional probability that a coarse spatial plaquette at a distinct time lies within a prescribed distance of minus the identity. The bound is the mass of a spherical cap under the most favorable one-link tilt allowed by the coupling. It gives an operator norm estimate for the vacuum transfer operator compressed to fluctuations supported on the same set. On an even spatial lattice of side \(N\), a specified shrinking radius makes the return allowance for the union of all coarse plaquettes at most a constant times \(1/N\). We give a one-step refinement inequality that shows how this allowance enters a comparison of spectral gaps at fixed physical time. Uniform short-time mixing outside the chosen sets and comparison of the coarse compressions remain open.
+\end{abstract}
+\maketitle
+
+\section{The return estimate}
+How much of a fluctuation supported on an exceptional set of spatial plaquettes can return to that set after Euclidean time evolution? For a single coarse plaquette the answer is controlled by one fine link. Its conditional Wilson distribution is the distribution used in the $\SU$ heat-bath update \cite{Creutz,KP}. We use that equilibrium distribution to estimate the physical transfer operator at any nonzero time lag. The construction of the positive lattice transfer matrix is classical \cite{Luscher,OS}. Our calculation gives an explicit bound for its compression to these sets and exhibits the contribution of that bound to one lattice refinement.
+
+Give the links of the periodic \(N^3\times T\) lattice independent normalized Haar reference measures. The joint density is proportional to
+\(\exp(\beta\sum_p\tfrac12\Tr U_p)\), where \(U_p\) is the ordered product around an elementary plaquette, \(\beta\ge0\), \(N\ge6\) is even and \(T\ge2\). Identify \(\SU\) with the unit quaternions \(S^3\) with its round distance. The coarse spatial links are the ordered products of consecutive pairs of fine links on the sublattice of twice the mesh. For one coarse plaquette, let \(\Gamma_\theta\) be the event that its boundary product (eight fine links) is at distance at most \(\theta\) from \(-I\). This choice makes the event invariant under a change of gauge at the base point.
+
+\begin{theorem}\label{th:return}
+Let \(X,Y\) be spatial slices at distinct times modulo \(T\). For \(k\ge0\) define \(p_k\) by the integrals below. For \(0\le\theta\le\pi\),
+\[
+ \Pr(Y\in\Gamma_\theta\mid X)\le p_{6\beta}(\theta)\quad\text{almost surely},\qquad
+ p_k(\theta)=
+ \frac{\int_0^\theta\sin^2 u\,e^{k(\cos u-1)}\,du}
+      {\int_0^\pi\sin^2 u\,e^{k(\cos u-1)}\,du}.
+\]
+For any square-integrable complex slice function \(g\), put \(h=\mathbf1_{\Gamma_\theta}g\). Then
+\begin{equation}\label{eq:return}
+ |\E[\overline{h(X)}h(Y)]|\le p_{6\beta}(\theta)\,\E|h(X)|^2,\qquad
+ p_k(\theta)\le\min\{1,C_0(1+k)^{3/2}\theta^3\},\quad C_0=\pi^2\sqrt e/4 .
+\end{equation}
+\end{theorem}
+
+The right side is the same at every nonzero lag. At \(\beta=0\), \(p_0(\theta)=(\theta-\sin\theta\cos\theta)/\pi\) is the Haar cap probability. Already in this case a zero-lag version of \eqref{eq:return} would fail for a nonzero \(h\) and a proper cap.
+
+\begin{proof}
+Choose one fine link \(U\) traversed in the positive orientation around the coarse plaquette in \(Y\). Freeze every other link. The six elementary plaquettes through \(U\) give its conditional density proportional to
+\(\exp(\beta\,\tfrac12\Tr(U\Sigma))\), with \(\Sigma\) a sum of six unit quaternions (staples). Write \(\Sigma=|\Sigma|v^{-1}\), with \(v\) arbitrary if the sum vanishes. In quaternion coordinates the density is proportional to \(e^{k u\cdot v}\), \(k=\beta|\Sigma|\le6\beta\). The coarse holonomy has the form \(DUE\) with \(D,E\) fixed. Left and right translations are isometries, so the allowed values of \(U\) form a cap of radius \(\theta\).
+
+For a tilt in direction \(v\), a cap of given radius has its largest mass when centered at \(v\). Indeed, intersect the cap with a superlevel set of the density. The intersection has measure at most the smaller of the two Haar measures, with equality for concentric caps. Integrating over levels gives the assertion. The radial Haar element is \((2/\pi)\sin^2 u\,du\), giving \(p_k\) for the centered cap. Its derivative in \(k\) is the covariance of \(\mathbf1_{\{u\le\theta\}}\) and \(\cos u\), which is nonnegative since both decrease with \(u\). This gives \(p_{6\beta}\) conditional on the frozen links. They include all of \(X\), so conditional expectation gives the first assertion. The comparison allows every cap center and every tilt up to \(6\beta\); it need not be attained by a Wilson exterior.
+
+Time reflection interchanges \(X\) and \(Y\). By \(2|zw|\le |z|^2+|w|^2\) and this symmetry,
+\[
+ |\E[\overline{h(X)}h(Y)]|
+ \le \E[|h(X)|^2\Pr(Y\in\Gamma_\theta\mid X)] .
+\]
+For the cubic bound, the numerator is at most \(\theta^3/3\). Integrate the denominator over \(0\le u\le(1+k)^{-1/2}\le1\). There \(\sin u\ge2u/\pi\) and \(k(1-\cos u)\le1/2\). The integral is at least \(4e^{-1/2}(1+k)^{-3/2}/(3\pi^2)\).
+\end{proof}
+
+\section{Passage to the vacuum at fixed spatial lattice}
+We give the normalization because the vacuum norm enters the refinement estimate. Fix \(N\) and \(\beta>0\). Write \(dU\) for product Haar measure on a spatial slice, \(W(U)\) for the square root of its spatial plaquette weight, and \(\Pi\) for averaging over gauge transformations at its vertices. On \(L^2(dU)\) define \(C\) by its kernel and put
+\[
+ C(U,V)=\prod_{e}\exp\!\big(\beta\,\tfrac12\Tr(U_eV_e^{-1})\big),\qquad
+ L=W C\Pi W .
+\]
+Here \(W\) also denotes the multiplication operator. Integrating one layer of temporal links averages the second argument of \(C\) over the gauge transformations. Splitting each spatial weight between adjacent layers yields \(L\). Consequently the expectation of slice insertions around the time circle is the trace of the cyclic product of their multiplication operators and \(L\), divided by \(\Tr L^T\). This holds for \(T\ge2\) by kernel integration on a compact space.
+
+The operators \(W,C\) commute with \(\Pi\). The one-link kernel \(e^{\beta u\cdot v}\) is positive semidefinite by its power series: each power of \(u\cdot v\) is a Gram kernel of tensor powers. Thus \(L\) is positive semidefinite. Its kernel is continuous and strictly positive, so \(L\) is Hilbert--Schmidt and its maximal eigenvalue \(\lambda_0>0\) is simple by the positive-kernel theorem of Jentzsch. Write \(\Omega>0\) for its \(L^2(dU)\)-normalized eigenfunction and \(R=L/\lambda_0\). The probability measure of a vacuum slice is \(d\mu=\Omega^2\,dU\). The one-step vacuum operator \(A\) is \(R\) conjugated into \(L^2(\mu)\), namely \(Af=\Omega^{-1}R(\Omega f)\). It is a positive contraction with \(A1=1\).
+
+\begin{corollary}\label{cor:union}
+Let \(\Gamma\) be the union of \(s\) prescribed coarse plaquette events of radius \(\theta\) on one slice, and let \(\chi\) denote multiplication by its indicator. For every integer \(j\ge1\),
+\[
+  \|\chi A^j\chi\|\le \kappa,\qquad \kappa=\min(1,s\,p_{6\beta}(\theta)).
+\]
+If \(P\) is conditional expectation onto the coarse links in \(L^2(\mu)\), then \(B=\chi(I-P)\) is an orthogonal projection and \(\|BA^jB\|\le\kappa\).
+\end{corollary}
+\begin{proof}
+The union bound conditional on \(X\) gives \(\Pr(Y\in\Gamma\mid X)\le\kappa\) even for overlapping plaquettes. The reflection argument in Theorem~\ref{th:return} applies with this \(\Gamma\).
+
+For fixed \(j\), the finite-time trace with bounded insertions \(f,g\) is
+\[
+ \frac{\Tr(R^{T-j}M_f R^j M_g)}{\Tr R^T}
+ \longrightarrow \langle\Omega,M_fR^jM_g\Omega\rangle
+ \quad(T\to\infty).
+\]
+Indeed \(R^n\) converges in norm to the vacuum projection, and multiplication by the trace-class \(R^2\) gives trace-norm convergence of \(R^{n+2}\). Apply the limit to \((\bar h,h)\) and to \((|h|^2,1)\). Density of bounded functions and self-adjointness then give the asserted compression bound. The event depends only on the coarse links, so \(\chi\) commutes with \(P\); \(B\) projects into the range of \(\chi\). This proves the last estimate.
+\end{proof}
+
+On the subspace of gauge-invariant functions of zero vacuum mean, \(A,P,B\) still act. The vacuum is gauge invariant, blocking is gauge equivariant, and the cap around the central element \(-I\) is conjugation invariant. Also \(P1=A1=1\) and \(B1=0\). The limit used here first takes \(T\to\infty\) at one spatial lattice and coupling.
+
+\section{The contribution to a refinement estimate}
+For the union of all \(s=3(N/2)^3\) coarse spatial plaquettes, take
+\(\theta=c(1+6\beta)^{-1/2}N^{-4/3}\le\pi\), \(c>0\). The power \(N^{-4/3}\) is a choice of radius: cubing it in \eqref{eq:return} gives \(N^{-4}\) against an \(O(N^3)\) count. Corollary~\ref{cor:union} therefore gives
+\begin{equation}\label{eq:mesh}
+ \kappa\le \frac{3\pi^2\sqrt e}{32}\,\frac{c^3}{N}.
+\end{equation}
+The shrinking sets have a summable return allowance on dyadic refinements. To see what this buys for the transfer norm, we give the operator argument.
+
+\begin{proposition}\label{prop:step}
+Let \(0\le A\le I\) on a nonzero Hilbert space. Let \(P,B,G\) be orthogonal projections with pairwise orthogonal ranges and sum \(I\). Suppose \(m\ge j\ge1\) are integers and
+\[
+ I-A^2\ge\gamma G,\qquad \|BA^jB\|\le\kappa,\qquad
+ \|PA^mP\|\le1-b
+\]
+with \(\gamma>0,\ \kappa\ge0\). Then
+\[
+ 1-\|A^m\|\ge \frac{(b-\kappa)_+}{1+2/(m\gamma)} .
+\]
+\end{proposition}
+\begin{proof}
+If \(A=0\) the conclusion follows from \(b\le1\). Otherwise take \(0<q<\|A\|\) and a unit vector \(v\) in the nonzero range of \(F=\mathbf1_{[q,\|A\|]}(A)\). Then \(\|Gv\|^2\le(1-q^2)/\gamma\). Since \(A^j\ge q^jF\), we have \(\|Bv\|^2\le\|BF\|^2=\|BFB\|\le\kappa/q^j\). Likewise \(\|Pv\|^2\le(1-b)/q^m\). Add the three bounds on the orthogonal components and multiply by \(x=q^m\). Using \(q^{m-j}\le1\) gives
+\[
+ b-\kappa\le 1-x+x(1-x^{2/m})/\gamma .
+\]
+For \(0<x\le1\) and \(\rho>0\), \(x(1-x^\rho)\le-\rho x\log x\le\rho(1-x)\). Let \(q\) increase to \(\|A\|\) and use \(\|A^m\|=\|A\|^m\).
+\end{proof}
+
+Fix a physical time \(t>0\) with \(t/a_0\) a positive integer. Put \(m_i=t/a_i\) at meshes \(a_i=2^{-i}a_0\), in a fixed spatial box of \(N_i=2^iN_0\) sites per side, with even \(N_0\ge6\), \(\beta_i>0\), and the radius in \eqref{eq:mesh} chosen at each coupling. On the centered physical space take \(B_i=\chi_i(I-P_i)\) and \(G_i=I-P_i-B_i\). Write \(d_i=1-\|A_i^{m_i}\|\), \(K_i=1+2/(m_i\gamma_i)\), \(M_0=1\), \(M_i=\prod_{r=1}^iK_r\). If the form bound outside the exceptional set in Proposition~\ref{prop:step} holds on every vector and comparison at matched coupling gives \(b_i\ge d_{i-1}-\varepsilon_i\), \(\varepsilon_i\ge0\), then iteration gives
+\[
+ M_n d_n\ \ge\ d_0-\sum_{i=1}^n M_{i-1}(\varepsilon_i+\kappa_i).
+\]
+If \(\sum_i a_i/\gamma_i<\infty\), then \(M_\infty=\sup_i M_i<\infty\), and \eqref{eq:mesh} bounds the weighted return contribution by \(3\pi^2\sqrt e\,c^3 M_\infty/(32N_0)\). If the total weighted loss is \(s_*=\sum_{i\ge1}M_{i-1}(\varepsilon_i+\kappa_i)<d_0\), this estimate gives \(\liminf_{n\to\infty}d_n\ge(d_0-s_*)/M_\infty>0\). Smaller \(c\) makes the return term smaller and enlarges the space on which mixing must hold. Neither the required mixing rate outside those same sets nor the coarse comparison error has been bounded here along interacting Wilson refinement. An infinite-volume limit would require further uniform estimates.
+
+\section*{Supplementary material}
+The supplement locates the source derivations and the formal proof of the abstract refinement inequality. The Wilson conditional law and the passage to the vacuum are proved above.
+
+\section*{Methods and author contributions}
+Kirtus Justus set the research objective and coordinated the analysis and revisions (CRediT: Conceptualization and Project administration). OpenAI Codex proposed the return estimate and refinement inequality with proofs. Anthropic Claude reviewed the available source arguments, wrote the periodic-time and vacuum derivations, and formalized the abstract operator inequality. Other OpenAI GPT sessions reviewed the extended report. Codex prepared this shorter exposition and checked its assumptions and constants against the research record. The project used separate sessions to develop and challenge candidate proofs and used Lean for selected operator statements. Codex session records include \texttt{gpt-6-astra} and \texttt{gpt-6.2-astra}. The latter was used for the editorial work. The available records do not identify the model for every derivation, including the Claude version for these Wilson arguments. The author takes responsibility for the article. The research record details the internal checks and their limits \cite{Report}. No independent human peer review is recorded.
+
+\section*{Data availability}
+The arguments use no simulation data. The source derivations, Lean declarations and verification records are available at the fixed revisions in the supplement.
+
+\begin{thebibliography}{9}
+\bibitem{Creutz} M.~Creutz, Monte Carlo study of quantized $\SU$ gauge theory,
+\href{https://doi.org/10.1103/PhysRevD.21.2308}{Phys.\ Rev.\ D \textbf{21}, 2308--2315 (1980)}.
+\bibitem{KP} A.~D.~Kennedy and B.~J.~Pendleton, Improved heatbath method for Monte Carlo calculations in lattice gauge theories,
+\href{https://doi.org/10.1016/0370-2693(85)91632-6}{Phys.\ Lett.\ B \textbf{156}, 393--399 (1985)}.
+\bibitem{Luscher} M.~L\"uscher, Construction of a selfadjoint, strictly positive transfer matrix for Euclidean lattice gauge theories,
+\href{https://doi.org/10.1007/BF01614090}{Commun.\ Math.\ Phys.\ \textbf{54}, 283--292 (1977)}.
+\bibitem{OS} K.~Osterwalder and E.~Seiler, Gauge field theories on a lattice,
+\href{https://doi.org/10.1016/0003-4916(78)90039-8}{Ann.\ Phys.\ \textbf{110}, 440--471 (1978)}.
+\bibitem{Report} K.~Justus, \href{https://github.com/KirtusJ/Millennium-Prize-Problems/tree/6741180a7bf6b80a7082ac2de2706603cc353aa6/yang-mills/papers/spectral-criteria}{Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang--Mills theory}, extended research report, 29 November 2026, Sections 5, 6 and 10.
+\end{thebibliography}
+\end{document}
