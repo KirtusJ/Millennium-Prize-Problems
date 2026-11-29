@@ -1089,3 +1089,8 @@ So the 4Y-M ascent (B*) ⇒ gap on all large tori ⇒ Theorem F is checked, exce
 - With `ℓ = 2T`, `τ = T` this gives the per-cut cost `4 f_S BC` and the total `12 f_S V/P` in Lemma 7.51.
 
 **Verdict.** The 4Y-M ascent, (B*) ⇒ gap on all large tori ⇒ Theorem F (iii) given (W), holds as written. Its inputs are positivity of the transfer matrices in all four directions (their Lemmas 7.3 and 7.27, which are standard) and the axis symmetry of `Z`. Same-family check, not independent. Not checked by Z4: (W) (the OpenAI construction), and the identification steps of their Theorem E used in Theorem F (iii).
+
+**Attempted unification, recorded as negative: does this paper's Hypothesis Z feed 4Y-M's (B*)?**
+- *The attempt.* `z ≤ Γ` gives `D_s(t) ≤ Γ_s(t) − 1 = R`, and F.1 gives `r₁^t ≤ ρ(R) = (1 − √(1 − R²))/R`. Hence `D_s(T₀) ≤ R ρ(R)^{T₀/t − 1}`. That is below `γV(s) ≥ y₀/221184` once `T₀/t ≥ 1 + log(R/2.26·10⁻⁷)/log(1/ρ(R))`, which is about 13 for `R = 1/2`.
+- *Why it fails.* (B*) concerns spatial tori with sides in `[2T₀, 48T₀)`, i.e. much longer than `t`. For such tori `z_s(t)` grows like `exp(cV(s)/t³)` (Stefan–Boltzmann), so `Γ_s(t) < 2` is false for any real theory. The hypothesis of the attempted lemma is vacuous.
+- *Conclusion.* The single-box criterion F.1–F.2, which needs `t` comparable to the box, and the one-scale window bound (B*), which needs `T₀` much shorter than the boxes, control different regimes. No implication is claimed.
