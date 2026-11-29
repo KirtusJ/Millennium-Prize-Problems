@@ -1,5 +1,7 @@
 # Which newly introduced Wilson states can carry a physical gap?
 
+**Isotropic short-distance continuation.** A growing Wilson window has a Gaussian Maxwell curvature limit, with a bounded positive correlation difference at one and two window widths. One fixed spatial patch loses its bounded-physical-energy overlap even after optimizing over all of its unit observables. The mesoscopic trial carries vanishing energy in lattice units; the fixed physical scale remains open. [Derivation and checks](local-limit/README.md)
+
 **G4, 29 November 2026.** Work in the source-free physical Hilbert space, with inner product from the true finite-volume Wilson vacuum. Let $a$ be the lattice spacing, $U$ the one-step vacuum Markov transfer, and $k\sim t/a$ at a fixed positive physical time $t$. Several spaces of new excitations can now be removed with a *relative* bound on the error in the lowest transfer deficit. This still leaves interacting collective modes in the retained space.
 
 | Subspace removed in a single comparison | Bound on squared propagation of unit states | Dependence on regulator |

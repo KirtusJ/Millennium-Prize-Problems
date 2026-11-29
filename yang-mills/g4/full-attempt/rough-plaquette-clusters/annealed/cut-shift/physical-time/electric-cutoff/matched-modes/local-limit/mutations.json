@@ -1,0 +1,17 @@
+[
+  {
+    "label": "negative_mirror",
+    "find": "‖x‖^2 ≤ ‖x-y‖^2 := by",
+    "replace": "2*‖x‖^2 ≤ ‖x-y‖^2 := by"
+  },
+  {
+    "label": "negative_trial",
+    "find": "Real.exp (-j*z) / (Real.exp 1 * j) := by",
+    "replace": "Real.exp (-j*z) / (2 * Real.exp 1 * j) := by"
+  },
+  {
+    "label": "negative_count",
+    "find": "band*volume/cost ≤ count := by",
+    "replace": "2*band*volume/cost ≤ count := by"
+  }
+]
