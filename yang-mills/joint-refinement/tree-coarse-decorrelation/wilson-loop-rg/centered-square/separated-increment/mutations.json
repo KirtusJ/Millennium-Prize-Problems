@@ -1,0 +1,14 @@
+[
+  {
+    "label": "negative_window",
+    "find": "C 0 - C n ≤ (n:ℝ)*D",
+    "replace": "C 0 - C n ≤ (n:ℝ)*D - 1",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_witness",
+    "find": "M^2 / (K*V*n) ≤ D",
+    "replace": "M^2 / (K*V*n) + 1 ≤ D",
+    "diagnostic": "error:"
+  }
+]
