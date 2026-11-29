@@ -10,7 +10,7 @@
 
 ## At submission
 
-On 29 November 2026, Kirtus Justus confirmed the five statements below for the four-page [Wilson article](manuscript.pdf), its [supplement](SI.pdf) and the [cover letter](cover-letter.pdf). The author reviewed the scientific text at [`f329446e`](https://github.com/KirtusJ/Millennium-Prize-Problems/tree/f329446eb53dfa44b69d324a002bca9852aabf0e/yang-mills/papers/spectral-criteria/submission/jmp) and approved insertion of the two manuscript disclosures. The author will handle journal submission.
+On 29 November 2026, Kirtus Justus confirmed the five statements below for the four-page [Wilson article](manuscript.pdf), its [supplement](SI.pdf) and the [cover letter then reviewed](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/580fb12271cb0e5b5e60dd399f052428b048275c/yang-mills/papers/spectral-criteria/submission/jmp/cover-letter.pdf). The author approved insertion of the two manuscript disclosures. The [current letter](cover-letter.pdf) received a subsequent editorial revision describing the same results and attributions. The author will handle journal submission.
 
 1. **Conflict of interest.** “The author has no conflicts to disclose.”
 2. **Funding and support.** “This work received no external funding or in-kind support.”

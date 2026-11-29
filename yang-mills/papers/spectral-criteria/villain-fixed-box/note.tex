@@ -5,6 +5,7 @@
 \newcommand{\U}{\mathrm U}
 \newcommand{\Z}{\mathbb Z}
 \newtheorem{proposition}{Proposition}
+\newtheorem{corollary}[proposition]{Corollary}
 \title[Two periods in compact Villain theory]{Two-period partition functions in a fixed spatial box\\ for compact $\U(1)$ Villain theory}
 \author{Kirtus Justus}
 \makeatletter
@@ -122,7 +123,11 @@ continuous kernel. Its top eigenvalue is simple. Integrating around the circle g
 up to a factor exponential in the number of time slices, which cancels in the partition ratio.
 \end{proof}
 
-\emph{What survives in the box.} With a unique vacuum and finite vacuum-normalized heat traces at every positive integer period, the ratios at all positive integer periods determine the fixed-box excitation energies with multiplicity. In units of $1/L$, let $h_{N,i}=L(E_{N,i}-E_{N,0})$ and
+\begin{corollary}[Excitation energies in a fixed spatial box]\label{c:box}
+As \(N\to\infty\) at fixed \(L\) and \(\gamma=e^2L>0\), the excitation energies converge with multiplicity to the spectrum with photon and flux heat trace \(A(t)\) below. On each bounded interval with endpoints outside that spectrum, the level count eventually equals its limiting value. The first gap tends to \(L^{-1}\min(\gamma/2,2\pi^2/\gamma)\). At \(\gamma=2\pi\) the limiting first excited level has multiplicity six.
+\end{corollary}
+\begin{proof}
+In units of \(1/L\), let \(h_{N,i}=L(E_{N,i}-E_{N,0})\) and
 $A_N(t)=\sum_i e^{-t h_{N,i}}$, including the unique vacuum. For each positive integer $t$ the
 preceding charge sandwich at $n=tN,2tN$ gives
 $\Gamma_N(t)=A_N(t)^2/A_N(2t)\to A(t)^2/A(2t)$, where
@@ -142,8 +147,9 @@ intervals with endpoints off the limiting spectrum one can undo the positive wei
 integer counts eventually agree, including on intervals containing the vacuum when the lower
 endpoint is taken below zero. The lowest excitation therefore tends to
 $L^{-1}\min(\gamma/2,2\pi^2/\gamma)$: the two flux energies in units of $1/L$ have product $\pi^2$, so the smaller is at most $\pi$, below the first photon energy $2\pi$. At $\gamma=2\pi$ the four unit electric fluxes and the
-two unit magnetic fluxes give six excitations tending to $\pi/L$. These are fixed-box spectral
-statements. Identification of field correlations would also require observable insertions.
+two unit magnetic fluxes give six excitations tending to \(\pi/L\).
+\end{proof}
+At \(\gamma=2\pi\), the certificate gives a lower bound at every mesh with \(N\ge96\), while the spectral limit gives the exact limiting gap \(\pi/L\). Identifying field correlations would require further information, such as traces with observable insertions.
 G\"opfert and Mack~\cite{GM82} establish confinement of static quarks for the three-dimensional
 Villain lattice action at every coupling and study a continuum scaling holding the Debye mass fixed.
 Here the scaling holds $\gamma=e^2L$ fixed.
