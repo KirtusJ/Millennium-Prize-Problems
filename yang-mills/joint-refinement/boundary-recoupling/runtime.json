@@ -1,0 +1,150 @@
+{
+  "schema": "a4.pcp_runtime_checkpoint.v1",
+  "record_type": "Time-bounded read-only observation; not a promise of future lifetime",
+  "date_client": "2026-11-28",
+  "observed_at_utc": "2026-11-29T06:05:19.302671+00:00",
+  "observed_at_client": "2026-11-28T23:05:19.302671-07:00",
+  "client_timezone": "America/Vancouver via ZoneInfo",
+  "run": "run-008-restored",
+  "controller_exec_session_id": 55956,
+  "heartbeat_age_seconds": 4.302671,
+  "hosted_pairs": [
+    {
+      "node": 1,
+      "parent": null,
+      "role": "Director A4 coordination assistant",
+      "status": "READY",
+      "pcpos_alive": true,
+      "qwen_alive": true,
+      "startup_tool_pass": true,
+      "startup_readback_pass": true,
+      "research_jobs_completed": 0
+    },
+    {
+      "node": 2,
+      "parent": 1,
+      "role": "Evidence and analysis parent",
+      "status": "READY",
+      "pcpos_alive": true,
+      "qwen_alive": true,
+      "startup_tool_pass": true,
+      "startup_readback_pass": true,
+      "research_jobs_completed": 0
+    },
+    {
+      "node": 3,
+      "parent": 1,
+      "role": "Verification and integration parent",
+      "status": "READY",
+      "pcpos_alive": true,
+      "qwen_alive": true,
+      "startup_tool_pass": true,
+      "startup_readback_pass": true,
+      "research_jobs_completed": 0
+    },
+    {
+      "node": 4,
+      "parent": 2,
+      "role": "Source grounding leaf",
+      "status": "READY",
+      "pcpos_alive": true,
+      "qwen_alive": true,
+      "startup_tool_pass": true,
+      "startup_readback_pass": true,
+      "research_jobs_completed": 0
+    },
+    {
+      "node": 5,
+      "parent": 2,
+      "role": "Adversarial alternatives leaf",
+      "status": "READY",
+      "pcpos_alive": true,
+      "qwen_alive": true,
+      "startup_tool_pass": true,
+      "startup_readback_pass": true,
+      "research_jobs_completed": 0
+    },
+    {
+      "node": 6,
+      "parent": 3,
+      "role": "Reproduction and computation leaf",
+      "status": "READY",
+      "pcpos_alive": true,
+      "qwen_alive": true,
+      "startup_tool_pass": true,
+      "startup_readback_pass": true,
+      "research_jobs_completed": 0
+    },
+    {
+      "node": 7,
+      "parent": 3,
+      "role": "Quality and consistency leaf",
+      "status": "READY",
+      "pcpos_alive": true,
+      "qwen_alive": true,
+      "startup_tool_pass": true,
+      "startup_readback_pass": true,
+      "research_jobs_completed": 0
+    }
+  ],
+  "parent_readback_count": 6,
+  "native_guest_qmp_running": true,
+  "serial": {
+    "pass": 71,
+    "fail": 0,
+    "readme_expected_pass": 72,
+    "sha256": "eff4324ce96cb43b896244fa572384fefb9d9e08af36ae7a7272a6b517ae6846",
+    "discrepancy_resolved": false
+  },
+  "source_pins": {
+    "os": "18b35b4f7101e9402a93dbd86356c970c4b62eea",
+    "method": "c0fbde739b4cc3bc409878d901de0974702c506e"
+  },
+  "method_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+  "cached_input_sha256": {
+    "pcpos": "137f30d0c6ac5ccee593ab38da8d8a2dedbbe7b4319deaacba14bc66f6cc706b",
+    "desk": "7c509bb37c45c2fa7baa288fff64b6a3b0921f49a1b098d9a8ca7d47ba84bafe",
+    "delegate": "b92efcbc3800970b29ffdaec9d0aff3ca59c698f87abbe6be61d22123d4477c1",
+    "model": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "llama_server": "300aed2e66448ac4379f34bd5f3945e8d1e51f33ddddef2a10c368be92b6580a"
+  },
+  "adapter_sha256": "652fcf5b44b2ebe54f76a928e873581c0c341571f23af2d852df96790e33c3ed",
+  "iso_sha256": "2e76936c78dccb2c269c898651f839b18dd9319b33a3d02b21f501325a741ab3",
+  "continuity": {
+    "run007_owned_handle_lost": true,
+    "run007_heartbeat_stale_and_bridge_request_unanswered": true,
+    "isolated_run008_recovery_authorized": true,
+    "old_descendant_death_confirmed": false,
+    "absence_of_inaccessible_duplicates_confirmed": false,
+    "uninterrupted_lifetime_claimed": false
+  },
+  "scope": {
+    "hosted_PCP_Rust_plus_Qwen_pairs": 7,
+    "separate_native_kernel_guests": 1,
+    "seven_nested_kernel_VMs_claimed": false,
+    "startup_checks_only": true,
+    "research_model_inference_this_continuation": false,
+    "mathematical_proof_certification_by_runtime": false,
+    "cached_model_or_build_changes": false,
+    "final_observation_runtime_mutations": false
+  },
+  "evidence": {
+    "final_observation_sha256": "ccc5314c7b7985b9c292b1f5f64783231c48e882e5badd0eda587b4b2f435614",
+    "final_runtime_receipt_sha256": "e82a4b72d12a3df6eb97ef602f5003dc6d3e7d1afc54718f4aeee7e6968d98ff",
+    "restoration_receipt_sha256": "451d9b0e4f2c17d8fa33594ee9b7b77c46d9c046c196bb8b26fa12be9092f8da",
+    "interruption_receipt_sha256": "b0aea80069ea063ecab21306536a12582ef110da24ee16c1c6c7304536171c16",
+    "carried_input_manifest": "Source/model/build hashes retained from prior verified run-008 checkpoint; no new build, model download or rehash claimed."
+  },
+  "limits": [
+    "Readiness was verified at the stated time only.",
+    "The controller was left running; loss of a control handle is not proof of descendant death.",
+    "Kernel serial71/0 versus README72 remains unresolved.",
+    "Runtime checks are operational evidence and do not validate the mathematical claims."
+  ],
+  "model_name": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "model_execution": "Cached CPU workers; no new scientific prompt in this continuation",
+  "module_selection": {
+    "session_contract": "All previously selected modules remain selected; selection unchanged this continuation.",
+    "native_profiles": "default/unset; no unsupported enable-all API claimed."
+  }
+}
