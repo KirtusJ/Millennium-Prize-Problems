@@ -1074,3 +1074,10 @@ So, if the construction is sound, it supplies (C1) and (C3) **at fixed volume, w
 - **Their own limits on (B*).** It contains the lattice gap at scale `T₀`; for SU(2), `T₀` must grow along the tuning (their Cor. 7.60); and the centre-vortex part forces `T₀⁴ ≳ β/log β` (their Prop. 7.72).
 
 **What this means for "the needed continuum".** On these two external works the logical chain is: the OpenAI continuum (W), which is unaudited, plus a **lattice** bound (B*) at one scale, gives a Clay-type conclusion. The continuum itself is then claimed to be supplied externally. The remaining obligation is a statement about lattice partition functions, (B*), of the same family as this paper's Hypothesis Z but stronger. That is where this side's partition-ratio work (F.1–F.12, G.20–G.26) bears. Neither the OpenAI proofs nor 4Y-M Proposition 7.52 has been checked by Z4.
+
+**4Y-M Proposition 7.52 and Lemma 7.51, checked by Z4 at the level of their stated inputs.**
+- *Lemma 7.51, first part.* Cutting the spatial sides uses positivity of the spatial transfer matrices and the axis symmetry of `Z`: `Z(t, τ) ≤ Π_s Z(s, τ)`. Letting `τ → ∞` gives `E₀(t) ≥ Σ E₀(s)`, i.e. `κ ≥ 0`. Hence `log Z_t(T) ≤ Tκ + Σ_s log Z_s(T)`. Correct.
+- *Proposition 7.52.* Pieces with sides in `[2T, 2P)` give `log Z_{t′}(T) ≤ (12T/P) f_S V + g V`. Taking the maximum gives `f_S ≤ g/(1 − 12T/P)`. Correct, given the defect bound.
+- *Defect bound `κ ≤ 12 f_S V/P`.* It rests on their Lemma 7.31(ii), Lemma 7.44 (`ζ` nonincreasing) and Proposition 7.45(ii): a tube deficit per unit length is at most the thermal correction of the torus `(B, C, 2T)` at time `T`, divided by `T`, which uses the exchange of axes. **These three were not read.**
+
+So the 4Y-M ascent (B*) ⇒ gap on all large tori ⇒ Theorem F is checked, except for those three lemmas. Its inputs are positivity, axis symmetry and finite-volume transfer matrices, all elementary. Together with the OpenAI continuum (W), this makes the remaining obligation for a Clay-type statement a single lattice bound, (B*), at weak coupling. That is consistent with their own and this side's assessment that this bound is the hard part.
