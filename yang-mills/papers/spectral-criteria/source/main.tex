@@ -17,9 +17,9 @@ a spectral gap above zero. The decay rate must be common to a family of vectors 
 For lattice refinement at fixed spatial volume we prove an inequality that separates the loss of gap
 in one step into coarse comparison, decay of fine fluctuations and return to an exceptional set.
 For the four-dimensional $\SU(2)$ Wilson measure we bound the return to specified plaquette events.
-The other two estimates and the budget for iterating them remain open. On one lattice, a uniform
-fixed-box gap is equivalent to control of unresolved fluctuations by their energy and decorrelation
-of the retained variables at a fixed physical time. Free-field and convex scalar examples distinguish
+The other two estimates and the budget for iterating them remain open. Along a fixed-box
+refinement, a uniform gap is equivalent to energy control of unresolved fluctuations and decorrelation
+of the retained variables at a fixed physical time, both with constants independent of the mesh. Free-field and convex scalar examples distinguish
 the roles of these conditions. A second sufficient test uses only the partition functions at two
 time periods. For compact $\U(1)$ Villain theory in $2+1$ dimensions it gives an explicit
 refinement-uniform box gap with all flux sectors included. Lean checks the bounded-operator
@@ -1369,16 +1369,36 @@ stress-tensor trace correlations, tested against functions that vanish to all or
 and so does not see contact terms~\cite[Part~II]{YMG}. The wider reconstruction rests on the submission.
 \end{itemize}
 
-\emph{What would remain.} The problem of~\cite{JW} also asks for local fields and short-distance behaviour,
-which the assessment discusses and we do not. Suppose the construction is accepted as existence in that
-sense. What remains is then a spectral statement: for each compact simple $G$, in at least one of its
-non-trivial component theories, a $\Delta_G>0$ with no spectrum of the Hamiltonian in $(0,\Delta_G)$ and some
-spectrum in $[\Delta_G,\infty)$, so that the mass is finite. This is our reading of~\cite{JW}; neither it nor
-the assessment states it in this form. On that reading a constant depending on $G$, in one non-trivial
-component, would suffice, and the value of the mass is not asked for. The assessment records uniqueness of
-the limit and agreement of the components as unresolved. Theorem~\ref{t:crit} is a form of the first half of that statement suited to a
-theory given by correlation functions: a common exponential rate for the differences $d_{v,n}$ on a family of
-vectors with dense span, for instance those generated from the vacuum by the smeared fields.
+\emph{The prize statement.} For each compact simple $G$, Jaffe and Witten ask for a nontrivial
+theory on $\mathbb R^4$ with the stated axiomatic properties. They describe its local fields
+using the curvature and its covariant derivatives and specify the short-distance behaviour of their
+correlations~\cite[\S4]{JW}. The gap requires an interval $(0,\Delta_G)$ free of spectrum.
+Their additional requirement that the mass be finite means that the positive spectrum is nonempty.
+Together these say $0<m_G<\infty$ for $m_G=\inf(\sigma(H)\cap(0,\infty))$, with $\inf\varnothing=+\infty$. This refers to spectral support, including
+continuous spectrum. An isolated particle is a further question~\cite[\S5]{JW}. If one reconstructed
+component for each $G$ meets the existence requirements, establishing this inequality in that
+component suffices. The lower bound may depend on $G$.
+
+\emph{Positive energy in the assessed construction.} Let $C(s)$ be the separated temporal
+two-point function of the centered stress trace in the selected component. Its short-distance law
+in Theorem~7.1 of~\cite{YMG} has a positive leading coefficient, so $C(s)>0$ for sufficiently
+small $s>0$, and
+$[C(2s)-C(3s)]/C(s)\longrightarrow 2^{-8}-3^{-8}>0$.
+Fix a sufficiently small physical $s>0$. Smear one insertion near time $s/2$ to obtain a
+positive-time vector $v$. As its smearing narrows, the reflected pairings at lags $s$ and $2s$
+tend respectively to $C(2s)$ and $C(3s)$, by continuity away from coincident points.
+For a sufficiently narrow fixed smearing, with $S=e^{-sH}$, this gives
+$J=\langle v,S(I-S)v\rangle>0$. The multiplier $e^{-sE}(1-e^{-sE})$ vanishes at zero
+and is positive at every $0<E<\infty$. Hence the spectral measure of $v$ gives positive
+weight to some interval $[1/k,k]$ in fixed energy units. Positive energies exist at finite
+scale; their infimum can still be zero.
+
+For the same smeared label the contrast is nonnegative in every component. Its phase
+dependence is continuous and its average is the mixed contrast, by the separated-word
+identities of the construction (Supplement~S17). The phase measure has full support,
+so positivity in the selected component implies positivity in the mixture. This conclusion
+allows the contrast to vanish in other components. Theorem~\ref{t:crit} still requires a
+common decay rate on a dense family in the theory for which a gap is claimed.
 
 \emph{What compatibility would require.} For anything in this paper to bear on that statement, the following
 must agree. Some conventions can be matched at a single regulator. The uniform comparisons and the
@@ -1421,8 +1441,9 @@ constructions, the motivated candidate for the one-step form of Proposition~\ref
 to the product of links along one line.
 \item \emph{Observables and phases.} The test in Proposition~\ref{p:three} needs all linear
 combinations in a dense physical domain. For a mixed continuum law, matching its correlations
-requires a common limiting subsequence for all entries of each finite Gram matrix. An assertion
-about an individual phase also requires control of the phase decomposition.
+requires a common limiting subsequence for all entries of each finite Gram matrix. For the
+external construction the phase comparison in Section~\ref{s:rem} uses the same words in every
+component.
 \item \emph{The Hamiltonian.} The relation between the lattice transfer semigroup at fixed regulator, to which
 Theorems~\ref{t:inh} and~\ref{t:ret} refer, and the Hamiltonian of the limit.
 \end{itemize}
@@ -1440,8 +1461,9 @@ Appendix~\ref{s:local} concerns the local updates only, on two backgrounds.
 \item Estimates uniform in the physical volume.
 \item The identification of the limiting semigroup with the Hamiltonian of a continuum theory satisfying the
 axioms. The construction~\cite{OAI} is a candidate that we have not connected to these lattices.
-\item A finite mass.
-\item All of this for every compact simple group.
+\item Positive spectral weight at finite energy in the same limiting theory. The stress-trace
+contrast in Section~\ref{s:ext} supplies this conditional on the external construction.
+\item A theory and a positive gap for each compact simple group.
 \end{enumerate}
 By Proposition~\ref{p:onestep}, items~1 and~2 may be replaced by two statements on a single fine lattice,
 uniform in the regulator, for some finite set of gauge-invariant coarse variables: (i) the part of a
@@ -1497,14 +1519,15 @@ Proposition~\ref{p:stability} & Hypothesis~\ref{h:ratio} from a stability bound 
 Proposition~\ref{p:allrange} & Proposition~\ref{p:chain} without self-adjointness and for effective interactions of every range in time; conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Selected scalar steps have Lean checks. The sharper $2.236/L$ enclosure uses charge neutrality and exact rational bounds (S16). \\
 \addlinespace
-\multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
+\multicolumn{2}{@{}l}{\emph{Continuum inputs and open estimates}}\\[2pt]
 Hypothesis~\ref{h:ratio} & Open for four-dimensional Wilson theory. Refinement bounds here cover the solvable $1+1$ Wilson theory, free photons without the zero mode and compact $\U(1)$ Villain theory in $2+1$ dimensions. \\
 Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
 Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
 Hypothesis~\ref{h:budget} & No estimate. \\
 Volume uniformity and continuum identification & A common four-dimensional vacuum estimate in the ordered limits is open (Section~\ref{s:rem}). \\
-Finite mass; all compact simple groups & Not addressed. \\
+Positive spectrum at finite energy & Conditional stress-trace witness in the selected component and the mixture of the external construction (Section~\ref{s:ext}). Its spectral infimum may be zero. \\
+All compact simple groups & The quantitative four-dimensional Wilson return bound here is for $\SU(2)$. \\
 Four-dimensional continuum mass gap & Open on the full physical vacuum complement. \\
 \bottomrule
 \end{longtable}
@@ -3396,10 +3419,7 @@ OS comparison, Theorem~4.1, \S7.4, and the appendix entry on the lattice spacing
 
 \medskip
 \item[] \emph{Self-citations (same author and research program; not peer reviewed).}
-\bibitem{Prog} K.~Justus, \emph{From Prephysical Hypotheses to Physical Models}, research program: papers and
-issued edition, \url{https://github.com/KirtusJ/From-Prephysical-Hypotheses-to-Physical-Models}.
-\bibitem{Supp} K.~Justus, supplementary material to this paper,
-\url{https://github.com/KirtusJ/Millennium-Prize-Problems}, folder
-\texttt{yang-mills/papers/spectral-criteria/}; catalogued in Appendix~\ref{app:supp}.
+\bibitem{Prog} K.~Justus, \href{https://github.com/KirtusJ/From-Prephysical-Hypotheses-to-Physical-Models}{\emph{From Prephysical Hypotheses to Physical Models}}, research papers and issued edition.
+\bibitem{Supp} K.~Justus, \href{https://github.com/KirtusJ/Millennium-Prize-Problems/pull/76}{manuscript and supplementary material}, edition in PR 76. See Appendix~\ref{app:supp}.
 \end{thebibliography}
 \end{document}

@@ -6,7 +6,7 @@ The spectral criterion tests for an interval above zero that contains no energy,
 
 A separate fixed-box test uses the partition functions at two periods. For compact U(1) Villain theory in 2+1 dimensions, at $e^2L=2\pi$ and every $N\ge96$, it certifies a gap greater than $2.236/L$. The limiting lowest excitation is $\pi/L$, approached by six states when counted with multiplicity. Appendix F gives the proof and distinguishes spectral convergence from convergence of field correlations.
 
-Section 9 relates the open four-dimensional problem to the physical states being measured, the comparison of thermal and vacuum correlations, and the order of limits. The continuum mass gap remains open. This manuscript has not been peer reviewed.
+Section 9 relates the open four-dimensional problem to the physical states being measured, the comparison of thermal and vacuum correlations, and the order of limits. For the external continuum construction, its stress-trace asymptotic already detects positive spectral weight in a finite energy interval. A common lower bound on the positive spectrum remains open. This manuscript has not been peer reviewed.
 
 - [Paper (PDF)](Spectral%20criteria%20and%20conditional%20infrared%20estimates%20for%20four-dimensional%20lattice%20Yang-Mills%20theory.pdf)
 - [Supplementary material: catalogue with locations and digests](SUPPLEMENT.md)
