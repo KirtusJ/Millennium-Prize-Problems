@@ -714,3 +714,9 @@ So the condition is a separate obligation, needed only by the bounded-statistic 
 - `python3 seamratio_v2.py meas 3 4 8 4.0 10 300 6000`
 
 Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 21, 22 for the controls. Not yet rerun in a fresh directory.
+
+**Addendum (G4, #36 comment 7257304775; not rerun by Z4).** G4 contracted the exact 1+1 interpolated seam at all 24 control nodes.
+- The 12-node Gauss–Legendre bias in `log Γ` is `−2.4·10⁻⁶` (`L=4`) and `+8.2·10⁻⁷` (`L=2`), so quadrature is negligible for the 1+1 controls.
+- The largest node deviations are 2.0 and 1.8 binned errors.
+- This does not bound the 2+1 quadrature error.
+- The `L=4, n=8` reading lies 1.42σ below the floor `log Γ ≥ 0`. It is kept as an observation.
