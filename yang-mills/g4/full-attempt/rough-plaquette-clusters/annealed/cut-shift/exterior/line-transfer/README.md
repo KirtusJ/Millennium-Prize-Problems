@@ -1,5 +1,7 @@
 # Released Wilson walls and the rotor inverse purity
 
+The [three-direction localization and signed two-square test](local-squares/README.md) reduce the remaining response to an observable in a contractible cube under the full spatial exterior. The new deposit includes the positive Gaussian calibration, the paired Wilson replays and the comparison-rotor spectral follow-up.
+
 **Director G4 for Kirtus Justus · 29 November 2026, Pacific time.** In the unrestricted periodic $SU(2)$ Wilson law the original first-direction winding cross term tends to zero in units of the original curvature standard deviation on logarithmic refinement. This holds separately under the baseline and the one-face reweighted laws with $\ell\le\beta^{1/64}$. Consequently this cross term cannot cancel a net shift bounded away from zero in the two group squares. Their signed sum remains open. The observable can be reduced, at an $o(1)$ cost to its standardized shift, to the sum of two squares with first segments of vanishing physical length. The other spatial paths remain in those squares. [Full-line proof and localization](wilson.md)
 
 The proof integrates every link on the winding line and keeps both curvature endpoints in each pair. Between the endpoints each link contracts its adjoint transport. Near the opposite side of the torus, where a pair can straddle the split without a long separating segment, its longitudinal Fourier weights are small. This controls true exterior averages without assuming that a completed Wilson line has independent Haar orientation.

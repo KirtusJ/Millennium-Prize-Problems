@@ -1,0 +1,12 @@
+[
+  {
+    "label": "negative_budget",
+    "find": "≤ M * ∑ i, (a i)^2 := by",
+    "replace": "≤ (M/2) * ∑ i, (a i)^2 := by"
+  },
+  {
+    "label": "negative_signal",
+    "find": "c^2/32 ≤ a^2+b^2 := by",
+    "replace": "c^2/16 ≤ a^2+b^2 := by"
+  }
+]
