@@ -191,8 +191,7 @@ The sum converges for every fixed $T,L>0$. Indeed, for $x>0$,
 
 $$
 \log\coth(x/2)
-=2\sum_{\substack{r\ge1\\r\ {
-m odd}}}\frac{e^{-rx}}r
+=2\sum_{\substack{r\ge1\\r\ \mathrm{odd}}}\frac{e^{-rx}}r
 \le\frac{2e^{-x}}{1-e^{-2x}},
 $$
 
@@ -201,7 +200,7 @@ and $\sum_{n\ne0}e^{-2\pi T|n|/L}<\infty$. Thus adding arbitrarily many ultravio
 The deposited S11 lattice benchmark uses the **lattice** frequency
 
 $$
-w_a(p)=\operatorname{arcosh}\left(1+	frac12\widehat p^2\right)
+w_a(p)=\operatorname{arcosh}\left(1+\tfrac12\widehat p^2\right)
 =2\operatorname{arsinh}\sqrt{\sum_i\sin^2(ap_i/2)},
 \quad \widehat p^2=4\sum_i\sin^2(ap_i/2).
 $$
@@ -222,8 +221,7 @@ $$
 \tag{10}
 $$
 
-The integral equals $4\sum_{r\ {
-m odd}}r^{-4}=\pi^4/24$. Thus the logarithm is extensive in the thermally active mode count; $R$ generally grows exponentially in that count. Equation (10) is a free-mode asymptotic, not an interacting Wilson estimate or an assertion about a singlet projection's subleading terms.
+The integral equals $4\sum_{r\ \mathrm{odd}}r^{-4}=\pi^4/24$. Thus the logarithm is extensive in the thermally active mode count; $R$ generally grows exponentially in that count. Equation (10) is a free-mode asymptotic, not an interacting Wilson estimate or an assertion about a singlet projection's subleading terms.
 
 ## 5. The actual global-SO(3) Gaussian orbit benchmark
 

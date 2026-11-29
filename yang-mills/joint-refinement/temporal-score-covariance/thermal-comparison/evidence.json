@@ -88,8 +88,8 @@
       "bytes": 8336
     },
     "gaussian-partition-ratio.md": {
-      "sha256": "ffe6bb73b9dd2218f82dc51b266c0890e139fd24fb0a599b989fa9fe718a5ea7",
-      "bytes": 18190
+      "sha256": "8de6efd172b35a8954ec90f455f5747d2a8a38c719b189f25fec1698c0f90567",
+      "bytes": 18199
     }
   },
   "disposition": {
@@ -99,7 +99,8 @@
   },
   "post_review_changes": [
     "Public author/provenance headers and GitHub math delimiters.",
-    "Explicit actual-semigroup versus coarse-compression qualification after the singlet-ratio formula."
+    "Explicit actual-semigroup versus coarse-compression qualification after the singlet-ratio formula.",
+    "Repaired three escaped LaTeX sequences in the Gaussian note: two odd-index labels and one fractional coefficient; no mathematical formula changed."
   ],
   "validation": {
     "source_hashes_matched": 6,
@@ -107,7 +108,9 @@
     "display_blocks_balanced": true,
     "numerical_experiments": false,
     "certificate_replay": false,
-    "formal_proof_replay": false
+    "formal_proof_replay": false,
+    "latex_escape_corrections": 3,
+    "nonprinting_control_characters_in_public_markdown": 0
   },
   "primary_mehler_source": "https://dlmf.nist.gov/18.18.E28",
   "limits": [
@@ -117,5 +120,6 @@
     "Zero modes and global singlet projection are part of the stated free model.",
     "Trace q-to-q-squared substitution requires the actual semigroup.",
     "No infinite-volume or interacting mass-gap conclusion."
-  ]
+  ],
+  "formatting_correction_parent": "ccc65bdfb442f4302b9413d8c8edf9311de77ca9"
 }
