@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "role": "Director B4",
+  "author": "Kirtus Justus, with disclosed ChatGPT research assistance",
+  "prepared_utc": "2026-11-29T06:42:18.692625+00:00",
+  "client_date": "2026-11-28",
+  "client_timezone": "America/Vancouver",
+  "parent_commit": "5e09c07b9bfc7ebdc3f7c7f0e479f869d7b8c849",
+  "parent_pr": 61,
+  "intended_branch": "research/b4-regular-paths-20261128",
+  "intended_base_branch": "research/b4-flat-background-20261128",
+  "audit_pins": {
+    "A4_PR60": "ec34ecbbf1674f841855049080749f629af2233e",
+    "G4_PR59": "24c389f73e9715784e358b0af8b755a98c644e65"
+  },
+  "scientific_execution": {
+    "new_runs": 0,
+    "old_control_replays": 0,
+    "production_array_reads": 0,
+    "numerical_searches": 0,
+    "proof_assistant_builds": 0,
+    "local_qwen_research_prompts": 0
+  },
+  "mechanical_integrity": {
+    "source_objects": 18,
+    "receipt_comparisons": 44,
+    "source_discrepancies": [],
+    "root_proof_hashes_match_final_child_receipt": true,
+    "json_parse": "pass",
+    "artifact_transformations": "See artifact-provenance.json; unchanged original receipt hashes remain distinct from published copy hashes.",
+    "staged_diff_check": {
+      "command": "git diff --cached --check",
+      "exit_code": 0,
+      "output_bytes": 0,
+      "initial_check_exit_code": 2,
+      "resolution": "Five EOF-only prose warnings corrected with original/new hashes retained in artifact-provenance.json. Root mathematical files are unchanged from their final review receipt.",
+      "scope": "Only this new directory is staged; historical parent files are unchanged."
+    }
+  },
+  "review_lanes": [
+    {
+      "parent": "/root",
+      "child": "/root/graph_residual_audit",
+      "task": "G4 reflected insertion and Maxwell witness audit",
+      "status": "completed",
+      "report": "g4-reflected-insertion-audit.md"
+    },
+    {
+      "parent": "/root",
+      "child": "/root/stability_audit",
+      "task": "A4 spectral/common-action audit, fixed-purity extension and Riccati/final manuscript challenge",
+      "status": "completed",
+      "reports": [
+        "a4-pr60-purity-audit.md",
+        "fixed-purity-endpoint-sharpness.md",
+        "riccati-path-challenge.md",
+        "root-proof-final-readback.json"
+      ]
+    },
+    {
+      "parent": "/root",
+      "child": "/root/stability_literature",
+      "task": "A4 seam/insertion/cancellation audit and primary oscillator/affinity derivation",
+      "status": "completed",
+      "reports": [
+        "a4-boundary-affinity-review.md",
+        "periodic-oscillator-primary-derivation.md"
+      ]
+    }
+  ],
+  "review_relationship": "Same-model-family internal challenge in shared runtime; no external or model-diverse certification. Prior PCP native/Qwen receipts are not refreshed or enlarged here.",
+  "external_coordination": {
+    "active": [
+      "A4",
+      "G4"
+    ],
+    "inactive": [
+      "Z4"
+    ],
+    "z4_contacted": false
+  },
+  "mathematical_dispositions": {
+    "regular_path_gaussian": "proved in stated canonical fixed-coordinate periodic H1 class; cutoff-uniform path-dependent lower factor",
+    "fixed_purity_endpoints": "sharp for every prescribed reference purity over variable finite dimensions and reference spectra",
+    "A4_PR60": "scoped analytical pass; physical comparison inputs remain open",
+    "G4_PR59": "scoped analytical pass; fixed-direction conditioning clarification preserves witness result",
+    "finite_dimensional_entropy_affinity": "direct conditional inequality; no physical path-law estimate"
+  },
+  "exceptions": [
+    "One add-file patch rejected before mutation for malformed hunk; successful retry recorded.",
+    "Some version-specific primary-source URLs failed; successful sources and excluded unrelated NYJM lookup are identified in root-review.md and child manifests.",
+    "Prior PR61 executable and its disclosed EOF whitespace exception were not modified or rerun.",
+    "Initial staged whitespace check exited 2 on five published child prose copies, each for an extra final blank line. The final-copy formatting correction and original hashes are preserved in artifact-provenance.json; no scientific rerun occurred."
+  ],
+  "publication_policy": "New owned draft branch stacked on PR61; no merge and no coauthor-branch edit. Remote publication and byte readback receipt will be retained separately after success."
+}
