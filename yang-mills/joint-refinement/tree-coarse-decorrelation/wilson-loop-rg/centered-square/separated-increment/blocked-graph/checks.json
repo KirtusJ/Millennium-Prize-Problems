@@ -1,0 +1,375 @@
+{
+  "base": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+  "scope": "Interacting finite-volume identities, a conditional graph exclusion and a reference coefficient. Positive uniform four-dimensional Wilson overlap remains open.",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "execution": "Eight hosted PCP parent/child model challenges on the adopted enterprise method, plus two separate program/Lean compiler hierarchies. Internal same-family review, post-exit readback, hosted compatibility implementation. No independent external referee.",
+  "workers": {
+    "g4rawgraph": {
+      "brief": "Challenge the actual finite isotropic 4D SU2 Wilson proof. On the entrance spatial torus aligned coarse edges of integer length r>=4 divide N, all 3(N/r)^3 straight edge products observed. Retain interior r-2 links per edge, dropping the first and last. No Wilson plaquette meets any two selected links even over distinct oriented edges of this grid. Condition on every other fine link: selected links are mutually independent. The conditional density on each observed edge is within eta=c(1+6beta)^{3/2} rho^{r-4} pointwise of Haar by two endpoint L2 convolutions and rho=4beta/(1+4beta); edge densities factor. Conditional chi-square of product <=exp(E eta²)-1. For any bounded graph probe B with |B|<=1, exterior conditional mean differs from its product-Haar integral by <=sqrt(exp(E eta²)-1). Put two intermediate time seams at R/2,R/2+T/2, target Q_R-Q_2R beyond them. Its normalized conditional mean has variance Jbase/|kappa|²<=H(R) when T>=5R; F is in opposite half. Graph mixed responses bounded by sqrt(H(R)(exp(E eta²)-1)). In particular B=E[F_s|graph] bounded for bounded flow F_s. Use E Var(F_s|graph) and the exact residual; check geometry, sigma fields, constants, placement, ordered limits and whether a stronger centered bound follows. No tools.",
+      "reply": "The link geometry survives. Opposite selected sides of a plaquette would require parallel coarse lines one lattice spacing apart. Adjacent selected sides would require a coarse vertex, where the links were dropped. Conditioning on all unselected links therefore gives independence. Endpoint translations preserve Haar. Gauge projection can only decrease χ².\n\nThe first unproved step is \\(J_{\\rm base}/|\\kappa|^2\\le H(R)\\) for the conditional target on the sigma field of both seams, with the correct gauge projection and \\(\\kappa\\ne0\\). The placement gives clearance \\(T/2-3R/2\\ge R\\) beyond \\(2R\\), subject to lattice rounding. Clearance alone supplies no variance estimate.\n\nIf that estimate holds, put \\(D=(1+\\eta^2)^{3(N/r)^3}-1\\). Centering the probe under product Haar strengthens the graph covariance bound to \\(\\sqrt{H(R)D\\,\\operatorname{Var}_{\\rm Haar}(B)}\\). For \\(B=\\mathbb E[F_s\\mid G]\\), the exact residual is the covariance with \\(F_s-B\\). If \\(F_s\\) is measurable on the source side, its bound is \\(\\sqrt{H(R)\\mathbb E\\operatorname{Var}(F_s\\mid G)}\\). Flow across seams requires a separate estimate.\n\nA discriminating control is to compute the gauge-projected two-seam variance on a finite torus with the stated normalization. At fixed positive \\(\\beta\\), the mixing bound requires \\(3(N/r)^3\\eta^2\\to0\\); taking \\(N\\to\\infty\\) first at fixed \\(r\\) loses it.",
+      "G4_disposition": "Integrated every interior coarse edge link in one conditioning, checked independence including perpendicular edges, and used an even aligned R/a. The two-seam conditional target norm is computed explicitly in graph.md. The subsequent product estimate is under the true marginal.",
+      "candidate_sha256": "619a2f644af875c62f168177ee4e647e7dfcf619f75aed56b50e5123fb67f635",
+      "response_sha256": "ca17815c0b50aa5ae0eb913047a51f3df1b53a8a3a6d06164dc9520623dc1585",
+      "parent_head": "39f724269ba56d75842c18f5b44b7ebbf0f7025336eb7511e1a014d362a6c672",
+      "child_head": "d315ee81ee2c2233d2fae185d43848bd6059a54f4915a49df7e769c7e3e61c74",
+      "parent_receipt_sha256": "d67eec3f7333062c6f336cb47ef442b48739fd082df459f44c4af7b7e32b4d29",
+      "child_receipt_sha256": "330ef6ef3887ce93b9f82acb02f83dcac818e1324e99cb0f7ac0d81ee837defe"
+    },
+    "g4graphchisq": {
+      "brief": "Audit improvement to A4's graph-product bound. Fix all links outside selected interiors, giving independent edge-word densities f_e^z around Haar with |f_e^z-1|<=eta<1. p_z=product. For every z,z', 1+chi²(p_z||p_z')<= [1+4eta²/(1-eta)]^E by product factorization and edge bound. With actual marginal pbar=integral p_z' dnu, Jensen convex reciprocal gives chi²(p_z||pbar)<=D this same upper minus one. Hence for any graph test B in L²(actual marginal), Var(E[B|full exterior])<=min(1,D) Var B. H fields behind temporal seams yield |E[B(Q_R-Q_2R)]|/(|kappa| sd B)<=sqrt(H(R) min(1,D)). Exact flowed-square projection B=E[F|graph] carries <=this*sdB, residual controls rest. For fixed N spacings r=b/a with 2(r-4)/(1+4 beta)-3log(N/r)-3log(1+6 beta)->infty, fine-flow norm response can survive only outside graph. Check implications for joint weak limits/measurability and volume order, avoid requiring relative estimates outside graph. No tools.",
+      "reply": "The product bound survives for every pair \\(z,z'\\) under the stated conditional factorization. Each edge contributes at most \\(4\\eta^2/(1-\\eta)\\) to \\(\\chi^2\\). Jensen’s inequality applies in the stated direction, and conditional Cauchy–Schwarz gives the variance contraction after centering \\(B\\) under the actual marginal.\n\nThe first open step is the seam estimate. Writing \\(\\Delta Q=Q_R-Q_{2R}\\), the stated inequality follows if \\(\\Delta Q\\) is exterior-measurable and \\(\\|\\Delta Q\\|_2^2\\le|\\kappa|^2H(R)\\). Centering \\(\\Delta Q\\) gives a covariance bound. The uncentered claim also requires \\(\\mathbb EB\\,\\mathbb E\\Delta Q=0\\). The flowed-square projection is exact under the actual law, onto the sigma-field of the stated graph observables. A gauge-fixed representation must generate that same sigma-field.\n\nThe spacing condition alone does not establish \\(D\\to0\\) without bounds on \\(E\\) and \\(\\eta\\). Even vanishing normalized leakage needs scale control to imply vanishing absolute response. Joint weak convergence alone does not preserve measurability or pass unbounded moments. A fixed-volume estimate needs volume-uniform control before exchanging limits.\n\nDiscriminating control: measure \\(\\|\\mathbb E[\\Delta Q-\\mathbb E\\Delta Q\\mid\\mathrm{graph}]\\|_2\\) along fixed-volume refinements, then across volumes. It equals the largest centered response over unit-variance graph tests and requires no relative estimate on the residual.",
+      "G4_disposition": "Accepted the product and Jensen steps. The square norm of the raw target is unnecessary and could diverge after normalization. Two-seam reflection gives the required bound on the projected target. The spacing and fixed-torus H(R) conditions are explicit.",
+      "candidate_sha256": "9b178282989bf394cc214aa53a2756324e16749fe1732037e4ae3acb23f98b5d",
+      "response_sha256": "38fe71a92c426bfe7c7ba675ace4ca5972d5e257095f8120f63f6a0e2147ef22",
+      "parent_head": "2bf30e5a31069951e78a202637ed31e708b1c4671e65c43872a7f45997ec5b01",
+      "child_head": "559b06dd7a61f160a74c49a02744946561e5f21f66a0b93221ef3e2d4eff55f7",
+      "parent_receipt_sha256": "3319f43683aaed28fbcb5c09f5768073e0ee8b0968b350b87a7b92289e52ae62",
+      "child_receipt_sha256": "105ea8f5fa3fd5f29eabd3d14e005e77d10052913237641a291b061023ec916d"
+    },
+    "g4flowinnovation": {
+      "brief": "Disprove or sharpen this actual Wilson finite-cutoff result. Exact spatial Wilson flow on one cubic periodic slice, normalized to linearize as -d* d on link angles in a single U1 subgroup. A fixed m-by-m square at z=0 on a coarse graph r|m, r|N, r>=2. Remove one raw x-link at (0,0,1) off the entire coarse skeleton. Start otherwise at identity and set it to exp(i u sigma3). The initial link current J of the square is co-closed. At flow time theta=s/a²>0, the derivative of the final abelian holonomy angle is (exp(-theta Delta_Hodge)J)_e = sum_{j=0}^{m-1} k_theta(-j) [k_theta(0)-k_theta(m)] k_theta(1)>0 (cycle heat kernel). Therefore the flowed half-trace varies to second order. The strictly positive compact Wilson density and continuity give E Var(F_s|all-but-e)>0 at every finite beta, hence E Var(F_s|coarse graph)>0. But F_s-E[F_s|all-but-e] has exactly zero covariance to Q_R-Q_2R by the tower property. Only a conditional mean can propagate. Seek errors, appropriate uniform scaling of the one-link coefficient and a discriminating control. No tools.",
+      "reply": "The finite-cutoff variance claim survives for \\(0<m<N\\), finite \\(\\beta\\), and finite \\(\\theta>0\\). The co-closed loop current and self-adjoint linearized flow give the stated coefficient for a consistent loop orientation. On co-closed currents \\(d^*d=\\Delta_{\\rm Hodge}\\), so no additional gauge projection is needed. With the stated Pauli-matrix convention, the half-trace is \\(\\cos\\phi\\) and its second derivative at identity is minus the squared coefficient. Continuity and full support then give positive residual variance, including after conditioning on coarse data determined by the retained links.\n\nThe first missing restriction is \\(m<N\\). At \\(m=N\\) the periodic sides cancel. The tower identity also requires \\(Q_R-Q_{2R}\\) to be measurable with respect to the retained links. It gives orthogonality to such observables. Any broader claim about propagation needs a separate argument.\n\nAt fixed physical box, square size, and positive flow time, the coefficient is \\(a^2(C+o(1))\\), with \\(C>0\\) and uniform convergence on compact positive flow-time intervals. The tangential sum tends to a heat-kernel integral, and each transverse factor contributes \\(a\\). This scaling alone gives no uniform variance lower bound.\n\nControl: independently resample the omitted link twice conditional on the retained links. Half the mean squared flowed-trace difference measures the claimed residual variance.",
+      "G4_disposition": "Retained 0 < m < N and positive finite physical flow time. The target is exterior measurable. Measured two independent redraws of a bank of off-graph links. Its fresh centered increment has exactly zero population mixed response.",
+      "candidate_sha256": "c7a4b6464c3a40c2443fa2a923609f83df717f9250231a89f05820254ecc5b45",
+      "response_sha256": "2b111282b7d015cc6990d99b9bdae0fc71d0f2058b2078a29a0be75ed4114193",
+      "parent_head": "5d29b1acabcac3601e6a0fa3acc1636c3b1ce03b469eb3335baee46197390516",
+      "child_head": "e0d615ededfe949326efafa7fdca707d1a807b12df64800bda37a3a77772b92d",
+      "parent_receipt_sha256": "d4c27918e53f5e2c3f20d620dfadcdbb6a5528c7151a9da0004d0fe06f393b3e",
+      "child_receipt_sha256": "770afd1903d24bae4667b9c46f7c53b438776f5846e66f05d3e22a8352c94e1d"
+    },
+    "g4flowanchor": {
+      "brief": "Audit complementary signed test. Fix square side R=1 and exact Gaussian transverse flux comparison. For one color the continuum covariance between the thin loop at t=1,2 and the spatially flowed square at s=1/16 equals (2 pi² s)^(-1) integral_0^1 exp[-t²(y^-2-1)/(4s)] [1-exp(-(1-y²)/(4s))] times integral_0^1 2(1-x)exp[-(1-y²)x²/(4s)] dx dy. Derived from Schwinger representation of exp(-t|p|)/(2|p|) and 4 parallel equal and 4 opposite side pairs. Signed SU2 quadratic coefficient of E[F_s(Q_R-Q_2R)]/|kappa| is 3/2(d_s(1)^2-d_s(2)^2), equality only in quadratic Gaussian comparison, threshold for a one-sided interacting remainder. On the actual finite mesh kappa cancels by dividing numerator by nonzero bare thin one point mu; to convert ratios back requires bounds on |mu/kappa| in the stated limit; fixed-torus nonvanishing does not give a common outer-volume floor at a common positive running coupling. Identify any stronger valid lower criterion or errors and a discriminator. No tools.",
+      "reply": "The one-color covariance survives the normalization check. For one spatial heat factor \\(e^{-s|p|^2}\\), the four equal and four opposite parallel-side pairs give the stated \\(1/(2\\pi^2s)\\) prefactor. Closed-loop current conservation removes the longitudinal projector. The integrand is positive and strictly decreases with \\(t>0\\), so \\(d_s(1)>d_s(2)>0\\). With SU(2) generators normalized by \\(\\operatorname{tr}(T^aT^b)=\\delta^{ab}/2\\), Wick contraction gives the stated \\(3/2\\) when the thin quadratic term carries \\(\\kappa\\) and the flowed term is \\(|F|^2/4\\).\n\nThe first open hypothesis is the interacting lower bound. If \\(N\\) is the signed numerator, \\(N/|\\kappa|=(N/|\\mu|)|\\mu/\\kappa|\\). A positive lower limit of this product in the prescribed order is the direct criterion. Separate positive floors suffice, but are stronger than necessary. Fixed-torus nonvanishing permits the division and supplies no outer-volume floor. Dividing by \\(\\mu\\) also requires tracking its sign.\n\n**Discriminating control.** At a common positive running coupling, take the mesh limit at each fixed torus size, then increase the volume. Track both signed factors and their product to distinguish decay of \\(|\\mu/\\kappa|\\) from loss of positivity in the signed ratio.",
+      "G4_disposition": "Checked the prefactor and the lower bound required on the normalization product. The manuscript fixes Tr(sigma_i sigma_j)/2 = delta_ij and expands the half-trace as 1-g^2|X|^2/2. Alternative generator normalizations in the worker reply do not fix our coefficient.",
+      "candidate_sha256": "a9a0a95c14e794883ae49a5362a37fb18ea733f7b76e23c3695bfb08cc8e69cb",
+      "response_sha256": "e82072f994e8041094fc619a3570b000774a3a6cc70a0a4b7729c60f19940725",
+      "parent_head": "625d2013b767f529fba4f7c890be32d892728f26ea3e3410de230e4c4382745a",
+      "child_head": "04bed07d1ba7a88d75f7d69a72f344146ca94b2168a2c930c2d6490bcd55e9d2",
+      "parent_receipt_sha256": "50f304d836f50ee486c3592aa7e2b77de54e4f5b5ca87ff40ea09b22b1d47eed",
+      "child_receipt_sha256": "5753b581fb2f43ed4b148b2f410b3d8f8094cfaf23d60a26f92921437a42152d"
+    },
+    "g4flowcancel": {
+      "brief": "Challenge explicit failure of normalized mixed R minus 2R response under uniform gap and monotone compact single-plaquette Wilson flow. In a three-class stationary reversible chain take half probability in A={-1,+1} with conditional mean m=u/2, other half in B={0}; bare Q=x; F=(x+u)/(1+u x), the SU2 commuting open-plaquette spatial Wilson flow trace u=tanh(4s). Let E be conditional expectation on groups, P constants. K_t=P+exp(-lambda t)(E-P)+exp(-Lambda t)(I-E) strictly positive Markov for Lambda>=lambda>0. The group covariance contribution to F,Q is -u²/16 and within is (1-u²/4)/2, autocorrelations of each separately positive. Set exp(-lambda R)=1/2, z=exp(-Lambda R) in (0,1/2) such that z(1-z)=u²/[32(1-u²/4)]. Exactly zero mixed drop at stationary vacuum; finite thermal traces converge at fixed T under a->0 with K_a semigroup, then to stationary as T->infty. One-point m/2>0, kappa=1. Partition-ratio criterion holds for large fixed T, same at every refinement. Exactly normalized positive matrices with a genuine nonlinear plaquette-flow scalar map, not Wilson transfer or four-spatial geometry. Check normalization, cancellation, temporal limits, stress explicit u=1/2. No tools.",
+      "reply": "The stationary cancellation survives for \\(0<u<1\\). Both groups have mass \\(1/2\\). Since \\(F(\\pm1)=\\pm1\\) and \\(F(0)=u\\), the group covariance is \\((m-u)m/4=-u^2/16\\), and the within-group term is \\((1-u^2/4)/2\\). Each autocovariance has nonnegative spectral weights, while the mixed covariance has opposite signs. At \\(u=1/2\\), the weights are \\(-1/64\\) and \\(15/32\\). The drop vanishes at \\(z=(1-\\sqrt{29/30})/2\\), and \\(\\langle Q\\rangle=1/8\\).\n\nThe first open hypothesis is that this cancellation occurs for a gauge-projected Wilson transfer matrix. A plaquette trace map supplies an observable, while the example chooses the transfer eigenvalues independently. The meaning of \\(\\kappa\\) and the partition-ratio threshold are unspecified.\n\nFor \\(T\\ge 2R\\), the normalized thermal correlator is \\(\\operatorname{Tr}(K_{T-r}F K_r Q)/\\operatorname{Tr}K_T\\) for \\(r=R,2R\\), with diagonal insertions. The semigroup makes aligned refinements exact, and the stationary cancellation follows as \\(T\\to\\infty\\). Exact cancellation at finite \\(T\\) remains unestablished.\n\nA discriminating control is to compute the signed mixed spectral weights after gauge projection in the proposed Wilson geometry and test their weighted sum at \\(R,2R\\).",
+      "G4_disposition": "Kept the independent designed temporal transfer and the stationary versus finite-thermal distinction. Supplied kappa=1, an exact rational partition ratio below two and finite-thermal readouts tending to zero. The four-dimensional Wilson sign remains open.",
+      "candidate_sha256": "105c67c768110322c121692a33f522027595da30c354c72f3a8336bc714b596a",
+      "response_sha256": "9df6d101f3b87a71257898566cdef3f51998493bcf741234e2d0a2fa448d4a59",
+      "parent_head": "8814fb9e15f2df195e4b860155c6be86ca997219dbf54d7be4e193236c4b5c7f",
+      "child_head": "08db73ac5d8e8ad679a080c476ab5723d68a2fa6834db94dbb4b8272fa0deb56",
+      "parent_receipt_sha256": "bfec4905cba2934c79277cb84313953efba92d8af9904156feb920b4dc9e58d3",
+      "child_receipt_sha256": "ede169fec47caca28eb0140f35ec2b86b1ae36e3f985f2e793553daf4eb43e35"
+    },
+    "g4dyadicpurity": {
+      "brief": "Adversarially review this strengthening of Z4 F.10(c). Suppose fixed coarse temporal spacing, positive physical transfer (or even-power trace), and Z(n)=exp(n c) Xi(n)(1+omega_n), |omega_n|<=omega<sqrt(5)-2 for every even n. Interactions periodized identically for all lengths, absolute summable W0 per regulator, original cross-cut cost C=sum_J diam(J) osc Phi_J <=Cbar uniformly. Center each Phi_J by midpoint of its bounds; only a length-linear normalization changes. Let a_d=sum_{diam=d} osc(Phi_J)/2; W_r=sum_{d>=r}a_d. For any integer J>=1, sum_{j=0}^{J-1}2^j W_{2^j}<=2 sum_d d a_d<=Cbar. Therefore at each regulator some dyadic r<=2^{J-1} obeys r W_r<=Cbar/J. Choose fixed m even (>=4) large so trace-tail terms of F.10(b) and relative error leave a positive margin under log 2. Choose fixed J large enough that 4m Cbar/J fits the margin. Then actual ratio Z(n)^2/Z(2n)<=2-epsilon at n=mr for this regulator. Monotonicity at doubling by Holder Z(2n)^3<=Z(n)^2 Z(4n) for actual nonnegative eigenvalues to power n, makes same bound hold at the common n*=m 2^{J-1}. No uniform exponential tail or uniform integrability of diameter-weighted interactions needed. Need matching gauge-projected transfer at different times, per-regulator common potentials, even n, small omega, yes. Can this fail? Identify quantitative constants, sharp qualifier and test example with C bounded but rW_r not uniformly tending to zero. No tools.",
+      "reply": "The dyadic estimate and Hölder step survive. The estimate selects a scale separately at each regulator. Since \\(n_*/(mr)\\) is a power of two, Hölder carries the bound to \\(n_*\\) if all the \\(Z(n)\\) are traces of powers of the same gauge-projected transfer at that regulator, with a common normalization exponential in \\(n\\). Positivity at each length alone gives no such comparison.\n\nThe first open hypothesis is the uniform trace-tail estimate attributed to F.10(b). It must give a log-ratio loss \\(b(m)\\to0\\) uniformly over regulators and selected ranges at \\(n=mr\\). Also verify that periodization counts the centered constants exactly linearly in \\(n\\). If truncation changes \\(\\log\\Xi(\\ell)\\) by at most \\(\\ell W_r\\), its log-ratio cost is at most \\(4m\\bar C/J\\). With \\(L=2\\log(1+\\omega)-\\log(1-\\omega)+b(m)+4m\\bar C/J<\\log2\\), take \\(\\epsilon=2-e^L\\). The threshold \\(\\sqrt5-2\\) is sharp for the independent relative-error envelope alone.\n\nAs a control, put \\(a_D=\\bar C/(2D)\\) at a single dyadic diameter \\(D\\to\\infty\\), with all other \\(a_d=0\\). Then \\(C=\\bar C\\) and \\(DW_D=\\bar C/2\\). Check the claimed uniform trace-tail estimate on this family.",
+      "G4_disposition": "The selected scale may depend on the regulator. F.10(b) gives b_m explicitly and it tends to zero for uniform cross-cut cost. The same transfer must generate both periods, and midpoint shifts must count exactly once per anchor at all periods. The moving atom is tested.",
+      "candidate_sha256": "3258a1d527befc2090372b4405242b8da72c630b2d5d4f7e3258d596622e91c3",
+      "response_sha256": "30e92b94a329a1c4fdd0f9cfcd6a37403f6163783e655476c382204278851f35",
+      "parent_head": "5036a4b107aa6ef12f10249df94d036bc74f0195408b93ddff37cbc054f61435",
+      "child_head": "d0855ca4bec229cc8091e8fbac2823ad34d94a8a90e4bf4890e19c3a9d3dbb7d",
+      "parent_receipt_sha256": "a2619b9d224222036e9b9cd71ebdd428fc9f892bf9d628f75c87e88a19fab122",
+      "child_receipt_sha256": "9edfd66442e69e5ddd67611884f7af3c886c67981af680c8df4dca454cecefbe"
+    },
+    "g4signeddiagonal": {
+      "brief": "On a periodic time circle with one gauge-invariant positive transfer T, at period length at least 3R and two spatial slice observables F and Q (real multiplication operators), define D(A,B)=E[A_0(B_R-B_2R)]. Paired real time reversal gives a positive symmetric bilinear form with each off-diagonal weight lambda_i^n x(1-x)(1-y), x=(lambda_j/lambda_i)^(R/a), y=(lambda_j/lambda_i)^((Tphys-3R)/a). For normalized A=Q/abs(kappa), c=5/2 and E=A-cF, positive diagonal D(F,F) and D(E,E) <= theta^2 c^2 D(F,F), theta<1, imply D(F,A)>=(1-theta)cD(F,F). This gives a sufficient ordered liminf test with uniform margins. Normalizing A instead by nonzero mu=E Q needs a separate lower bound on |mu/kappa|. In free-field SU(2) Wick coefficient, three independent unit colors, tr(sigma_i sigma_j)/2=delta_ij, D(F,A)=1.5 g^4 [d_s(R)^2-d_s(2R)^2], where d_s is thin-to-spatially-flowed flux covariance, D(A,A) uses 0 smoothing and D(F,F) uses 2s. Actual interacting remainder uncontrolled. Seek a genuine counterexample to the implications or a necessary qualification.",
+      "reply": "The transfer argument survives on the physical Hilbert space, provided the traces exist. Pairing \\(i,j\\) gives the stated weight divided by \\(\\operatorname{Tr}T^n\\), with each unordered pair counted once and \\(\\lambda_i\\ge\\lambda_j\\). Gauge-invariant insertions preserve the physical subspace. At \\(T_{\\rm phys}=3R\\), the form vanishes, so the positive-diagonal test requires strict inequality.\n\nThe first literal error is \\(\\theta<1\\). Cauchy–Schwarz gives \\((1-|\\theta|)cD(F,F)\\). Take \\(A=cF\\), \\(E=0\\), and \\(\\theta=-1/2\\) on any slice with \\(D(F,F)>0\\). The hypotheses hold and the claimed bound fails. With \\(0\\le\\theta<1\\), the implication holds. A positive ordered liminf additionally needs a positive diagonal lower margin in the specified order.\n\nFor \\(Q/\\mu\\), the conversion factor is \\(|\\kappa|/\\mu\\). A positive lower bound requires \\(\\mu>0\\) and an **upper** bound on \\(|\\mu/\\kappa|\\). The stated lower bound controls the opposite direction.\n\nThe Wick factor \\(3/2\\) follows for quadratic insertions with prefactor \\(1/2\\) each, from three colors and two cross-contractions. A discriminating interacting control is a bound on the projected remainder relative to the diagonal margin, uniform at each stage of the ordered limits.",
+      "G4_disposition": "Accepted the endpoint T=3R and repaired the parameter domain to 0 <= theta < 1. The suggested reversed normalization conversion is false for the target: |M/kappa|=|M/mu| |mu/kappa|. A lower anchor is sufficient. The three-color Wick convention is explicit.",
+      "candidate_sha256": "2a4513b62f3b14325a683bfdbaeead090f20c43e574d2ef306db5b37939ddad7",
+      "response_sha256": "355b42d84dbf9e31f8895296f44fbbd2ac6094e443bb0841df00d1ace2d32c9f",
+      "parent_head": "3b0eaa5fb491864b8fc350837184c908cc3c7a2e8092864d4d0b847f2001cbfb",
+      "child_head": "f08fc69ff35436f47c92ee9872615c2594526e004b4660b3aad9ce5565732904",
+      "parent_receipt_sha256": "775bc0a64d92abaf52ef5d707ed6319b76be4392a3e5daeb793d7e12c96c5e67",
+      "child_receipt_sha256": "4136ad0a311f19f8d51eecae97c983840e0488f9c168a12fedaf36695c42aac5"
+    },
+    "g4flowbridgetail": {
+      "brief": "On an actual finite periodic real Wilson transfer K>=0, gauge-invariant bounded slice U,V, k=R/a even with aligned seams at 0 and T/2. Let Y_l(U)=E[U_{(l+2)R/2}-U_{lR/2}|both seams], D_j(U,V)=C_UV(jR)-C_UV((j+1)R). Two-half conditionally independent reflection makes E[Y_l(U)Y_l(V)]=D_l-D_{l+1}. Thus D_1=sum_{l=1}^p E[Y_l(U)Y_l(V)]+D_{p+1}. At T>=(2p+3)R the tail D_{p+1} is a PSD form. Pair K eigenvalues lambda_i>=lambda_j, x=(lambda_j/lambda_i)^k and N=T/R. Relative to lambda_i^n x in centered C_U(R), the diagonal tail weight is x^p(1-x)(1-x^(N-2p-3)) <= p^p/(p+1)^(p+1). Static pieces cancel; C_U(R) has the positive return and diagonal as well. Hence |D_{p+1}(F,Q/abs(kappa))| <= [p^p/(p+1)^(p+1)] sqrt(C_F(R)H_Q(R)). A fixed physical window with positive signed projected increments exceeding this rigorous error in ordered limits suffices. For integral N>=4 the exact full identity D_1=one-half sum_{l=1}^{N-3} E[Y_l(U)Y_l(V)] follows by time reversal, though its tail past midpoint need not be positive. Independent two-slab replicas conditional on cuts give unbiased products under equilibrium. Try to falsify coefficients, time windows, normalization and finite-volume/gauge law. Distinguish numerical raw samples from this separate theorem.",
+      "reply": "I find no coefficient or sign error under the stated finite-volume Wilson assumptions, provided \\(U,V\\) are real gauge-invariant slice observables and conditioning uses the equilibrium law of both seams. Reflection gives separations \\(lR,(l+1)R,(l+1)R,(l+2)R\\), yielding \\(D_l-D_{l+1}\\) when both insertion times lie in one closed half. At integral \\(N\\ge4\\), time reversal gives \\(D_{N-2}=-D_1\\), hence the factor \\(1/2\\).\n\nFor \\(p\\ge1\\) and \\(T\\ge(2p+3)R\\), the paired tail weight is nonnegative and bounded by \\(\\max_{[0,1]}x^p(1-x)=p^p/(p+1)^{p+1}\\). Cauchy–Schwarz gives the stated bound if \\(H_Q(R)=C_{Q/|\\kappa|}(R)\\) in the same centered, gauge-projected, partition-function-normalized equilibrium law, with \\(\\kappa\\ne0\\).\n\nThe first open hypothesis is a strictly positive excess of the signed projected **sum** over the bound that survives the prescribed order of limits at fixed physical window. Finite-volume positivity of the excess alone leaves this open.\n\nA discriminating control is to compare the normalized spectral tail with the residual after subtracting independent conditional-replica products from \\(D_1\\), using identical equilibrium cuts. At \\(T=(2p+3)R\\) the residual must vanish. Raw numerical samples alone do not establish the limiting excess.",
+      "G4_disposition": "Verified equilibrium two-seam products, the half factor for the full circle, and the p^p/(p+1)^(p+1) truncation bound. The exact control covers the midpoint equality and fractional T/R. Conditional products are distinct from a single observed increment product. The interacting uniform positive signed excess remains unproved.",
+      "candidate_sha256": "929a309c390b7bcaac1ecdf409e14927928be6cdf4455a041dad9bb776da799b",
+      "response_sha256": "124c7808556d91842f2cf8ddd28489dc13b6c406a0e0fd17ffd30d38b51c7e78",
+      "parent_head": "09f8a8d69d9783e18e9fb3ca502bb318bb8c5070e7930c49c19fc1779947738d",
+      "child_head": "0af01d9f013c3e0412af9f81b3e9ba514a8c3023b9cb899a081e561b3c3d527a",
+      "parent_receipt_sha256": "41e74a0d8a1b894c412fd4ade3f9125094c75f9825757c4e299ae0e544f1e6a7",
+      "child_receipt_sha256": "b3e08a590126eb3931c27fa4df3e579250dfba518fbde4e7fda4ffff6b862ac6"
+    }
+  },
+  "lean_version": "4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lean": {
+    "response": {
+      "source_sha256": "5bcdce61ea7176b852e958e4e7d202d4b0391b078c08b6577894871b75459a00",
+      "prints": "'FlowedResponse.thermal_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowedResponse.signed_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowedResponse.dyadic_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowedResponse.weighted_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowedResponse.purity_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "processes": {
+        "positive": {
+          "exit": 0,
+          "log_sha256": "358e28d49f16c8ab1261c888d9a7e7d458ae9107b7df8dfc98efcb4751b56447"
+        },
+        "negative_margin": {
+          "exit": 1,
+          "log_sha256": "beb4f745ff47f827fed4f2d104c3633b89ef6c59e7068383fd9144ae99c3cf5e"
+        },
+        "negative_dyadic": {
+          "exit": 1,
+          "log_sha256": "d58eb34324be2f06f52188cbdb83e01d4d43cd25f4f4feecef88c86f4ef026e3"
+        },
+        "negative_cube": {
+          "exit": 1,
+          "log_sha256": "7e0b2fe6102e6909a3734049df81ba22bf4a6abf5c24441ad73a323dc6ae3d3a"
+        }
+      },
+      "parent_head": "5057cadc789b3d8eecc0118804d2d581b1aa34f828b2f6e191956d2cffc5707a",
+      "child_head": "0193b4700b430a81b335f75c03dc9cd839619075db5373a4857cb67b1a6e4469",
+      "parent_receipt_sha256": "36d6eab6531ddd59cf55a4cb365b62e2fc473ed081b45f4c377a8611a03eb145",
+      "child_receipt_sha256": "719dab6c1f51fb42b9d4acf2708842633c39384f314f3aa0cfcc01816e801d1d"
+    },
+    "windows": {
+      "source_sha256": "82f956d3c0d81cf6c801cc94798319f195caf3cb43a71effc825c12dfea5b2c5",
+      "prints": "'BridgeWindow.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BridgeWindow.witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "processes": {
+        "positive": {
+          "exit": 0,
+          "log_sha256": "ad93d3988b05a3b9418611d54fdbef742a3289f438bc869a9fa55a15f3335979"
+        },
+        "negative_boundary": {
+          "exit": 1,
+          "log_sha256": "974616ce3c27aef6751523a3811457e58ee53873c3c5f3595a2f0f94f582a41a"
+        },
+        "negative_sign": {
+          "exit": 1,
+          "log_sha256": "716cebfb421c464c8262e252a0a9c2d1c4576d4c5a5be6baf4ff8bded3a32f6a"
+        }
+      },
+      "parent_head": "92f2dc764f547facd3b2fa0e5cbeca42954f351302d86c78cdb48cf9b274531e",
+      "child_head": "e161362d83afaf2826f5d7ba1740840cfc28d97975e24ea8e40b9cb61bb32148",
+      "parent_receipt_sha256": "4a3cb67eab360f2510821d163232191070c67ca1436e2d13a4448a583ce03297",
+      "child_receipt_sha256": "bfbe1e7df1fdeaffdcdbda18d17a3129076ff764633cdd12e995c557610e953e"
+    }
+  },
+  "development": {
+    "control_failure": "Originally applied the unchanged 2e-6 tolerance at step 1/64, where the angle derivative error was 3.98844e-6. Added the finer 1/128 step; final error 4.74132e-7.",
+    "lean_failure": "The initial first-file compile lacked the ring big-operator import for Finset.sum_mul; repaired and checked against three false variants.",
+    "sampling": "A coarse stream gives a negative estimate of the nonnegative residual ratio. Every raw reading and all start-to-start variation are kept."
+  },
+  "sources": {
+    "A4_private": {
+      "commit": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+      "path": "yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+      "blob": "4e372932d227a016c21d19f1bd16132898a61941",
+      "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2"
+    },
+    "A4_periods": {
+      "commit": "27d13ba1d56652f374c46e77f2c158c846e71abb",
+      "path": "yang-mills/joint-refinement/bounded-boundary-response/THERMAL_INCREMENT.md",
+      "blob": "915ab39897f0c7921d88650904dd0b62ae143c55",
+      "sha256": "79887274e3319dfcf5d1ffb56daccfa97290daa444532a4738c8234b080a2a33"
+    },
+    "B4_cross_audit": {
+      "commit": "9df757f7c4d3c705cf171772d7dbe1fe5e0a3d61",
+      "path": "yang-mills/joint-refinement/director-cross-audit/z4-allrange-chain.md",
+      "blob": "633d30c27fc7fde61751264a42271a90e3011e41",
+      "sha256": "aa32ae6828709d2f613e2deeb77d3f576c6cb2e94ff973711e2e9e03006727a3"
+    },
+    "B4_retention": {
+      "commit": "f883751e4167fd81f799f56f469be78e7f068664",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/compact-chain/a4-gaussian-continuation-audit.md",
+      "blob": "da68374bdcbfd080f6c08cf37b756aa0fb887c2b",
+      "sha256": "0dc1463434ca8229b9b96d19ae52a6cad10ac912e00e309b4dc29f460d294c71"
+    },
+    "B4_review_of_PR52_base": {
+      "commit": "f883751e4167fd81f799f56f469be78e7f068664",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/compact-chain/g4-pr52-audit.md",
+      "blob": "acd18454f6762b422bf1ed77005445b8abe19c0b",
+      "sha256": "4edd8679bf6e0bf275ca054dfd9025bb8e4d1fc14df462796606e2648e112de7"
+    },
+    "Z4_F10": {
+      "commit": "7a759bbe97ff4d8f4c62cdfe77375b2cf85dc358",
+      "path": "yang-mills/papers/spectral-criteria/source/main.tex",
+      "blob": "0210428936e4456d28027a83a2fcd461d7e82b01",
+      "sha256": "1c59bf3a40a206ddc91c8a2efd93c33f9a8bbdb91a14d76270f54d9420dfd0c0"
+    },
+    "Z4_F11": {
+      "commit": "b25bc64da57c0361230aee777af6c6ac810afe33",
+      "path": "yang-mills/papers/spectral-criteria/source/main.tex",
+      "blob": "937a9f60a0f30f57ef1759c12050260ba72887d1",
+      "sha256": "7fbf11576ae04866fb3495f9e9907ec4bd3fde2657342f2fc0c0ac876783baf2"
+    },
+    "calibration": {
+      "commit": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/g4/full-attempt/physical-refinement/methods.md",
+      "blob": "c2d39c78c1442a640fce6a5eb95bb2abb53eaeed",
+      "sha256": "74cfdf5c3c4e252caa8bcf4b4f76b3bfa6c60854dbed2cb02ed1826a6bf00d65"
+    },
+    "sampler": {
+      "commit": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/z4/reviews/r11-match/ym.py",
+      "blob": "5645a4db267cb991cc2e3c031c1c96223d177a8c",
+      "sha256": "4de69370776d5200a465b9702b56de6ad14e4d7d7b007ed9c80fe37a1429385f"
+    },
+    "conditional_sides": {
+      "commit": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/wilson_pilot.py",
+      "blob": "ed47458291fa1fdcf3823db12444cdad10d23215",
+      "sha256": "1271cd80cdc977714447bf5b7f8b941ec3691fe355762bd98e1e768394f7dff3"
+    },
+    "unflowed_interval": {
+      "commit": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/certify.py",
+      "blob": "af2c0c708900debfda89668526d1720c7f50dfbb",
+      "sha256": "7d86e60eb28f29dab4a3394f13ba12da65f1ed2b3c4fdc05bc49a0bbd8c0bc59"
+    },
+    "fixed_period_RG": {
+      "commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+      "sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b",
+      "blob": "d1075ef7e8036afefe237e1d6db302ab167bf6a4"
+    },
+    "infinite_RG": {
+      "commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+      "sha256": "dde7c9c356634d0e2077f36c7b3af93d3d04d4d5ca38bda4b55ac291611d4658",
+      "blob": "1f90d3340e607eba274b7e6bc28db0ae940a8c74"
+    }
+  },
+  "geometry_and_transfers": {
+    "graph": [
+      {
+        "n": 8,
+        "r": 4,
+        "edges": 24,
+        "integrated_links": 48,
+        "max_per_spatial_plaquette": 1
+      },
+      {
+        "n": 12,
+        "r": 4,
+        "edges": 81,
+        "integrated_links": 162,
+        "max_per_spatial_plaquette": 1
+      },
+      {
+        "n": 15,
+        "r": 5,
+        "edges": 81,
+        "integrated_links": 243,
+        "max_per_spatial_plaquette": 1
+      },
+      {
+        "n": 18,
+        "r": 6,
+        "edges": 81,
+        "integrated_links": 324,
+        "max_per_spatial_plaquette": 1
+      }
+    ],
+    "density": {
+      "product_chi": "2121730966156/3938980639167",
+      "mixed_marginal_chi": "358535169663869785970217185744/1957946964460734640116059312785",
+      "bound": "65445871/105413504"
+    },
+    "flow": {
+      "alpha": 0.07843838080858173,
+      "RK_step_values": [
+        0.07878205029423915,
+        0.07847365077135847,
+        0.07844236924763685,
+        0.0784388549408238
+      ],
+      "blocked_flow_gauge_error": 1.6653345369377348e-15
+    },
+    "transfer": {
+      "flow_parameter": "3953/8192",
+      "bare_one_point": "1/8",
+      "kappa": 1,
+      "group_mixed": "-1905/131072",
+      "within_mixed": "15/32",
+      "vacuum_drop": "0",
+      "thin_self": "3953/524288",
+      "flow_self": "7530465/1073741824",
+      "ratio_at_2R": "46607929/31690297",
+      "thermal_drops": [
+        "3403761578910/24113023004879531",
+        "106452634671621513439404590/192310225433234884921040365672979",
+        "75906419758513557515561876188538751751115672145656542110/8986648891142580510017898616951806698948270279547642641855881587371"
+      ]
+    },
+    "dyadic": {
+      "moving_range_cases": 645,
+      "largest_dyadic_sum": "255/128",
+      "local_spin_ratio_at_four": "289/257",
+      "first_product_size_over_two": 6
+    },
+    "flux_torus": {
+      "configurations": 256,
+      "reduced_trace": "82/81",
+      "ratio_at_threshold": "81/65",
+      "two_sided_envelope": "6561/4096"
+    }
+  },
+  "gaussian_outward": {
+    "enclosure_denominator": 10000000,
+    "exponent_grid": 8192,
+    "panels_y": 2048,
+    "panels_x": 256,
+    "thin": [
+      25875,
+      25910
+    ],
+    "mixed": [
+      9888,
+      10217
+    ],
+    "flowed": [
+      4894,
+      5006
+    ],
+    "squared_gram_cosine": [
+      7539205,
+      8241085
+    ],
+    "residual_relative_to_c_squared_flow": [
+      1721384,
+      2534292
+    ],
+    "single_color_flowed_variance": [
+      2229542,
+      2239139
+    ],
+    "single_flow_at_R": [
+      259710,
+      263673
+    ],
+    "single_flow_at_2R": [
+      37573,
+      39078
+    ]
+  },
+  "bridge": {
+    "bounded_windows": 126,
+    "signed_full_sums": 45,
+    "negative_mixed_cases": 28,
+    "odd_cut_checks": 9,
+    "maximum_squared_fraction_of_ceiling": "2614119848332418640991335923774655060841494653184/30035574368441886959216057929585370024858491551769"
+  },
+  "artifact_sha256": {
+    ".gitattributes": "758632c8b24c8221f7ad61d5370703f198ca38106f5c40f9caeb98992ae279ca",
+    "bridge-mutations.json": "db4d90ba134db7932da364d36c9477bdd0ca9d41b73bde4d01445462d152b517",
+    "bridge-window.md": "7a8bfd168d6f005b658ea565aaa3bd52aab37e3d6f84af8b8064591d5401639d",
+    "bridge_controls.py": "06ce0ed7f7f737fd74014eefaee4368062fc5942822fd6afb36579b316edcc6d",
+    "BridgeWindow.lean": "82f956d3c0d81cf6c801cc94798319f195caf3cb43a71effc825c12dfea5b2c5",
+    "controls.py": "395980e2a1cdb96e77347ee557fc857288f9f5dd2cbfeae496f13baaed894e1f",
+    "FlowedResponse.lean": "5bcdce61ea7176b852e958e4e7d202d4b0391b078c08b6577894871b75459a00",
+    "gaussian_bounds.py": "7aee7a52b5b99714c959fb08e85998c6ff4784d845ff6d82c1fc37dc5a339f4d",
+    "graph.md": "4aef6c57f256bc8c1d20304f0015661aad5b9e36755ae7348d2d31d74aa4bcd4",
+    "matched.py": "ebf90526b216391e8bffbd715ead71b64cd8526d5536eb85e329c0c3a58194a7",
+    "measurements.json": "125a157f00831faa856474808f8f426836aa09ea129551ab25392f301f834fe3",
+    "mutations.json": "97a88bfa9a0a5660eff1ce701861d4072278199a363ddc22e42149f1ee3bfea3",
+    "partition-interface.md": "9c64fe715fba94defb024c8c91c645e19ed14b56880dad88d5efd632a7cee5fb",
+    "README.md": "a7ebc62a767c44cf7de3353937e92af1a6780948d5b292172d418aff34a1be21",
+    "replay_fields.py": "8f87d7c2bc8bbcae30e789c380eb9c0d7b875b0195d458639663fe8cd7c13330",
+    "signed-test.md": "9a918cc3c46c3cddc74ffafd677eba4db16ae8129fc616352fd45a61c252b3ba",
+    "window_fields.py": "e88e1ea19bf171bd6bbf6c694b0e6825898d951679725402641acdacb710bf8b"
+  }
+}

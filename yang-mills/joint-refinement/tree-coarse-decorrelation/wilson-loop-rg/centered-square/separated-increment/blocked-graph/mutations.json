@@ -1,0 +1,20 @@
+[
+  {
+    "label": "negative_margin",
+    "find": "(1-e)*L ≤ M",
+    "replace": "(1-e)*L+1 ≤ M",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_dyadic",
+    "find": "else 0) ≤ 2*d",
+    "replace": "else 0) ≤ d",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_cube",
+    "find": "m^3 ≤ ∑ i ∈ s",
+    "replace": "m^3 + 1 ≤ ∑ i ∈ s",
+    "diagnostic": "error:"
+  }
+]
