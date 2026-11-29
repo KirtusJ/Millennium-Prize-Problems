@@ -216,6 +216,80 @@
       ],
       "matches_published_files": true,
       "published_join_sha256": "619fc9e2a3d4d932dba758d266f024f7962c986b194c8ca76cee7a483a208ce0"
+    },
+    "loc-plaquette-final": {
+      "candidate_sha256": "85f558763aa0aeee9ce74afb5400a18a47065636811f9f556be04c4ff174060a",
+      "reviewed_files": [
+        "plaquette-sector.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "85f558763aa0aeee9ce74afb5400a18a47065636811f9f556be04c4ff174060a",
+      "coordinator_receipt": "ce9374d4ee9a24a7e6ff0d31911ebc9e3f34abfc920c5f2897eb003278e4736b",
+      "supervisor_receipt": "d5503e5c48eb2fedf616599f29821bae0d415c7b558989604ff4625f100e3187",
+      "register_head": "20d024a7799c345aadcccb522e0519321da3ad3311ba2e6d178a6252d51dde06",
+      "model_reply_sha256": "a1ced83270c74199370e3dccc68e56eabb82bacd4db2fe395f7041b87b25c93b",
+      "response": "**SUPPORTED_IN_SCOPE for inequality (1).** The proof works for the stated linear span of signed plaquette traces, uniformly in the pinned exterior. It establishes a bound for the stochastic link-update operator. The physical transfer spectrum is a separate question, which the source’s final paragraph correctly leaves open.\n\n**Normalization and coefficient extraction.** With normalized Haar measure, the spin-\\(\\tfrac12\\) trace \\(W_p=\\operatorname{Re}\\operatorname{Tr}(U_p)/2\\) is the real part of the unit quaternion \\(U_p\\), so \\(|W_p|\\le1\\). For the Wilson density proportional to \\(\\exp(\\beta\\sum_p W_p)\\), the mixed log-density derivatives used in the test are bounded by \\(6\\beta\\). With \\(Q_e=1-E_e\\), conditional expectation is an orthogonal projection on the pinned fibre, giving \\(\\langle F,Q_eF\\rangle=\\|Q_eF\\|^2\\).\n\nRemoving an updated link leaves six length-three paths with disjoint interiors. A cycle in their union uses at least two complete paths, so the union cannot contain a plaquette. Four derivatives on the distinct links of a core face \\(q\\) therefore kill every conditional-expectation term and every other face trace. The surviving coefficient is \\(b_q a_q\\), including its sign. The quaternion count gives 21 scalar products and 20 in each imaginary direction, yielding \\(21W_q^2+20(1-W_q^2)=20+W_q^2\\).\n\n**Constant and averaging.** The product-rule count is \\(1+4+12+20+15=52\\). Each Gram row has at most \\(4\\cdot19\\cdot6=456\\) potentially nonzero entries, including the diagonal. Pairing \\(BF\\) with the \\(H_q\\) thus gives the factor \\(400/(456K_\\beta^2)\\) in front of \\(\\sum_q b_q^2a_q^2\\). The interior energy is at most \\(6\\sum_q b_q^2\\sum_{e\\in q\\cap I}u_e\\). Since \\(a_q^2\\ge u_0\\sum_{e\\in q\\cap I}u_e\\), these bounds give exactly (1). The inequality holds on each fibre before integration, so it survives exterior averaging of the two forms even when the coefficients depend on the pins.\n\n**Order of limits.** With the rate lower bound \\(u_0\\) fixed in the chosen update-time units, the lower-bound coefficient times \\(R^2\\) grows at least as fast as a positive multiple of \\(R^2/(\\log R)^8\\) along \\(\\beta=O(\\log R)\\). This follows from the finite-volume inequality with no exchange of limits. If the update rates are rescaled with \\(R\\), the assertion requires \\(u_0(R)R^2/(1+6\\beta(R))^8\\to\\infty\\).\n\n**Physical sector.** Even a bound with the *full* update energy in the denominator can miss arbitrarily slow modes. For example, a centered unit-variance vector with spectral weights \\(1-\\varepsilon\\) and \\(\\varepsilon\\) at update eigenvalues \\(\\varepsilon\\) and \\(1\\) has\n\\[\n\\frac{\\|BF\\|^2}{\\langle F,BF\\rangle}\n=\\frac{1+\\varepsilon-\\varepsilon^2}{2-\\varepsilon}\n\\longrightarrow \\tfrac12,\n\\]\nwhile almost all its variance lies at the eigenvalue tending to zero. This is a counterexample to the spectral inference, not to (1). The audit establishes the conditional stochastic estimate on the plaquette span. The linked interior-form definition and ribbon theorem were outside the supplied material and were not inspected."
+    },
+    "loc-leakage-final": {
+      "candidate_sha256": "1ed138f9d482f3397442281e4c90d1f5c8b421a7bab171c0eef9cecb79b9a356",
+      "reviewed_files": [
+        "leakage.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "1ed138f9d482f3397442281e4c90d1f5c8b421a7bab171c0eef9cecb79b9a356",
+      "coordinator_receipt": "7674ae21658242e81d61c52e163bc9181dcc54915cea3bc71fac6cc53bf33822",
+      "supervisor_receipt": "5a5ede49756da752e9395e5881c19a0498594a1f263cbe9bc1f51a639681208d",
+      "register_head": "40acbc1be44a62a3af9e3e4f5ebea7f9341e3ccf479271edc52265bddbe094d3",
+      "model_reply_sha256": "c6421dd6c0f236e2f0dcf4bb724867c14719715ab6037445c7acf9de399d00c9",
+      "response": "**SUPPORTED_IN_SCOPE.** In finite volume, for the \\(\\mathrm{SU}(2)\\) Wilson weight \\(\\exp(\\beta\\sum_f \\tfrac12\\operatorname{Tr}U_f)\\) and the convention \\(Q_j=I-E_j\\), the rectangle pairing is strictly negative for every \\(\\beta>0\\). This proves that the full heat-bath generator fails to preserve the span of elementary plaquette traces as functions of the four-dimensional link configuration.\n\nOnly the update at the shared edge can contribute. Each other update on \\(p\\) gives a conditional expectation independent of a rectangle edge that appears once in \\(W_\\square\\), so its Haar pairing vanishes. Updates off \\(p\\) annihilate \\(W_p\\). The six staple paths use disjoint link sets, so their products are independent Haar unit quaternions. Every elementary plaquette also misses at least one rectangle edge, which makes its Haar pairing with the rectangle zero.\n\nFor the shared-edge update, set \\(u=V_1+V_2\\), \\(X=V_1\\cdot V_2\\), and \\(r=|u|=\\sqrt{2+2X}\\). The staple average \\(\\phi(|u|)=E_Y\\log d_0(\\beta|u+Y|)\\) is radial and strictly convex. In the stated normalization, its Hessian is the average of \\(\\beta^2\\) times the covariance of a unit quaternion in the tilted Haar law. That law has full support, so every nonzero linear projection has positive variance. Radial symmetry gives \\(\\phi'(0)=0\\), and strict convexity gives \\(\\phi'(r)>0\\) for \\(r>0\\) and makes \\(r\\phi'(r)\\) strictly increasing. Differentiating the staple average and using \\(V_1\\cdot u=r^2/2\\) gives\n\\[\nE_{\\rm Haar}[E_eW_p\\mid X]=\\frac{r\\phi'(r)}{2\\beta}.\n\\]\nThis is strictly increasing in \\(X\\). Since \\(X\\) is nondegenerate and centered, its covariance with that conditional mean is strictly positive. The minus sign in \\(I-E_e\\) gives the claimed negative pairing. The finite Wilson density is strictly positive relative to product Haar, so the same witness rules out an almost-everywhere linear relation under the Wilson measure.\n\n**Normalization and limits.** The tilted Haar normalizer satisfies \\(d_0(k)=1+k^2/8+O(k^4)\\), since a coordinate of a uniform unit quaternion has variance \\(1/4\\). Thus the conditional mean is \\(\\beta(1+X)/4+O(\\beta^3)\\), with a uniform remainder because \\(|S|\\le 6\\). Using \\(E[X^2]=1/4\\) gives \\(-\\beta/16+O(\\beta^3)\\) at unit rates. The strict sign proof works at fixed volume and fixed positive coupling. It requires no interchange of limits. At \\(\\beta=0\\) the pairing vanishes.\n\n**Physical sector.** Both loops are gauge invariant. The computation tests their span in the space of full-configuration observables using the product-Haar inner product. An inference about leakage in the physical transfer-matrix sector remains **UNRESOLVED** on the supplied evidence. It would require a witness in the physical inner product after the relevant time-slice or reflection-positive projection, together with any estimate needed for the refinement limit. The Haar coefficient alone supplies neither.\n\nThe audit used the supplied text and a reasoned check of the identities and sign. Additional ACR clauses and the linked restricted estimate were uninspected."
+    },
+    "loc-spin-joint": {
+      "candidate_sha256": "760916e28a4f85986b511c9dd25115021967ed30f645daceb3925f19f3e8c772",
+      "reviewed_files": [
+        "higher-spin.md",
+        "plaquette-sector.md",
+        "core.md",
+        "two-links.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "9128ee84fce8a824ffcc88a3c3c51153fa7309aaee59c5343b47390b1e7f175f",
+      "coordinator_receipt": "1b430d909818c3c48b1f02c4c1a052941a08f39bf643c18481e602f956700855",
+      "supervisor_receipt": "bb690bfc896ecddbb60c81d0d7e3826fdfb005cdedb683d086cd59dc5efaafe9",
+      "register_head": "e152144f2e9ed5e411f67db069c12fbdd8e683733528cbfdb5a215dbab48d70b",
+      "model_reply_sha256": "db28816f9c94989e5e09c10ce3400cecbe69afc5fface5021910f75a9bd028c8",
+      "response": "The fixed-spin inequality is **SUPPORTED_IN_SCOPE** for additive single-plaquette functions on each pinned fibre. Its normalized constant clears the inverse-square scale when \\(d\\) is fixed before refinement and the core rate floor \\(u_0\\) is uniform. The inequality measures stochastic interior update energy. An all-state Wilson estimate or a physical transfer gap is **UNRESOLVED** by this calculation.\n\n### Pinned-fibre proof and normalization\n\nUse probability Haar measure on each active link, normalized conditional Wilson expectation, and \\(Q_e=1-E_e\\), where \\(E_e\\) is conditional expectation over link \\(e\\). Each \\(Q_e\\) is an orthogonal projection, so\n\\[\n\\langle F,B_{\\rm in}F\\rangle=\\sum_{e\\in I}u_e\\|Q_eF\\|^2.\n\\]\nWrite the nonconstant part of \\(F\\) as \\(\\sum_p t_p g_p\\), with \\(t_p\\) the Euclidean length of the character coefficient vector and \\(g_p\\) normalized to unit coefficient length. Constants on the fibre vanish under the updates.\n\nFor a face \\(q\\) meeting \\(I\\), all four of its links are active. The four-link derivative kills every other direct face term. It also kills every integrated single-link term \\(E_e g_p\\) with \\(e\\in p\\). Its dependence lies in the six three-edge return paths around \\(e\\), whose union contains no four-cycle. Thus the mixed derivative of \\(BF\\) is \\(t_q a_q D_{\\mathbf a}g_q\\), where \\(a_q=\\sum_{e\\in q\\cap C}u_e\\). Four Haar integrations by parts give the positive score pairing \\(t_q a_q E[J(g_q,U_q)]\\).\n\nThe sphere comparison supplies the claimed power. On the stereographic ball of radius \\(r=(1+\\kappa)^{-1/2}\\), the normalized tilted density relative to Haar is bounded below by \\(c r^{-3}\\). The degree-\\(2d\\) numerator has squared integral at least a constant times \\(r^{4d+3}\\) times its squared coefficient norm. The net factor is \\(r^{4d}=(1+\\kappa)^{-2d}\\). This applies componentwise to the fourth Lie derivatives, since they preserve polynomial degree and conditioning on one face link gives \\(\\kappa\\le6\\beta\\). The Haar integral of the tensor norm has a positive minimum on the coefficient sphere. If it vanished, the fourth derivative along each generator flow would vanish identically, making the restriction to each periodic flow constant and hence making the character combination constant.\n\nThe adjoint probes have supremum norm at most \\(C_d(1+6\\beta)^4\\). Their Gram matrix has at most 456 potentially nonzero entries per row, so duality gives\n\\[\n\\|BF\\|^2\\ge \\widetilde c_d(1+6\\beta)^{-8-4d}\n\\sum_{q\\ {\\rm meeting}\\ I}t_q^2a_q^2.\n\\]\nThe energy is at most \\(C_d\\sum_q t_q^2\\sum_{e\\in I\\cap q}u_e\\). Since \\(a_q\\ge u_0\\) and \\(a_q\\ge\\sum_{e\\in I\\cap q}u_e\\) for each contributing face, this proves the claimed rate dependence. For \\(W_q=\\operatorname{Re}\\operatorname{Tr}(U_q)/2\\) and unit quaternion generators, the product count gives \\(21W_q^2+20(1-W_q^2)=20+W_q^2\\). Squaring the pairing gives the numerator 400. The factors 456 and 6 come from the Gram row bound and the single-link energy bound, respectively.\n\n### Limits and the sector computed\n\nFor fixed \\(d\\), \\(\\beta=O(\\log R)\\), and fixed positive \\(u_0\\), the proved coefficient multiplied by \\(R^2\\) diverges. A diagonal cutoff along a specified trajectory follows by choosing increasing thresholds \\(R_d\\) beyond which the scaled coefficient at cutoff \\(d\\) is at least \\(d\\), then increasing the cutoff only at those thresholds. This gives no quantitative growth rate for \\(d(R)\\). If \\(u_0\\) varies with refinement, the scaling statement also requires control of \\(u_0(R)\\).\n\nThe all-state criterion requires the interior estimate for every gauge-invariant test. The computed space contains additive face functions. Even the union over cutoffs omits products of traces on disjoint faces. On a fibre with two such faces fully active, varying one independent link on each gives a concrete distinction. A function additive in the two links has zero rectangular difference, whereas the product of the two traces has rectangular difference equal to the product of their two trace differences. Other plaquettes can be excluded from this check by choosing the links far enough apart that no elementary face contains both.\n\nThere is also a spectral failure mode in interpreting the form ratio itself. Take \\(B_{\\rm in}=B=\\operatorname{diag}(\\varepsilon,1)\\) and \\(f=(1,\\sqrt\\varepsilon)\\). Then\n\\[\n\\frac{\\|Bf\\|^2}{\\langle f,Bf\\rangle}=\\frac{1+\\varepsilon}{2},\n\\qquad\n\\frac{|\\langle f,(1,0)\\rangle|^2}{\\|f\\|^2}=\\frac1{1+\\varepsilon}.\n\\]\nThe tested ratio stays bounded away from zero while almost all the norm lies in a mode whose eigenvalue tends to zero. In the Wilson calculation the operator in the numerator is the heat-bath generator. The physical energy is read from temporal transfer decay. The supplied Gaussian calculation obtains that decay separately, taking infinite temporal circumference before extracting the large-time exponential. At zero spatial momentum its pole gives \\(2\\operatorname{arsinh}(\\mu/2)\\) per step, which divided by \\(a\\) tends to \\(m\\) when \\(\\mu=ma\\). The Wilson additive estimate contains no corresponding transfer-spectrum calculation.\n\nThe accompanying two-link angle uses the full conditional two-coordinate space. Its kernel normalization and tangent precision give \\(1/6\\) along sequences with \\(\\beta\\to\\infty\\) and aligned fields \\(a,b\\to5n\\). The probabilistic conclusion is conditional on the stated private-plaquette concentration input. The supplied text refers to a pressure estimate for that input, which was not inspected. The zero-field exterior gives the distinct worst-exterior limit through \\(d_0'(\\beta)/d_0(\\beta)\\to1\\). Neither angle supplies the collective interior estimate.\n\nThis was a reasoned audit of the supplied text. The linked projection comparison and incidence replays were not inspected or executed."
+    },
+    "loc-score-joint": {
+      "candidate_sha256": "2afad9d79c94a5bd77700c1b334d8784aad17a6015b41dc4f53c357b9cd9bde3",
+      "reviewed_files": [
+        "plaquette-sector.md",
+        "plaquette_check.py",
+        "core.md",
+        "../boxes.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "275c01166239efc6a44f22eb25b929232a26cf81f09dc86a1d126124711a67c5",
+      "coordinator_receipt": "1b6737db6982c4c91d5569d77f499cd504cf61c1971a1c3ab13c95ae5a930665",
+      "supervisor_receipt": "5d55e93688d1a6bbfb43fb2f178661059c8e01a4ee23adac85f68a67b62a2105",
+      "register_head": "feb21ef3e919fee5db22ebfa81e6209729fed24458614c3a9eeb03b7fdffd723",
+      "model_reply_sha256": "36c0d2cd4befd9a1b3b3630c8680ee590090627bf9920e916a198c88de0e4d39",
+      "response": "**The pinned-cube inequality (1) holds for the stated linear span of plaquette traces. Its inverse-square scaling clears the numerical threshold for a fixed squared-tent interior, but the span does not supply the stochastic gap required by the physical transfer argument.** At positive coupling, even the global heat bath can send a single plaquette trace outside that span.\n\n### Proof and normalization\n\nUse normalized Haar measure, the Wilson density proportional to \\(\\exp(\\beta\\sum_p W_p)\\) with \\(\\beta\\ge0\\), and \\(Q_e=I-E_e\\), where \\(E_e\\) is conditional expectation. Each \\(Q_e\\) is an orthogonal projection, so the denominator is exactly\n\\[\n\\langle F,B_{\\rm in}F\\rangle=\\sum_{e\\in I}u_e\\|Q_eF\\|^2.\n\\]\n\nRemoving an updated edge from its six incident faces leaves six three-edge paths with disjoint interiors. Their union has girth six. Thus each conditional term \\(E_eW_p\\) with \\(p\\ni e\\) misses at least one edge of every elementary face. Terms with \\(p\\not\\ni e\\) vanish under \\(Q_e\\). The four distinct-link derivatives on a face \\(q\\) meeting \\(I\\) therefore extract exactly \\(b_q a_qD_{\\mathbf a}W_q\\), including for signed coefficients.\n\nWith \\(W_q=\\operatorname{Re}\\operatorname{Tr}U_q/2\\), the trace is the real part of a unit quaternion. For generators \\(i,j,k\\) of unit quaternion norm, the four insertions reduce by orthogonal changes of frame to products of four basis elements. Modulo sign, the products have multiplicities \\(21,20,20,20\\). Hence the squared derivative sum is \\(21W_q^2+20(1-W_q^2)=20+W_q^2\\).\n\nFour Haar integrations by parts give \\(\\langle BF,H_q\\rangle=b_q a_q E[20+W_q^2]\\). The mixed log-density derivatives are bounded by \\(6\\beta\\), and the product rule gives \\(\\|H_q\\|_\\infty\\le K_\\beta=81\\cdot52(1+6\\beta)^4\\). A Gram entry vanishes if the support of \\(H_p\\) misses any edge of \\(q\\). Counting faces whose support can meet even one edge gives the conservative row bound \\(4\\cdot19\\cdot6=456\\). Duality then gives\n\\[\n\\|BF\\|^2\\ge \\frac{400}{456K_\\beta^2}\\sum_{q\\ {\\rm meeting}\\ I}b_q^2a_q^2.\n\\]\nSince \\(|W_p|\\le1\\) and \\(Q_e\\) is a contraction, Cauchy–Schwarz over the six incident faces gives \\(\\|Q_eF\\|^2\\le6\\sum_{p\\ni e}b_p^2\\). Together with \\(a_q^2\\ge u_0\\sum_{e\\in q\\cap I}u_e\\), this yields the stated constant. The argument is pointwise in the pinned exterior, so integration preserves the inequality when the forms are finite.\n\n### Concrete failure of the sector reduction\n\nTake the global unit-rate generator and one face \\(p\\). Orient each incident loop through an edge \\(e\\in p\\) so its trace is a real four-dimensional dot product \\(U_e\\cdot V_t\\), where \\(V_t\\) is the corresponding unit staple quaternion. Normalized Haar measure on the unit three-sphere has second moment \\(I_4/4\\). Expanding the single-link conditional integral at \\(\\beta=0\\) gives\n\\[\nE_eW_p=\\frac{\\beta}{4}\\sum_{t\\ni e} V_p\\cdot V_t+O(\\beta^2).\n\\]\nChoose \\(t\\) coplanar with \\(p\\) and adjacent across \\(e\\). The term \\(V_p\\cdot V_t\\) is the normalized trace around their six-edge rectangle. Its product-Haar pairing with every elementary plaquette trace vanishes because at least one rectangle edge occurs only in the rectangle. Among the first-order terms in \\(GW_p\\), that rectangle comes only from the update at the shared edge. Its pairing with \\(GW_p\\) therefore has nonzero derivative at \\(\\beta=0\\). The plaquette span fails to be invariant for sufficiently small positive \\(\\beta\\).\n\nThis prevents using the restricted estimate as the gap input to the projection filter. More generally, even with \\(B_{\\rm in}=B\\), a bound on \\(\\langle F,B^2F\\rangle/\\langle F,BF\\rangle\\) for prescribed tests can miss an arbitrarily slow mode. A test with equal squared amplitudes at eigenvalues \\(\\varepsilon\\) and \\(1\\) has ratio \\((1+\\varepsilon^2)/(1+\\varepsilon)\\to1\\) as \\(\\varepsilon\\to0\\).\n\n### Order of limits and physical conclusion\n\nFor the squared tent on a fixed core \\(m\\ge\\theta>0\\), \\(u_0\\ge\\theta^2\\), so \\(R^2\\) times the constant diverges when \\(\\beta=O(\\log R)\\). This is a statement about the restricted inequality along \\(aR\\to\\ell\\).\n\nThe transfer argument requires a gap on the full spacetime-gauge-invariant space, uniform over sufficiently long even time tori at each fixed spatial regulator. It takes the temporal circumference to infinity first, then the slice separation to infinity to extract the decay rate. A continuum conclusion also requires a bound uniform along refinement and spatial box growth, with passage to the target Hilbert space. Inequality (1) supplies no such gap input. Its physical scope is the update-energy estimate for linear Wilson curvature observables, as stated in the source’s interpretation."
+    },
+    "loc-product-joint": {
+      "candidate_sha256": "8b269c89048025c8fd87a05f1cd9b8f2e399a53ae2d9a4226b28f4f4413f591e",
+      "reviewed_files": [
+        "separated-products.md",
+        "plaquette-sector.md",
+        "products_check.py",
+        "Probe.lean"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "8b269c89048025c8fd87a05f1cd9b8f2e399a53ae2d9a4226b28f4f4413f591e",
+      "coordinator_receipt": "b5406b0c3bb4e8768ee40908bf491ee6fb6d3824414f14bb70fff81c47c36c1c",
+      "supervisor_receipt": "097ffc416e4ab32ca3b374f39286666e14b83675ca07c7c2e9222f5269436567",
+      "register_head": "1174dce616f317ff9b6fb6ba3fcda9402526316a0934675b53b633401db97ff6",
+      "model_reply_sha256": "130cade1279600178598c5bb0231bdc1e89807c66cdcd2627d3ba34b7b83aaaa",
+      "response": "**Finding — SUPPORTED_IN_SCOPE for the finite-lattice inequality and its scaled interior-energy bound, with a uniform rate lower bound.** The product proof gives the stated constant. The physical-scale conclusion concerns the stochastic heat-bath form on the specified plaquette products. Any interpretation as a bound on the physical transfer spectrum or the unfiltered two-face correlation would exceed what is proved.\n\n### Finite-lattice proof and normalization\n\nUse \\(Q_e=1-E_e\\), with \\(E_e\\) the conditional expectation for the single-link Wilson heat bath. Then \\(Q_e\\) is an orthogonal projection and \\(\\langle F,B_{\\rm in}F\\rangle=\\sum_{e\\in I}u_e\\|Q_eF\\|^2\\). The stated constant uses \\(W_q=\\operatorname{Re}\\operatorname{Tr}U_q/2\\) and Wilson density proportional to \\(\\exp(\\beta\\sum_p W_p)\\).\n\n- **Coefficient extraction.** After integrating one link of a source tuple, the six return paths form a graph of girth six, disjoint from the \\(k-1\\) intact faces by the distance guard. Its union with those intact faces therefore contains at most \\(k-1\\) complete elementary plaquettes. The target derivative uses all edges of \\(k\\) distinct plaquettes, so it kills every integrated term. Among raw terms, the disjoint four-cycles determine the unordered tuple uniquely.\n- **Score pairing.** In unit-quaternion frames the four insertions give 21 scalar products and 20 in each imaginary direction, counting modulo sign. Their squared real components sum to \\(21W_q^2+20(1-W_q^2)=20+W_q^2\\). The separation keeps derivatives at each face off the other scores, so integration by parts gives \\(b_Ta_T\\,\\mathbb E[\\prod_{q\\in T}(20+W_q^2)]\\). The lower bound \\(20^k\\) is pointwise and needs no factorization of the Gibbs measure.\n- **Gram and energy constants.** A closed score support of diameter at most six can meet at most one face of the other tuple. A nonzero pairing requires every target face to be met, giving a bijection and the stated row bound \\(k!\\,456^k\\). This count is conservative, since for a fixed ordered target tuple each candidate face can already be assigned to the unique target face it meets. At each update there are at most \\(6M\\) affected products. Each has magnitude at most one, and the projection \\(Q_e\\) is contractive in \\(L^2\\). Thus the factor is \\(6M\\), with no extra factor from a pointwise bound on \\(Q_e\\). Substituting \\(K_\\beta=81\\cdot52(1+6\\beta)^4\\) and \\(a_T^2\\ge u_0\\sum_{e\\in I\\cap\\cup T}u_e\\) gives exactly the displayed \\(c_k\\).\n\n### Refinement and physical sector\n\nThe order is to prove the inequality at each finite \\(R\\) on every pinned fibre, integrate both quadratic forms over the exterior equilibrium law, and then take \\(R\\to\\infty\\). Pin-dependent coefficients are allowed because they are fixed on each fibre. The scaled prefactor is \\(c_k u_0 R^2/[M(1+6\\beta)^{8k}]\\). It diverges under the stated little-\\(o\\) condition for fixed \\(k\\) and fixed \\(u_0>0\\). If the rates are allowed to depend on refinement, divergence requires \\(M(1+6\\beta)^{8k}=o(u_0(R)R^2)\\). For translates of a prescribed pair, each face has at most two placements, one for each possible role. A displacement tending to a fixed positive torus separation satisfies the guard for sufficiently fine lattices, with placements restricted to fully active tuples.\n\nA concrete failure mode for a stronger spectral reading is already visible with \\(B_{\\rm in}=B\\). Take an abstract stochastic spectral measure with half its mass at \\(R^{-4}\\) and half at \\(1\\). The second-to-first moment ratio is \\((1+R^{-8})/(1+R^{-4})\\), which tends to \\(1\\). Its \\(R^2\\)-scaled ratio diverges even though half the variance lies at an \\(R^2\\)-scaled eigenvalue tending to zero. This example concerns the information carried by the form ratio. The audited estimate gives that type of stochastic control for a restricted observable family, and supplies neither a transfer-spectrum bound nor a sign for the product expectation.\n\nThis was a reasoned audit of the supplied text. The included Python and Lean snippets were not executed, and linked material was not inspected."
     }
   },
   "adjudication": [
@@ -224,7 +298,8 @@
     "Private staples on a rectangle factor only when its period closure joins no extra active edges. A two-spacing periodic guard was made explicit. The loop estimate concerns the full joint algebra on each eligible support. A Gaussian physical mass tending to zero supplies a counterexample to inferring the full gap.",
     "The Gaussian pole is read after taking the temporal circumference to infinity. The general Wilson criterion needs all gauge-invariant tests, including overlapping supports. Prose copyedits, explicit parity, period guards and onward links account for prepublication and final-source digest differences.",
     "The complete ribbon has weakly coupled separators at scale exp(2 beta) for arbitrary exteriors and exp(beta) on the stated typical exteriors. Only the latter clears the prescribed physical scale. Its exceptional probability is charged before normalizing the signed curvature-sum energy.",
-    "The geometric and numerical replays are bounded independent controls. They do not certify the four-dimensional Wilson measure, infinite-volume theory, or physical spectrum."
+    "The geometric and numerical replays are bounded independent controls. They do not certify the four-dimensional Wilson measure, infinite-volume theory, or physical spectrum.",
+    "The four-link probe isolates an elementary face from every single-link conditional mean. The whole-box form bound is exterior-uniform on the additive character spans. The separated-product extension needs a face-incidence bound. A Haar pairing exhibits failure of invariance of the elementary span even at positive coupling."
   ],
   "lean": {
     "version": "4.19.0",
@@ -433,6 +508,22 @@
       "matched_exponent_five": 0.14244496655714078,
       "matched_exponent_six": -0.22906604013143106,
       "test_count_per_beta": 64
+    },
+    "plaquette_check.py": {
+      "star_edges_without_center": 18,
+      "contained_plaquettes": 0,
+      "quaternion_multiplicities": {
+        "0": 21,
+        "1": 20,
+        "2": 20,
+        "3": 20
+      },
+      "overlapping_signed_face_error": 1.7763568394002505e-15
+    },
+    "products_check.py": {
+      "tuple_count": 16,
+      "mixed_term_exclusions": 2048,
+      "maximum_face_incidence": 2
     }
   },
   "artifact_sha256": {
@@ -443,19 +534,48 @@
     "control.md": "3587725648ef66d57b7981afe83e40226949597da018998746ef76ac3f93e6e9",
     "core.md": "d833253ef9911c6cdf5ff4a6188c4f64fbac9b54bb69dbbe4270f4b08d5d7b40",
     "full-ribbon.md": "1852c5ef5dcff635b066adfa7e178398f81446df7e5140e883641901bfa2a830",
+    "higher-spin.md": "afebb81ee5cfa4d8234b955122fdc4e40d2e0e83f55e5fe0eb9eed6e8cabfd49",
+    "leakage.md": "1ed138f9d482f3397442281e4c90d1f5c8b421a7bab171c0eef9cecb79b9a356",
     "Localization.lean": "6b4ff136cc900ac7c20dee0f3bf8aff874257cea4bd1929fc3ca0e4b161d2933",
     "loop_check.py": "1c20b5fad1a5c0ed07cd449ca568dcb04a74894cf9e297d96e120e0460275921",
     "loops.md": "5f17f871d8b6c3e2185bbb98bb5a0245cb4b6974aa5865de275e572003fb0e5f",
     "mutations.json": "62ff6a97f58e4a18d538a315e6d0e820231177b5797c0ffb04e159a4f7a4e010",
+    "plaquette-sector.md": "85f558763aa0aeee9ce74afb5400a18a47065636811f9f556be04c4ff174060a",
+    "plaquette_check.py": "4241bcb21fe63f728df54dc4cb9ac1835c3a601ae5f24dbf2f54a64686175e94",
+    "probe-mutations.json": "63696c4dc54515d5b6f85ea584a91893ea78a5e1f782be580d1224844b796d52",
+    "Probe.lean": "07b29fcdd69fc92e6f442ab8547e3a8e2b6333633e93fcc8671fdd0322695aec",
+    "products_check.py": "4a060004c84c427fae31abb1378c1a87fb67c11136a18c02138324fd936cb86d",
     "profile.md": "6831d6097ef8d57f7888e2e93ac603946276f4ef8a9b9519df602476369acd3d",
-    "README.md": "a3351b8c4bee0c564579e131c157f2c3f661e5ec675f8294f7872d83e7683407",
+    "README.md": "fbce78eda7e2baa2ef40e5b09d127781fcf3f2360f9e1362678b54861c3b90b2",
     "ribbon_check.py": "177ef2ced5b60b06565cf34b575e350c5e0b7aaa3ecebeab2161cf8238688863",
     "ribbons.md": "6b9929af2a53f230eb92a99f7d69afa42e3c93aa6583ec4360881b59a24ff4e5",
     "rung_check.py": "2e50a55e7a9c5ab7b3844df3a41066263636bb5849de6d050ce955cc01c35e76",
+    "separated-products.md": "5c233c00ca34f08b4c2929da22bc875d4cde3fb0a049d3d0ea83b0ba491bf26c",
     "threshold.md": "094d8f1acc27fca892f45e671b88fb7ce3a53b55caa5608044691016478c64f2",
     "two-links.md": "333b88fdf9f1e3cdc45b3dc743a5b42c27240d01f63bd5452e6ffc46da5c7ba5",
-    "typical-ribbon.md": "fbf76cf8ccb8a9298548f3a0b6624bb782bbe9742593d6c5148c0fbf6d7ca73c",
-    "z4-q1.md": "9391ece836860e8c01afed9ecec9754f9064ced3614b168ec25f1f466f47b507"
+    "typical-ribbon.md": "1dc01c5e0a7af6dc93823c2064f3e5ab9ba0f5ade480919744c9c8086a02b258",
+    "z4-q1.md": "b8c070a879e6408b16edec96fa647c42a46910bea25f03ec4eb0dd13dc64bff4"
   },
-  "Z4_Q1_completed": "d383a8973e84ab8636e4ae7352a859b53f88fbba"
+  "Z4_Q1_completed": "d383a8973e84ab8636e4ae7352a859b53f88fbba",
+  "lean_score_duality": {
+    "parent": "6bab462637a2d7c3c8c1077d4e0cd2c63853e2ae7517a6b95b4342663332c64d",
+    "child": "067414901b3c24e2cb7dc36eefe70359b243b7853d030ceb8b39d6b4ffd34c9c",
+    "positive_stdout": [
+      "'Probe.score_dual' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "source_sha256": "07b29fcdd69fc92e6f442ab8547e3a8e2b6333633e93fcc8671fdd0322695aec",
+    "observations": [
+      [
+        "positive",
+        0,
+        "a7bfc57799f9fd30f5efb3769bb1e1304e32ad6167ef40e8d3cf4169e25450bc"
+      ],
+      [
+        "negative_score",
+        1,
+        "85e64d98bc36a092f4dcd689df5dc70adfc116113cfd510d3bce655c101804bc"
+      ]
+    ]
+  },
+  "Z4_Q2_predicate_and_partial": "0521160e74a08ea42280cc7b8a459150637034b3"
 }
