@@ -1057,3 +1057,20 @@ So, if the construction is sound, it supplies (C1) and (C3) **at fixed volume, w
 - After four bisections, about 2.4 million evaluations, no cube was certified: one would need `r < 0.091/23.5 ≈ 0.004` everywhere.
 - A first attempt crashed on memory before writing any result; this is recorded in the docstring.
 - Conclusion: a uniform Lipschitz bound cannot certify this. What would work is a local bound, for example the second-order perturbation of the lowest eigenvalue with an explicit spectral gap of `H(c)`, or an exact Schur-complement computation of the constrained symbol. **Not done.** The bound stays numerical.
+
+**4Y-M paper read in part** (`papers/4Y-MPaper.pdf` on the public `paper` branch of the 4Y-M repository; fetched to scratch, not stored). Read: the introduction around Theorem F, §7.7 (Hypothesis (Z)), Proposition 7.52, Theorem 7.53, Theorem 7.56, Theorem F and Proposition 7.57.
+- **Name clash.** Their "hypothesis (Z)" is **not** this paper's Hypothesis Z. Theirs says `Z_L(L) − 1 → 0` (vacuum dominance on cubes of growing side, uniformly in the mesh). They do not cite this paper. Their references include the OpenAI construction [48] and the validation report [67].
+- **Their (B**)** (Prop. 7.57) is the partition-ratio bound `Z(s, T₀)² ≤ e^{γV(s)} Z(s, 2T₀)`, imposed on **every** spatial torus with sides in `[2T₀, 48T₀)`, with `2γ(96T₀)³ ≤ 1/20`, so `Γ_s(T₀) ≤ e^{1/320}`. Ours is `Γ < 2` in one fixed box. Theirs is a much stronger bound on a whole window of tori at one scale.
+- **Their ascent** (Thm 7.56). Z4 checked step (a):
+  - `log Z_s(2T) ≤ D_s(2T) ≤ D_s(T)²` by `Σ r^{a+b} ≤ (Σ r^a)(Σ r^b)`, since `r ≥ 0` (their Lemma 7.27);
+  - the monotonicity of `(e^{Fv} − 1)²/v`;
+  - the recursion `y ↦ 16(e^y − 1)²`, with fixed point `0.0589`.
+
+  Step (b), `r₁^{T_i} ≤ D_t(T_i)`, is immediate. Not checked: Proposition 7.52 (extensivity at a fixed time via Lemma 7.51: cutting spatial sides and comparing ground-state energies), which carries the growth in volume.
+- **Their Theorem F.** (W), a Wightman limit on tori as in the OpenAI construction, together with (B*) at one physical time `t₀` along the tuning, gives:
+  - a lattice gap `e^{−Δ/N}` on all large cubes;
+  - their vacuum dominance (Z);
+  - coincidence of the phases, i.e. a unique vacuum, and `σ(H) ⊂ {0} ∪ [Δ, ∞)` with `Δ ≥ 0.172/t₀`.
+- **Their own limits on (B*).** It contains the lattice gap at scale `T₀`; for SU(2), `T₀` must grow along the tuning (their Cor. 7.60); and the centre-vortex part forces `T₀⁴ ≳ β/log β` (their Prop. 7.72).
+
+**What this means for "the needed continuum".** On these two external works the logical chain is: the OpenAI continuum (W), which is unaudited, plus a **lattice** bound (B*) at one scale, gives a Clay-type conclusion. The continuum itself is then claimed to be supplied externally. The remaining obligation is a statement about lattice partition functions, (B*), of the same family as this paper's Hypothesis Z but stronger. That is where this side's partition-ratio work (F.1–F.12, G.20–G.26) bears. Neither the OpenAI proofs nor 4Y-M Proposition 7.52 has been checked by Z4.
