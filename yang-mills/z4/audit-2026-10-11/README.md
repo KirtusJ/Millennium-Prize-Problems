@@ -19,4 +19,6 @@ Rules for this folder:
 | D | Piazza–Shen, arXiv:2610.35286 | 26 Oct 2026 | 2-d SU(N) log-Sobolev inequality at all β | 5 (already read; PATHS §13) |
 | — | Faizal et al., arXiv:2606.19362 | June 2026 | Gap and confinement | outside the window; noted only |
 
+**Method note (29 November).** One finding (B10) was withdrawn: the PDF text extraction had dropped overlines (complex conjugates). Statements that turn on a bar, a sign or a conjugate are now checked against the LaTeX source or the rendered page before they are recorded.
+
 Files: `B-mathephysics.md`, `C-mihajlovic.md`, `A-openai.md`, `E-zenodo.md`, `SYNTHESIS.md`.
