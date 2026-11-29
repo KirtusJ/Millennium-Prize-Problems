@@ -1,0 +1,12 @@
+[
+  {
+    "label": "negative_bridge",
+    "find": "= ell*sh/total := by",
+    "replace": "= 2*ell*sh/total := by"
+  },
+  {
+    "label": "negative_loss",
+    "find": "- (omega-w)^2/(4*w) := by",
+    "replace": "+ (omega-w)^2/(4*w) := by"
+  }
+]

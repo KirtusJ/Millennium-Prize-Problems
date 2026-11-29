@@ -1,0 +1,709 @@
+{
+  "base": "24c389f73e9715784e358b0af8b755a98c644e65",
+  "sources": {
+    "B4_regular_paths": {
+      "commit": "bfbbc4f526acd61dc1bf9bee425de3a788b9e464",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/regular-paths/regular-path-gaussian.md",
+      "blob": "145b4da1fc35e4c92d7430714348c478639a6e8f",
+      "sha256": "e4476816863991473717fcfa440dfe1a0fc677e6168f691f3fddb8e6efe88f1e"
+    },
+    "B4_reflected_review": {
+      "commit": "bfbbc4f526acd61dc1bf9bee425de3a788b9e464",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/regular-paths/g4-reflected-insertion-audit.md",
+      "blob": "00f5166092e201e9b7910e0d9d02ad053274c4d3",
+      "sha256": "cf660a01fd205ea6b8db3edea5dab1894a649330e6e7cdcd59f2b119f2aff614"
+    },
+    "B4": {
+      "commit": "5e09c07b9bfc7ebdc3f7c7f0e479f869d7b8c849",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/flat-background/gaussian-vacuum-overlap.md",
+      "blob": "9debb7d4503ccf91cac9095dc66aef9983684f98",
+      "sha256": "90233ec065deda3a35b083538fc75a305ab73024eb7b8531aeb8a29bfbf85942"
+    },
+    "A4": {
+      "commit": "ec34ecbbf1674f841855049080749f629af2233e",
+      "path": "yang-mills/joint-refinement/boundary-recoupling/AVERAGED_INSERTIONS.md",
+      "blob": "f66256fcc9b476ed440628fe85f789754056d353",
+      "sha256": "db61e561d2b0e8ca8cb0098841ad71e8dd66ba53f49695abf51ea0f0ba29e3d6"
+    },
+    "source": {
+      "commit": "24c389f73e9715784e358b0af8b755a98c644e65",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/witness.md",
+      "blob": "fad545f847f3331d6b484ea275b323c21cdc605b",
+      "sha256": "7740f634162085ad2c5bcb666eea2e8a177246de9dafc050273f48dbedcdc552"
+    },
+    "calibration": {
+      "commit": "24c389f73e9715784e358b0af8b755a98c644e65",
+      "path": "yang-mills/g4/full-attempt/physical-refinement/methods.md",
+      "blob": "c2d39c78c1442a640fce6a5eb95bb2abb53eaeed",
+      "sha256": "74cfdf5c3c4e252caa8bcf4b4f76b3bfa6c60854dbed2cb02ed1826a6bf00d65"
+    }
+  },
+  "scope": "Finite Wilson calculations, ultraviolet Dirichlet theorem, periodic variance floor and a separate canonical oscillator/rotor benchmark. The signed periodic Wilson shift and full physical mass gap remain open.",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "execution": "Eleven recursively hosted enterprise-method PCP challenges plus a separate compiler register. Registers are internal challenges; no native Rust or external referee attestation inferred.",
+  "workers": {
+    "riccati": {
+      "register_sha256": "b2e5a5ff82bcee76d3ef0564280daa29e21c1b588173dabf862b2699fdbf1bf9",
+      "child_sha256": "851661f62d9740813c6d43c12738159f00ab2df1a3aa9296613920c0ed474175",
+      "input_sha256": "8c14a8b7498ed53dc88404610a1d7bb8a7d9c31771798926f50153e782a6e68c",
+      "reply_sha256": "ca343f048adcca6f224f2e14bb82bf341d820dc5805e3d1f2bfce922ab20fd3f",
+      "reply": "The single-mode formula survives for a full period in a common, untwisted Fourier basis. The Gaussian kernel integrates on the diagonal to \\(1/(1-e^{-\\int w})\\), independently of its variance. With instantaneous subtraction \\(+\\omega/2\\), the amplitude exponent is \\(\\int(\\omega-w)/2\\). The Riccati equation gives\n\\[\n\\frac{\\omega-w}{2}=\\frac{w'}{4w}-\\frac{(\\omega-w)^2}{4w}.\n\\]\nPeriodicity cancels the first term. The periodic energy estimate gives the stated loss constant. Counting at most \\(32m\\) independent **real** oscillators per shell gives the claimed lower bound, and \\(\\sum_{m\\ge2}32m[-\\log(1-e^{-24m})]<\\log(64/63)\\) gives the upper bound. At fixed \\(L,T\\) and finite \\(\\int|\\dot\\alpha|^2\\), both shell estimates are summable, so the unprojected cutoff product converges.\n\nThe first open hypothesis is closure of the hard subspace under the actual endpoint identification and gauge projection. Periodic frequencies alone do not establish this. A mode permutation can change the trace, and the projected lower bound requires showing that the Gaussian contribution survives projection and that the remaining projected trace cannot cancel it.\n\nAs a control, compute the cutoff trace for one constant-frequency pair of opposite charges with the actual endpoint action and explicit neutral projection. With identity endpoint action, the projected factor is \\(1/(1-e^{-2T\\omega})\\)."
+    },
+    "half": {
+      "register_sha256": "3ebd96788c22d46625803f90ec9413cfdc360f7f0f49c7492b56a771134fb73a",
+      "child_sha256": "1c9e4879c4c5f54b0ba327e29cb3c2809db3ef703c84f78d19e3716931dbd9b9",
+      "input_sha256": "69550aaece0e38651dd568776e163c1046a4770ee46d0bd53262280aee6a35cb",
+      "reply_sha256": "8f1b3cfb11012472ca4282fe2a7aa4709eed469e619fe22c5c4d00e18f5b4e8a",
+      "reply": "The shell estimate survives for a common, bounded periodic Cartan lift in the stated cell, with constants uniform in \\(m,L\\). The Riccati kernel has mass one because \\(r\\ge cm/L\\). Its \\(m/L\\) prefactor cancels against the lower bound on \\(w\\), leaving \\(O(L^{-2})\\) per coordinate before shell multiplicity. The nonnegative shell bounds can therefore be summed before removing the cutoff.\n\nThe first open step is identifying the normalized, gauge-projected two-period overlap with an expectation of \\(e^{-D}\\), where \\(D\\) is the bounded loss, or proving a uniform lower comparison to that expectation. In particular, the lift must come from the same path measure used in the overlap, with any chart jumps accounted for. Given that comparison and a uniform expected seminorm under the relevant probability measure, Jensen gives a positive lower bound. Its size need not imply inverse purity below \\(2\\), and it leaves the global QS law undetermined. Brownian increments give a logarithmically divergent expected seminorm at short times. The divergent upper bound leaves the actual loss open.\n\n**Discriminating control.** At finite cutoff, compare the normalized projected overlap to the Riccati expression for the same smooth loop in two gauge-equivalent lifts, including a cell crossing."
+    },
+    "seam": {
+      "register_sha256": "51985e9e9840d04790c24fc6a82ba704cdf5292d550e2ed4342b381c0ed9bd60",
+      "child_sha256": "8bcc10d50ea3b71ebd2c7f1bb82166ab0d93196cfa3a58abb37da62d5266f4bd",
+      "input_sha256": "17af38e9043716b12a184f882f20bb7eafa111dbdfb75d8dd94de6b66cf71408",
+      "reply_sha256": "56b53e03eb25580932ffb2dd91e62a836f09ff424be13570cb6cffce39fb7d43",
+      "reply": "No. The change of variables can give an exact identity for the compact left source, but it does not establish a uniform standardized lower bound for the original source.\n\nLeft translation preserves product Haar and fixes the stated tree. If \\(W_{\\rm inside}\\) is the exact interior weight ratio, the inverse shift cancels that ratio and transfers the source to the outward plaquettes. This also requires \\(F\\) to be invariant under the shift. The two collinear links factor conditionally if no plaquette contains both. The stated \\(z(t)\\) uses normalized SU(2) Haar and an exponent \\(t\\,\\mathrm{ReTr}(U)/2\\) after rotating the effective staple. The supplied description leaves the staple ordering and inverse to be checked against the oriented plaquette trace.\n\nThe first open hypothesis for the bound is a **uniform, scale-relative error estimate**. An \\(O(|Y|s)\\) difference between source maps on a good event does not control the difference in response against an unbounded centered observable. The cited tail estimate needs to be checked for that observable and at the claimed scale.\n\nA discriminating control is to compare the centered, gauge-projected score difference in \\(L^2\\) on the original measure with the claimed lower-bound scale, uniformly in volume and coupling. For a derivative bound, justify the \\(s\\to0\\) step before exchanging limits."
+    },
+    "box": {
+      "register_sha256": "e6df122f668a0adb3111de3a99ddceff5c7d90ec7e5bfab9a18df8a82ef55896",
+      "child_sha256": "76efaeaacf1ebf3e21f8af8a35efcdc0ab3b13af187d9633a2e32a858f630c33",
+      "input_sha256": "3956ac7ce4325658948d93bd934036f003ec27005296db941ec5383cf717b04b",
+      "reply_sha256": "71ba6d4771bef4dadc75012fdf29e104904ca72a6d9b5d0c5a2a306e553e45fe",
+      "reply": "The Gaussian shift survives if the direction‑1 links and the Dirichlet boundary convention give \\(\\|S\\|_2^2=\\ell\\). The sine mode is divergence-free at interior vertices, so the gauge projection preserves it. The curl pairing contributes one \\(\\lambda\\) to the mean and two to the variance. At fixed \\(j>0\\), the mean and standard deviation are both of order \\(\\ell^{-1}\\), so their ratio has a positive limit. The claim that both scale as \\(\\ell^{-2}\\) is a normalization error. The weight bound \\(\\|d_{\\rm sp}S\\|_1=O(\\ell)\\) is consistent.\n\nThe first open hypothesis in the compact transfer is whether \\(\\ell\\sqrt\\beta(\\rho^2+\\ell\\rho\\sqrt\\eta)\\to0\\) along the claimed joint limit. The cutoff on \\(\\ell\\) controls the \\(\\beta^{-2/5}\\) contribution to \\(\\rho^2\\), but supplies no decay for \\(b_0\\) or \\(\\eta\\). If \\(b_0\\) is the imposed link amplitude \\(O(\\ell^{-1})\\), the displayed bound cannot establish convergence. The periodic law requires a separate comparison.\n\nDiscriminating control: project the exact finite-box Gaussian covariance onto \\(d_{\\rm sp}S\\) using the actual boundary link mask, then test whether the rescaled compact-minus-linear pairing tends to zero in mean square along the same sequence."
+    },
+    "critical": {
+      "register_sha256": "5b1321fc9d60258bb64983c2518d3d78b0d8d79c3cbc1878fd73ff7571c57e37",
+      "child_sha256": "870459fb249d4610793a05ea025e6049029179e308c8ad39873cdfd228a3a3c4",
+      "input_sha256": "99d6369ae6b26edeef7a3af14a4898e3ef8a0501ab36a2c688f5fe9ba26c4672",
+      "reply_sha256": "b8d776156de73ed4b58d270d04f2a7c6df9b61d44659cc59fe1b748e2b3547cd",
+      "reply": "The Riccati comparison survives for periodic \\(w\\) and uniform \\(r\\asymp m/L\\). The lower bound uses \\(y=\\omega^{-1}(w)\\) and \\(w'=r(\\omega-w)\\). With unnormalized \\(L^2(0,T)\\), normalized Fourier coefficients, and \\(\\nu_n=2\\pi n/T\\), the factor \\(T\\) is correct. At fixed \\(L,T\\), the infinite shell multiplier is comparable to \\(L|\\nu_n|\\) at high frequency, so the stated shell bounds give the \\(H^{1/2}\\) threshold.\n\nThe first open step is the upper shell bound. It needs uniform frequency, Lipschitz, and multiplicity estimates over **all** included modes, plus separate treatment of any exceptional modes. The plus-mode estimates only support the lower bound. For the oscillator equation \\(w'=\\omega^2-w^2\\), periodicity gives \\(D=\\frac12\\int(w-\\omega)\\ge0\\). The twist factor has constant coefficient \\(1/(1-M^2)\\) for \\(0\\le M<1\\). Trace collapse additionally needs a cutoff-uniform bound on the untwisted excitation product. Cartan averaging establishes only the stated Cartan projection.\n\n**Discriminating control.** At each fixed period, use \\(\\alpha=1/4+\\varepsilon\\cos(\\nu_nt)\\) and compare \\(D_N/\\varepsilon^2\\) with \\(T L^{-1}\\sum_{m\\le N}\\nu_n^2/((m/L)^2+\\nu_n^2)\\) across \\(N\\sim L|\\nu_n|\\). For the Gaussian example, a smooth transform with derivative bounded away from zero on the realized range preserves the threshold. An arbitrary smooth transform can be constant."
+    },
+    "variance": {
+      "register_sha256": "2d01caa0dcfdfd0788e8c48fda2bd4eaeb34bcce81be5abd6b1c4ae5bfe6234c",
+      "child_sha256": "0b18a20cc2296ca81f675fdda4f272b466545533962a913d27398deaddddeda6",
+      "input_sha256": "7bef72ab93936eb6051e5b36b11dcbbc06d07c7b30db60a673ba3f8d13cfb3f6",
+      "reply_sha256": "e17b1ba3d04dc8f3ea10bde20b69be2fa05544e437c12c44c1b12c863c4c2460",
+      "reply": "The local variance argument survives, provided the selected plaquette has four distinct off-tree links and no other plaquette shares that perimeter. Each link must occur in both factors to contribute spin 1. The squared term projects to \\(-\\beta q_p^2\\chi_1(U_p)/4\\), with unit Haar character norm. The local-ball estimate uses normalized Haar averages, so the degree-16 numerator gives the squared loss \\(r^{32}\\). The Wilson density comparison then transfers the bound to the actual variance.\n\nThe first open hypothesis is \\(|q_{xy}|\\gtrsim\\ell^{-2}\\) at an eligible plaquette. A fixed-sign sine factor controls the sign of that factor only. Evenness alone gives neither positivity of the full Fourier weights nor a lower bound on their mass on modes where the sine product has the required size.\n\nA discriminating control is to evaluate the normalized finite-volume Fourier sum at the proposed plaquette and bound \\(\\ell^2|q_{xy}|\\) uniformly over the stated joint limit, retaining the zero and near-zero modes in the check.\n\nThe rare-tail conclusion also needs a rate. For example, the supremum and variance bounds suffice if the Wilson tail probability is \\(o(\\ell^{-6}(1+\\beta)^{-16}\\log^{-6}N)\\)."
+    },
+    "screen": {
+      "register_sha256": "5466472700b59e7531e3d81f97e015392120e13328a0a3c97ebda59455fe4f1d",
+      "child_sha256": "3c7b7023b6deecbb5b12b8f641261fef3920fe9257ec09cf3ba93b23382f3462",
+      "input_sha256": "fd3d250937738848a6d51a222b2cf09b499553ca9c61db0a2c48b0d514281fa7",
+      "reply_sha256": "54ffd950a2998433c9b64662f3d6ec0e20e8f90247d513ea11be6480e5e22438",
+      "reply": "The Gaussian sign reversal survives if the inserted mode is transverse and the compact approximation is uniform along the growing-box sequence. For a three-component Gaussian with covariance \\(\\sigma^2 I\\), bridge means \\(ba\\hat v\\) and \\(b(a\\hat v+u)\\) give a variance \\(6\\sigma^4+4\\sigma^2b^2a^2\\) in the reference ensemble. Averaging before normalization weights \\(u\\) by \\(e^{-aJ u\\cdot\\hat v}\\). The mean-square difference is then \\(b^2[1-2aL(aJ)]\\), negative at \\(a=1\\) for \\(J>4\\).\n\nFor a scalar Dirichlet mode with action \\(\\ell/2\\) times temporal gradient energy plus \\(\\lambda\\) times spatial energy, the endpoint derivative divided by the endpoint amplitude gives the stated \\(J\\) when the bottom spatial term is included. The midpoint Green function gives the stated \\(K\\).\n\nThe first open step is identifying this scalar mode after gauge projection in the compact cube. An open sine profile alone does not establish transversality or the charged-bridge covariance. A common good set also needs quantitative control of the normalized moment error as \\(\\ell\\) grows.\n\n**Discriminating control:** Project the actual insertion and boundary source using the Dirichlet Wilson Hessian, then bound the two compact endpoint shifts at the same finite \\((\\ell,\\beta)\\). Opposite signs imply a zero by continuity, with no periodic-exterior conclusion."
+    },
+    "parity": {
+      "register_sha256": "4a5bb8bcd8beb9d2aa5629f860739a340483df88ce7d2245541aba470d924460",
+      "child_sha256": "af226c6567df89a618d66dd231dbe2070216e6b1874b965174beb1015e2dcc41",
+      "input_sha256": "9e3715ac5b3784c4f8e4debd8a79ea727b036cd0e695ae8691d536c4b5245ae6",
+      "reply_sha256": "164f85c7a257281a5484f0cbda23faa40f5e5ee29bb0eb98f805adaa6c4dc6b1",
+      "reply": "The checkerboard factorization survives for a plaquette Wilson action. The one-link denominator must be the baseline Haar integral with staple \\(I+O\\), and the numerator must use \\(I'(u)+O\\) in the source-rotated link variable. Reweight plaquettes with no integrated link once and average over \\(u\\) after multiplying the factors.\n\nThe gauge argument survives for a gauge-equivariant source and transport. Cut-root rotations kill the untransported mean, while the transported mean can be parallel to \\(u\\). The moment decomposition is exact when the tilt is normalized by \\(\\mathbb EG(u)\\) and the baseline \\(\\operatorname{Var}F\\) is positive.\n\nThe first open hypothesis for a positive uniform shift is a uniform gap between the normalized squared mean and the normalized loss of total variance. A nonzero population mean alone permits exact cancellation. The Gaussian covariance claim also requires the tilt to preserve the quadratic form on the retained modes.\n\nAs a discriminating control, use independent ensembles to estimate \\(b_W\\) and multiply the estimates to avoid squaring noise. Compare that contribution and the inferred variance loss against the direct tilted shift in \\(F\\) across refinements, taking the thermal limit at each refinement before assessing the refinement limit."
+    },
+    "rotor": {
+      "register_sha256": "514f2321a531f4e9cf3b819f528ae3e2c7267a82a4fc01b0af964c8f4ce97c5a",
+      "child_sha256": "86c6048ae98cc360afa380a9ce13609312d2c6a32ed9e0ecd817c71309823157",
+      "input_sha256": "221e39592bf56eb68e01fc41ef7fbd3c4e1888d16b337510b2fcef380963a220",
+      "reply_sha256": "d09cbfcb186587ff5cc88fa486d53dece33b6513dbddfb61c27ff3c9d0cf5979",
+      "reply": "The Brownian argument survives. The integrated seminorm has mean growing linearly in \\(n\\) at \\(\\epsilon=e^{-n}\\) and bounded standard deviation, so Chebyshev and Borel–Cantelli give almost-sure divergence. Local bridge absolute continuity and a bi-Lipschitz patch of \\(f\\) transfer it to rotor loops.\n\nThe first open step is “\\(Q_N\\to0\\) a.s. bounded.” The cited lemma must apply to the **vacuum-subtracted oscillator loop trace** for the actual B4 frequencies. Nonnegativity alone supplies no \\(N\\)-uniform integrable bound. A constant-loop control gives \\(Q_N=\\prod_{j\\le N}(1-e^{-t\\omega_j})^{-1}\\), which tests both normalization and the needed summability.\n\nGiven pointwise collapse and domination at each fixed \\(t=T,2T\\), both traces vanish and the ground energy diverges. For a commuting Cartan projector \\(P\\) on a nonempty sector, \\(0\\le\\operatorname{Tr}(Pe^{-tH_N})\\le Z_N(t)\\) transfers collapse. Use that same projector at both periods. The inverse purity \\(Z_P(T)^2/Z_P(2T)\\ge1\\) remains undetermined by two vanishing traces.\n\nWilson/QED still needs a compatible regulator, implementation of the full Gauss law, and control of interactions, counterterms, and cutoff removal at fixed physical volume and periods. A rotor-loop result alone supplies none of these."
+    },
+    "actualwall": {
+      "register_sha256": "331a55ceed2554554591492e77d701fe06ca57d6c3b4f357f6451083e0aa9d9e",
+      "child_sha256": "b1990008b7ebc227729786e38941fbcb82d8fc423acc9b192312ce6a001f58e2",
+      "input_sha256": "2a964f5f50ec93f7fe57c14833426dd64fd4265ee8f904de904bf106bab7961d",
+      "reply_sha256": "8898eac2ab3db1b34c7781642405622f3ecd9e267f47cffbcb9f17093d1b161e",
+      "reply": "The Gaussian cancellation survives if the reweighting sends \\(a_N n\\) to \\(a_N n-e\\), for a unit color \\(e\\), and weights \\(n\\in S^2\\) by \\(\\exp(a_NJ_N n\\cdot e)\\). With unchanged covariance, the shift of the color-summed square is \\(\\|B\\|^2[1-2a_N L(a_NJ_N)]\\). A uniform positive lower bound on \\(J_N\\) gives a bounded tuning parameter. The Fourier count gives that bound if the stated \\(\\ell^2\\) amplitude uses unitary normalization, or the equivalent Parseval factors are included.\n\nThe first open step is the exact matching for the **original** reweighting. Show that its face charges induce that Gaussian displacement and tilt with the stated sign in the root frame of the actual periodic tree. Seam-tangent plaquettes may be duplicated in the cube drawing because their action is fixed. Each free plaquette must be counted once.\n\nA discriminating control is to compute the quadratic action and linearized tree observable directly on one pinned periodic lattice, then compare both with the cut cube, including seam-crossing paths and source-rim terms.\n\nIf those identities and fixed-cutoff standardized convergence hold, the diagonal refutes a positive lower bound uniform over pinned walls that permits arbitrarily large \\(\\beta\\) at each cutoff."
+    },
+    "cavity": {
+      "register_sha256": "b4108b7a10b94755fd192e0c27bd2f204f936c5a6f7f8b2715c23796eb69ab51",
+      "child_sha256": "e64c1db04b9057f89795f1d353e50dc5110be70c19260e15685048bd0e8f780a",
+      "input_sha256": "64312817d286fdfddb038bf56bbb5ddcfce240e266b84f5f3b1d9d389de55435",
+      "reply_sha256": "566565b1af235ddf23bbaecf74efa057beb347c04569ee01296b16420041cb97",
+      "reply": "The variance bounds survive for fixed \\(j\\) if free potentials have zero tangential trace on the cube boundary and both variances use the same Wilson quadratic form and gauge-invariant observable. Zero extension then produces no extra boundary curl, so the variational comparison has the stated direction. The tent gives the lower bound if the projected pairing is at least \\(c/\\ell\\) and its energy is bounded. A positive root segment shorter than \\(N\\) can enter the active region twice across the periodic seam, but it still visits each active coordinate at most once.\n\nThe first quantitative gap is the claimed \\(Cj\\ell\\) bound on \\(\\|q\\|_1\\). The given sup bound and cube volume yield only \\(C(j+4)^3\\ell\\). That suffices for fixed-\\(j\\) bookkeeping. A bound linear in \\(j\\) needs another estimate. The final rate also depends on the compact-to-Gaussian transfer being uniform in the allowed matched trajectories and bounded backgrounds. The supplied argument does not establish that uniformity.\n\nA discriminating control is to vary the source on a finite periodic lattice with the cube straddling the seam. Enumerate the plaquettes touching changed links and compare the source-dependent action modulo terms constant in the free links. Verify that the same root transporters avoid every changed link."
+    }
+  },
+  "lean": {
+    "version": "4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "parent_receipt_sha256": "65da564fb460e67cb48db651532b4fd208e4f80882d038f4bd29b506c3325c0a",
+    "child_receipt_sha256": "ca0dccc2743628486104493d313e76caafdb514a29476e5e0276a59d44963c28",
+    "outcomes": [
+      [
+        "positive",
+        0,
+        "9f0f914654bd8caa0023cb39a307ebf4e691b2ac8beefda3ba69502829bdd1fe"
+      ],
+      [
+        "negative_bridge",
+        1,
+        "83bad660ae29ebcc908e93f32f162b6af311538b1de10e99be71523d929a9980"
+      ],
+      [
+        "negative_loss",
+        1,
+        "0c355e9bc2ce5e80aef06c4cfc0140c7d0dfe7ae45b495c883e4d7d93e527c04"
+      ]
+    ],
+    "stdout": [
+      "C:\\Users\\donke\\g4-wilson-clusters\\yang-mills\\g4\\full-attempt\\rough-plaquette-clusters\\annealed\\cut-shift\\CutShift.lean:15:67: warning: unused variable `hs`",
+      "note: this linter can be disabled with `set_option linter.unusedVariables false`",
+      "C:\\Users\\donke\\g4-wilson-clusters\\yang-mills\\g4\\full-attempt\\rough-plaquette-clusters\\annealed\\cut-shift\\CutShift.lean:18:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+      "note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+      "C:\\Users\\donke\\g4-wilson-clusters\\yang-mills\\g4\\full-attempt\\rough-plaquette-clusters\\annealed\\cut-shift\\CutShift.lean:24:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+      "note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+      "'CutShift.squared_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'CutShift.bridge_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'CutShift.gaussian_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "periodic_gauge": {
+    "gauge_weights_error": 1.1546319456101628e-14,
+    "gauge_F_error": 1.0436096431476471e-14,
+    "zero_source_error": 6.8833827526759706e-15,
+    "positive_F": [
+      0.03020170795018088,
+      0.006151664419618899,
+      3.910074910407347e-05
+    ]
+  },
+  "conditional_estimator": {
+    "three_angles": {
+      "azimuth_integrated": 2.8507865865113273,
+      "full_three_angle": 2.8507865865113216
+    },
+    "direct_plaquettes": [
+      {
+        "ell": 2,
+        "raw_log_ratio": -0.36875090762698354,
+        "raw_log_errors": [
+          7.771561172376096e-16,
+          7.771561172376096e-16
+        ],
+        "gauge_relative_error": 3.552713678800501e-15
+      },
+      {
+        "ell": 3,
+        "raw_log_ratio": -0.46540097593559165,
+        "raw_log_errors": [
+          3.164135620181696e-15,
+          -2.220446049250313e-16
+        ],
+        "gauge_relative_error": 1.5765166949677223e-14
+      },
+      {
+        "ell": 4,
+        "raw_log_ratio": 1.9366092097328338,
+        "raw_log_errors": [
+          3.1086244689504383e-15,
+          4.440892098500626e-16
+        ],
+        "gauge_relative_error": 4.6629367034256575e-15
+      }
+    ],
+    "relative_colour": {
+      "temporal_line": [
+        0.02068081994756905,
+        0.020680819947568846
+      ],
+      "untransported": [
+        -0.025874545529160013,
+        -0.0077297222954039995
+      ]
+    }
+  },
+  "controls": {
+    "bridge": [
+      {
+        "ell": 2,
+        "m": 2,
+        "free_dimension": 7,
+        "J": 9.666666666666664,
+        "b": 1.3333333333333335,
+        "v": 5.333333333333334,
+        "standardized_at_zero": 0.1360827634879543,
+        "standardized_at_one": -0.09762428792576779,
+        "gaussian_screening_amplitude": 0.603437924815148
+      },
+      {
+        "ell": 2,
+        "m": 4,
+        "free_dimension": 19,
+        "J": 9.656862745098039,
+        "b": 0.23529411764705874,
+        "v": 5.64705882352941,
+        "standardized_at_zero": 0.00400243422023395,
+        "standardized_at_one": -0.0031631833820473755,
+        "gaussian_screening_amplitude": 0.6035428446283349
+      },
+      {
+        "ell": 3,
+        "m": 6,
+        "free_dimension": 188,
+        "J": 8.196153846153845,
+        "b": 0.1153846153846154,
+        "v": 3.4615384615384603,
+        "standardized_at_zero": 0.00157018573255332,
+        "standardized_at_one": -0.0011855154468011205,
+        "gaussian_screening_amplitude": 0.6219619944188417
+      },
+      {
+        "ell": 4,
+        "m": 4,
+        "free_dimension": 351,
+        "J": 7.268588865028841,
+        "b": 0.5815069460684781,
+        "v": 2.160722079307266,
+        "standardized_at_zero": 0.06389035164721263,
+        "standardized_at_one": -0.044068748794162026,
+        "gaussian_screening_amplitude": 0.6374577865423494
+      }
+    ],
+    "selected_band": [
+      {
+        "ell": 2,
+        "n": 16,
+        "retained": 8,
+        "selected": [
+          0,
+          2,
+          1
+        ],
+        "ell_squared_q": 0.003258161402186132
+      },
+      {
+        "ell": 2,
+        "n": 20,
+        "retained": 8,
+        "selected": [
+          0,
+          2,
+          1
+        ],
+        "ell_squared_q": 0.001108508539255466
+      },
+      {
+        "ell": 4,
+        "n": 56,
+        "retained": 8,
+        "selected": [
+          1,
+          4,
+          2
+        ],
+        "ell_squared_q": 0.0009460576459085773
+      },
+      {
+        "ell": 8,
+        "n": 160,
+        "retained": 64,
+        "selected": [
+          3,
+          8,
+          4
+        ],
+        "ell_squared_q": 0.002067121689213296
+      },
+      {
+        "ell": 16,
+        "n": 512,
+        "retained": 216,
+        "selected": [
+          7,
+          16,
+          8
+        ],
+        "ell_squared_q": 0.0016485823753238195
+      },
+      {
+        "ell": 32,
+        "n": 2048,
+        "retained": 1000,
+        "selected": [
+          15,
+          32,
+          16
+        ],
+        "ell_squared_q": 0.0009252511632421385
+      }
+    ],
+    "periodic_reference": [
+      {
+        "ell": 2,
+        "m": 2,
+        "n": 16,
+        "period": 8,
+        "band_modes": 8,
+        "b": 0.000388008775157518,
+        "v": 0.0007398038259591528,
+        "witness_lower": 6.9021086944488185e-09,
+        "full_excess": 1.1352095562910947e-05
+      },
+      {
+        "ell": 2,
+        "m": 4,
+        "n": 16,
+        "period": 8,
+        "band_modes": 8,
+        "b": 0.0001790177834328432,
+        "v": 0.0007398038259591528,
+        "witness_lower": 3.1275215116465215e-10,
+        "full_excess": 1.1352095562910947e-05
+      },
+      {
+        "ell": 2,
+        "m": 2,
+        "n": 20,
+        "period": 10,
+        "band_modes": 8,
+        "b": 0.0001619976156329938,
+        "v": 0.00020168249796260237,
+        "witness_lower": 2.8219337640493475e-09,
+        "full_excess": 9.601617549481745e-06
+      },
+      {
+        "ell": 2,
+        "m": 4,
+        "n": 20,
+        "period": 10,
+        "band_modes": 8,
+        "b": 9.044283496292805e-05,
+        "v": 0.00020168249796260237,
+        "witness_lower": 2.741630950332419e-10,
+        "full_excess": 4.4158353107448534e-07
+      }
+    ],
+    "matched_wave_reference": [
+      {
+        "ell": 2,
+        "m": 2,
+        "n": 14,
+        "period": 4,
+        "band_modes": 8,
+        "b": 0.0003684111132432072,
+        "v": 0.0017425127677760824,
+        "witness_lower": 1.0111782071388746e-09,
+        "full_excess": 0.005788337536605237
+      },
+      {
+        "ell": 4,
+        "m": 4,
+        "n": 28,
+        "period": 8,
+        "band_modes": 8,
+        "b": 0.0005909081923658065,
+        "v": 0.0009166758239879342,
+        "witness_lower": 2.418227962854034e-08,
+        "full_excess": 0.0011381557450924618
+      }
+    ],
+    "mehler": {
+      "switched_trace": 0.917378988357096,
+      "mehler": 0.917378988357096,
+      "monodromy_multiplier": 0.0002821607533113535,
+      "cartan_pair": 1.2141816415735793
+    },
+    "time_slices": [
+      {
+        "N": 8,
+        "T": 12.0,
+        "path": "sine",
+        "segments": 256,
+        "hard_loss": 0.0030477459906825535,
+        "charged_log_excitation": 6.618252565263511e-53,
+        "smooth_continuous_kinetic_bound": 0.6030954357940636
+      },
+      {
+        "N": 8,
+        "T": 12.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.187258486344115,
+        "charged_log_excitation": 8.951341121659617e-53,
+        "smooth_continuous_kinetic_bound": null
+      },
+      {
+        "N": 8,
+        "T": 24.0,
+        "path": "sine",
+        "segments": 256,
+        "hard_loss": 0.002000188508905402,
+        "charged_log_excitation": 1.0954875388732423e-105,
+        "smooth_continuous_kinetic_bound": 0.3015477178970318
+      },
+      {
+        "N": 8,
+        "T": 24.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.187258486344115,
+        "charged_log_excitation": 2.03243536199103e-105,
+        "smooth_continuous_kinetic_bound": null
+      },
+      {
+        "N": 16,
+        "T": 12.0,
+        "path": "sine",
+        "segments": 512,
+        "hard_loss": 0.0048785284481930565,
+        "charged_log_excitation": 2.8202274638530086e-56,
+        "smooth_continuous_kinetic_bound": 0.6030954357940636
+      },
+      {
+        "N": 16,
+        "T": 12.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.42954455584788814,
+        "charged_log_excitation": 3.0106355133161296e-56,
+        "smooth_continuous_kinetic_bound": null
+      },
+      {
+        "N": 16,
+        "T": 24.0,
+        "path": "sine",
+        "segments": 512,
+        "hard_loss": 0.002855973109821058,
+        "charged_log_excitation": 1.9894371994652383e-112,
+        "smooth_continuous_kinetic_bound": 0.3015477178970318
+      },
+      {
+        "N": 16,
+        "T": 24.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.42954455584788814,
+        "charged_log_excitation": 2.30951915458706e-112,
+        "smooth_continuous_kinetic_bound": null
+      },
+      {
+        "N": 32,
+        "T": 12.0,
+        "path": "sine",
+        "segments": 1024,
+        "hard_loss": 0.0059171157603212544,
+        "charged_log_excitation": 3.868157395096937e-57,
+        "smooth_continuous_kinetic_bound": 0.6030954357940636
+      },
+      {
+        "N": 32,
+        "T": 12.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.6941185138218405,
+        "charged_log_excitation": 3.873815717456253e-57,
+        "smooth_continuous_kinetic_bound": null
+      },
+      {
+        "N": 32,
+        "T": 24.0,
+        "path": "sine",
+        "segments": 1024,
+        "hard_loss": 0.003218964551594979,
+        "charged_log_excitation": 3.742660465289331e-114,
+        "smooth_continuous_kinetic_bound": 0.3015477178970318
+      },
+      {
+        "N": 32,
+        "T": 24.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.6941185138218405,
+        "charged_log_excitation": 3.828237236708391e-114,
+        "smooth_continuous_kinetic_bound": null
+      },
+      {
+        "N": 64,
+        "T": 12.0,
+        "path": "sine",
+        "segments": 2048,
+        "hard_loss": 0.0064636034579062095,
+        "charged_log_excitation": 2.347109773681182e-57,
+        "smooth_continuous_kinetic_bound": 0.6030954357940636
+      },
+      {
+        "N": 64,
+        "T": 12.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.9644038157780479,
+        "charged_log_excitation": 2.31261076932657e-57,
+        "smooth_continuous_kinetic_bound": null
+      },
+      {
+        "N": 64,
+        "T": 24.0,
+        "path": "sine",
+        "segments": 2048,
+        "hard_loss": 0.0033757325367097615,
+        "charged_log_excitation": 1.3779755355688317e-114,
+        "smooth_continuous_kinetic_bound": 0.3015477178970318
+      },
+      {
+        "N": 64,
+        "T": 24.0,
+        "path": "jump",
+        "segments": 2,
+        "hard_loss": 0.9644038157780479,
+        "charged_log_excitation": 1.3647602444309119e-114,
+        "smooth_continuous_kinetic_bound": null
+      }
+    ],
+    "doubled_time_slices": {
+      "N": 16,
+      "T": 12.0,
+      "path": "sine",
+      "segments": 1024,
+      "hard_loss": 0.004654709594092155,
+      "charged_log_excitation": 2.8202423459265595e-56,
+      "smooth_continuous_kinetic_bound": 0.6030954357940636
+    },
+    "quadratic_sine_response": [
+      {
+        "N": 16,
+        "temporal_mode": 1,
+        "loss_per_amplitude_squared": 0.07875059447995433
+      },
+      {
+        "N": 16,
+        "temporal_mode": 12,
+        "loss_per_amplitude_squared": 10.88489683785631
+      },
+      {
+        "N": 16,
+        "temporal_mode": 96,
+        "loss_per_amplitude_squared": 236.0926484180133
+      },
+      {
+        "N": 64,
+        "temporal_mode": 1,
+        "loss_per_amplitude_squared": 0.10971472724113587
+      },
+      {
+        "N": 64,
+        "temporal_mode": 12,
+        "loss_per_amplitude_squared": 15.320089605067245
+      },
+      {
+        "N": 64,
+        "temporal_mode": 96,
+        "loss_per_amplitude_squared": 452.3323550981278
+      },
+      {
+        "N": 128,
+        "temporal_mode": 1,
+        "loss_per_amplitude_squared": 0.11541326080595346
+      },
+      {
+        "N": 128,
+        "temporal_mode": 12,
+        "loss_per_amplitude_squared": 16.139590817846397
+      },
+      {
+        "N": 128,
+        "temporal_mode": 96,
+        "loss_per_amplitude_squared": 501.2533806070336
+      }
+    ]
+  },
+  "pinned_cavity": {
+    "projectors": [
+      {
+        "n": 14,
+        "p": 8,
+        "ell": 2,
+        "cavity_side": 4,
+        "cut": 1,
+        "source_offset": 1,
+        "J": 9.337036813322804,
+        "b": 0.00170643618396611,
+        "v": 3.831226353001295e-05,
+        "min_J": 0.00832960540407288,
+        "max_J": 10.0,
+        "min_v": 1.6065860234468616e-06,
+        "max_v": 0.0015867299799870167,
+        "screening_amplitude": 0.6070858788452881,
+        "at_screening": 5.1664939262448866e-17
+      },
+      {
+        "n": 14,
+        "p": 8,
+        "ell": 2,
+        "cavity_side": 4,
+        "cut": 2,
+        "source_offset": 1,
+        "J": 9.337036813322804,
+        "b": 0.000620000218874585,
+        "v": 4.244841952401325e-05,
+        "min_J": 0.00832960540407288,
+        "max_J": 11.0,
+        "min_v": 1.3770737343830242e-06,
+        "max_v": 0.0015867299799870167,
+        "screening_amplitude": 0.6070858788452881,
+        "at_screening": 6.205987745756604e-18
+      },
+      {
+        "n": 20,
+        "p": 8,
+        "ell": 2,
+        "cavity_side": 4,
+        "cut": 1,
+        "source_offset": 1,
+        "J": 9.337036813322804,
+        "b": 0.00031458786658875384,
+        "v": 1.4500732732680478e-06,
+        "min_J": 0.0018833555658606422,
+        "max_J": 10.0,
+        "min_v": 4.8632677916771475e-08,
+        "max_v": 0.00020537225516591184,
+        "screening_amplitude": 0.6070858788452881,
+        "at_screening": 4.6435940344220454e-17
+      },
+      {
+        "n": 20,
+        "p": 8,
+        "ell": 2,
+        "cavity_side": 4,
+        "cut": 2,
+        "source_offset": 1,
+        "J": 9.337036813322804,
+        "b": 0.00011742364618820035,
+        "v": 1.6072767674242576e-06,
+        "min_J": 0.0018833555658606422,
+        "max_J": 11.0,
+        "min_v": 4.1685152500089835e-08,
+        "max_v": 0.00020537225516591184,
+        "screening_amplitude": 0.6070858788452881,
+        "at_screening": 5.879421621134904e-18
+      }
+    ],
+    "wrapped_cavity": {
+      "periodic_action_difference": -0.27467301582554426,
+      "outward_temporal": -0.06207136690372428,
+      "cube_action_difference": -0.21260164892181999,
+      "middle_tree_derivative_error": 5.0027293100291735e-11
+    }
+  },
+  "development": "An initial same-path time-resolution check for the smooth oscillator used 128 and 256 segments at N=16,T=12 and differed by 0.0026963, above the preselected 0.002 tolerance. Increasing both resolutions to 512 and 1024 gave 0.00022382; the analytic threshold proof is independent of these readings. Source imports were fixed before production. Matching and folded quadrature are numerical; per-reading range checks do not bound all quadrature or sampling errors.",
+  "artifact_sha256": {
+    "bridge.md": "36ed9f96f884982547977dc5b2ec060e66c9eeb19c85d2e0204cb0e3a1276c09",
+    "cavity.md": "94ca5b78f4e5cb0e557ee3a110458e342407c1c644e7d97f92e3e5b06b59ac72",
+    "cavity_check.py": "9d62ecf413f41e83e09a1079464ada487b560e999ccce3ce0af16e409145688d",
+    "checks.py": "01b1b65b4b21ed3ecfc425bcf3a7519766b16b170a8ed19b0fff13e649ad8164",
+    "CutShift.lean": "8ed3d907acc9834342e0e00e0253ed4632311d324fe8f3719b6d2d4a1110657c",
+    "estimator_checks.py": "699dff4d8d337e3757d61ce4bcda1cb5c2c2843479e622b3a7d69070489fb23e",
+    "global.md": "bf44591df4473d7614e31e649e543c581dfb78b80c5074f86e0dad57c7385022",
+    "measurements.json": "f9c67b29a6d20b10e4b761077a69acf27db4316f75fc03bd330c6e92f72344f1",
+    "mutations.json": "dc836af338c8aedf1fdc4d3f0101f206401928ff1763fa530880292de9371c42",
+    "pilot.py": "b3eb1be617976020484dd03d9d3ebbe44fcacdd4eec89387c3d8a068ef50006b",
+    "README.md": "7d384530580e2d35d2bc18aff235a3eb175dbc085d836d1ca35e1c8636fc7241",
+    "refinement.py": "e1e27cb724a9cfdcaba8cd3cf50e939d6c7dae46bfadf60433606ce7a00db631",
+    "rotor.md": "94f5d7ba0470bd0d2a6b246d3c00f047525d44fad1a9b469930b09946835c33d",
+    "screening.md": "a8bc078c62a70a852041199f3b72a40b27a260465c1c9526aa144cbf393f8b06",
+    "sheets.md": "9e3715ac5b3784c4f8e4debd8a79ea727b036cd0e695ae8691d536c4b5245ae6",
+    "summarize.py": "d1dcd992eb6fde51015bb608f2c009c8fcb423cdf1786b1748d258a69a3781bb",
+    "wilson.md": "21bcb876d55c6dbe293378267f19d3f7d0a00895bdf696aa5dfe5249226109c0"
+  }
+}
