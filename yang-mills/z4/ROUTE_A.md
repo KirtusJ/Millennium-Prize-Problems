@@ -78,3 +78,20 @@ Then check the literature once more for lattice gauge-Higgs results (Brydges–F
 At this stage T1 is a perturbative extension of a known compact-U(1) theorem. The non-abelian monopole core, which is the feature that matters for T3, is **not** yet used: at `κ ≫ β` the monopoles are lattice-scale. T1 is a warm-up that fixes the machinery.
 
 **Next step.** Read Göpfert–Mack (1982) for its exact hypotheses: action class, coupling range, and whether perturbations of the dual Coulomb gas are allowed. A copy will probably be needed (CMP, likely paywalled).
+
+## Göpfert–Mack read (DESY 81-036, July 1981, the preprint of CMP 82 (1982) 545; copy from the principal, not stored). Read pp. 1–10.
+
+- **Scope.** 3D pure U(1) lattice gauge theory with the **Villain action only**. The proof starts from the exact duality with the 3D ℤ-ferromagnet, `Z = Σ_n exp(−(1/2β)∫(∇n)²)`, and from that model's sine-Gordon/Coulomb-gas form.
+- **Theorem 1.** The string tension satisfies `α ≥ c·m_D β^{−1}` for `β/a` sufficiently large, where `a²m_D² = (2β/a) e^{−βv_cb(0)/2}` and `v_cb(0) = 0.2527 a^{−1}`, the lattice Coulomb potential at 0.
+- **Corollary 2.** `α > 0` for every coupling, by monotonicity (Guth's inequality).
+- **Theorem 4 (a continuum limit).** As `a → 0` with `m_D` fixed, the rescaled dual field tends to a **free massive scalar of mass `m_D`**. The string tension in physical units tends to infinity.
+- **Method.** Block spin with a Pauli–Villars cutoff; an effective action `V_eff = −(m_D²/β)Σ[1 − cos(β^{1/2}φ)] + …` controlled by a cluster expansion; Glimm–Jaffe–Spencer / Brydges–Federbush (Debye screening) for the dilute Coulomb gas.
+
+**Consequences for Route A.**
+1. **T1(b) is answered negatively.** The theorem is for the Villain action, and its first step is the exact Gaussian duality. For the Wilson action, or for the W-corrected effective action of T1, the dual ℤ-model has non-Gaussian weights given by Bessel-function character coefficients. Step 1 of their proof (Proposition 3) must be redone for such weights. This is a genuine extension, and it now belongs in T1.
+2. **A useful contrast with G.22.**
+   - At fixed `γ = e²L` (G.22) the monopoles disappear, and the continuum is a free *massless* photon plus fluxes.
+   - At fixed `m_D` (GM Thm 4), `β` grows only logarithmically, and the continuum is a free *massive* scalar.
+
+   So the continuum of compact U(1)₃ depends on which quantity is held fixed. Neither limit is interacting.
+3. **For T3** this is the template: the Polyakov gap survives in the continuum only if the monopole fugacity is held fixed in physical units. In deformed Yang–Mills that is automatic, because the monopole action `S₀ = 8π²/g²(L)` depends on `L` and not on `a`. GM's Theorem 4 is the abelian prototype of the statement T3 needs.
