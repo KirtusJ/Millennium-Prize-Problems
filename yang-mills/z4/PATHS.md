@@ -242,3 +242,7 @@ A direct test in the SU(2) ladder (Supplement S14) was costed and not run:
 - a Hessian by finite differences needs about 290 evaluations per point.
 
 A usable test needs a faster evaluator (vectorised Wigner matrices) or a model on a grid. Either way, a four-link toy cannot speak to uniformity in volume.
+- **After 9a (29 November).** Pointwise semi-log-concavity fails near the Agmon cut locus, where some plaquette angle is close to π; the bad region has width of order `β^{−1/2}`. A version of Prop. 3.7 for statement (i) can survive only with **fine-slice gates** that exclude such slices.
+  - At matched coupling, the cap lemma of Remark 6.5(e) suggests such slices have vanishing vacuum probability, since `6s(1 − cos φ₀) = 12s ≈ 4.4 > 3` at `φ₀ = π`.
+  - What is then needed is a killed-return bound for this local exceptional set, in the manner of G4's `outer-return.md` but local, and the weighted inequality (e:wpi) on the gated region.
+  - Next obligation on my side for (i); not started.
