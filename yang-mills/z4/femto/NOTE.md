@@ -57,7 +57,7 @@ For SU(2) on `N³` sites: `‖A‖ ≤ tanh(3β_t N³)`.
 
 *Proof.* In the vacuum representation the joint law of two consecutive slices is `Ω(x) T(x,y) Ω(y)/λ₀`, with `T(x,y) = e^{−W(x)/2} Λ(x,y) e^{−W(y)/2}`. The factors that depend on one slice do not enter `Δ`. `Λ` is an average over the time-like links of `∏ e^{−β_t ε}`, a product of `n_ℓ` factors, each in `[e^{−β_t ε_max}, 1]`. So `osc(log Λ) ≤ β_t ε_max n_ℓ` and `Δ ≤ 2β_t ε_max n_ℓ`. The maximal correlation of consecutive slices is `‖A‖` on the complement of the vacuum, because `⟨f, Ag⟩ = E[f̄(X₀)g(X₁)]`. For the last inequality: `−log tanh z ≥ 2e^{−2z}`. ∎
 
-*Check on one link.* For a single SU(2) link the largest eigenvalue on the complement of the vacuum is `I₂(β)/I₁(β)`: 0.124, 0.240, 0.663, 0.909 at β = 0.5, 1, 4, 16. The bound `tanh β` gives 0.462, 0.762, 0.9993, 1 − 3·10⁻¹⁴. For a U(1) rotor (`ε_max = 2`), `I₁/I₀` is 0.242, 0.446, 0.864, 0.968 against the same bound.
+*Check on one link.* For a single SU(2) link the largest eigenvalue on the complement of the vacuum is `I₂(β)/I₁(β)`: 0.124, 0.240, 0.658, 0.908 at β = 0.5, 1, 4, 16. The bound `tanh β` gives 0.462, 0.762, 0.9993, 1 − 3·10⁻¹⁴. For a U(1) rotor (`ε_max = 2`), `I₁/I₀` is 0.242, 0.446, 0.864, 0.968 against the same bound.
 
 The bound uses no positivity of `A`, no small coupling and no property of the spatial action. It is extensive in the slice and is useless along a refinement, like every bound of this kind (compare Theorem 24.1 of arXiv:2611.11534, audited in `audit-2026-10-11/C-mihajlovic.md`). Its use here is as the model for §3: the same two lines applied to an **effective** chain whose cross-cut interaction is bounded uniformly in the mesh.
 
@@ -116,3 +116,67 @@ So the stipulated continuum would give (ii) for its own block variables, modulo 
 - **Infinite volume.** The bound of Proposition G.4 is exponential in the cross-cut interaction, which is extensive in the spatial box, and `ḡ(L_s)` grows with the box. The path gives a gap in a small box. It says nothing about `L_s → ∞`, which is the Clay problem.
 - **A gap of physical size.** The constant `e^{−Δ/2}` is far smaller than the expected `ḡ^{2/3}/L_s`.
 - **Our agreed observation `P₁`.** The statement would be for the block variables of the external construction. Proposition 5.9 allows any coarse variables, but (i) and (ii) must be proved for the same ones.
+
+## 6. A gap from partition functions alone (proved here)
+
+This section needs no coarse variables, no vacuum and no observables. It was found while looking for an averaged form of the cut lemma.
+
+**Setting.** `T` is a self-adjoint trace-class operator with largest eigenvalue `λ₀ > 0`, and `Z_n = Tr Tⁿ`. Take `n` even, or `T ≥ 0`. For a lattice gauge theory in a spatial box, `Z_n` is the partition function on the torus with `n` time steps. Write `a_i = |λ_i|/λ₀ ≤ 1` for the other eigenvalues with multiplicity, and `S_n = Σ_{i≥1} a_iⁿ`, so that `Z_n = λ₀ⁿ(1 + S_n)`.
+
+**Proposition G.5.** Let `R_n = Z_n²/Z_{2n} − 1`. Then `0 ≤ R_n ≤ 2S_n + S_n²`. If `R_n < 1`, then the largest eigenvalue is simple and
+
+`a_1ⁿ ≤ S_n ≤ R_n / (1 + √(1 − R_n²))`, so that `gap = −log a_1 ≥ (1/n) log[(1 + √(1 − R_n²))/R_n]`.
+
+More generally, for `k ≥ 2` and `R = Z_nᵏ/Z_{kn} − 1 < k − 1`: `S_n ≤ R/(k − 1 − R)`.
+
+*Proof.* `1 + R_n = (1 + S_n)²/(1 + S_{2n})`. Since `0 ≤ a_i ≤ 1`, `S_{2n} ≤ S_n`, and since the terms are non-negative, `S_{2n} ≤ S_n²`.
+- If `S_n ≥ 1`, the first bound gives `1 + R_n ≥ 1 + S_n ≥ 2`. So `R_n < 1` forces `S_n < 1`, which excludes a second eigenvalue of modulus `λ₀`.
+- The second bound gives `2S_n ≤ R_n(1 + S_n²)`. With `S_n < 1` this is `S_n ≤ (1 − √(1 − R_n²))/R_n`.
+- For `k ≥ 2`: `(1 + S)ᵏ ≥ 1 + kS` and `S_{kn} ≤ S` give `(1 + kS)/(1 + S) ≤ 1 + R`. ∎
+
+The bound is attained by a two-level system. The statement is elementary, and no novelty is claimed for it. Its use is the next paragraph.
+
+**Hypothesis Z (open).** For the Wilson theory in a fixed spatial box, along the refinement, there is a physical time `T` such that
+
+`sup over meshes of [ Z(box × T)² / Z(box × 2T) ] < 2`.
+
+By the proposition, Hypothesis Z gives a gap in the box, uniform in the regulator, of at least `(1/T) log[(1 + √(1 − R²))/R]`. In the other direction, a uniform gap gives Hypothesis Z for large `T` when `S_{T₀}` (the thermal partition function minus one) is bounded uniformly at some `T₀`.
+
+So **the uniform gap in a box is a statement about how the torus partition function depends on its time period**. The divergent vacuum energy cancels exactly in the ratio, because `log Z_n = n log λ₀ + log(1 + S_n)`. What is left is the thermal partition function `1 + S_T` of the box at temperature `1/T`.
+
+**Three equivalent readings of the ratio.** Let `h(x, y)` be the density of the two-time law of slices a time `T` apart, relative to the product of the vacuum laws. Then `h = 1 + Σ_{i≥1} a_iⁿ u_i(x) u_i(y)`, with `u_i` the eigenfunctions divided by the vacuum.
+1. `1 + R = E[ h(X,X) h(Y,Y) / h(X,Y)² ]`, where `(X, Y)` are the slices at times `0` and `T` of the torus of period `2T`. So `R + 1` is the **mean** of the cross-ratio whose **supremum** is `e^Δ` in §2. Hypothesis Z asks for a mean cross-ratio below 2; the cut lemma asked for a bound on every pair. This is the averaged form that the count of rough plaquettes (PATHS §14) showed to be necessary.
+2. `1/(1 + R) = E[F(X, Y)]` for two **independent** slices of two tori of period `T`, with the fidelity `F = h(x,y)²/(h(x,x)h(y,y)) ∈ [0, 1]`.
+3. `−log F(x, y)` is the part of the free energy of a slab of thickness `T`, with boundary fields `x` and `y`, that is not a sum of a function of `x` and a function of `y`. Hypothesis Z says that this cross term is `O(1)` for typical boundary fields, uniformly in the mesh.
+
+In the free theory the cross term is of the order of the number of modes of energy below `1/T`, which is finite and independent of the mesh. That is the heuristic reason to expect Hypothesis Z in a small box.
+
+**Why this may be closer to what exists.** Bałaban's theorems are about partition functions on tori. Ultraviolet stability, as usually stated, bounds `log Z` between two extensive constants. That is too crude: the ratio needs the extensive part to cancel exactly. The cancellation is automatic for every term of an effective action that is a sum of translates of a local term, on tori of both periods. What remains is:
+- the terms that wind around the time circle, which are exponentially small at the fine scales;
+- the partition function of the effective chain at the box scale.
+
+This is the content of §4 again, with no observable and no statement (i).
+
+**Machine check** (`Femto.lean`; Lean 4.19.0, Mathlib v4.19.0; exit 0, no `sorry`, axioms `propext`, `Classical.choice`, `Quot.sound`):
+- `tv_core`, `abs_chord`: the two algebraic steps of Lemma G.1.
+- `ratio_two`, `ratio_two_solved`, `ratio_k`: Proposition G.5 from the three facts `0 ≤ S_{2n} ≤ S_n`, `S_{2n} ≤ S_n²` and `(1 + R)(1 + S_{2n}) = (1 + S_n)²`.
+
+Not formalised: the spectral facts themselves, and the measure theory of Lemma G.1 and Corollary G.2.
+
+**Tests.**
+- `zratio_v3.py` (`zratio_v3_result.txt`, rerun byte-identical). 4,000 random spectra, of which 1,000 have a degenerate top eigenvalue: the conclusion holds in all 33,061 cases where the hypothesis holds, and the hypothesis never holds with a degenerate top. For the SU(2) ladder of Supplement S14 at cut-off 2 (981 states):
+
+  | β | true gap | first `n` with `R_n < 1` | certified gap at that `n` | at twice that `n` |
+  |---|---|---|---|---|
+  | 1 | 1.00895 | 2 | 0.87692 | 1.00260 |
+  | 2 | 0.24343 | 3 | 0.15062 | 0.24254 |
+  | 3 | 0.04196 | 6 | 0.02627 | 0.04195 |
+
+  The gap is recovered to 0.6 per cent or better from two traces.
+  - *Two earlier versions failed and are kept.* `zratio.py` (Z1 FAILED): `R` was computed in a form that loses the digits of a small `S`. `zratio_v2.py` (Z1 and its diagnosis predicate FAILED): my diagnosis was incomplete. The remaining failure was a two-level spectrum where the bound is attained and `R = 1 − 8·10⁻¹⁰`, so `√(1 − R²)` amplified rounding beyond a tolerance that had no basis. Version 3 tests the conclusion in its polynomial form.
+- `twod.py` (`twod_result.txt`, rerun byte-identical): **Hypothesis Z along a real refinement, in the one explicit case.** SU(2) Wilson theory in 1+1 dimensions on a torus, with `β = 4/(g²a²)` and `Z = Σ_j [I_{2j+1}(β)/I₁(β)]^{N_s N_t}`. At `T = 4/(g²L)`, for `N_s = 2, 4, …, 4096` (β from 16 to 6.7·10⁷):
+  - `R` runs from 0.4459 to 0.468949, and the continuum value is 0.468949;
+  - `|R − R_cont|` falls by a factor 4 per doubling, to 5·10⁻⁹;
+  - the gap certified from the two partition functions is 0.3476 at every mesh from `N_s = 16` on, against the true 0.375.
+
+  Controls (Bessel ratios against 30-digit arithmetic; hand values of the continuum sums) are met. This is two-dimensional, where the theory is exactly solvable and the gap is trivial. It shows that the criterion is uniform along a refinement when the physics is. It says nothing about four dimensions.
