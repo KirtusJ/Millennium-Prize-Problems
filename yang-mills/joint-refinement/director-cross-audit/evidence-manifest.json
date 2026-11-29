@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "author": "Kirtus Justus; disclosed ChatGPT assistance as Director B4",
+  "audit_date_client": "2026-11-28 America/Vancouver",
+  "generated_utc": "2026-11-29T04:01:41.099212+00:00",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "audit_base": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+  "branch": "research/b4-g4-z4-audit-20261128",
+  "pins": {
+    "g4_pr46": "cefae791e5a09613e2b072b9a68561a584f1b376",
+    "g4_pr47": "4d36bddf4e878985a250d5263209d91cbddc1a3d",
+    "g4_pr49": "0eafe209ab59ab5ca11069d7dddf5fc5c653a136",
+    "z4_pr36_baseline": "31373a255e0e436d54ece84bdf55b96c0e13102f",
+    "z4_pr36_intermediate": "bc2976805f8be2b8ea07900a60bae69e64bf4f85",
+    "z4_pr36_final_snapshot": "5ca693619af47150075ff43cfed2976677abccd7",
+    "external_rg": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a"
+  },
+  "coverage": "Exact report-by-report source and line coverage is in the linked source manifests. A full-file hash identifies bytes; it does not assert a complete proof audit of that file. The final snapshot is fixed; later head changes are outside this deposit.",
+  "review_scope": {
+    "same_family_internal": true,
+    "root_and_three_delegated_lanes": true,
+    "external_or_model_diverse_replication": false,
+    "new_wilson_simulation": false,
+    "yang_mills_solution_claimed": false,
+    "native_pcp_or_qwen_runtime_claimed": false
+  },
+  "report_assembly": "Original lane reports remain in the working research record. Deposited editions change math delimiters, local artifact links, date/provenance wording and version notices; mathematical findings and observed outputs are retained. Original and deposited report hashes distinguish the editions. The root synthesis and explicit scale choice were checked separately.",
+  "original_lane_reports": [
+    {
+      "path": "g4-refinement.md",
+      "original_sha256": "856aae8947a1c861a7ff56520d9d29b56111574d3e6487b93d8be511cb32fe32",
+      "deposited_sha256": "79bb0b4c01a020c8a37d14cee224fb518d1aa4be779e801c1743e0a4afa315bd"
+    },
+    {
+      "path": "z4-spectral.md",
+      "original_sha256": "a109ff2aad63061810982e0e77cc6882607692b4e7178884c5d0230e1db2527a",
+      "deposited_sha256": "f7cc43eef07edfefbc4f1eb964e34eaa3ad845240180cf0c21502551b45e628e"
+    },
+    {
+      "path": "z4-villain.md",
+      "original_sha256": "951324af6d736d1c9931a7e63c841312709611d06d6ad2e2d4ab814578ecf01e",
+      "deposited_sha256": "7d7ab3203df8a87059d16aaa024bbdce3aa3fbeccae58f2983446f3a86e78378"
+    },
+    {
+      "path": "z4-spectral-late-delta.md",
+      "original_sha256": "e8004bdd8a50dc2604b7a9d39e6ab8e0ba4ae74813739b4e6cf8d50a095147e0",
+      "deposited_sha256": "e4f85a0c5cbcc1cee8825b7d0aeb0d85389fdfca00093a6ba0472bfc20299ef5"
+    },
+    {
+      "path": "z4-villain-late-delta.md",
+      "original_sha256": "49b5ca52722af24e71dc875681068c3505492695f9c78802cf0859411089399f",
+      "deposited_sha256": "0a7b1d8db28fc962d3082164d1c7062be8784168c2b23f7f38f46ea505803c64"
+    },
+    {
+      "path": "z4-allrange-kernel.md",
+      "original_sha256": "3d049f1824944a849e7caf5e87894cd9a7767d992b801776a87b13bf58814313",
+      "deposited_sha256": "4edecc1b8f5468af9961a62711b1b5fcc0037107c44ffaaa2af521effb0712a6"
+    },
+    {
+      "path": "z4-allrange-chain.md",
+      "original_sha256": "ca5b52e64b474769f94b70101aca7a307e74edf81dde4a6ae5a83132686a12d7",
+      "deposited_sha256": "aa32ae6828709d2f613e2deeb77d3f576c6cb2e94ff973711e2e9e03006727a3"
+    },
+    {
+      "path": "z4-allrange-evidence.md",
+      "original_sha256": "35c3cd5c704094d38e7618099d0beb1fdfea9c62b5f7327ee62195cd07d57860",
+      "deposited_sha256": "e3dff4433e6638c437e7aefa506ba2321d2436078544c2db849d33fc4c1974a9"
+    }
+  ],
+  "observed_bounded_control_runs": [
+    {
+      "script": "g4-refinement-cut-control.py",
+      "result": "g4-refinement-cut-control.json",
+      "kind": "new exact Fraction control of two periodic seams",
+      "exit_code": 0,
+      "script_sha256": "3774fd1a29404b6ca8bdc2a6411fcc345026960ae98bff064419ae5e07f90f10",
+      "result_sha256": "bec457e0a4463985fff94eded1241e368768cff4e564402403add5b47c7e8d46"
+    },
+    {
+      "script": "z4-spectral-controls.py",
+      "result": "z4-spectral-controls.json",
+      "kind": "new rational slab/support counterexamples and high-precision numerical diagnostics; diagnostics are not intervals",
+      "exit_code": 0,
+      "script_sha256": "a1f7ac63953a96806d20b724be160a875c392698ba5da8a315cc81e7e08aeb4f",
+      "result_sha256": "21b694745d5276417d70919a4f5631d8c31f104e7cfe221a882cf517bc3ae893"
+    },
+    {
+      "script": "twod-rounding-certificate.py",
+      "result": "twod-rounding-certificate.json",
+      "kind": "new exact Fraction Taylor enclosure for the corrected 1+1 tail and conservative coefficients",
+      "exit_code": 0,
+      "script_sha256": "eef6b3debff181644638911b4dc05b11dbf101b14b9107f761e98a0a269971b6",
+      "result_sha256": "24942d1a8cef974a1711e725938e0f319b9166bbc0ed8ca5b5a93905bc95010c",
+      "final_byte_verification": "After stripping an extra empty EOF line, the exact deposited program was executed; exit 0, stdout byte-identical to the deposited JSON, stderr empty."
+    },
+    {
+      "script": "z4-villain-bounded-check.py",
+      "result": "z4-villain-bounded-check.txt",
+      "kind": "new interval check of the old example and independent constrained small-torus calculation",
+      "exit_code": 0,
+      "script_sha256": "3c75de1cf4a467b215f82de5c66fbe9b3a5fa37dacb21a0860f4c9b107bf7404",
+      "result_sha256": "e1f80705fabc9e55d39a846360046d7e0c8eb3013503a524ce24c043259aec57"
+    },
+    {
+      "script": "z4-villain-late-bounds.py",
+      "result": "z4-villain-late-bounds-result.json",
+      "kind": "one replay of the unchanged upstream exact rational certificate at bc297",
+      "exit_code": 0,
+      "replay_record": "z4-villain-late-replay-record.json",
+      "upstream_script_sha256": "f846ec6af2946f8bd9f8b90dbaaeb2beb1edd2a70e740c4f93af9c4c213a1db4",
+      "script_sha256": "f846ec6af2946f8bd9f8b90dbaaeb2beb1edd2a70e740c4f93af9c4c213a1db4",
+      "result_sha256": "c7385e42de07775901f7abb47f0e44d2f9f4c16031b6a7a2acd29b7b66f30990"
+    }
+  ],
+  "new_allrange_execution": false,
+  "not_rerun": [
+    "historical S16 matrix/chain/parameter campaigns",
+    "Wilson simulations",
+    "Lean compiler or statement-pin instruments",
+    "LaTeX or Tectonic builds"
+  ],
+  "upstream_evidence_scope": "Historical results and compiler/build records are attributed deposited evidence. The reported 69000-matrix all-range challenger account has no matching artifact located in this fixed deposit and is not counted as inspected evidence.",
+  "source_manifests": [
+    "external-source-manifest.json",
+    "g4-refinement-source-manifest.json",
+    "z4-allrange-evidence-manifest.json",
+    "z4-allrange-kernel-manifest.json",
+    "z4-allrange-source-manifest.json",
+    "z4-spectral-late-source-manifest.json",
+    "z4-spectral-script-manifest.json",
+    "z4-spectral-source-manifest.json",
+    "z4-villain-late-source-manifest.json",
+    "z4-villain-source-manifest.json",
+    "z4-spectral-late-supplement-checks.json"
+  ],
+  "artifact_count_excluding_this_manifest": 32,
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 17915,
+      "sha256": "84fcbf82f8c4850d9bbc6e23af4267aa84f5484fe0ebe4e310f728d372a6ad2f"
+    },
+    {
+      "path": "external-source-manifest.json",
+      "bytes": 2901,
+      "sha256": "a686ec7fedfa2b4c10ec0b093e3861c1e5273cb3cfa90c7de0b3ea46d3590309"
+    },
+    {
+      "path": "g4-continuum-interface.md",
+      "bytes": 12134,
+      "sha256": "5a55dab061a7b7c2193abbd6edf9251f469e42742099fbeafbca2dc692609a81"
+    },
+    {
+      "path": "g4-refinement-cut-control.json",
+      "bytes": 555,
+      "sha256": "bec457e0a4463985fff94eded1241e368768cff4e564402403add5b47c7e8d46"
+    },
+    {
+      "path": "g4-refinement-cut-control.py",
+      "bytes": 2151,
+      "sha256": "3774fd1a29404b6ca8bdc2a6411fcc345026960ae98bff064419ae5e07f90f10"
+    },
+    {
+      "path": "g4-refinement-source-manifest.json",
+      "bytes": 8966,
+      "sha256": "ff488c9b92abb422fcc50169c605e15b8e7504b7c52720dc9782261dd3ba6d1d"
+    },
+    {
+      "path": "g4-refinement.md",
+      "bytes": 25364,
+      "sha256": "79bb0b4c01a020c8a37d14cee224fb518d1aa4be779e801c1743e0a4afa315bd"
+    },
+    {
+      "path": "twod-rounding-certificate.json",
+      "bytes": 535,
+      "sha256": "24942d1a8cef974a1711e725938e0f319b9166bbc0ed8ca5b5a93905bc95010c"
+    },
+    {
+      "path": "twod-rounding-certificate.py",
+      "bytes": 2533,
+      "sha256": "eef6b3debff181644638911b4dc05b11dbf101b14b9107f761e98a0a269971b6"
+    },
+    {
+      "path": "z4-allrange-chain.md",
+      "bytes": 12923,
+      "sha256": "aa32ae6828709d2f613e2deeb77d3f576c6cb2e94ff973711e2e9e03006727a3"
+    },
+    {
+      "path": "z4-allrange-evidence-manifest.json",
+      "bytes": 5415,
+      "sha256": "a71b2ac7437e0e79ef582edc36e2a24bf8808efa2c4ede578dca2970f786f8ff"
+    },
+    {
+      "path": "z4-allrange-evidence.md",
+      "bytes": 13715,
+      "sha256": "e3dff4433e6638c437e7aefa506ba2321d2436078544c2db849d33fc4c1974a9"
+    },
+    {
+      "path": "z4-allrange-kernel-manifest.json",
+      "bytes": 2792,
+      "sha256": "93b9217b639d5cd5408d561d05f5d1993ee5b754f03f599e5a941c3baf0482ad"
+    },
+    {
+      "path": "z4-allrange-kernel.md",
+      "bytes": 10384,
+      "sha256": "4edecc1b8f5468af9961a62711b1b5fcc0037107c44ffaaa2af521effb0712a6"
+    },
+    {
+      "path": "z4-allrange-source-manifest.json",
+      "bytes": 1515,
+      "sha256": "162c6f89918d9b114aceb93781798e051760b39964e3f950ddba6d784ac75cba"
+    },
+    {
+      "path": "z4-spectral-controls.json",
+      "bytes": 2354,
+      "sha256": "21b694745d5276417d70919a4f5631d8c31f104e7cfe221a882cf517bc3ae893"
+    },
+    {
+      "path": "z4-spectral-controls.py",
+      "bytes": 4347,
+      "sha256": "a1f7ac63953a96806d20b724be160a875c392698ba5da8a315cc81e7e08aeb4f"
+    },
+    {
+      "path": "z4-spectral-late-delta.md",
+      "bytes": 11887,
+      "sha256": "e4f85a0c5cbcc1cee8825b7d0aeb0d85389fdfca00093a6ba0472bfc20299ef5"
+    },
+    {
+      "path": "z4-spectral-late-source-manifest.json",
+      "bytes": 2655,
+      "sha256": "ba6fd3a4f0977e797fb090a15239476156825aa62ae8ae8fb88ebee7ee4d77f8"
+    },
+    {
+      "path": "z4-spectral-late-supplement-checks.json",
+      "bytes": 3440,
+      "sha256": "5342caab224d199ecae414baaa5febfff86aac7d87291649424220d5fcd127ca"
+    },
+    {
+      "path": "z4-spectral-script-manifest.json",
+      "bytes": 3945,
+      "sha256": "a279a38e6f8935a77ce7302c6ede3a7fa7a73087b7fb858ecd7eae47bfc29482"
+    },
+    {
+      "path": "z4-spectral-source-manifest.json",
+      "bytes": 1187,
+      "sha256": "8062f3d1703209d8af8d41c2d580021d831ef6a6cc6c7611c0a7de35941d91e2"
+    },
+    {
+      "path": "z4-spectral.md",
+      "bytes": 31311,
+      "sha256": "f7cc43eef07edfefbc4f1eb964e34eaa3ad845240180cf0c21502551b45e628e"
+    },
+    {
+      "path": "z4-villain-bounded-check.py",
+      "bytes": 4736,
+      "sha256": "3c75de1cf4a467b215f82de5c66fbe9b3a5fa37dacb21a0860f4c9b107bf7404"
+    },
+    {
+      "path": "z4-villain-bounded-check.txt",
+      "bytes": 2667,
+      "sha256": "e1f80705fabc9e55d39a846360046d7e0c8eb3013503a524ce24c043259aec57"
+    },
+    {
+      "path": "z4-villain-late-bounds-result.json",
+      "bytes": 196,
+      "sha256": "c7385e42de07775901f7abb47f0e44d2f9f4c16031b6a7a2acd29b7b66f30990"
+    },
+    {
+      "path": "z4-villain-late-bounds.py",
+      "bytes": 2264,
+      "sha256": "f846ec6af2946f8bd9f8b90dbaaeb2beb1edd2a70e740c4f93af9c4c213a1db4"
+    },
+    {
+      "path": "z4-villain-late-delta.md",
+      "bytes": 16996,
+      "sha256": "0a7b1d8db28fc962d3082164d1c7062be8784168c2b23f7f38f46ea505803c64"
+    },
+    {
+      "path": "z4-villain-late-replay-record.json",
+      "bytes": 822,
+      "sha256": "3d4c9cee38114e559c78025440f81708c7e7ba0831e1b51518c4bed6029418f4"
+    },
+    {
+      "path": "z4-villain-late-source-manifest.json",
+      "bytes": 3284,
+      "sha256": "076e1aafcae1cfcf581b5ebaabc6bf4a14d49baf75d72af2be70e53711a0d602"
+    },
+    {
+      "path": "z4-villain-source-manifest.json",
+      "bytes": 3365,
+      "sha256": "e2b04618a026dbdbf2729c8a3434e6595d8d087c295be8092b7bd8bd038ef87a"
+    },
+    {
+      "path": "z4-villain.md",
+      "bytes": 34649,
+      "sha256": "7d7ab3203df8a87059d16aaa024bbdce3aa3fbeccae58f2983446f3a86e78378"
+    }
+  ]
+}
