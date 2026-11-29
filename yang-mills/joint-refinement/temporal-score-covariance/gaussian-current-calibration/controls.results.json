@@ -1,0 +1,242 @@
+{
+  "arithmetic": "fractions.Fraction only; no floating-point or stochastic calculations",
+  "checks": [
+    {
+      "expected": "1/2",
+      "name": "linear:multiplier",
+      "observed": "1/2",
+      "passed": true
+    },
+    {
+      "expected": "1",
+      "name": "linear:divergence_constraint",
+      "observed": "1",
+      "passed": true
+    },
+    {
+      "expected": [
+        "1/2"
+      ],
+      "name": "linear:weighted_stationarity",
+      "observed": [
+        "1/2"
+      ],
+      "passed": true
+    },
+    {
+      "expected": "1/2",
+      "name": "linear:source_normalized_objective",
+      "observed": "1/2",
+      "passed": true
+    },
+    {
+      "expected": "2/7",
+      "name": "heterogeneous_quadratic:multiplier",
+      "observed": "2/7",
+      "passed": true
+    },
+    {
+      "expected": "1",
+      "name": "heterogeneous_quadratic:divergence_constraint",
+      "observed": "1",
+      "passed": true
+    },
+    {
+      "expected": [
+        "2/7",
+        "2/7"
+      ],
+      "name": "heterogeneous_quadratic:weighted_stationarity",
+      "observed": [
+        "2/7",
+        "2/7"
+      ],
+      "passed": true
+    },
+    {
+      "expected": "2/7",
+      "name": "heterogeneous_quadratic:source_normalized_objective",
+      "observed": "2/7",
+      "passed": true
+    },
+    {
+      "expected": "1/18",
+      "name": "equal_q_degree_three:multiplier",
+      "observed": "1/18",
+      "passed": true
+    },
+    {
+      "expected": "1",
+      "name": "equal_q_degree_three:divergence_constraint",
+      "observed": "1",
+      "passed": true
+    },
+    {
+      "expected": [
+        "1/18",
+        "1/18",
+        "1/18"
+      ],
+      "name": "equal_q_degree_three:weighted_stationarity",
+      "observed": [
+        "1/18",
+        "1/18",
+        "1/18"
+      ],
+      "passed": true
+    },
+    {
+      "expected": "1/18",
+      "name": "equal_q_degree_three:source_normalized_objective",
+      "observed": "1/18",
+      "passed": true
+    },
+    {
+      "expected": "5/144",
+      "name": "one_coordinate_quartic:multiplier",
+      "observed": "5/144",
+      "passed": true
+    },
+    {
+      "expected": "1",
+      "name": "one_coordinate_quartic:divergence_constraint",
+      "observed": "1",
+      "passed": true
+    },
+    {
+      "expected": [
+        "5/144"
+      ],
+      "name": "one_coordinate_quartic:weighted_stationarity",
+      "observed": [
+        "5/144"
+      ],
+      "passed": true
+    },
+    {
+      "expected": "5/144",
+      "name": "one_coordinate_quartic:source_normalized_objective",
+      "observed": "5/144",
+      "passed": true
+    },
+    {
+      "expected": "4/5",
+      "name": "maximal_q_quadratic:multiplier",
+      "observed": "4/5",
+      "passed": true
+    },
+    {
+      "expected": "1",
+      "name": "maximal_q_quadratic:divergence_constraint",
+      "observed": "1",
+      "passed": true
+    },
+    {
+      "expected": [
+        "4/5"
+      ],
+      "name": "maximal_q_quadratic:weighted_stationarity",
+      "observed": [
+        "4/5"
+      ],
+      "passed": true
+    },
+    {
+      "expected": "4/5",
+      "name": "maximal_q_quadratic:source_normalized_objective",
+      "observed": "4/5",
+      "passed": true
+    },
+    {
+      "expected": "2/7",
+      "name": "heterogeneous_quadratic:physical_floor_equality",
+      "observed": "2/7",
+      "passed": true
+    },
+    {
+      "expected": "1/26",
+      "name": "determinant:physical_floor",
+      "observed": "1/26",
+      "passed": true
+    },
+    {
+      "expected": "2/117",
+      "name": "determinant:raw_restriction_gap",
+      "observed": "2/117",
+      "passed": true
+    },
+    {
+      "expected": "1/80",
+      "name": "quartic:physical_floor",
+      "observed": "1/80",
+      "passed": true
+    },
+    {
+      "expected": "1/45",
+      "name": "quartic:raw_restriction_gap",
+      "observed": "1/45",
+      "passed": true
+    },
+    {
+      "expected": "0",
+      "name": "quartic:centering",
+      "observed": "0",
+      "passed": true
+    },
+    {
+      "expected": "120",
+      "name": "quartic:squared_normalization",
+      "observed": "120",
+      "passed": true
+    },
+    {
+      "expected": [
+        "15",
+        "-10",
+        "1"
+      ],
+      "name": "quartic:divergence_coefficients",
+      "observed": [
+        "15",
+        "-10",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "15",
+        "-10",
+        "0",
+        "0"
+      ],
+      "name": "quartic:critical_endpoint_data",
+      "observed": [
+        "15",
+        "-10",
+        "0",
+        "0"
+      ],
+      "passed": true
+    },
+    {
+      "expected": "-5/16",
+      "name": "quartic:unnormalized_conditioned_residual_at_fixture",
+      "observed": "-5/16",
+      "passed": true
+    },
+    {
+      "expected": "5/6144",
+      "name": "quartic:normalized_residual_square_at_fixture",
+      "observed": "5/6144",
+      "passed": true
+    }
+  ],
+  "scope": "Five rational Hermite blocks and selected analytic-control normalizations; not a universal proof or simulation.",
+  "source_sha256": "c62b42c3617ac2ca92b032c2cf820ce9eb642e5b4710b6fe59982024e2cf6053",
+  "summary": {
+    "failed": 0,
+    "passed": 31,
+    "total": 31
+  }
+}
