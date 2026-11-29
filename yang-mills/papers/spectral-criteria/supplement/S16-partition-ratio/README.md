@@ -26,10 +26,14 @@ The docstrings refer to a working note by section and to its numbering. In the p
 | `rotor_slc.py`, `rotor_slc_result.txt` | curvature of the logarithm of the ground state of a compact rotor, computed directly; the expectation formally failed because the ground state underflows at the antipode |
 | `rotor_slc_v2.py`, `rotor_slc_v2_result.txt` | the same from the exact Riccati identity; control met. Command: `python3 rotor_slc_v2.py OUT` |
 
+Run `python torus_trace_checks.py` for the revised F.7 and F.8 constants. It checks the raw one-plaquette SU(2) trace against Haar commutator moments through degree 16, distinguishes it from the vacuum-normalized trace at coupling one, and encloses the constants using rational arithmetic.
+
 The Lean file for the algebraic steps is `../S7-lean/PartitionRatio.lean`.
 
 ## Outward bounds for the compact Villain example
 
-At $\gamma=2\pi$, $t=2L$ and $N\ge96$, the sharper square-shell bound in the revised F.9 gives $Z(t)^2/Z(2t)<21/20$ and a fixed-box gap greater than $1.84/L$. Run `python villain3_bounds.py` from this directory. It uses rational arithmetic, outward Taylor enclosures and the integer-charge tail. The decimal display in the original version 3 remains in its archived output. Its former coarse majorant is approximately 0.11170354, which by itself supports a gap lower bound of 1.44095/L when rounded downward.
+The revised Proposition F.9 gives a lower bound of $2.236/L$ at $\gamma=2\pi$, $t=2L$ and every $N\ge96$. Run `python villain3_neutral_bounds.py`. The certificate uses charge neutrality and a separate photon bound on the first momentum shell. It reuses the elementary exponential enclosures below. The derivation and multiplicity argument appear in the paper.
 
-The [verification record](villain3_verification.json) includes the scalar compiler checks, their rejected controls and the rational result. [S7 replay](../S7-lean/REPLAY.md) gives a portable Lake project and a shared-cache invocation.
+At $\gamma=2\pi$, $t=2L$ and $N\ge96$, the earlier square-shell bound gives $Z(t)^2/Z(2t)<21/20$ and a fixed-box gap greater than $1.84/L$. Run `python villain3_bounds.py` from this directory. It uses rational arithmetic, outward Taylor enclosures and the integer-charge tail. The decimal display in the original version 3 remains in its archived output. Its former coarse majorant is approximately 0.11170354, which by itself supports a gap lower bound of 1.44095/L when rounded downward.
+
+The earlier [verification record](villain3_verification.json) includes the scalar compiler checks, their rejected controls and the rational result. [S7 replay](../S7-lean/REPLAY.md) gives a portable Lake project and a shared-cache invocation.

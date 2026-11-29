@@ -1,0 +1,25 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Supplementary material for Return to small plaquette sets},pdfauthor={Kirtus Justus}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\newcommand{\src}{https://github.com/KirtusJ/Millennium-Prize-Problems/blob/6b112443df4433d1e4f45a205c34c5106bd21ae2/yang-mills/papers/spectral-criteria/supplement}
+\begin{document}
+{\Large\bfseries Supplementary material\par}
+{\large Return to small plaquette sets for the four-dimensional $\mathrm{SU}(2)$ Wilson measure\par}
+Kirtus Justus\\
+Independent researcher, Port Coquitlam, British Columbia, Canada\\
+\href{mailto:kirtusjustus@gmail.com}{kirtusjustus@gmail.com}
+
+\section*{Wilson estimate and vacuum projection}
+The \href{\src/S8-source-derivations/return.md}{source derivation} conditions on a single fine link. The manuscript supplies the gauge average, trace normalization and fixed-spatial-lattice limit that pass the finite-time estimate to the vacuum.
+
+The Lean file \href{\src/S7-lean/Gates.lean}{\texttt{Gates.lean}} checks the projection step for bounded real operators. Given commuting orthogonal projections $\chi,P$ and a bound on $\chi S\chi$, the declaration \texttt{gate\_projection} gives the corresponding bound on $BSB$ for $B=\chi(I-P)$. The article gives the complex Hilbert-space argument and verifies the coarse measurability of the Wilson event.
+
+\section*{Refinement inequality}
+The \href{\src/S8-source-derivations/inheritance.md}{source proof} obtains the three projection estimates for a vector near the top of the spectrum. A second proof is formalized in \href{\src/S7-lean/Hilbert.lean}{\texttt{Hilbert.lean}}. In \texttt{refinement\_complex}, set $k=1$ and $G=I-P-B$. Its three hypotheses then give the pointwise norm bound for $A^m$ used in the article. Taking the supremum over unit vectors gives Proposition~3. The hypotheses include the mixing rate outside the exceptional set and the coarse compression estimate.
+
+The \href{\src/S7-lean/LEAN_PINS.md}{statement pins} and \href{\src/S7-lean/Hilbert.axioms.txt}{axiom output} identify the archived declarations. Both source files were recompiled with Lean 4.19.0 and the pinned Mathlib revision for this edition. The construction of the Wilson law, the cap integral, the limit of normalized traces and the estimates still needed along refinement are outside the formal statement.
+\end{document}

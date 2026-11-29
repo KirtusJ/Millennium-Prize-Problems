@@ -1,0 +1,171 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amssymb,mathtools,microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\U}{\mathrm U}
+\newcommand{\Z}{\mathbb Z}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}[proposition]{Corollary}
+\title[Two periods in compact Villain theory]{Two-period partition functions in a fixed spatial box\\ for compact $\U(1)$ Villain theory}
+\author{Kirtus Justus}
+\makeatletter
+\g@addto@macro\@setauthors{\begin{center}\small Independent researcher, Port Coquitlam, British Columbia, Canada\\
+\href{mailto:kirtusjustus@gmail.com}{\texttt{kirtusjustus@gmail.com}}\end{center}}
+\makeatother
+\date{29 November 2026}
+\hypersetup{pdfauthor={Kirtus Justus},pdftitle={Two-period partition functions in a fixed spatial box for compact U(1) Villain theory}}
+\begin{document}
+\begin{abstract}
+This research note collects a two-trace spectral inequality and its application to the compact Villain theory in two space dimensions and one Euclidean time dimension. At $e^2L=2\pi$ in a periodic spatial box of side $L$, the inequality certifies a gap greater than $2.236/L$ on every mesh $L/N$ with $N\ge96$. Electric and magnetic flux sectors are included. At $\gamma=e^2L=2\pi$ and fixed $L$, the six lowest excited levels, counted with multiplicity, approach $\pi/L$. The note gives the normalization of the partition ratio, the estimate for nonzero neutral charges, and the scope of the numerical certificate.
+\end{abstract}
+\maketitle
+\section{The two-period inequality}
+The ratio of the square of the thermal trace to the trace at twice the time is the reciprocal purity of the thermal state. It detects vacuum occupation without an observable insertion. We retain the elementary spectral argument so that its quantitative form and parity restriction are explicit. The two results were presented as Propositions F.1 and F.9 in the extended research report \cite{report}.
+\begin{proposition}[A gap from two partition functions]\label{p:ratio}
+Let $T$ be a self-adjoint trace-class operator whose norm $\lambda_0=\|T\|>0$ is an eigenvalue, let $n\ge1$ be an
+integer, even unless $T\ge0$, and let $Z_m=\operatorname{Tr}T^m$. Put
+\[
+R_n=\frac{Z_n^2}{Z_{2n}}-1 .
+\]
+Then $R_n\ge0$. If $R_n<1$, then $\lambda_0$ is a simple eigenvalue and every other eigenvalue $\lambda$
+satisfies
+\[
+\Big(\frac{|\lambda|}{\lambda_0}\Big)^{n}\ \le\ \frac{R_n}{1+\sqrt{1-R_n^2}} ,
+\qquad\text{so that}\qquad
+-\log\frac{|\lambda|}{\lambda_0}\ \ge\ \frac1n\log\frac{1+\sqrt{1-R_n^2}}{R_n}
+\]
+when $R_n>0$, with $-\log 0=+\infty$. If $R_n=0$, then $T$ has rank one.
+\end{proposition}
+\begin{proof}
+Let $a_i=|\lambda_i|/\lambda_0\le1$ run over the eigenvalues other than one copy of $\lambda_0$, with
+multiplicity, and $S_m=\sum_ia_i^m$, so that $Z_m=\lambda_0^m(1+S_m)$ for the values of $m$ in question and
+$1+R_n=(1+S_n)^2/(1+S_{2n})$. Since $0\le a_i\le1$ we have $S_{2n}\le S_n$, and since the terms are
+non-negative $S_{2n}\le S_n^2$. The second gives $R_n\ge0$. If $S_n\ge1$ the first gives
+$1+R_n\ge1+S_n\ge2$; so $R_n<1$ forces $S_n<1$, which excludes a second eigenvalue of modulus $\lambda_0$.
+The second bound then gives $2S_n\le R_n(1+S_n^2)$, which for $S_n<1$ is $S_n\le R_n/(1+\sqrt{1-R_n^2})$,
+and $a_i^n\le S_n$. If $R_n=0$ this reads $S_n=0$: there is no other non-zero eigenvalue.
+\end{proof}
+
+The bound is attained by an operator with two eigenvalues. In the other direction
+$R_n\le2S_n+S_n^2$, so $R_n$ is small exactly when $S_n$ is. For the positive transfer operator of the model below, the periodic integral is $C^n\operatorname{Tr}T^n$ on gauge-invariant functions with one scalar $C>0$ per time slice. At fixed mesh this $C$ is independent of the period. Both $C^{2n}$ and the vacuum factor $\lambda_0^{2n}$ cancel between the two traces. The vacuum-normalized thermal trace at period $n$ in lattice units is $1+S_n=\operatorname{Tr}T^n/\lambda_0^n$.
+
+\section{Compact Villain theory on a torus}
+\begin{proposition}[Compact $\U(1)$ with the Villain action in $2+1$ dimensions]\label{p:villain}
+Let $Z_{N,n}$ be the partition function of the Villain theory
+$\int\prod_e d\theta_e\,\sum_k\exp(-\tfrac\beta2|d\theta-2\pi k|^2)$, with angles on the links and integers on the
+plaquettes of the periodic lattice $N\times N\times n$, and put $\beta=N/\gamma$, so that $\gamma=e^2L$ is fixed
+in a spatial box of side $L$ with isotropic spacing $L/N$. The link angles range over $[0,2\pi)$, and $d$ in the action is the lattice coboundary. Let $\sigma(x)=\sum_{e\in\Z}e^{-xe^2}$, $c=4\operatorname{arsinh}(\sqrt2)/\sqrt2\simeq3.2420$,
+$q=e^{-c\tau/\sqrt2}$ and $u=\pi^2N/(6\gamma)$. For positive integers $n,N$, set $\tau=n/N$. With $R=Z_{N,n}^2/Z_{N,2n}-1$,
+\[
+\log(1+R)\ \le\ \frac{2}{1-e^{-c\tau}}\Big[\Big(\frac{1+q}{1-q}\Big)^{2}-1\Big]
++\log\frac{\sigma(\tau\gamma/2)^4\,\sigma(2\pi^2\tau/\gamma)^2}{\sigma(\tau\gamma)^2\,\sigma(4\pi^2\tau/\gamma)}
++\frac{4\tau N^3e^{-u}}{1-e^{-3u}} .
+\]
+The middle term does not depend on $N$; the last decreases in $N$ for $N\ge18\gamma/\pi^2$ and tends to zero.
+Hence for every $\gamma>0$ one can choose a positive integer $\tau$ and then $N_0$ so that $R\le r<1$ for this theory at $n=\tau N$ on every mesh $N\ge N_0$, with $r$ independent of $N$. At $\gamma=2\pi$, $\tau=2$ and $N\ge96$,
+$R<0.0228231$, giving a gap greater than $2.236/L$ uniformly in the mesh.
+\end{proposition}
+\begin{proof}
+Write $N_1=N_2=N$, $N_3=n$ for the three periods and $V=N^2n$ for the number of cubes. Poisson summation on each plaquette followed by integration over the link angles gives
+\[
+ Z=(2\pi)^{3V}(2\pi\beta)^{-3V/2}\sum_{j:\,\partial j=0}e^{-|j|^2/(2\beta)} .
+\]
+Here $j$ is an integer $2$-chain.
+Since the integer homology $H_2$ of the three-torus is $\Z^3$, without torsion, each such $j$ is uniquely
+$d^{\mathsf T}\varphi+\sum_\lambda w_\lambda P_\lambda$ with $\varphi$ an integer function of the cubes modulo constants,
+$w\in\Z^3$ and $P_\lambda$ the plaquettes orthogonal to direction $\lambda$ in one plane. Splitting $P_\lambda$ into
+its harmonic part (constant, $1/N_\lambda$ on every plaquette orthogonal to $\lambda$) and an exact part, and
+applying Poisson summation in $\varphi$ and in $w$, gives
+\[
+\begin{aligned}
+Z &= G\sum_{m}e^{-2\pi^2\beta(m,\Delta^{+}m)}
+       \prod_\lambda\vartheta\big(2\pi^2\beta a_\lambda,s_\lambda(m)\big),\\
+G &= (2\pi)^{2V+1}\beta^{1-V}\textstyle\det'(\Delta)^{-1/2},
+\end{aligned}
+\]
+over integer charges $m$ on the cubes with sum zero. Here $\Delta$ is the lattice Laplacian, $\Delta^+$ its
+inverse on the mean-zero subspace, $a_\lambda=N_\lambda/(N_\mu N_\nu)$, $\vartheta(x,s)=\sum_ke^{-x(k+s)^2}$, and $s_\lambda(m)$ is a
+first moment of $m$ divided by $N_\lambda$. This is the monopole representation of the model (standard; no novelty
+is claimed). In the second Poisson summation one may anchor $\varphi$ on one cube. The resulting Laplacian minor has determinant $\det'(\Delta)/V$; the three harmonic norms squared are $V/N_\lambda^2$ with product $V$. Their square-root factors cancel the volume factors in $G$. Since $\vartheta(x,s)\le\vartheta(x,0)$ (its Poisson Fourier coefficients are positive) and $(m,\Delta^+m)\ge|m|^2/12$, the term $m=0$ and the sum over all
+$m$ give $G\Theta\le Z\le G\Theta(1+E)$ with $\Theta=\prod_\lambda\vartheta(2\pi^2\beta a_\lambda,0)$ and
+$E=\vartheta(\pi^2\beta/6,0)^V-1$. With $\prod_{k=0}^{M-1}(\ell+4\sin^2(\pi k/M))=4\sinh^2(M\omega/2)$ for
+$2\sinh(\omega/2)=\sqrt\ell$, the ratio $(G\Theta)_{N,n}^2/(G\Theta)_{N,2n}$ is
+$\prod_{p\ne0}\coth(n\omega(p)/2)$ over the non-zero momenta of the $N\times N$ slice, with
+$\omega(p)=2\operatorname{arsinh}|s(p)|$, times the middle factor of the statement (electric and magnetic
+fluxes, after Poisson duality of the electric factors). To see the cancellation of constants, the determinant at time period $n$ is
+$n^2\prod_{p\ne0}4\sinh^2(n\omega(p)/2)$; the zero-spatial-momentum block is the cycle Laplacian with its zero mode removed. Thus $G_{N,n}^2/G_{N,2n}$ has prefactor $4\pi\beta/n$. The two Poisson-transformed electric flux sums contribute its reciprocal. There is one photon polarization.
+For reduced momenta $|p_i|\le N/2$, write $s_i(p)=\sin(\pi p_i/N)$. Concavity of $\operatorname{arsinh}$ on $[0,\sqrt2]$ and $\sin(\pi|p_i|/N)\ge 2|p_i|/N$ give $n\omega(p)\ge c\tau|p|_2\ge c\tau |p|_1/\sqrt2$. Bound the logarithm of each photon factor by $2e^{-n\omega}/(1-e^{-n\omega})$ and sum $q^{|p|_1}$ over $\Z^2\setminus\{0\}$ to obtain the first term in the statement. Finally,
+$2\log(1+E)\le4\tau N^3e^{-u}/(1-e^{-3u})$ because $k^2-1\ge3(k-1)$ for integers $k\ge1$.
+For the numerical example write $k$ for the maximum absolute coordinate of a reduced momentum.
+There are at most $8k$ modes in shell $k$. For $k=1$, $n\omega\ge4N\operatorname{arsinh}(\sin(\pi/N))>12$:
+both $\sin z$ and $\operatorname{arsinh}z$ are at least $z-z^3/6$ for $0\le z\le1/30$, and
+$\pi/N<1/30$. For $k\ge2$, $n\omega\ge c\tau k$. Put $x=1/640$ and $v=1/535$, upper bounds on
+$e^{-c\tau}$ and $e^{-2\pi}$. Since $e^{12}>160000$, summing
+$\log((1+y)/(1-y))\le 2y/(1-y)$ over the two parts gives a photon logarithm at most
+\[
+ h=\frac{16}{159999}+\frac{16x^2(2-x)}{(1-x)^3}.
+\]
+For the charges put $s=\sum_{j\ne0}e^{-uj^2}$. A nonzero neutral charge occupies at least two
+sites, so its total relative weight is at most
+$(1+s)^V-1-Vs\le (Vs)^2 e^{Vs}/2$. The monotonicity above gives
+$Vs\le w=4\cdot96^3 v^4/(1-v^{12})<1$. Counting the two numerator periods and using the
+zero-charge lower bound in the denominator gives
+\[
+ R\le\frac{(1+2v/(1-v^3))^6}{1-h-w^2/(1-w)}-1<0.0228231 .
+\]
+The \href{https://github.com/KirtusJ/Millennium-Prize-Problems/blob/6b112443df4433d1e4f45a205c34c5106bd21ae2/yang-mills/papers/spectral-criteria/supplement/S16-partition-ratio/villain3_neutral_bounds.py}{exact rational check} verifies the positive denominator and that the rational upper bound times
+$\cosh(4.472)$ is less than one. Proposition~\ref{p:ratio} at $t=2L$ gives the claimed gap.
+The earlier $1.84/L$ certificate and its scalar Lean checks are identified in the verification records below.
+For the transfer interpretation, the temporal Villain kernel has positive Fourier coefficients
+proportional to $\exp[-j^2/(2\beta)]$. These coefficients are summable on each link. Their finite tensor product is trace class, and bounded multiplication by the spatial half-weights and orthogonal gauge projection preserve trace class. The two spatial half-weights and integration over gauge
+transformations give a positive transfer on the invariant subspace with an everywhere-positive
+continuous kernel. Its top eigenvalue is simple. Integrating around the circle gives its trace
+up to a factor exponential in the number of time slices, which cancels in the partition ratio.
+\end{proof}
+
+\begin{corollary}[Excitation energies in a fixed spatial box]\label{c:box}
+As \(N\to\infty\) at fixed \(L\) and \(\gamma=e^2L>0\), the excitation energies converge with multiplicity to the spectrum with photon and flux heat trace \(A(t)\) below. On each bounded interval with endpoints outside that spectrum, the level count eventually equals its limiting value. The first gap tends to \(L^{-1}\min(\gamma/2,2\pi^2/\gamma)\). At \(\gamma=2\pi\) the limiting first excited level has multiplicity six.
+\end{corollary}
+\begin{proof}
+In units of \(1/L\), let \(h_{N,i}=L(E_{N,i}-E_{N,0})\) and
+$A_N(t)=\sum_i e^{-t h_{N,i}}$, including the unique vacuum. For each positive integer $t$ the
+preceding charge sandwich at $n=tN,2tN$ gives
+$\Gamma_N(t)=A_N(t)^2/A_N(2t)\to A(t)^2/A(2t)$, where
+\[
+ A(t)=\sigma(t\gamma/2)^2\,\sigma(2\pi^2t/\gamma)
+       \prod_{p\in\Z^2\setminus\{0\}}(1-e^{-2\pi t|p|})^{-1}.
+\]
+Indeed $tN\omega(p)\to 2\pi t|p|$ at each fixed momentum, the square-shell bound dominates the
+logarithm of the photon product by a summable series, and the flux factors are independent of $N$.
+The normalization follows by iterating $\log A_N(t)=\tfrac12\log\Gamma_N(t)+\tfrac12\log A_N(2t)$.
+After $J$ iterations the remainder lies between zero and $2^{-J}\log\Gamma_N(t)$, since
+$1\le A_N(2^Jt)\le A_N(t)\le\Gamma_N(t)$. The same identity for $A$ gives $A_N(t)\to A(t)$.
+
+The finite measures $\sum_i e^{-h_{N,i}}\delta_{\exp(-h_{N,i})}$ on $[0,1]$ therefore converge
+weakly by convergence of all integer moments and polynomial approximation. On bounded energy
+intervals with endpoints off the limiting spectrum one can undo the positive weight. The resulting
+integer counts eventually agree, including on intervals containing the vacuum when the lower
+endpoint is taken below zero. The lowest excitation therefore tends to
+$L^{-1}\min(\gamma/2,2\pi^2/\gamma)$: the two flux energies in units of $1/L$ have product $\pi^2$, so the smaller is at most $\pi$, below the first photon energy $2\pi$. At $\gamma=2\pi$ the four unit electric fluxes and the
+two unit magnetic fluxes give six excitations tending to \(\pi/L\).
+\end{proof}
+At \(\gamma=2\pi\), the certificate gives a lower bound at every mesh with \(N\ge96\), while the spectral limit gives the exact limiting gap \(\pi/L\). Identifying field correlations would require further information, such as traces with observable insertions.
+G\"opfert and Mack~\cite{GM82} establish confinement of static quarks for the three-dimensional
+Villain lattice action at every coupling and study a continuum scaling holding the Debye mass fixed.
+Here the scaling holds $\gamma=e^2L$ fixed.
+
+
+\section*{Sources, contributions and verification}
+The abelian duality and monopole representation have a substantial literature \cite{BMK,GM82}. The quantitative comparison here concerns a prescribed finite torus, with all harmonic sectors and $e^2L$ fixed. Uniformity in the volume and construction of field correlation functions are separate questions.
+
+Kirtus Justus directed the research and the comparison of results. Anthropic Claude proposed the two-period argument and the compact Villain calculation, drafted their proofs and designed the computational checks. A Claude session record reports a switch to Opus 5.5 during work on this material. OpenAI Codex reviewed and corrected the spectral-radius hypothesis and the rank-one case. The second AI-assisted research audit supplied the neutral-charge and first-shell refinement. OpenAI Codex (\texttt{gpt-6.2-astra} for this editorial work) prepared this separate exposition and replayed the exact-arithmetic check. The records do not identify a model version for each derivation. The author takes responsibility for this note.
+
+The \href{https://github.com/KirtusJ/Millennium-Prize-Problems/tree/6b112443df4433d1e4f45a205c34c5106bd21ae2/yang-mills/papers/spectral-criteria/supplement/S16-partition-ratio}{partition-ratio archive} contains the programs, outputs and failed earlier tests. The sharper $2.236/L$ enclosure uses rational arithmetic. The \href{https://github.com/KirtusJ/Millennium-Prize-Problems/tree/6b112443df4433d1e4f45a205c34c5106bd21ae2/yang-mills/papers/spectral-criteria/supplement/S7-lean}{Lean archive} identifies the scalar statements checked for the earlier certificate. The duality, trace interpretation and spectral counting argument are analytic steps. No independent human peer review is recorded.
+\begin{thebibliography}{9}
+\bibitem{BMK} T.~Banks, R.~Myerson and J.~Kogut, Phase transitions in Abelian lattice gauge theories,
+\href{https://doi.org/10.1016/0550-3213(77)90129-8}{Nucl.\ Phys.\ B \textbf{129}, 493--510 (1977)}.
+\bibitem{GM82} M.~G\"opfert and G.~Mack, Proof of confinement of static quarks in 3-dimensional $\U(1)$ lattice gauge theory for all values of the coupling constant,
+\href{https://bib-pubdb1.desy.de/record/397063/files/8108189.pdf}{Commun.\ Math.\ Phys.\ \textbf{82}, 545--606 (1982)}.
+\bibitem{report} K.~Justus, \href{https://github.com/KirtusJ/Millennium-Prize-Problems/tree/6741180a7bf6b80a7082ac2de2706603cc353aa6/yang-mills/papers/spectral-criteria}{Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang--Mills theory}, extended research report, 29 November 2026, Appendices C and F.
+\end{thebibliography}
+\end{document}
