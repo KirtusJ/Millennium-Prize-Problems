@@ -101,3 +101,7 @@ The rotor objection to a global linear vacuum-Hessian shortcut is valid. The cla
 The [derivative criterion](continuation-review/source-derivative-criterion.md) is an internally checked conditional implication. A bound on the second derivatives and energy of every actual retained-source Poisson solution would give the stated physical-lag energy comparison. The needed volume/refinement-uniform derivative bound is explicitly open.
 
 The [A4 interface review](continuation-review/a4-interface-review.md), pinned at 7ba05d171f6005f27c3c71cff1648addc669b46a, confirms the strict inverse-energy domain, full retained-source quantifier, dense-core extension and distinction between a full energy form and its retained compression. A bounded exact two-dimensional control was recomputed; the larger 164-predicate suite was not rerun. The uniform actual-Wilson source/cost family remains open.
+
+## Gauge-conditioned current continuation
+
+The [new review](gauge-conditioned-current/review.md) covers the completed whole-current conditioning construction, its exact positive nonlocal cost metric, divergence-constrained minimization, semidefinite domains and full-source physical comparison. It records separate same-family challenges of the public proof and its variational domain, plus one bounded run of 77 exact non-Wilson controls. The uniform full-isotropic source budget and continuum obligations remain open. Earlier numerical and proof records are unchanged.

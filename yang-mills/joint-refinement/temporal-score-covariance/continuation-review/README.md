@@ -122,3 +122,7 @@ A separate $\beta B$ estimate is not needed for this sufficient score-only route
 The cycle and column results are G4 constructions at the cited pin; B4's contribution is the scoped review, the physical contraction corollary, the exact cancellation and quantifier audit, and the stated derivative criterion. The proof records distinguish analytic derivations, fresh bounded arithmetic, and shared numerical outputs.
 
 The separate plaquette-family improvements in PR44, the later external Wilson-loop RG material, and its continuum claims are not covered by these PR44 reviews. Source-normalized control on the full isotropic retained class, suitable refinement behavior and continuum identification remain open.
+
+## Subsequent current construction
+
+The [gauge-conditioned current note](../gauge-conditioned-current/README.md) completes the distinct-current construction left open in the original score identities. It conditions the whole current and optimizes its exact cost over divergence-feasible fields, with weak domains and semidefinite limits specified. Its full-P₁ uniform source budget remains open. The derivative criterion above remains sufficient, and the new comparison recovers its coefficient when that stronger hypothesis holds.

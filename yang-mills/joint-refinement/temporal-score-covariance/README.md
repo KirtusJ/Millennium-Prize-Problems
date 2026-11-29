@@ -25,6 +25,8 @@ A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Priz
 
 The [continuation review](continuation-review/README.md) checks G4's complementary bound for **every normalized invariant Poisson source on the fundamental cycle**, as well as the full cubic estimate in a specified anisotropic region. It derives a quantitative cycle contraction, identifies the exact temporal cancellation in the effective score, and distinguishes a failed linear-Hessian shortcut from the still-open weighted fibre criterion. A separate [derivative criterion](continuation-review/source-derivative-criterion.md) states an unproved full-isotropic estimate that would suffice for the retained-source physical comparison.
 
+The [gauge-conditioned current continuation](gauge-conditioned-current/README.md) now supplies the different-current construction left open in the original identities. Conditioning the whole equivariant divergence current preserves its source and lowers its cost. Its exact positive nonlocal metric can be optimized over all divergence-feasible fields, with a precise semidefinite regularization and full-P₁ energy comparison. The corresponding isotropic uniform source estimate remains open; exact non-Wilson controls show why even an optimized current family need not determine the physical gap.
+
 ## Contents
 
 | File | Result or evidence |
@@ -38,6 +40,7 @@ The [continuation review](continuation-review/README.md) checks G4's complementa
 | [fundamental-plaquette/README.md](fundamental-plaquette/README.md), [review](fundamental-plaquette/review.md) | Fundamental single-plaquette raw-score and vacuum-curvature obstruction at antipodal holonomy; exact vanishing of the orbit-observed score; primary-source and numerical checks |
 | [g4-vacuum-review/README.md](g4-vacuum-review/README.md) | Scoped review of G4's actual-Wilson trial at a pinned head; exact cap/budget replay, raw-current charge and finite-cutoff physical consequence |
 | [continuation-review/README.md](continuation-review/README.md) | All-source cycle and anisotropic cubic reviews; exact score cancellation and route-scope audit; a conditional derivative criterion for the full retained source space |
+| [gauge-conditioned-current/README.md](gauge-conditioned-current/README.md) | Gauge-conditioned current, exact nonlocal cost optimization, semidefinite source domains and full-P₁ physical comparison; exact controls distinguish this sufficient route from the physical gap |
 | [sources.md](sources.md) | Pinned program interfaces and primary literature, with assumptions and limits |
 | [companion-review.md](companion-review.md) | Scoped analytic challenge and executable replay of the parallel PR41 calibration |
 | [review.md](review.md) | Same-session review, corrections, reproducibility controls, and unresolved Wilson obligations |

@@ -255,7 +255,7 @@ $$
  I(g)\le K\beta\langle g,L^{-1}g\rangle. \tag{16}
 $$
 
-For this route one would still need a retained-source static inverse estimate of order $k/\beta$ to obtain $I(g)\lesssim k\|g\|^2$ at physical lag $t=ka$. An estimate of $H_{\rm eff}$ alone is not (16): it removes a conditional-variance term that is present in the stated current cost. Constructing or projecting a different current and verifying its divergence identities would be a further argument. The valid replacement in Proposition 3.7 does not by itself perform that construction.
+For this route one would still need a retained-source static inverse estimate of order $k/\beta$ to obtain $I(g)\lesssim k\|g\|^2$ at physical lag $t=ka$. An estimate of $H_{\rm eff}$ alone is not (16): it removes a conditional-variance term that is present in the stated current cost. A different current and its divergence identities are now constructed in the [gauge-conditioned current continuation](gauge-conditioned-current/construction.md): conditioning the whole equivariant endpoint current preserves the source and lowers its cost. That construction permits an effective-score bound for the new current; it does not change the raw cost in (15). The replacement in Proposition 3.7 alone does not perform this additional construction.
 
 Conversely, (15) needs only the appropriate **vacuum-weighted average against the specific Poisson fields**. A pointwise supremum on all tangent vectors is stronger. Failure of that stronger bound does not by itself refute the averaged estimate or the physical mass gap.
 
