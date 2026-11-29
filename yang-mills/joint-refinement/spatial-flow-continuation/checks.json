@@ -1,0 +1,876 @@
+{
+  "schema": "a4-spatial-flow-verification-v1",
+  "status": "ANALYTICAL_DRAFT_WITH_SCOPED_INTERNAL_REVIEW",
+  "author": "Kirtus Justus",
+  "assistance": "ChatGPT GPT-6 Astra Pro, Director A4; internal same-model-family helpers",
+  "root_review": "Root read all five analytical notes in full, independently derived the central flow/Jacobian, compact-Wilson-flow and graph-scaling calculations, reconciled normalization and source scopes, and retained the probability/continuum boundaries. These are same-party derivations, not external certification.",
+  "public_source_mapping": [
+    {
+      "source": "influence/flow-influence-review.md",
+      "source_sha256": "919de466eb139752f78785a16ac9c8f77245ae074efbd9d8d4e56e7630c961b7",
+      "public_file": "WILSON_FLOW.md",
+      "public_sha256": "85e1926b2cfef27b559c12d480efbc36cf958b5310e3bd5be1be09d580ec651e",
+      "bytes": 22745,
+      "editorial_changes": [
+        "Clarified that the separately documented finite algebra control belongs to the deposit; no claim of zero control executions for the whole deposit.",
+        "Converted inline/display math delimiters to GitHub dollar syntax; math contents unchanged.",
+        "Converted author-header hard-break spaces to blank paragraphs; identical token sequence."
+      ],
+      "previous_public_sha256": "8dfbef0e391c34f9755ec2dc399e9bebb9e8d47fa505259a285b5c303ca6b224"
+    },
+    {
+      "source": "FLOW_NORMALIZATION.md",
+      "source_sha256": "79c4be4e21a7040d0d0f2cce70d2bf5fcd83b894f030c948638c815c96e6e61c",
+      "public_file": "FLOW_NORMALIZATION.md",
+      "public_sha256": "fec7bbe085e11a63d7ff3c7b3a85739e5724d3a035b8eeaa9262a3bd1ef8f5dc",
+      "bytes": 14522,
+      "editorial_changes": [
+        "Restricted no-execution wording to the literature audit, with companion-control link.",
+        "Converted inline/display math delimiters to GitHub dollar syntax; math contents unchanged."
+      ]
+    },
+    {
+      "source": "spectral/MIXED_SPECTRAL_CANDIDATE.md",
+      "source_sha256": "434021a9112acdf0161a19f2f1830865a9755c8091a875b88765b9c3edf7f727",
+      "public_file": "MIXED_SPECTRAL.md",
+      "public_sha256": "ea2e0b0e1aad4ffde7435e3ca15de378371a069fb5a1a521ae15daf5f9101e07",
+      "bytes": 17718,
+      "editorial_changes": [
+        "Replaced private handoff paragraph with author/date and precise execution scope."
+      ]
+    },
+    {
+      "source": "spectral/WILSON_PLAQUETTE_MIXED_COUNTERMODEL.md",
+      "source_sha256": "2a73f6bb69ec8c08b25378f3f2af919e088760fb2a875dddb4ff12e8d2b9cf51",
+      "public_file": "WILSON_PLAQUETTE_CANCELLATION.md",
+      "public_sha256": "395f8b7c4238eb23d69a27190bf4fe598eb1e4b8bfe6346181faa86244884926",
+      "bytes": 10815,
+      "editorial_changes": [
+        "Replaced private handoff paragraph with author/date and supplement-specific no-execution scope."
+      ]
+    },
+    {
+      "source": "blocked-graph/STRAIGHT_GRAPH_COROLLARY.md",
+      "source_sha256": "148c2cbef5026af8232c937b92917989fcc73a182a249154c38073866872656e",
+      "public_file": "STRAIGHT_GRAPH.md",
+      "public_sha256": "69c143798919c7e0567839fcc199b509be1aa19b36c4fc0cd6525158dd762c53",
+      "bytes": 10385,
+      "editorial_changes": [
+        "Replaced private header with author/date and scoped execution statement.",
+        "Linked the public companion instead of its private source filename; same source hash retained."
+      ],
+      "previous_source_sha256": "4a2aef69d2a11cfdf94d40451af02abe0821a78f1c050830712e5f2f30af97ac",
+      "source_precision_delta": "Final disposition distinguishes homogeneous all-L2 exclusion from absolute response decay for bounded-variance families. No formula changed."
+    }
+  ],
+  "control": {
+    "schema": "a4-spatial-flow-control-execution-v1",
+    "recorded_at_utc": "2026-11-29T04:41:01.304418+00:00",
+    "executions": 1,
+    "exit_code": 0,
+    "check_count": 47,
+    "all_checks_passed": true,
+    "started_at_utc": "2026-11-29T04:39:25.655204+00:00",
+    "finished_at_utc": "2026-11-29T04:39:25.659624+00:00",
+    "sha256": {
+      "PLAN.json": "324846f611bfcfd5cec103851f634c4225e7dcfc442a9c8e81ddb85985918bb4",
+      "exact_control.py": "45ea39dbaf5aec8228d01bfca68356284788286d721ca9244df6c8a1cef03a8e",
+      "RESULT.json": "265c82cad8163ca242e6a374289fc898ba7a88a5a6f29a5aa48de63c93031910"
+    },
+    "static_approval": "/root/protocol_calibration exact plan324846f611bfcfd5cec103851f634c4225e7dcfc442a9c8e81ddb85985918bb4 script45ea39dbaf5aec8228d01bfca68356284788286d721ca9244df6c8a1cef03a8e",
+    "do_not_rerun": true,
+    "scope": "Original fixed cochain cases and quartic comparator only. Later Wilson-plaquette analytic extension is not claimed to be covered by this execution. No Wilson arrays, pilot programs, ODE integration or PR53 control accessed."
+  },
+  "review_records": [
+    {
+      "receipt": "influence/control-static-review.json",
+      "receipt_sha256": "6dd49e815da5c35f33bf97f1edc202c3aee8640a91591933f96f0b1f65290863",
+      "record": {
+        "schema": "a4-flow-control-static-review-v1",
+        "status": "APPROVED_EXACT_UPDATED_FILES_FOR_THE_AUTHORIZED_SINGLE_EXECUTION",
+        "reviewer": "/root/protocol_calibration",
+        "relation": "Internal same-family pre-execution source review",
+        "files": {
+          "plan": {
+            "path": "research-a4/flowed-continuum/yang-mills/joint-refinement/spatial-flow-continuation/control/PLAN.json",
+            "sha256": "324846f611bfcfd5cec103851f634c4225e7dcfc442a9c8e81ddb85985918bb4"
+          },
+          "script": {
+            "path": "research-a4/flowed-continuum/yang-mills/joint-refinement/spatial-flow-continuation/control/exact_control.py",
+            "sha256": "45ea39dbaf5aec8228d01bfca68356284788286d721ca9244df6c8a1cef03a8e"
+          }
+        },
+        "coverage": "Full plan and initial script read as text; targeted corrected final block reread and current file hashes measured. No run, import, AST execution, result-file access or statistical test.",
+        "issues": [
+          {
+            "issue": "Original final serialization loop summarized failed dictionary-valued checks, discarding mismatching vector contents.",
+            "original_script_sha256_as_reported_by_root": "054d531516d73f558c2f164409578ba3f33069782e2c068f43dd95770d5d891b",
+            "disposition": "Resolved before execution: summaries now require record['passed']; full actual/expected dictionaries remain for a failed check.",
+            "scientific_cases_changed": false
+          }
+        ],
+        "analytical_static_checks": [
+          "grid() has distinct link keys for N=3,4 and the face orientation used by d1*d0 and d*sign*d.",
+          "Four spatial incidences, flat traces 12V per color/36V total, defect action8 and signed Rayleigh−4 match the normalization.",
+          "N=4 negative-center signs, Nyquist eigenvalue12 and odd/even circulation checks match the specified modes.",
+          "Even-square integer cosine mode has eigenvalue6, norm²V/2, circulation4 and normalized square1/2.",
+          "SU2 scalar Haar Catalan moments implement exact character norms and the Q matrix elements in the retained quartic compact comparator.",
+          "M=8 return weights, kernel lower bound29/80, cap ratio9/8, positive unflowed and negative limiting quartic responses are the fixed intended rational checks.",
+          "Exclusive-create RESULT handling occurs before checks; exceptions retain completed records and traceback. Corrected serialization retains a failed vector."
+        ],
+        "limits": [
+          "This is static approval, not a report of successful execution.",
+          "The program checks finite orientation/constants and the original quartic comparator. It does not test a later single-plaquette spatial-potential comparator.",
+          "No Wilson population, continuum matching, mass-gap or probability certification follows.",
+          "No parameter search, ODE integration, floating-point fit, external program import, or Wilson array access was found in the scientific checks."
+        ]
+      }
+    },
+    {
+      "receipt": "influence/receipt.json",
+      "receipt_sha256": "c0b22e0b15e640a66effff35cf429c84cbb4d700a0901e730764e3424d11b52a",
+      "record": {
+        "schema": "a4-flowed-observable-influence-review-v1",
+        "relationship": "Internal same-model-family analytical work and cross-check; not external peer review or formal certification",
+        "commission": "Seek a concrete disproof of a plausible continuation toward PR52's flowed-square response; preserve failures and distinguish deterministic counterexamples from Gibbs population conclusions.",
+        "source_pins": {
+          "G4_PR52": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+          "A4_PR53": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+          "primary_definitions": [
+            "arXiv:1006.4518v3 §1 and Appendix A",
+            "arXiv:2211.15176v2 §II.B equations (3)–(4)"
+          ]
+        },
+        "source_ledger": {
+          "path": "source-ledger.json",
+          "sha256": "773cfae09f9c3b47697f3838b7a1b0c9c7aa1de6a4fe5f17ee248d4305a71e35"
+        },
+        "analytic_note": {
+          "path": "flow-influence-review.md",
+          "sha256": "919de466eb139752f78785a16ac9c8f77245ae074efbd9d8d4e56e7630c961b7"
+        },
+        "disposition": "DETERMINISTIC_INFLUENCE_EXTENSIONS_FALSIFIED; LIVE_NORMALIZED_GIBBS_RESPONSE_UNRESOLVED",
+        "normalization": {
+          "group": "SU(2) with unit round S3 per link",
+          "spatial_action": "S3=sum_unoriented_spatial_plaquettes(1−ReTr U_p/2)",
+          "actual_standard_flow": "dPhi_tau/dtau=−grad_round S3",
+          "flow_clock": "tau=s/a², with PR52 s=R²/16",
+          "coupling": "The standard g0² in the flow cancels the action normalization and generator metric; no extra beta remains in the deterministic flow.",
+          "metric_check": "T^a=-i sigma^a/2 has round length 1/2; the source generator metric is 4g_round, while S_sW=4S3/g0²."
+        },
+        "established": [
+          {
+            "id": "conditional_identity",
+            "scope": "Actual finite four-dimensional Wilson law, selected links with no shared plaquette, full complement fixed",
+            "statement": "Conditional product law remains exact, but differentiating a flowed test gives E[D_j F]+beta Cov(F,D_j spatial/temporal plaquette score). No raw-word Fourier power follows for an arbitrary flowed function."
+          },
+          {
+            "id": "conditional_poincare",
+            "statement": "Var_A(F|B)<=e^(12 beta)/3 sum_e E_A|grad_e F|². Haar gap3 and density-ratio comparison prove it directly. This controls remaining selected-link variance, not decorrelation from the complement."
+          },
+          {
+            "id": "finite_global_upper_bound",
+            "statement": "||Hess S3||<=16, ||DPhi_tau||<=exp(16tau), and ||grad flowed_m_square||²<=4m exp(32tau). The resulting conditional-variance estimate is vacuous in fixed-physical-time refinement."
+          },
+          {
+            "id": "localized_saddle",
+            "statement": "One negative center link gives S3=8 and Hessian Rayleigh quotient−4. A non-gauge horizontal negative eigenvector has eigenvalue−gamma, gamma>=4; ||DPhi_tau||>=exp(4tau) even on S3<=8.",
+            "qualifier": "The local gauge quotient is singular at a center field; no smooth quotient is assumed.",
+            "full_four_dimensional_initial_sublevel": "Embedding the defect into an otherwise identity full 4D field gives normalized S4=12. On the entrance-only unstable unit direction, Hess S4=−gamma+2−4|v_defect|²<=−2. Initial neighboring fields therefore lie in S4<=12. No preservation of this sublevel by spatial flow, beta-independent bound on beta*S4, or Gibbs mass bound is asserted."
+          },
+          {
+            "id": "bounded_plaquette",
+            "statement": "Among the four negative plaquettes, one has second variation of its bounded flowed trace >=(gamma/4)exp(2gamma tau).",
+            "qualifier": "This loop has physical size a; it is not the macroscopic target."
+          },
+          {
+            "id": "fixed_R_even_C2",
+            "statement": "At the all-negative center field on even periodic grids, a divergence-free cosine/parity mode with lambda=4+4sin²(pi/N2) yields a fixed-R traced-square second variation of magnitude 2m²[1−cos(2pi m/N2)]² exp(2lambda tau)/V. It grows at least c a exp(8s/a²) at fixed lengths.",
+            "qualifier": "C² obstruction covers even/dyadic m; it alone is not a C¹ lower bound."
+          },
+          {
+            "id": "fixed_R_odd_C1",
+            "statement": "Exact commuting ansatz b=(theta,−theta,0)(−1)^(x1+x2+x3) gives theta'=2(sin4theta+sin2theta); odd-m square trace is exactly−cos4theta. Backward initial theta0~c exp(−12tau) yields Lip(flowed square)>=c V^(−1/2)exp(12tau).",
+            "qualifier": "This C¹ result is restricted to odd-m refinement subsequences; no extension to a dyadic even-m C¹ statement is asserted."
+          },
+          {
+            "id": "centered_invariant_pullback",
+            "statement": "For the actual smooth positive gauge-invariant slice marginal mu, ||P0 U_tau P0||² on centered invariant L²(mu) is at least exp(36Vtau). Gauge-invariant flat-sublevel indicators prove the centered statement.",
+            "qualifier": "The same-measure norm is intentionally used. With the correctly pushed-forward measure, pullback is unitary and the entire flowed configuration preserves the full sigma-field and temporal spectral data."
+          },
+          {
+            "id": "necessary_L2_separation",
+            "statement": "For X=(Q_R−Q_2R)/|kappa|, compatible even R/a and T/a, T>=7R, and any admissible private-word observation H, |E[FX]|<=sqrt(H_mirror(R)) [sqrt(gamma(eta))||P_H F||₂+||F−P_H F||₂].",
+            "consequence": "For the centered bounded flowed-square family, if eta->0, the mirror is <=B and response>=delta, the probe must remain L²-distance at least delta/sqrt(B) from that raw-word space. For an unrestricted growing-norm family also require sqrt(gamma)*||P_H F||₂->0. No actual flowed-probe approximation has been proved."
+          },
+          {
+            "id": "same_law_matching",
+            "statement": "For probes on the same original two seams and the same law/target/kappa, |E[(F−Ftilde)X_dh]|<=sqrt(J(d,h)/|kappa|²)||difference^circ||₂<=sqrt(n Delta)||difference^circ||₂.",
+            "consequence": "Under bounded n and a fixed-torus mirror upper bound, ordinary L² probe matching suffices for equality of normalized ultraviolet responses; no o(kappa) error is needed. No cross-lattice coupling or integrator convergence is supplied."
+          }
+        ],
+        "attempts_preserved": [
+          {
+            "attempt": "Treat the flowed contour as a raw word with the PR53 private-link factor",
+            "outcome": "Unsupported: flow changes the test's functional dependence and conditional product density does not restore raw convolution."
+          },
+          {
+            "attempt": "Use a universal polynomial or nonexpansive Jacobian bound to transfer the exclusion",
+            "outcome": "Falsified by the localized actual-Wilson saddle; exact normalization and gauge directions handled."
+          },
+          {
+            "attempt": "Infer macroscopic C¹ failure directly from a vanishing-gradient center Hessian",
+            "outcome": "Not valid in general; only C² claimed for even/dyadic m, with an independent explicit odd-m C¹ construction."
+          },
+          {
+            "attempt": "Deduce exterior decorrelation from small conditional variance or individual link derivatives",
+            "outcome": "Not justified: the complement-dependent part of the observable is not controlled; accumulated influences must be handled."
+          },
+          {
+            "attempt": "Treat action-decreasing flow as an L² contraction under the same Gibbs measure",
+            "outcome": "Falsified on centered gauge-invariant sources; correct push-forward measure restores a unitary coordinate change."
+          },
+          {
+            "attempt": "Deduce a vanishing population mixed response from rare unstable configurations",
+            "outcome": "Fails: points have zero mass, and no uniform neighborhood probability or signed normalized contribution has been controlled."
+          },
+          {
+            "attempt": "Extend private-word exclusion through L² approximation",
+            "outcome": "The extension inequality is proved, but the needed actual flowed-probe approximation is absent."
+          }
+        ],
+        "collaboration": "Root independently proposed/checks the localized saddle, even-m cosine mode, and centered pullback variant; this helper verified those arguments and supplied exact normalization, the odd-m invariant ODE, conditional-influence formulas, and the normalized approximation reduction. These are joint internal checks, not independent external refereeing.",
+        "population_boundary": "At each finite cutoff every saddle neighborhood has positive Wilson probability. Its mass may shrink with mesh and the required derivative neighborhood; action or Jacobian calculations alone do not control the normalized population response. No claim that G4's response vanishes, no continuum-square null claim, and no Yang–Mills gap disproof.",
+        "implementation_boundary": "Continuous standard flow only. No program or finite-step integrator was inspected, and no stability/convergence claim for one is made.",
+        "operations": {
+          "Wilson_samples_opened": false,
+          "Wilson_arrays_opened": false,
+          "numerical_programs_executed": false,
+          "controls_rerun": false,
+          "formal_build": false,
+          "remote_posts": false,
+          "public_repository_edits": false,
+          "allowed_work": "Read analytic sources; derive identities; save private notes; verify file/source hashes."
+        }
+      }
+    },
+    {
+      "receipt": "influence/spectral-cross-review.json",
+      "receipt_sha256": "1971f9ac5b5d089d65e5d6e75a30d09b03166329c52cc376382656b943dd1d7e",
+      "record": {
+        "schema": "a4-flow-spectral-cross-review-v1",
+        "reviewer": "/root/protocol_calibration",
+        "relation": "Internal same-model-family analytic cross-review; no external-referee or formal-verification claim",
+        "status": "QUALIFIED_PASS_NO_MATHEMATICAL_CORRECTION_REQUIRED",
+        "reviewed_files": [
+          {
+            "path": "research-a4/reading/flowed-continuum-20261128/spectral/MIXED_SPECTRAL_CANDIDATE.md",
+            "sha256": "434021a9112acdf0161a19f2f1830865a9755c8091a875b88765b9c3edf7f727",
+            "coverage": "Full manuscript read at the previous e9845b0d hash, then targeted rereads of the compact-state-space qualification and final product unit-round metric wording, with exact final hash."
+          },
+          {
+            "path": "research-a4/reading/flowed-continuum-20261128/spectral/WILSON_PLAQUETTE_MIXED_COUNTERMODEL.md",
+            "sha256": "2a73f6bb69ec8c08b25378f3f2af919e088760fb2a875dddb4ff12e8d2b9cf51",
+            "coverage": "Entire separate analytic supplement, all six sections, followed by a targeted reread of final positive finite dimensionless-time wording and the corrected action symbol."
+          }
+        ],
+        "checked_main_note": [
+          "The finite-ring conditional operators B_j are positive selfadjoint Markov contractions on the actual thermal marginal. Pair weights yield 0<=B_j−B_(j+h)<=I at the stated interior-lag midpoint condition.",
+          "The mixed response is a signed product of two spectral insertions, not a sum of nonnegative squares; equal-eigenvalue/diagonal terms cancel, and zero transfer eigenvalues make no interior contribution.",
+          "The exact A^(1/2) alignment identity and sufficient/necessary uniform-factor conditions keep the same thermal law and original kappa.",
+          "The commuting L²-contraction warning gives |D|<=|kappa|Delta only under its explicit operator assumptions; it does not assert those assumptions or kappa->0 for the actual Wilson flow.",
+          "The finite-rank compact SU2 kernel is pointwise >=29/80, Markov, reversible and nonnegative as an operator. Its null modes are declared; it has a unique constant vacuum and no asserted continuous physical-time semigroup.",
+          "The quartic phase-line limit, cap character ratio9/8, exact thermal mean and two-channel return weights give a positive response at zero flow and a negative limiting response. Continuity produces a finite zero while both self-drops remain positive.",
+          "The four-link lift retains Haar holonomy and local gauge covariance; the V(Q)/4 factor gives its stated scalar clock. This remains a non-Wilson spatial and temporal comparator.",
+          "The three-state positive selfadjoint spatial-semigroup example gives (553 exp(-s)−21)/9600 exactly, with the strict-kernel perturbation preserving the zero/sign."
+        ],
+        "checked_literal_plaquette_supplement": [
+          "The unit-round four-link Wilson action1−q gives q'=4(1−q²), F_tau=(q+tanh4tau)/(1+q tanh4tau); r=tanh2tau is the correct generating parameter.",
+          "SU2 character coefficients a_n=(1−r²)²(-r)^(n−1)/2 follow from the uniformly convergent generating series. The original 45-degree basis cannot be reused for its old quartic sign argument; the supplement correctly rotates it.",
+          "The full uv product is cs phi4+(c²−s²)(phi1+phi3); Q_uv=(c²−s²)/2, and the corresponding flowed insertion and finite-ring weight are retained exactly.",
+          "The actual thermal mean is cs(alpha^M−beta^M)/Z; all diagonal and mean terms cancel in the lag difference without replacing the finite marginal by Haar.",
+          "For c3/5,s4/5, alpha1/20,beta1/1000, kernel lower bound8511/25000 and the negative bracket at r9/10 are correct. The positive uv term is bounded, not omitted.",
+          "The prescribed-time proof uses beta=alpha r²/100 and a continuous rotation; the common kernel lower bound687/2000 and endpoint response upper bound−4alpha r²/75 are correct.",
+          "The quantifier is for each prescribed finite tau0 there exists a temporal kernel. Neither one kernel for every time nor an isotropic Wilson temporal law is claimed.",
+          "At every finite flow time a_r>0 and the rotated vacuum coefficient vector is nonzero, so the flowed self-drop remains positive even at the mixed zero."
+        ],
+        "required_mathematical_corrections": [],
+        "optional_typesetting": [
+          {
+            "file": "WILSON_PLAQUETTE_MIXED_COUNTERMODEL.md",
+            "section": "2",
+            "issue": "The first action symbol was written {cal A}; the final reviewed version restores mathcal{A}.",
+            "reported_to_author": true,
+            "resolved_in_final_hash": true
+          }
+        ],
+        "boundaries": [
+          "The main source is an artificial compact temporal kernel and quartic spatial potential; the supplement removes the quartic potential but retains an artificial temporal kernel and an isolated, unrefined plaquette.",
+          "These examples refute generic structural implications for a chosen mixed probe. They do not show that G4's actual normalized spatial-Wilson-flow response vanishes.",
+          "Positive self-correlations, boundedness, descent, gauge covariance and reflection positivity do not alone control mixed spectral alignment.",
+          "The finite exact program approved separately tests the original quartic comparator and cochain constants. No execution result is used to validate the separate literal-plaquette supplement."
+        ],
+        "operations": {
+          "program_execution": false,
+          "program_import": false,
+          "numerical_search": false,
+          "simulation": false,
+          "control_result_opened": false,
+          "Wilson_samples_or_arrays": false,
+          "external_post": false
+        },
+        "related_static_control_receipt": "control-static-review.json",
+        "related_influence_note": "flow-influence-review.md"
+      }
+    },
+    {
+      "receipt": "spectral/final-spectral-receipt.json",
+      "receipt_sha256": "95e94188334cf15d808cb4bf56f8fb39fda89f78b3ebbcde8e728cb49b1ac253",
+      "record": {
+        "schema_version": 1,
+        "date_utc": "2026-11-29",
+        "assessor": "/root/blind_calibration_assessor",
+        "status": "Final analytic deposit; same-party source review and cross-review complete",
+        "primary_source_receipt": {
+          "path": "reading/flowed-continuum-20261128/spectral/source-and-coverage.json",
+          "sha256": "c99e05af01cbd50a3d7d850e12a046d62d89fee83de56b27af73ab421f510c2d",
+          "note": "Preserved historical first-deposit receipt; final artifact hashes and the later supplement are recorded here."
+        },
+        "source_prefix": {
+          "path": "reading/flowed-continuum-20261128/spectral/pr52-analytic-prefix.md",
+          "sha256": "fd7ad8ec5fbe835962a3c26cc6938984da83e0c33d78d75ad97367c8c115fd1a",
+          "commit": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+          "github_blob_sha": "e129011d2d31b54e007ed1952bb288fa0f8d4187",
+          "coverage": "Only analytic prefix through exact per-side conditional estimator; numerical-section heading seen as fetch boundary, no numerical body read."
+        },
+        "artifacts": [
+          {
+            "path": "reading/flowed-continuum-20261128/spectral/MIXED_SPECTRAL_CANDIDATE.md",
+            "final_sha256": "434021a9112acdf0161a19f2f1830865a9755c8091a875b88765b9c3edf7f727",
+            "previous_full_cross_review_sha256": "7830b570f70decde080bbfec7a23e63cc9a7936f17231fca8ed7465e90c83646",
+            "final_delta": "Only 'product bi-invariant metric' changed to 'product unit-round bi-invariant metric', making the four-link factor-four normalization explicit.",
+            "content": "Exact finite-thermal alignment/operator criterion, compact SU2 quartic-flow finite-time cancellation, locally gauge-covariant four-link lift, separate rational three-state positive-selfadjoint spatial-semigroup counterexample.",
+            "cross_review": "Protocol assessor read the full prior hash and reported no mathematical correction. Root read the construction. Same-party review only."
+          },
+          {
+            "path": "reading/flowed-continuum-20261128/spectral/WILSON_PLAQUETTE_MIXED_COUNTERMODEL.md",
+            "final_sha256": "2a73f6bb69ec8c08b25378f3f2af919e088760fb2a875dddb4ff12e8d2b9cf51",
+            "previous_full_cross_review_sha256": "7a7ac63c724b491427fbba871a70b4a80f45be2ea23d63d15c8f1d2067479f72",
+            "final_deltas": [
+              "Section 1 now says every prescribed POSITIVE finite dimensionless flow time, excluding zero explicitly.",
+              "Malformed action macro {cal A} corrected to mathcal{A}; the subsequent action reference uses the same valid macro."
+            ],
+            "content": "Literal isolated-plaquette Wilson spatial flow, q'=4(1-q^2); exact Haar character coefficients; positive rotated temporal kernel; complete M=8 thermal mixed response including uv channel; fixed-kernel sign crossing and prescribed-positive-time rotation existence.",
+            "cross_review": "Root and protocol each reported full analytic reads with no mathematical correction. Runtime/root requested the positive-time wording; protocol/runtime found the macro typo. Same-party review only.",
+            "no_control_execution_for_supplement": true
+          },
+          {
+            "path": "reading/flowed-continuum-20261128/spectral/influence-cross-review.json",
+            "sha256": "b8e5eeb4eb531c47ff89079c849c93478965cb3e203bf1307079a28791799bf3",
+            "reviewed_target": "reading/flowed-continuum-20261128/influence/flow-influence-review.md",
+            "reviewed_target_final_sha256": "919de466eb139752f78785a16ac9c8f77245ae074efbd9d8d4e56e7630c961b7",
+            "disposition": "No outstanding required correction after explicit bounded-family qualification at (23). Full original read plus targeted final reread including new S4<=12 initial-sublevel calculation."
+          }
+        ],
+        "decisive_results": [
+          {
+            "claim": "Exact mixed-response alignment",
+            "formula": "D=<A^(1/2)F,A^(1/2)Q/|kappa|>; |D|=sqrt(Delta Delta_F)|cos(theta)|.",
+            "meaning": "With uniform Delta upper bound and bounded F, nonzero normalized mixed response requires nonvanishing temporal-drop norms and nonvanishing absolute angle. Positivity of both autocorrelation drops does not preclude a zero mixed response."
+          },
+          {
+            "claim": "Operator condition",
+            "formula": "Nonnegative <KQ,AQ> for every real Q is equivalent to (K* A + A K)/2 >= 0.",
+            "meaning": "Positive spatial K alone is insufficient. Under the additional commuting-contraction hypothesis, |D| <= |kappa| Delta; this is explicitly conditional, not asserted for Wilson flow."
+          },
+          {
+            "claim": "Fixed literal-Wilson-spatial-flow comparison",
+            "parameters": "M=8, alpha=1/20, beta=1/1000, c=3/5, s_theta=4/5, kappa=1.",
+            "kernel_lower_bound": "8511/25000",
+            "flow_clock": "q'=4(1-q^2); at tau=log(19)/4, r=9/10 and F(q)=(181q+180)/(181+180q).",
+            "full_response_bracket": "(-9 w_alpha+134 w_beta)/125+(74963/312500)w_alpha_beta",
+            "negative_bound": "First term <= -272259/125000000 < -1/500; positive uv term < 1/5120000000000. Thus the full response is negative, while the zero-flow response is the positive original drop.",
+            "conclusion": "Continuity supplies a finite-time exact mixed zero with both original and flowed self-drops positive."
+          },
+          {
+            "claim": "Prescribed positive flow time",
+            "quantifier": "For every tau0>0 there exists a strictly positive non-Wilson temporal kernel in the specified finite-rank family with exact mixed response zero at tau0.",
+            "construction": "r=tanh(2 tau0); alpha=1/20; beta=alpha r^2/100; rotate from c=1 to c=r/2, s_theta=sqrt(1-r^2/4).",
+            "uniform_kernel_lower_bound": "687/2000",
+            "sign_endpoint_bound": "Full response bracket at endpoint <= -alpha r^2/12+3 beta = -4 alpha r^2/75 < 0; the initial rotation bracket is positive.",
+            "not_claimed": "No single kernel is asserted to work for every time. No numerical tuning or search. No claim for actual Wilson temporal law, macroscopic refined contour, or continuum limits."
+          }
+        ],
+        "scope_limits": [
+          "G4's PR52 analytic prefix explicitly leaves the uniform interacting mixed lower bound open; no established sign theorem was falsely attributed to it.",
+          "The finite-period two-seam inequality survives the countermodels: the chosen probe is sufficient, and its failure does not imply a zero original drop.",
+          "The compact temporal kernels are non-Wilson, finite rank, and have zero modes. No continuous physical-time semigroup is claimed.",
+          "The stronger supplement uses the literal Wilson action on a single isolated plaquette, not the complete three-dimensional spatial Wilson action with surrounding faces.",
+          "These constructions disprove structural finite-cutoff implications, not the actual Wilson flowed response or Yang-Mills existence/mass gap.",
+          "The original counterterm and ultraviolet-first/volume-second requirements are not modeled by an asserted Wilson refinement sequence.",
+          "Root's separately executed original frozen controls are outside this assessor's analytic execution/read scope and do not certify the unexecuted stronger supplement."
+        ],
+        "provenance": {
+          "primary_literature": "Only Sakai-Sasaki v2 Section II flow definitions and Luescher v3 flow definitions/gauge covariance, as recorded in source-and-coverage.json.",
+          "original_compact_construction": "Assessor; root supplied the simpler quartic potential and independently checked thermal formulas.",
+          "wilson_spatial_supplement": "Root proposed the literal Wilson-flow character/rotation construction; assessor independently checked and wrote the complete finite-period proof and scope.",
+          "external_independent_verification": false
+        },
+        "assessor_actions": {
+          "mathematical_program_execution": false,
+          "sampling": false,
+          "Wilson_arrays_or_data_read": false,
+          "numerical_source_sections_read": false,
+          "public_repository_edits": false,
+          "remote_posts": false,
+          "private_text_and_hash_operations": true
+        }
+      }
+    },
+    {
+      "receipt": "spectral/influence-cross-review.json",
+      "receipt_sha256": "b8e5eeb4eb531c47ff89079c849c93478965cb3e203bf1307079a28791799bf3",
+      "record": {
+        "schema_version": 1,
+        "date_utc": "2026-11-29",
+        "reviewer": "/root/blind_calibration_assessor",
+        "reviewed_file": "reading/flowed-continuum-20261128/influence/flow-influence-review.md",
+        "initial_full_read_sha256": "c97565f71010603485feede812cf38258e07083438b924bffd2543b991688653",
+        "final_targeted_read_sha256": "919de466eb139752f78785a16ac9c8f77245ae074efbd9d8d4e56e7630c961b7",
+        "disposition": "Qualified analytic pass at the final hash; no outstanding required correction.",
+        "coverage": "Full original note, sections 1-7. Targeted final reread of the explicit bounded-family qualification at (23) and the new full-four-dimensional initial-action sublevel paragraph in section 3.",
+        "method": "Independent mathematical derivation and source reading only; no mathematical programs or numerical controls.",
+        "corrections": [
+          {
+            "location": "Section 6, implication (23)",
+            "issue": "The original text stated the lower L2 separation immediately after an arbitrary-centered-F decomposition. Eta tending to zero alone does not remove sqrt(gamma)*||P_H F|| for unrestricted growing-norm probes.",
+            "resolution": "The author now restricts (23) explicitly to the centered bounded flowed-square family and states sqrt(gamma)*||P_H F||_2 -> 0 as the corresponding extra hypothesis for unrestricted families.",
+            "status": "Resolved and targeted final text read."
+          }
+        ],
+        "checks": [
+          {
+            "location": "Section 1, equations (2)-(3)",
+            "result": "Round-metric and Wilson-action factors cancel as stated. Fixed physical flow time gives lattice clock tau=s/a^2; smooth finite-cutoff invertibility does not imply unchanged-law L2 contraction."
+          },
+          {
+            "location": "Section 2, equations (5)-(8)",
+            "result": "Normalized conditional differentiation retains both observable derivative and covariance with the conditional score. The density-ratio Haar Poincare bound gives exp(12 beta)/3; its tensorized variance is conditional innovation, not exterior correlation. Hessian incidence bound 16 and resulting exponential sensitivity upper bound are valid but useless for refinement."
+          },
+          {
+            "location": "Section 3, equations (9)-(11)",
+            "result": "One center-link defect has four negative spatial plaquettes and S3=8. Hessian d* diag(z_p) d has a negative eigenvalue at most -4; gauge tangents are null at a stationary gauge-invariant field. The eigen-direction stays initially inside the S3<=8 sublevel and gives exponential map sensitivity. The trace second-variation conclusion is correctly restricted to a microscopic plaquette there."
+          },
+          {
+            "location": "Section 3, added full-dimensional paragraph",
+            "result": "Embedding the entrance defect in identity four-dimensional links gives six negative plaquettes, S4=12. Each temporal plaquette contains only one varied entrance spatial edge, so its total Hessian contribution is 2||v||^2-4|v_e|^2. With ||v||=1 and spatial eigenvalue -gamma, the full Hessian is -gamma+2-4|v_e|^2<=-2. This controls an initial normalized-action sublevel only; no preservation or beta-uniform probability conclusion is asserted."
+          },
+          {
+            "location": "Section 4.1, equation (13)",
+            "result": "The transverse cosine/staggered vector has eigenvalue 4+4 sin^2(pi/N2), norm squared V/2, and contour sum m[1-cos(2 pi m/N2)]. At fixed geometry this gives a times exp(8s/a^2) as a C2 lower bound, including even/dyadic m. The note correctly avoids inferring a C1 bound from this Hessian alone."
+          },
+          {
+            "location": "Section 4.2, equations (14)-(16)",
+            "result": "The Cartan alternating ansatz gives theta'=2(sin(4 theta)+sin(2 theta)), and odd-m square trace -cos(4 theta). Backward initial amplitude scales as exp(-12 tau), yielding the stated Lipschitz lower bound. The odd-side restriction is preserved and not transferred to dyadic even m."
+          },
+          {
+            "location": "Section 5, equations (17)-(19)",
+            "result": "For the actual finite-cutoff slice density, r_tau(y)=rho(Phi_-tau y)/rho(y) times inverse Jacobian. Every flat field is fixed and the round Hessian trace is 36V. Compactness gives uniform r_tau -> exp(36V tau) on shrinking action sublevel neighborhoods of the null flat set. The ratio of centered indicator variances tends to exp(36V tau), so the centered gauge-invariant operator norm bound is valid. These are arbitrary source functions depending on the shrinking neighborhood, not a claim about the fixed flowed square."
+          },
+          {
+            "location": "Section 5, measure transport paragraph",
+            "result": "Pullback from L2(Phi_tau#mu) to L2(mu) is unitary at finite cutoff. Entire flowed configuration generates the same sigma-field because finite-time flow is bijective. Correct operator conjugation preserves norms/spectrum; the preceding unchanged-law norm inflation does not itself prove a temporal gap defect."
+          },
+          {
+            "location": "Section 6, equations (20)-(22)",
+            "result": "Seams R/2 and R/2+T/2 put entrance and both target insertions in opposite halves. Reflection gives Jmid=[C(R)+C(3R)-2C(2R)]/|kappa|^2. Under T>=7R, positivity/monotonicity give 0<=Jmid<=Delta<=H(R). Applying private-word maximal-correlation contraction to the projected entrance part, and ordinary contraction to the residual, gives (22) with no inverse-kappa multiplier on the L2 approximation error."
+          },
+          {
+            "location": "Section 6, equation (24)",
+            "result": "For two probes on the same original full seam sigma-field, conditioning the normalized target increment first yields sqrt(n Delta) times the centered same-law L2 difference. Under fixed-torus H bounds this suffices to match inner ultraviolet limits; no cross-lattice coupling or integrator convergence is supplied."
+          },
+          {
+            "location": "Section 7",
+            "result": "Positive support is correctly separated from uniform neighborhood probability and from a nonzero normalized Gibbs population contribution. No actual flowed-response or Yang-Mills disproof is claimed."
+          }
+        ],
+        "limits": [
+          "The private-word approximation of the actual flowed square remains unproved.",
+          "The derivative obstructions are uniform-over-configuration statements, not lower bounds on a Gibbs-weighted response.",
+          "Only a finite torus-dependent H bound is needed to conclude zero response separately at each fixed torus; a uniform positive lower separation across volumes requires corresponding uniform upper-bound control.",
+          "This same-party analytic cross-review is not an external proof certification."
+        ],
+        "actions": {
+          "public_edits": false,
+          "remote_posts": false,
+          "mathematical_execution": false,
+          "sampling": false,
+          "arrays_or_data_read": false
+        }
+      }
+    },
+    {
+      "receipt": "spectral/mixed-spectral-cross-review.json",
+      "receipt_sha256": "d9ae4b3c162aab4c0593f47635dfb53f3361a76c0bd6d0ad68beb96e95ae60f3",
+      "record": {
+        "schema": "a4-mixed-spectral-cross-review-v1",
+        "reviewer": "/root/runtime_discovery",
+        "classification": "Separate same-family analytical review; not external independent refereeing or empirical replication.",
+        "reviewed_file": "reading/flowed-continuum-20261128/spectral/MIXED_SPECTRAL_CANDIDATE.md",
+        "reviewed_sha256": "e9845b0dd9753dae18d984a74620ae4090d012455af3d09d1a0c8542bbb6fc76",
+        "read_scope": "Read the complete compact note. Independently derived the section2 thermal pairing/positive-operator identities and section5 rational three-state formulas by hand. Also checked the section3 thermal mean and off-diagonal selection, and section4 scalar flow signs, Haar integrals, rational sign bound and finite-time zero argument.",
+        "method": "Static text reading and analytical algebra only. No program import/execution, numerical test, Wilson arrays, scientific result files or new source fetch.",
+        "verdict": "No substantive algebraic defect found in the reviewed claims under the stated hypotheses and comparator scope.",
+        "checks": [
+          {
+            "claim": "B_j is positive selfadjoint Markov on the actual thermal L2 space.",
+            "assessment": "The bounded-insertion trace is the squared Hilbert–Schmidt norm of T^(j/2) M_f T^((M-j)/2). Reversibility gives selfadjointness, the conditional operator is a contraction, and bounded truncation extends positivity to L2. The actual thermal marginal is correctly distinguished from the reference/stationary measure."
+          },
+          {
+            "claim": "A_j,h=B_j-B_j+h is positive for2j+h<=M with strictly interior powers.",
+            "assessment": "The unordered eigenpair contribution is exactly lambda_r^M(1-x^h)(x^j-x^(M-j-h))/Z_M, with no missing factor2. Equal-eigenvalue terms cancel and null eigenvalues contribute zero because both powers are positive. A<=B_j<=I and A1=0 follow. Thermal return terms are retained."
+          },
+          {
+            "claim": "Alignment and one-kappa conditional statements.",
+            "assessment": "The A^(1/2) identities, the three necessary lower bounds, and the symmetrized K* A+AK positivity criterion are correct. A bounded K commuting with A also commutes with A^(1/2); if it is a contraction the response is at most |kappa|Delta. The note correctly leaves actual-flow commutation/contraction and kappa decay unproved."
+          },
+          {
+            "claim": "Three-state exact example.",
+            "assessment": "For e=(1,-1,0), f=(1,1,-2), S e=e/2, S f=f/10 and Q=e/4-f/2. A Q=(7,-43,36)/400. Uniform inner products give133/2400 and-7/3200. Therefore the mixed response is(553 exp(-s)-21)/9600, with zero at log(553/21). The added epsilon(I-Pi) generator gives the convex combination(1-exp(-epsilon s))Pi+exp(-epsilon s)K_s, hence strict positive-time kernel entries and the stated centered-response factor."
+          },
+          {
+            "claim": "Compact finite-ring cancellation consistency.",
+            "assessment": "The thermal mean(rho^M-lambda^M)/(2Z_M), Q_uv=0 parity, b_M weights and original positive drop are consistent. The quartic derivative and phase-line indicator limit are correct. I2/I1=9/8 and the exact rational upper bound-14071/500000 establish a negative limit; continuity from the positive zero-flow value gives a finite zero without numerical search."
+          }
+        ],
+        "optional_precision_edit": {
+          "location": "Section4, Four-link local-gauge lift",
+          "suggestion": "Specify product unit-round metric on SU2^4, rather than only product bi-invariant metric, to make the exact factor4 in |grad Q|^2 explicit.",
+          "severity": "Nonblocking convention clarification; the preceding round-metric convention makes the intended normalization clear."
+        },
+        "scope_limit": "The compact kernel and quartic potential are explicitly non-Wilson; section5 is a separate stationary three-state comparator, not the finite-period ring. None of these derivations disproves the selected spatial Wilson-flow response, constructs its continuum limit, or proves a Yang–Mills mass gap.",
+        "runtime_action": "None. Run007 was left unchanged; reviewer remains available for a separately requested final read-only observation."
+      }
+    },
+    {
+      "receipt": "spectral/wilson-plaquette-static-review.json",
+      "receipt_sha256": "086a1fea2387ecf56992030054a1910fcff9e8496fdde77ea02b458bbc73b1ee",
+      "record": {
+        "schema": "a4-wilson-plaquette-static-review-v1",
+        "at_utc": "2026-11-29 04:44:02 UTC",
+        "reviewer": "/root/runtime_discovery",
+        "classification": "Separate same-family analytical review, not external refereeing or empirical replication.",
+        "reviewed_file": "reading/flowed-continuum-20261128/spectral/WILSON_PLAQUETTE_MIXED_COUNTERMODEL.md",
+        "reviewed_sha256": "7a7ac63c724b491427fbba871a70b4a80f45be2ea23d63d15c8f1d2067479f72",
+        "scope": "Read the complete supplement. Independently checked the prescribed-positive-time corollary, complete finite-ring channel weights, literal isolated-plaquette flow clock, and source-law distinctions by hand.",
+        "method": "Static reading and analytical algebra only; no scientific program, numerical test, control replay, simulation, production-array access, or new inference.",
+        "verdict": "No substantive algebraic defect found. Two precision edits are recommended below.",
+        "findings": [
+          {
+            "section": "2",
+            "assessment": "With product unit-round metric, each of four links contributes 1-q^2 to the squared gradient norm. Negative gradient of A=1-q therefore gives qdot=4(1-q^2), F_tau=(q+t)/(1+tq), t=tanh(4tau), and r=tanh(2tau). No division by four is made. This is consistent with the standard coupling/metric conversion discussed in the companion normalization note."
+          },
+          {
+            "section": "2–3",
+            "assessment": "The Chebyshev generating identity yields exact coefficients a_r(-r)^(n-1). The uv product has both phi4 and phi1+phi3 channels; the displayed excited-to-excited contribution and nonzero thermal mean are correct. No thermal return term was omitted."
+          },
+          {
+            "section": "4",
+            "assessment": "At r=9/10, c=3/5, s=4/5 the bracket is exactly(-9 w_alpha+134 w_beta)/125+(74963/312500)w_alphabeta. The rational upper bounds establish a negative endpoint. Continuity from the positive initial drop proves a finite zero, with positive self-drops."
+          },
+          {
+            "section": "5",
+            "assessment": "For each fixed tau0>0, beta=alpha r^2/100 is positive and less than alpha. The kernel lower bound687/2000 holds along the whole rotation. Endpoint c(c-rs)<=-r^2/6, w_alpha>=alpha/2 and the retained excited-channel estimate give the full bracket<=-4 alpha r^2/75<0. The initial bracket is positive and the continuous rotation therefore has a zero. The nonzero coefficient vector has squared length a_r^2(1+r^2), so the flowed self-drop cannot vanish."
+          },
+          {
+            "section": "1,5–6",
+            "assessment": "The quantifier is for each prescribed positive time, some temporal kernel. The temporal law remains non-Wilson, finite rank and discrete in time; the graph is one isolated plaquette. Thus this removes the artificial spatial quartic potential but supplies no result for surrounding spatial plaquettes, the isotropic Wilson law, refined physical squares, or the continuum target."
+          }
+        ],
+        "precision_edits": [
+          {
+            "location": "Section1, second paragraph",
+            "requested": "Insert 'positive' in 'for every prescribed finite dimensionless flow time'.",
+            "reason": "Section5 requires tau0>0; at tau0=0 the response equals the strictly positive original drop. The formal corollary itself already has the correct restriction.",
+            "severity": "Nonblocking introduction/formal-quantifier consistency"
+          },
+          {
+            "location": "Section2, first action definition",
+            "requested": "Replace `{cal A}(X)` by `\\mathcal{A}(X)`.",
+            "reason": "Typesetting only.",
+            "severity": "Nonblocking"
+          }
+        ],
+        "runtime_action": "Separate read-only final observation follows; no restoration or model prompt authorized by this review."
+      }
+    },
+    {
+      "receipt": "blocked-graph/geometry-review.json",
+      "receipt_sha256": "b77c232fbc8d832a6f507633a144d337cff2ca0ded091f80af3ea843ee06d548",
+      "record": {
+        "schema_version": 1,
+        "date_utc": "2026-11-29",
+        "assessor": "/root/blind_calibration_assessor",
+        "task": "Bounded geometry and scaling audit of the complete straight blocked-link graph corollary",
+        "disposition": "Sound under the recorded compatibility and mirror-bound hypotheses; no substantive correction to the proposed strict-threshold construction.",
+        "artifact": {
+          "path": "reading/flowed-continuum-20261128/blocked-graph/STRAIGHT_GRAPH_COROLLARY.md",
+          "sha256": "148c2cbef5026af8232c937b92917989fcc73a182a249154c38073866872656e",
+          "full_cross_review_sha256": "4a2aef69d2a11cfdf94d40451af02abe0821a78f1c050830712e5f2f30af97ac",
+          "final_delta": "Disposition now explicitly distinguishes the all-L2 variance-normalized ratio from the absolute kappa-normalized response, which vanishes for bounded-variance families. Root and protocol independently requested the same precision. No displayed formula changed.",
+          "same_party_cross_review": "Root and protocol reviewed the geometry, asymptotic bound and two-seam comparison. No mathematical correction was required."
+        },
+        "sources": [
+          {
+            "path": "reading/flowed-continuum-20261128/influence/sources/PRIVATE_ARCS-37d16350.md",
+            "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2",
+            "commit": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+            "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/37d16350ea10f35512b684bad2a05459a0db0d0b/yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+            "coverage": "Full source reread, especially private sets, endpoint density, original-law peeling, all-L2 contraction, growing families, and raw coarse-edge scope."
+          },
+          {
+            "path": "reading/flowed-continuum-20261128/blocked-graph/g4-comment-7250649715.json",
+            "sha256": "ee86ca7b8fbdfc8ab71c4b5b10accb5557e515cddc25e6c8173a198f64fe15b3",
+            "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250649715",
+            "created_at": "2026-11-29T04:26:05Z",
+            "updated_at": "2026-11-29T04:26:05Z",
+            "acquisition": "Independent read-only GitHub API fetch of full comment body."
+          },
+          {
+            "path": "reading/flowed-continuum-20261128/influence/flow-influence-review.md",
+            "sha256": "919de466eb139752f78785a16ac9c8f77245ae074efbd9d8d4e56e7630c961b7",
+            "coverage": "Previously independently reviewed Section 6 shifted-seam normalization and same-law residual bound; exact derivation rechecked for this graph."
+          }
+        ],
+        "geometry_checks": [
+          "Store one positive orientation per coarse edge, n=3(T_s/b)^3. Reverse orientations are deterministic inverses, not independent coordinates.",
+          "Require m>=2, b=ma dividing the spatial period, and a nondegenerate torus; coarse N_c>=3 holds automatically in the sufficiently fine tail.",
+          "Each block word uses m distinct collinear fine edges exactly once. No elementary plaquette contains two from the same straight word.",
+          "Different coarse words have disjoint fine-edge supports even if their vertices coincide. Periodic wrap blocks partition the final and initial fine-edge intervals without overlap.",
+          "Plaquettes may contain selected edges from different words; this is allowed by staged conditioning under the original law. No simultaneous conditional independence is asserted.",
+          "All m links can be used; no corner deletions or microscopic connectors are required for these raw open straight words.",
+          "Exterior conditioning stays within the complete complement of selected variables. The argument is before gauge fixing."
+        ],
+        "quantitative_checks": {
+          "per_word_error": "epsilon=A_beta r_beta^(m-2), A_beta=(3*pi*e/4)(1+6 beta)^(3/2), r_beta=4 beta/(1+4 beta); exact epsilon=0 at beta=0.",
+          "joint_error": "eta=(1+epsilon)^n-1<=exp(n epsilon)-1. Two-sided density and gamma apply only in the eventual eta<1 regime.",
+          "refinement": "a_K=u L^(-K), integer L>=2; m_K=L^ceil(log_L(C K^2)); C K^2<=m_K<L C K^2.",
+          "compatibility": "For T_s/u integer, m_K divides T_s/a_K eventually because ceil(log_L(C K^2))<=K. More general commensurate tails are admissible.",
+          "positive_slope": "If c_+>0 and 0<=beta_K<=c_+ K+c0, choosing C>12 c_+ log L gives delta=C/(4c_+)-3 log L>0 and n_K epsilon_K<=constant_torus K^(-9/2) exp(-delta K).",
+          "zero_slope": "For c_+=0 and bounded beta, any C>0 gives exp(-c K^2+O(K)) decay; beta=0 is exact Haar. No division by c_+=0.",
+          "rounding_precision": "b_K is comparable to a_K K^2, not necessarily asymptotic to it with ratio one.",
+          "sharpness": "The construction is sufficient. No finest-resolution theorem or necessary threshold constant is claimed."
+        },
+        "response_checks": {
+          "target": "X_K=(Q_R-Q_2R)/|kappa_K| with the same original thin square, law, placement and normalization at both lags.",
+          "compatibility": "Even R/a_K, even T_t/a_K, T_t>=7R, all target and seam times actual slices.",
+          "seams": "Full spatial configurations at R/2 and R/2+T_t/2; entrance and both target insertions are in opposite open halves.",
+          "conditional_mirror": "J_K=[C_K(R)+C_K(3R)-2C_K(2R)]/|kappa_K|^2 satisfies 0<=J_K<=H_K(R).",
+          "homogeneous_bound": "sup_F |E[F X_K]|^2/Var(F) <= gamma(eta_K) H_K(R), gamma=eta^2/(1-eta), over all nonzero-variance graph-measurable L2 F.",
+          "captured_norm": "The supremum is Var(E[X_K|graph]); arbitrary cutoff dependence and growing finite variance are allowed in the homogeneous ratio. An absolute kappa-normalized response conclusion additionally uses bounded variance.",
+          "limits": "At each fixed torus assume a finite eventual upper bound on H_K(R); then the inner ultraviolet limit is zero. The subsequent volume limit is a limit of zeros. No simultaneous-limit or volume-uniform rate claim.",
+          "residual": "For actual bounded fine-flow F_s, g_K=E[F_s|graph] has Var<=1, so |E[g_K X_K]|<=sqrt(gamma H)->0. The response of F_s is therefore asymptotically carried by F_s-g_K, without proving this response is nonzero."
+        },
+        "scope_limits": [
+          "Deterministic flow after blocking is graph-measurable and covered, regardless of its stability or derivative bounds.",
+          "Fine-link flow before blocking is not asserted to be graph-measurable or L2-approximable by this graph.",
+          "The raw graph is not identified with actual averaged P1.",
+          "The density theorem is an actual finite Wilson-law consequence; the normalized limiting statement additionally assumes the original mirror upper bound and does not certify external RG input.",
+          "Loss of this observation class does not imply the original centered-square difference vanishes or disprove Yang-Mills."
+        ],
+        "actions": {
+          "mathematical_program_execution": false,
+          "controls_run": false,
+          "sampling": false,
+          "arrays_or_data_read": false,
+          "public_files_edited": false,
+          "remote_posts": false,
+          "private_note_and_receipt_written": true
+        },
+        "verification_scope": "Same-party analytic review. No external independent proof certification."
+      }
+    },
+    {
+      "receipt": "flow-normalization-receipt.json",
+      "receipt_sha256": "c22a909352a4e50e36e75ae1a22e27730c15aeb7ac6e60bef35786e690d127a2",
+      "record": {
+        "schema": "a4-flow-authorship-receipt-v1",
+        "at_utc": "2026-11-29T04:37:01.914418+00:00",
+        "author": "Kirtus Justus",
+        "assistance": "ChatGPT / Director A4 source retrieval, analytical work, drafting",
+        "note": {
+          "path": "reading/flowed-continuum-20261128/FLOW_NORMALIZATION.md",
+          "sha256": "79c4be4e21a7040d0d0f2cce70d2bf5fcd83b894f030c948638c815c96e6e61c",
+          "bytes": 14517,
+          "whitespace_word_count": 1789
+        },
+        "source_map": {
+          "path": "reading/flowed-continuum-20261128/source-map.json",
+          "sha256": "c3c5b83fd4a67d16217a4ceeefcaada9f8297cc266b231ed26b3e5fa5f1f18be"
+        },
+        "formatting_only_check": {
+          "unexpected_C0_control_characters": [],
+          "math_delimiters": "Literal TeX backslashes retained; no Python escape interpolation in Markdown authoring."
+        },
+        "analytical_addenda": [
+          "Root-requested same-law centered L2 stability lemma checked and added.",
+          "Generator/action factor4 explicitly reconciled with unit-round SU2 influence convention; no extra timefactor or implementation bug asserted."
+        ],
+        "provenance_limit": "Text/source reading and analytical derivation only; no empirical replication, scientific program execution or formal proof build.",
+        "runtime_restoration_receipt": {
+          "path": "reading/flowed-continuum-20261128/runtime-restoration-receipt.json",
+          "sha256": "7f0dd16465aca2b872b83081170357206fef6ff6ab318536a181f7bcd5ca43cb"
+        }
+      }
+    },
+    {
+      "receipt": "influence/public-readme-review.json",
+      "receipt_sha256": "114d5ab800ed4e27bcc48a1d7714dd94635989ebe81b8653e160a1ffaf7337c7",
+      "record": {
+        "schema": "a4-spatial-flow-public-readme-scope-review-v1",
+        "file": "research-a4/flowed-continuum/yang-mills/joint-refinement/spatial-flow-continuation/README.md",
+        "reviewed_sha256": "fefcc77c99a5a97f5d27d0627153965882140a49b035d68f0fa4cf1bf0ec268d",
+        "reviewer": "/root/protocol_calibration",
+        "relation": "Internal same-family outcome/scope consistency check",
+        "coverage": "Complete initial README at adcb90e266bd941956c2a50660e8902d72ab47d832cdf4ae3c75bf083d675055; targeted rereads of magnitude/compact-comparator qualifiers, the full dense-graph addition, and final uniformly bounded-variance and epsilon_0 wording at the final reviewed hash.",
+        "status": "PASS_AFTER_PRECISION_CORRECTIONS",
+        "resolved": [
+          {
+            "issue": "The even/dyadic square witness has a negative signed second derivative, so the positive lower bound concerns its magnitude or the Hessian norm.",
+            "resolution": "Table now explicitly says magnitude and records the negative sign for even sides."
+          },
+          {
+            "issue": "The compact comparator's summary should preserve its exact finite-rank and time quantifiers.",
+            "resolution": "Summary now specifies positive finite dimensionless flow time, an unrefined isolated plaquette, non-Wilson finite-rank temporal kernel with zero modes, and a model chosen separately for each prescribed time."
+          },
+          {
+            "issue": "The dense-graph theorem is homogeneous; absolute response decay requires a uniformly bounded-variance family rather than a possibly growing bound at each cutoff.",
+            "resolution": "Final lead distinguishes the all-L² variance-normalized supremum from the absolute kappa-normalized conclusion for uniformly bounded or bounded-variance families. The unit-bounded graph-flow trace is explicitly included."
+          }
+        ],
+        "consistency_checks": [
+          "Actual-flow deterministic instabilities are separated from any Gibbs population conclusion.",
+          "The fixed-physical-square C² result on even/dyadic refinements is distinguished from the separate odd-side C¹ result.",
+          "The original-measure full-source norm amplification is distinguished from the unitary pullback using the correct pushed-forward measure.",
+          "The original target, common kappa, actual thermal marginal, even compatible period and T>=7R are preserved.",
+          "The private-word approximation reduction is stated for the centered bounded flowed-square family and with the mirror upper bound; no approximation is claimed to exist.",
+          "The same-law L² matching estimate does not demand an o(kappa) probe error or identify different laws.",
+          "The reported sole 47-check outcome is consistent with root's execution message. This reviewer approved the script statically but did not open or independently verify RESULT.",
+          "The dense-graph addition matches the independently reviewed corollary at SHA148c2cbef5026af8232c937b92917989fcc73a182a249154c38073866872656e: sufficient b_K asymp a_K K², C>12c_+logL, commensurate grids and two shifted seams, external fixed-torus mirror bound, and the residual identity.",
+          "The final epsilon_0=0 convention handles the summary formula's zero-coupling endpoint; no optimality or every-denser-graph claim is made.",
+          "Flow after blocking is covered as deterministic processing of the raw graph. Flow before blocking remains a different observable with no proved graph measurability or L² approximation."
+        ],
+        "not_covered": [
+          "The separate Wang/NNLO and external matching-literature source audit was not independently reread in this review.",
+          "The public linked proof files were to be populated from already reviewed notes; this receipt is not a completed public-link or byte-readback audit.",
+          "No new program execution, numerical or Wilson-data assessment."
+        ],
+        "outstanding_required_corrections": []
+      }
+    },
+    {
+      "receipt": "influence/straight-graph-cross-review.json",
+      "receipt_sha256": "f6f308f323d186214455348e7b52db99ee8af858f234c03c382c529147b81ba6",
+      "record": {
+        "schema": "a4-dense-straight-graph-cross-review-v1",
+        "reviewer": "/root/protocol_calibration",
+        "relation": "Internal same-model-family independent analytic geometry/asymptotic check",
+        "status": "PASS_WITH_HOMOGENEOUS_RESPONSE_SCOPE_EXPLICIT",
+        "file": "research-a4/reading/flowed-continuum-20261128/blocked-graph/STRAIGHT_GRAPH_COROLLARY.md",
+        "sha256": "148c2cbef5026af8232c937b92917989fcc73a182a249154c38073866872656e",
+        "coverage": "Entire note read at 4a2aef69d2a11cfdf94d40451af02abe0821a78f1c050830712e5f2f30af97ac; final disposition reread after the sole variance-normalization clarification. The geometry and asymptotic calculation were independently derived before reading the note.",
+        "upstream": {
+          "pin": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+          "path": "yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+          "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2",
+          "use": "PR53 private-word finite-law density bound; original normalized pair upper bound remains an explicit external assumption."
+        },
+        "checked": [
+          "One positive orientation per coarse edge gives n=3(T_s/b)^3; reversed edges are inverses, not extra independent words.",
+          "For m>=2 and coarse side count>=3, the m-link straight words are disjoint as fine-link sets, including periodic wrap edges. Shared vertices create no shared link variable.",
+          "No elementary plaquette contains two selected links of one straight word. Shared plaquettes between different words are allowed by original-law staged conditioning.",
+          "The exterior sigma-field is contained in the complement of all selected entrance links; no gauge-fixing condition using selected variables is substituted.",
+          "epsilon=A_beta r_beta^(m−2) and eta=(1+epsilon)^n−1 give the PR53 dimension-free homogeneous contraction once eta<1.",
+          "m_K=L^ceil(log_L(C K²)) is an eventually compatible integer divisor on the stated commensurate torus; CK²<=m_K<LC K² and b_K asymp a_K K² ->0.",
+          "For c_+>0, log(n_K epsilon_K)/K has limsup <=3logL−C/(4c_+). Thus C>12c_+logL suffices, with polynomial factor K^(−9/2); the threshold is not claimed necessary.",
+          "beta_K=0 has exactly zero error, and c_+=0 uses fixed-coupling exp(−cK²+O(K)) decay without division by c_+.",
+          "Even temporal slice count and even R/a_K make both shifted seams actual slices. T_t>=7R places both targets in the opposite half and retains the thermal return.",
+          "J_K=[C(R)+C(3R)−2C(2R)]/|kappa|² is a conditional mirror norm and is <=H_K(R). This avoids an absolute density-error divided by kappa.",
+          "The supremum of |E(FX)|²/Var(F) equals Var(E[X|H]) and tends to zero under a fixed-torus mirror upper bound; torus-dependent bounds suffice for the ordered UV-then-volume zero conclusion.",
+          "Arbitrary deterministic postprocessing, including flow after blocking, remains graph-measurable. Fine-link flow before blocking has no asserted graph measurability or L² approximation.",
+          "For g_K=E[F_s|H], Var(g_K)<=1. Its absolute kappa-normalized response vanishes, so any remaining fine-flow response is carried by r_K=F_s−g_K up to a vanishing term."
+        ],
+        "resolved_precision": {
+          "issue": "All L² tests were initially described as losing normalized response without explicitly separating their possibly growing variance.",
+          "resolution": "Final disposition states the homogeneous variance-normalized ratio for all tests and the absolute kappa-normalized conclusion only for uniformly bounded-variance families."
+        },
+        "limits": [
+          "A sufficient dense spacing is established, not the finest possible resolution and not every denser graph.",
+          "No identification with averaged P1 or with a fine-flow-before-blocking observable.",
+          "No uniform mirror upper bound is proved here; the needed fixed-torus bound and actual normalization are assumed.",
+          "No conclusion that the actual fine-flow population response or original centered-square difference vanishes.",
+          "The G4 coordination comment was referenced by the source note; this receipt is a proof review, not an independent factual audit of that comment.",
+          "No numerical program, sample, array, control or formal build was used."
+        ],
+        "outstanding_required_corrections": []
+      }
+    }
+  ],
+  "late_graph_extension": {
+    "source_sha256": "148c2cbef5026af8232c937b92917989fcc73a182a249154c38073866872656e",
+    "origin": "G4 issue1 comment7250649715, independently read by root and graph assessor.",
+    "homogeneous_scope": "sup |E(F X)|^2/Var(F) tends to0 over all graph-measurable L2 tests; absolute response decay requires bounded variance.",
+    "law": "Original unfixed-gauge4D SU2 Wilson law; continuum consequence imports original fixed-torus normalized pair upper bound and stated coupling/geometry conditions.",
+    "control_executions": 0
+  },
+  "publication_editorial_corrections": [
+    "Same-party author/date and exact execution scopes made explicit.",
+    "GitHub-compatible dollar math delimiters in the two backslash-delimited source notes; formulas unchanged.",
+    "README even-square derivative bound states magnitude and negative sign of even witness.",
+    "Prescribed flow time is positive finite dimensionless, with a separately chosen non-Wilson temporal kernel.",
+    "Uniform boundedness or bounded variance is stated for absolute graph-response decay."
+  ],
+  "not_established": [
+    "Actual fine-flow Wilson population response zero or positive uniform floor.",
+    "Gibbs probability weight of the unstable neighborhoods.",
+    "Fine-flow approximation by the raw blocked graph.",
+    "Nonperturbative matching to the external construction beyond stated interfaces.",
+    "Yang–Mills continuum nonexistence, triviality or mass-gap disproof."
+  ],
+  "execution_constraints": {
+    "new_exact_control_executions": 1,
+    "PR53_control_executions": 0,
+    "Wilson_pilot_access": false,
+    "Wilson_pilot_reruns": 0,
+    "Wilson_sampling": 0,
+    "ODE_integrations": 0,
+    "parameter_searches": 0,
+    "merge_requested": false
+  },
+  "runtime_scope": "Separate operational restoration and point-in-time observation; Qwen startup receipts are not mathematical evidence.",
+  "final_formatting_delta": {
+    "trigger": "git diff --cached --check reported six intended Markdown hard-break lines as trailing whitespace.",
+    "files": [
+      {
+        "file": "README.md",
+        "before_sha256": "fefcc77c99a5a97f5d27d0627153965882140a49b035d68f0fa4cf1bf0ec268d",
+        "after_sha256": "ead86d145f009d6db72df762f23d91d49625929d554d6fd6791f8259a9cca926",
+        "change": "Converted Markdown two-space author-header line breaks into blank paragraph breaks. Token sequence is identical; no prose or math changed."
+      },
+      {
+        "file": "VERIFICATION.md",
+        "before_sha256": "a943ae6904f13ce5729b6c2e47224a6e17de037a6645f0efea69afcc031bfb99",
+        "after_sha256": "3ec7e8887d36f142bf8c87f83af9a70d9b11d7b2a58db546066ac786cd024086",
+        "change": "Converted Markdown two-space author-header line breaks into blank paragraph breaks. Token sequence is identical; no prose or math changed."
+      },
+      {
+        "file": "WILSON_FLOW.md",
+        "before_sha256": "8dfbef0e391c34f9755ec2dc399e9bebb9e8d47fa505259a285b5c303ca6b224",
+        "after_sha256": "85e1926b2cfef27b559c12d480efbc36cf958b5310e3bd5be1be09d580ec651e",
+        "change": "Converted Markdown two-space author-header line breaks into blank paragraph breaks. Token sequence is identical; no prose or math changed."
+      }
+    ],
+    "scientific_execution": false,
+    "root_verification": "Original and final whitespace-separated token sequences are identical. The earlier exact source review hashes remain unchanged as provenance."
+  }
+}

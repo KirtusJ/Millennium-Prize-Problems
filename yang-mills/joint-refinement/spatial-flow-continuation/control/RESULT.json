@@ -1,0 +1,324 @@
+{
+  "arithmetic": "exact integers and fractions",
+  "check_count": 47,
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "name": "N=3: curl-gradient composition",
+      "passed": true
+    },
+    {
+      "actual": [
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "name": "N=3: spatial incidence",
+      "passed": true
+    },
+    {
+      "actual": 324,
+      "expected": 324,
+      "name": "N=3: flat trace per color",
+      "passed": true
+    },
+    {
+      "actual": 972,
+      "expected": 972,
+      "name": "N=3: flat SU2 trace",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "N=3: negative plaquettes",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "N=3: defect action",
+      "passed": true
+    },
+    {
+      "actual": -4,
+      "expected": -4,
+      "name": "N=3: signed Rayleigh quotient",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "N=3: unsigned negative control",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "N=3: six-incidence negative control",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "N=4: curl-gradient composition",
+      "passed": true
+    },
+    {
+      "actual": [
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "name": "N=4: spatial incidence",
+      "passed": true
+    },
+    {
+      "actual": 768,
+      "expected": 768,
+      "name": "N=4: flat trace per color",
+      "passed": true
+    },
+    {
+      "actual": 2304,
+      "expected": 2304,
+      "name": "N=4: flat SU2 trace",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "N=4: negative plaquettes",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "expected": 8,
+      "name": "N=4: defect action",
+      "passed": true
+    },
+    {
+      "actual": -4,
+      "expected": -4,
+      "name": "N=4: signed Rayleigh quotient",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "N=4: unsigned negative control",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "N=4: six-incidence negative control",
+      "passed": true
+    },
+    {
+      "actual": [
+        -1
+      ],
+      "expected": [
+        -1
+      ],
+      "name": "N=4: all-negative center plaquettes",
+      "passed": true
+    },
+    {
+      "actual": {
+        "entries": 192,
+        "exact_equality_checked": true
+      },
+      "expected": {
+        "entries": 192
+      },
+      "name": "Nyquist eigenvalue 12",
+      "passed": true
+    },
+    {
+      "actual": 128,
+      "expected": 128,
+      "name": "Nyquist norm squared",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "odd-side contour circulation",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "even-side Nyquist negative control",
+      "passed": true
+    },
+    {
+      "actual": {
+        "entries": 192,
+        "exact_equality_checked": true
+      },
+      "expected": {
+        "entries": 192
+      },
+      "name": "even-square eigenvalue 6",
+      "passed": true
+    },
+    {
+      "actual": 32,
+      "expected": "32",
+      "name": "even-square mode norm squared",
+      "passed": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "even-square circulation",
+      "passed": true
+    },
+    {
+      "actual": "1/2",
+      "expected": "1/2",
+      "name": "even-square normalized circulation squared",
+      "passed": true
+    },
+    {
+      "actual": "0",
+      "expected": 0,
+      "name": "character phi1 mean",
+      "passed": true
+    },
+    {
+      "actual": "0",
+      "expected": 0,
+      "name": "character phi2 mean",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": 1,
+      "name": "character phi1 norm",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": 1,
+      "name": "character phi2 norm",
+      "passed": true
+    },
+    {
+      "actual": "0",
+      "expected": 0,
+      "name": "character orthogonality",
+      "passed": true
+    },
+    {
+      "actual": "0",
+      "expected": 0,
+      "name": "u and v orthogonality",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": 1,
+      "name": "u norm",
+      "passed": true
+    },
+    {
+      "actual": "1",
+      "expected": 1,
+      "name": "v norm",
+      "passed": true
+    },
+    {
+      "actual": "-1/2",
+      "expected": "-1/2",
+      "name": "Q_uu",
+      "passed": true
+    },
+    {
+      "actual": "1/2",
+      "expected": "1/2",
+      "name": "Q_vv",
+      "passed": true
+    },
+    {
+      "actual": "0",
+      "expected": 0,
+      "name": "Q_uv",
+      "passed": true
+    },
+    {
+      "actual": "1/2",
+      "expected": "1/2",
+      "name": "sqrt(2) Q_0u",
+      "passed": true
+    },
+    {
+      "actual": "1/2",
+      "expected": "1/2",
+      "name": "sqrt(2) Q_0v",
+      "passed": true
+    },
+    {
+      "actual": "60799981/1280000000",
+      "expected": "60799981/1280000000",
+      "name": "thermal return-weight alpha factorization",
+      "passed": true
+    },
+    {
+      "actual": "998999999999999001/1000000000000000000000",
+      "expected": "998999999999999001/1000000000000000000000",
+      "name": "thermal return-weight beta factorization",
+      "passed": true
+    },
+    {
+      "actual": "29/80",
+      "expected": "29/80",
+      "name": "strict pointwise kernel lower bound",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "positive unflowed increment",
+      "passed": true
+    },
+    {
+      "actual": "9/8",
+      "expected": "9/8",
+      "name": "Haar cap character ratio",
+      "passed": true
+    },
+    {
+      "actual": "-3814623144531252122875/4000000000156250000000004",
+      "expected": "-3814623144531252122875/4000000000156250000000004",
+      "name": "limiting coefficient formula",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "negative limiting mixed increment",
+      "passed": true
+    }
+  ],
+  "exact_thermal_values": {
+    "D_0": "6062373144531249875125/1000000000039062500000001",
+    "D_infinity_over_I1": "-3814623144531252122875/4000000000156250000000004",
+    "Z": "1000000000039062500000001/1000000000000000000000000",
+    "note": "I1=7*sqrt(7)/(48*pi)>0; finite-time zero follows from the analytic continuity and limiting-flow proof, not from a root search.",
+    "w_alpha": "60799981/1280000000",
+    "w_beta": "998999999999999001/1000000000000000000000"
+  },
+  "finished_at_utc": "2026-11-29T04:39:25.659624+00:00",
+  "passed": true,
+  "plan_sha256": "324846f611bfcfd5cec103851f634c4225e7dcfc442a9c8e81ddb85985918bb4",
+  "schema": "a4-spatial-flow-exact-control-result-v1",
+  "script_sha256": "45ea39dbaf5aec8228d01bfca68356284788286d721ca9244df6c8a1cef03a8e",
+  "started_at_utc": "2026-11-29T04:39:25.655204+00:00"
+}
