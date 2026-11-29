@@ -1,0 +1,57 @@
+{
+  "arithmetic": "exact fractions with outward Taylor bounds",
+  "taylor_degree": 64,
+  "gaussian_box_control": {
+    "time_over_L": 4,
+    "multiplicity": 6,
+    "exp_minus_8_upper": "1/2980",
+    "log_trace_majorant_upper_rounded_up_1e12": 52432850895,
+    "excitation_trace_upper_rounded_up_1e12": 53831795841,
+    "certified_excitation_trace_upper": "1/16",
+    "certified_kernel_interval": [
+      "15/16",
+      "17/16"
+    ],
+    "certified_ratio_R_upper": "33/256"
+  },
+  "finite_walsh_control": {
+    "nonvacuum_eigenvalues": [
+      "1/4",
+      "1/8",
+      "1/16"
+    ],
+    "minimum_kernel_value": "11/16",
+    "cycle_partition_functions": {
+      "1": "23/16",
+      "2": "277/256",
+      "3": "4169/4096",
+      "4": "65809/65536"
+    },
+    "rows_normalized": true
+  },
+  "rejected_false_alternatives": {
+    "individual_eigenvalues_below_one_ensure_series_kernel_positive": {
+      "negative_kernel_value": "-1/2"
+    },
+    "exponential_is_operator_order_reversing": {
+      "H0": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "H_minus_H0_entries": "1/1000",
+      "witness": [
+        "1",
+        "-2"
+      ],
+      "quadratic_upper_rounded_up_1e12": -21004603,
+      "meaning": "w^T(exp(-H0)-exp(-H))w is strictly negative"
+    }
+  },
+  "all_assertions": true
+}

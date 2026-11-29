@@ -1,0 +1,351 @@
+{
+  "schema": "b4-gaussian-bz-continuation-v1",
+  "created_utc": "2026-11-29T04:43:16.753930+00:00",
+  "author": "Kirtus Justus, with disclosed ChatGPT research assistance as Director B4",
+  "display_date": "28 November 2026, America/Vancouver",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "parent_commit": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+  "proposed_base_branch": "research/b4-score-covariance-20261128",
+  "proposed_branch": "research/b4-gaussian-bz-20261128",
+  "scope": "Fixed-box Gaussian BZ-prime realization, native-kernel obstruction, and fixed-pin G4 PR52/A4 Gaussian-radial source audits. Draft research continuation, not a Yang-Mills existence or mass-gap proof.",
+  "root_source_reads": [
+    {
+      "commit": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/README.md",
+      "git_blob_sha1": "5bf1d41d8f4e7664f70255fb6cc9265557489255",
+      "sha256": "89ee738e37d9159e5e0789a9c83e7cabcb68a6679e5c280f990467a3d2aedc76",
+      "bytes": 7272,
+      "coverage": "Full core source read in this continuation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/README.md"
+    },
+    {
+      "commit": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/spectrum.md",
+      "git_blob_sha1": "07762f36ac346c94f08df7ac3caf7fc65c33093d",
+      "sha256": "328c85e4ddc779ffba868fb49dae84b895a4bbd74103c989439c12bc130c88d0",
+      "bytes": 14654,
+      "coverage": "Full core source read in this continuation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/spectrum.md"
+    },
+    {
+      "commit": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/physical-clock.md",
+      "git_blob_sha1": "a77fa4d411285a0c1e08049c35f10e6298d8e220",
+      "sha256": "3b47d17a69e17e361794bc00db9520da82058d7b17695666c3997a701111fae0",
+      "bytes": 9120,
+      "coverage": "Full core source read in this continuation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/physical-clock.md"
+    },
+    {
+      "commit": "5ca693619af47150075ff43cfed2976677abccd7",
+      "path": "yang-mills/z4/femto/NOTE.md",
+      "git_blob_sha1": "35225d9c1075d8fdaed33d53bf7d43f1b230ffbf",
+      "sha256": "918a49fd56135712db2433da25862ae017d2ff7f08ac1dcfd218eb5e93e49aca",
+      "bytes": 54291,
+      "coverage": "Targeted BZ-prime/G14-G16 read; prior broader audit preserved in PR54.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/5ca693619af47150075ff43cfed2976677abccd7/yang-mills/z4/femto/NOTE.md"
+    },
+    {
+      "commit": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+      "git_blob_sha1": "e129011d2d31b54e007ed1952bb288fa0f8d4187",
+      "sha256": "816f804e52a6ac850f7fd23a334d6aedea73457a9a28b96c833f0c13372db133",
+      "bytes": 9451,
+      "coverage": "Full root read; delegated review covers all seven files and six prerequisites.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/cea9204e0c91829c8cf46c4f3b963119d285b290/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md"
+    },
+    {
+      "commit": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/maxwell.md",
+      "git_blob_sha1": "abf230646f7898d340f83c0695303457173c8c6b",
+      "sha256": "61b0de991d27e0e27fbb173f9f79d87571c698a8c2c1154fc6e931174f564539",
+      "bytes": 4315,
+      "coverage": "Full mathematical root read.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/cea9204e0c91829c8cf46c4f3b963119d285b290/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/maxwell.md"
+    },
+    {
+      "commit": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+      "path": "yang-mills/joint-refinement/continuum-disproof/GAUSSIAN_CONTINUATION.md",
+      "git_blob_sha1": "d2f18b645f5f0c467b23268d952392f3728f579c",
+      "sha256": "a38d26c939e508e3a230f48ddcad6df63da7eb25627039e558a446d7f9552bd5",
+      "bytes": 12469,
+      "coverage": "Full mathematical root read.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/37d16350ea10f35512b684bad2a05459a0db0d0b/yang-mills/joint-refinement/continuum-disproof/GAUSSIAN_CONTINUATION.md"
+    },
+    {
+      "commit": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+      "path": "yang-mills/joint-refinement/continuum-disproof/RADIAL_COUNTERMODEL.md",
+      "git_blob_sha1": "a5d2349913dcdd29476c192ca51ac1cdc3eebcbc",
+      "sha256": "398058933bfea90f546a74d5c07ab50c05065f5fba3169faba2565dab9bc06b2",
+      "bytes": 10933,
+      "coverage": "Full mathematical root read.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/37d16350ea10f35512b684bad2a05459a0db0d0b/yang-mills/joint-refinement/continuum-disproof/RADIAL_COUNTERMODEL.md"
+    }
+  ],
+  "delegated_source_manifests": [
+    "g4-pr52-audit-manifest.json",
+    "a4-gaussian-continuation-audit-manifest.json",
+    "walsh-realization-source-record.json"
+  ],
+  "root_digest_crosscheck": {
+    "distinct_pinned_sources": 36,
+    "all_indexed_sha256_match": true,
+    "all_indexed_blob_and_byte_fields_match": true,
+    "method": "Read exact local git objects; hash and JSON operations only. These checks do not extend mathematical reading coverage."
+  },
+  "internal_review": {
+    "runtime": "Root and all three delegated reviewers use the same ChatGPT family/runtime; no claim of model-diverse or external review.",
+    "reviewers": [
+      {
+        "agent": "/root/g4_refinement_audit",
+        "report": "g4-pr52-audit.md",
+        "conclusion": "Scoped analytic pass; pilot does not certify interacting normalized population response."
+      },
+      {
+        "agent": "/root/z4_villain_audit",
+        "report": "a4-gaussian-continuation-audit.md",
+        "conclusion": "The two inspected A4 arguments pass. Form comparison repairs intrinsic inverse only; chosen-current excess requires its own upper bound."
+      },
+      {
+        "agent": "/root/z4_spectral_audit",
+        "report": "walsh-realization-review.md",
+        "conclusion": "Compact realization and rational enclosure accepted for trace-only BZ-prime, with explicit spectral, timing and physical-field limitations."
+      }
+    ],
+    "root_read_all_three_reports": true,
+    "final_readme_challenge": {
+      "agent": "/root/z4_spectral_audit",
+      "requested_correction": "Explicitly assume positive semidefinite self-adjoint trace-class transfer and complete nonzero spectral list.",
+      "resolution": "Applied to section 1 before publication; other requested conclusions passed the bounded read.",
+      "new_executions": 0
+    },
+    "integration": [
+      {
+        "file": "g4-pr52-audit.md",
+        "intake_sha256": "dd94ae6ab92193a0caa806821ae0ec8c7b07f4b47d2199165fbf071db1cb1f09",
+        "deposited_sha256": "4edd8679bf6e0bf275ca054dfd9025bb8e4d1fc14df462796606e2648e112de7",
+        "intake_bytes": 21618,
+        "deposited_bytes": 21618,
+        "editorial_changes": [
+          "Converted TeX math delimiters to GitHub Markdown dollar delimiters; mathematical text unchanged."
+        ]
+      },
+      {
+        "file": "g4-pr52-audit-manifest.json",
+        "intake_sha256": "a8e4867c35c9d44ec01a3ad0e33f768655500bc6dd2e790a1aa014d809863bb4",
+        "deposited_sha256": "a8e4867c35c9d44ec01a3ad0e33f768655500bc6dd2e790a1aa014d809863bb4",
+        "intake_bytes": 7444,
+        "deposited_bytes": 7444,
+        "editorial_changes": []
+      },
+      {
+        "file": "walsh-realization-review.md",
+        "intake_sha256": "45e84864da39f2ca98abc296ce6f9032ce0bd5800bb4cbe4303d60728586a27a",
+        "deposited_sha256": "aa45469b81ff1f4f91bd7eb5e94f5b17196c2ae2dd1bd0c60a161ebe2b07f5ab",
+        "intake_bytes": 24605,
+        "deposited_bytes": 24835,
+        "editorial_changes": [
+          "Converted TeX math delimiters to GitHub Markdown dollar delimiters; mathematical text unchanged.",
+          "Corrected a comma superscript typo to a thin-space power n in equation 2.4.",
+          "Replaced an intake-relative prior-audit reference with its immutable GitHub link and clarified the source-copy inventory."
+        ]
+      },
+      {
+        "file": "walsh-realization-source-record.json",
+        "intake_sha256": "b1f75f3abaab781bfc15b0401846af004a40a72e755d94e1d3cb7d0f5f3c116d",
+        "deposited_sha256": "bfa0e81671e0fac2175d610d4c2c4dc24c29d65fe48f0ca9e3431a9dc7f79fbe",
+        "intake_bytes": 3690,
+        "deposited_bytes": 4829,
+        "editorial_changes": [
+          "Relabeled saved_as as intake_snapshot and added immutable source URLs or deposited sibling names; source identities unchanged."
+        ]
+      },
+      {
+        "file": "a4-gaussian-continuation-audit.md",
+        "intake_sha256": "a048835dc61a64665f7b206bd804145614c8295f3640da81eb9876cda1e12a35",
+        "deposited_sha256": "0dc1463434ca8229b9b96d19ae52a6cad10ac912e00e309b4dc29f460d294c71",
+        "intake_bytes": 28704,
+        "deposited_bytes": 28701,
+        "editorial_changes": [
+          "Changed three Markdown hard-break spaces to paragraph breaks for clean diff checking; refreshed deposited report metadata."
+        ]
+      },
+      {
+        "file": "a4-gaussian-continuation-audit-manifest.json",
+        "intake_sha256": "00485ad6e123512379a6424fdfbc120df08102cfc3bbfc055a5a83cafc6977ed",
+        "deposited_sha256": "c26da17a817d4f6303c7551243d8aa0895b14d7fd104575251944887bd5736cc",
+        "intake_bytes": 21005,
+        "deposited_bytes": 21209,
+        "editorial_changes": [
+          "Preserved original report identity as intake_report and added the deposited report identity.",
+          "Changed three Markdown hard-break spaces to paragraph breaks for clean diff checking; refreshed deposited report metadata."
+        ]
+      }
+    ]
+  },
+  "new_control_execution": {
+    "count": 1,
+    "source": "controls.py",
+    "source_sha256": "4b960c9b9dde576e29c94a91dfcb3315e36ae69a15e6f061498e14a30f4f9691",
+    "result": "controls.results.json",
+    "run_record": "control-run.json",
+    "exit_code": 0,
+    "stderr": "",
+    "assertions_enabled": true,
+    "arithmetic": "Exact fractions; positive Taylor/geometric tail enclosures with outward decimal rounding.",
+    "scope": [
+      "Gaussian thermal shell majorant at u=4L and multiplicity 6.",
+      "Four-state Walsh eigenrelations, Markov normalization and cycle traces for periods 1 through 4.",
+      "Rejected positivity claim based only on individual eigenvalues below one.",
+      "Rejected exponential operator-order reversal using a certified negative quadratic form."
+    ],
+    "source_changed_after_execution": false,
+    "delegated_reexecution": false
+  },
+  "external_primary_sources": [
+    {
+      "url": "https://dlmf.nist.gov/18.18.E28",
+      "coverage": "Mehler normalization only; displayed cross ratios are directly derived. Root opened and found the formula; reviewer also retrieved it.",
+      "root_refs": [
+        "turn567803515view0",
+        "turn580717860view0"
+      ]
+    },
+    {
+      "url": "https://www.hairer.org/notes/StochasticAnalysisCourse.pdf",
+      "coverage": "Theorem 4.12, Theorem 6.17 and Remark 6.18. Root opened/found named assumptions after child review; full external proof dependency not replayed.",
+      "root_refs": [
+        "turn614660713view0",
+        "turn836535646view0",
+        "turn836535646view1",
+        "turn836535646view2"
+      ]
+    },
+    {
+      "url": "https://www.hairer.org/papers/hormander.pdf",
+      "coverage": "Introduction/Remark 1.1 support and elliptic-spanning statements inspected by root; scoped child coverage in A4 manifest.",
+      "root_refs": [
+        "turn614660713view1"
+      ]
+    }
+  ],
+  "not_executed": [
+    "Historical Wilson pilot or production arrays",
+    "Older Gaussian and A4 control suites",
+    "S11 program",
+    "Lean compilation",
+    "TeX build",
+    "Broad numerical or matrix campaign"
+  ],
+  "limits": [
+    "u=4L is cutoff-uniform at fixed L and grows with volume.",
+    "Harmonic and covariance-null sectors remain removed as in the pinned free model.",
+    "Global SO(3) invariance is not the local SU(2) Wilson gauge quotient.",
+    "Spectral compact spins need not preserve physical multiplication observables, spatial locality or fractional-time Markov positivity.",
+    "A source-current norm does not control thermal multiplicity without a summability input.",
+    "Form comparison is conditional for the actual Wilson Hilbert space and dynamics; no Wilson comparison or interacting current-excess upper bound is proved.",
+    "G4 pilot mean signs do not provide a population or ordered-limit floor.",
+    "A4 private-arc and counterfunctional theorems are outside this continuation."
+  ],
+  "assembly_notes": [
+    "Initial link checking encountered evidence.json before this manifest was written. Final link validation is ordered after manifest creation. No scientific source or control predicate changed.",
+    "Git whitespace check identified three intentional Markdown hard-break spaces in the A4 report. Replaced them with paragraph breaks and refreshed report/artifact hashes; no mathematical text or controls changed."
+  ],
+  "artifact_hashes_excluding_this_manifest": [
+    {
+      "path": "README.md",
+      "sha256": "cb3052533e260be3075fca3da5ca1535a67737d86862fd1e9e8bcf75a7161ab9",
+      "bytes": 16105
+    },
+    {
+      "path": "a4-gaussian-continuation-audit-manifest.json",
+      "sha256": "c26da17a817d4f6303c7551243d8aa0895b14d7fd104575251944887bd5736cc",
+      "bytes": 21209
+    },
+    {
+      "path": "a4-gaussian-continuation-audit.md",
+      "sha256": "0dc1463434ca8229b9b96d19ae52a6cad10ac912e00e309b4dc29f460d294c71",
+      "bytes": 28701
+    },
+    {
+      "path": "control-run.json",
+      "sha256": "e3925d35f9dc31532382bb9c672693979628ad7cf1b6ff44cd4da55ea3ed5351",
+      "bytes": 2127
+    },
+    {
+      "path": "controls.py",
+      "sha256": "4b960c9b9dde576e29c94a91dfcb3315e36ae69a15e6f061498e14a30f4f9691",
+      "bytes": 5162
+    },
+    {
+      "path": "controls.results.json",
+      "sha256": "3d1f9ea3fb18e8a72dc4bcdaa55d851e31bae4f3928e5ca17e4ffe660b7c5461",
+      "bytes": 1355
+    },
+    {
+      "path": "g4-pr52-audit-manifest.json",
+      "sha256": "a8e4867c35c9d44ec01a3ad0e33f768655500bc6dd2e790a1aa014d809863bb4",
+      "bytes": 7444
+    },
+    {
+      "path": "g4-pr52-audit.md",
+      "sha256": "4edd8679bf6e0bf275ca054dfd9025bb8e4d1fc14df462796606e2648e112de7",
+      "bytes": 21618
+    },
+    {
+      "path": "walsh-realization-review.md",
+      "sha256": "aa45469b81ff1f4f91bd7eb5e94f5b17196c2ae2dd1bd0c60a161ebe2b07f5ab",
+      "bytes": 24835
+    },
+    {
+      "path": "walsh-realization-source-record.json",
+      "sha256": "bfa0e81671e0fac2175d610d4c2c4dc24c29d65fe48f0ca9e3431a9dc7f79fbe",
+      "bytes": 4829
+    },
+    {
+      "path": "z4-pr36-7a759bbe-delta.json",
+      "sha256": "bd64c2d2bd5ae7582a6a10aa944e70f3dd68201876bb9805c5a17846033bee1a",
+      "bytes": 3915
+    },
+    {
+      "path": "z4-pr36-7a759bbe-delta.md",
+      "sha256": "03bb550234e2b3dbf62a62dbd14647565cc6a93944420cc97df2748be9f05bbe",
+      "bytes": 3965
+    }
+  ],
+  "prepublication_file_checks": {
+    "json_parse": true,
+    "relative_markdown_file_links_resolve": true,
+    "no_unexpected_control_bytes": true,
+    "frozen_control_stdout_matches_result": true,
+    "git_diff_cached_check": true
+  },
+  "publication_head_delta": {
+    "baseline": "5ca693619af47150075ff43cfed2976677abccd7",
+    "current": "7a759bbe97ff4d8f4c62cdfe77375b2cf85dc358",
+    "report": "z4-pr36-7a759bbe-delta.md",
+    "manifest": "z4-pr36-7a759bbe-delta.json",
+    "literal_BZ_prime_unchanged": true,
+    "root_read_note_and_paper_diff": true,
+    "root_crosschecked_current_file_hashes": 6,
+    "scope": "Adopted corrections are historical/addressed at this pin. Challenger presence checked, no challenger execution or full re-audit; PDF byte digest only."
+  },
+  "coordination_intake": [
+    {
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250336556",
+      "subject": "Z4 Gaussian BZ-prime request"
+    },
+    {
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250415183",
+      "subject": "A4 Gaussian/radial continuation"
+    },
+    {
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250649715",
+      "subject": "G4 new straight-block-graph discriminator; future work, outside current PR52 proof audit"
+    },
+    {
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250655336",
+      "subject": "Z4 adoption of PR54 corrections"
+    }
+  ]
+}

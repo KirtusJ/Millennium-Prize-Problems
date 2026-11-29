@@ -1,0 +1,15 @@
+{
+  "source_sha256": "4b960c9b9dde576e29c94a91dfcb3315e36ae69a15e6f061498e14a30f4f9691",
+  "python": "3.12.14",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/compact-chain/controls.py"
+  ],
+  "started_context_utc": "2026-11-29T04:32:24.640247+00:00",
+  "exit_code": 0,
+  "elapsed_seconds": 0.08763358499709284,
+  "stdout": "{\n  \"arithmetic\": \"exact fractions with outward Taylor bounds\",\n  \"taylor_degree\": 64,\n  \"gaussian_box_control\": {\n    \"time_over_L\": 4,\n    \"multiplicity\": 6,\n    \"exp_minus_8_upper\": \"1/2980\",\n    \"log_trace_majorant_upper_rounded_up_1e12\": 52432850895,\n    \"excitation_trace_upper_rounded_up_1e12\": 53831795841,\n    \"certified_excitation_trace_upper\": \"1/16\",\n    \"certified_kernel_interval\": [\n      \"15/16\",\n      \"17/16\"\n    ],\n    \"certified_ratio_R_upper\": \"33/256\"\n  },\n  \"finite_walsh_control\": {\n    \"nonvacuum_eigenvalues\": [\n      \"1/4\",\n      \"1/8\",\n      \"1/16\"\n    ],\n    \"minimum_kernel_value\": \"11/16\",\n    \"cycle_partition_functions\": {\n      \"1\": \"23/16\",\n      \"2\": \"277/256\",\n      \"3\": \"4169/4096\",\n      \"4\": \"65809/65536\"\n    },\n    \"rows_normalized\": true\n  },\n  \"rejected_false_alternatives\": {\n    \"individual_eigenvalues_below_one_ensure_series_kernel_positive\": {\n      \"negative_kernel_value\": \"-1/2\"\n    },\n    \"exponential_is_operator_order_reversing\": {\n      \"H0\": [\n        [\n          \"1\",\n          \"0\"\n        ],\n        [\n          \"0\",\n          \"2\"\n        ]\n      ],\n      \"H_minus_H0_entries\": \"1/1000\",\n      \"witness\": [\n        \"1\",\n        \"-2\"\n      ],\n      \"quadratic_upper_rounded_up_1e12\": -21004603,\n      \"meaning\": \"w^T(exp(-H0)-exp(-H))w is strictly negative\"\n    }\n  },\n  \"all_assertions\": true\n}\n",
+  "stderr": "",
+  "assertions_enabled": true,
+  "scope": "One bounded rational control run; no matrix campaign, Wilson pilot or compiler replay."
+}
