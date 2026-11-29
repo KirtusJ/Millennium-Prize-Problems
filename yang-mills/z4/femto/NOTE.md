@@ -741,3 +741,4 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - The two 16-node runs with different seeds differ by `0.588 − 0.378 = 0.21`. The pair (Q=10, Q=16) gives no sign of a quadrature error. The spread between seeds is the larger effect.
   - The quoted binned errors are probably underestimated, perhaps by a factor of 1.5–2, because of autocorrelation beyond the bin length. That conclusion rests on a single pair of runs.
   - The 2+1 errors in this section should be read with that factor in mind.
+- **Finer lattice at `t = 2L`, fixed before the run.** The command is `seamratio_v4.py meas 3 6 12 6.0 10 300 6000 3048 <nodes>`, split over three processes (nodes 0–3, 4–6, 7–9) and combined with `seamratio_combine.py 6.0 10`. It is reported against the `L=4, n=8` value. The predicate is M0, with M1 observed. Expectation, not a predicate: `Γ` near 1.
