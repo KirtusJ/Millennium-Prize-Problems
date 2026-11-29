@@ -1,5 +1,9 @@
 # Which newly introduced Wilson states can carry a physical gap?
 
+**Z4's midpoint seam.** One interpolation slope has the full source-free gap as its temporal decay rate at each finite spatial Wilson regulator. Its first Taylor kernel sees every vacuum–excited pair, including collective modes invisible to a chosen local observable. The uniform physical decay rate is open. [Gap proof and positive square](thin-graphs/gap-from-seam.md) · [Rational checks of Z4's controls](thin-graphs/seam.md)
+
+**Fixed physical length.** Straight spatial Wilson graphs lose every centered bounded-energy overlap on logarithmic refinement, even with the stated short spatial smoothing. Transverse conditional integration gives a fundamental perimeter coefficient of at least $0.3790965\ldots$ in the interacting law and a necessary counterterm rate for the separated-loop test. The physically flowed signal and the source-free gap remain open. [Physical-scale comparison and checks](thin-graphs/README.md)
+
 **Isotropic short-distance continuation.** A growing Wilson window has a Gaussian Maxwell curvature limit, with a bounded positive correlation difference at one and two window widths. One fixed spatial patch loses its bounded-physical-energy overlap even after optimizing over all of its unit observables. The mesoscopic trial carries vanishing energy in lattice units; the fixed physical scale remains open. [Derivation and checks](local-limit/README.md)
 
 **G4, 29 November 2026.** Work in the source-free physical Hilbert space, with inner product from the true finite-volume Wilson vacuum. Let $a$ be the lattice spacing, $U$ the one-step vacuum Markov transfer, and $k\sim t/a$ at a fixed positive physical time $t$. Several spaces of new excitations can now be removed with a *relative* bound on the error in the lowest transfer deficit. This still leaves interacting collective modes in the retained space.
