@@ -1,0 +1,173 @@
+{
+  "schema": "b4-primary-literature-read-scope-v1",
+  "prepared_utc_date": "2026-11-29",
+  "reviewer": "/root/stability_literature",
+  "requested_repository_context": {
+    "repository": "KirtusJ/Millennium-Prize-Problems",
+    "pull_request": 36,
+    "pin": "271dc869a979cf785a529add57e3bfff34f67767",
+    "scope": "Literature interface for F.11/G.17; repository source audit delegated to sibling. Initial local object lookup failed before parent fetch; no claim of a full repository source read."
+  },
+  "methods": {
+    "search": "Both web engines used; authoritative coverage used system1; only primary papers, author-hosted notes and publisher metadata relied upon.",
+    "execution": "No simulation, quadrature, scientific control, Lean compilation or TeX build. Report preparation, text reads and artifact hashing only.",
+    "source_bytes": "Sources inspected through web-rendered HTML/PDF extraction. No exact source-file byte or digest claim.",
+    "limitations": "Selected passages only; no exhaustive literature search and no full proof verification. Direct analytic calculations are labeled separately from attributed results."
+  },
+  "sources": [
+    {
+      "id": "dimock-proof",
+      "title": "Ultraviolet stability for QED in d=3",
+      "author": "J. Dimock",
+      "version": "arXiv:2009.01156v2, 2021-07-27",
+      "url": "https://arxiv.org/html/2009.01156v2",
+      "read_scope": [
+        "Introduction, model and scaling (1)-(5)",
+        "Flow equations (28), Proposition 1 (29)-(32)",
+        "Theorem 2 (42), proof constant conventions",
+        "Section 4.1 final integration and toron suppression (409)",
+        "Free fermion/boson normalization (414)-(417)",
+        "Lemma 26 selected statement (503)",
+        "Section 4.3 (524)-(525) and three following remarks"
+      ],
+      "not_read": "Complete 78-page proof and all prior papers on which it depends; no complete reflection-positivity or fermionic spin-structure audit.",
+      "key_findings": [
+        "Theorem 2 retains modulus bars and constants one-half and three-halves.",
+        "Equation 524 gives a tunable near-one estimate uniformly in ultraviolet index N; not merely unspecified fixed bounds.",
+        "Final integral explicitly suppresses toron modes with delta(Q* A_K), in addition to axial gauge fixing.",
+        "Common counterterms for the requested paired rectangular tori and a full positive thermal trace were not established by the inspected statements."
+      ],
+      "web_refs": ["turn942580106view0", "turn263310777view6", "turn324295846view0", "turn918082357view0", "turn512952539view3", "turn862326710view0", "turn862326710view1"],
+      "failed_retrievals": [
+        {"url": "https://arxiv.org/pdf/2009.01156v2", "result": "DisabledError", "web_ref": "turn582053013view1"}
+      ]
+    },
+    {
+      "id": "dimock-overview",
+      "title": "Stability for QED in d=3: an overview",
+      "version": "arXiv:2204.07201v1, 2022-04-14",
+      "url": "https://arxiv.org/html/2204.07201v1",
+      "read_scope": ["Opening model definition and Theorem 1; later overview context selected passages"],
+      "not_read": "Full overview proof details are not a substitute for the original proof.",
+      "web_refs": ["turn582053013view0", "turn526472040view0", "turn855136279view0"]
+    },
+    {
+      "id": "dimock-lectures",
+      "author": "J. Dimock",
+      "version": "Author-hosted Rome lectures, 2022-10-17, 62 PDF pages",
+      "url": "https://www.nsm.buffalo.edu/~dimock/Rome.final.pdf",
+      "read_scope": ["Introduction reconstruction scope; rectangular block-averaging remark; final stability theorem and equation 333 on printed page 59"],
+      "not_read": "Complete lecture derivation.",
+      "web_refs": ["turn582053013view2", "turn942580106view3", "turn942580106view4", "turn918082357view6"]
+    },
+    {
+      "id": "wilson-periodic",
+      "title": "On Yang-Mills Stability Bounds and Plaquette Field Generating Function",
+      "authors": ["Paulo A. Faria da Veiga", "Michael O'Carroll"],
+      "version": "arXiv:2205.07376v2, 2024-08-26, 54 PDF pages",
+      "url": "https://arxiv.org/pdf/2205.07376v2",
+      "retrieved_url": "https://arxiv.org/pdf/2205.07376",
+      "version_evidence": "Retrieved PDF first line explicitly identifies v2 and 26 August 2024.",
+      "read_scope": [
+        "Abstract and introduction/model/normalization passages",
+        "Extra periodic bonds definition Lambda_e=d L^(d-1)",
+        "Theorem 1 (71)-(74), printed page 28",
+        "Theorem 2 (77)-(78), printed page 29",
+        "Scaled partition/free energy definitions (79)-(80)",
+        "Theorem 3 (81) and selected proof paragraph on periodic normalization"
+      ],
+      "not_read": "Complete 54-page proof, full SU(N) adaptation, full correlation theorem, or published 2025 version. Explicit N^2 factor is reported as the displayed U(N) formula, not relabeled SU(2).",
+      "web_refs": ["turn326212340view1", "turn429733806view2", "turn812159129view1", "turn812159129view2", "turn512952539view1"],
+      "failed_retrievals": [
+        {"url": "https://arxiv.org/pdf/2205.07376v2", "result": "DisabledError; unversioned PDF successfully retrieved and identifies v2 internally", "web_ref": "turn855136279view2"},
+        {"url": "https://arxiv.org/html/2205.07376v1", "result": "DisabledError", "web_ref": "turn446567241view1"},
+        {"url": "https://repositorio.usp.br/directbitstream/ef6d3c36-bb3e-4609-acf3-305a632492f3/3265110.pdf", "result": "Timeout", "web_ref": "turn908488370view2"}
+      ]
+    },
+    {
+      "id": "wilson-free-earlier",
+      "title": "On Thermodynamic and Ultraviolet Stability of Yang-Mills",
+      "authors": ["Paulo A. Faria da Veiga", "Michael O'Carroll"],
+      "version": "arXiv:1903.09829v2, 2019-10-07",
+      "url": "https://arxiv.org/html/1903.09829v2",
+      "read_scope": ["Abstract and introductory normalized-partition bounds"],
+      "use": "Background retrieval only; later periodic source supplies report's actual statement.",
+      "web_refs": ["turn908488370view0", "turn908488370view1"]
+    },
+    {
+      "id": "heat-kernel-2d",
+      "title": "Noninvertible 1-form symmetry and Casimir scaling in 2D Yang-Mills theory",
+      "authors": ["Mendel Nguyen", "Yuya Tanizaki", "Mithat Unsal"],
+      "version": "Physical Review D104, 065003 (2021), published 2021-09-02",
+      "doi": "10.1103/PhysRevD.104.065003",
+      "url": "https://scoap3-prod-backend.s3.cern.ch/media/files/64383/10.1103/PhysRevD.104.065003.pdf",
+      "read_scope": ["Metadata and Section II equations (1)-(10), especially normalized Haar weight (4)-(5), sewing (6)-(9), genus formula (10)"],
+      "not_read": "Remainder of noninvertible-symmetry analysis; not needed for calibration.",
+      "hypothesis_caution": "Section II assumes simple connected simply connected G; SU(2) fits, U(1) is not attributed as covered by those stated hypotheses.",
+      "own_derivation": "SU(2) choice of coupling convention, compatible fixed time T=qL, explicit geometric/Taylor tail estimate <3/10 and ratio <169/100. Known solvable theory, not a novelty claim.",
+      "web_refs": ["turn326212340view0", "turn891611739view0", "turn908488370search3"],
+      "failed_retrievals": [
+        {"url": "https://arxiv.org/html/2104.01824v2", "result": "DisabledError", "web_ref": "turn446567241view0"}
+      ]
+    },
+    {
+      "id": "luscher-1983",
+      "title": "Some analytic results concerning the mass spectrum of Yang-Mills gauge theories on a torus",
+      "author": "M. Luscher",
+      "version": "Nuclear Physics B219 (1983), 233-261",
+      "doi": "10.1016/0550-3213(83)90436-4",
+      "url": "https://www.sciencedirect.com/science/article/pii/0550321383904364",
+      "read_scope": ["Publisher abstract and search-indexed first-page primary scan"],
+      "not_read": "Full original paper; no quantitative coefficient or heat-trace assertion inferred from unread sections.",
+      "web_refs": ["turn812159129search0", "turn812159129search6", "turn526472040search6"],
+      "failed_retrievals": [
+        {"url": "https://infomall.org/sites/dsc/jpac/QCDRef/1980s/SOME%20ANALYTIC%20RESULTS%20CONCERNING%20THE%20MASS%20SPECTRUM%20OF%20YANG-MILLS%20GAUGE%20THEORIES%20ON%20A%20TORUS%20-%20Luscher%20-%201983.pdf", "result": "502", "web_ref": "turn582053013view3"},
+        {"url": "https://luscher.web.cern.ch/luscher/pubs.html", "result": "Inaccessible via web tool", "web_ref": "turn326212340view2"}
+      ]
+    },
+    {
+      "id": "additional-flat-mode-leads",
+      "use": "Discovery and retrieval scope only; no unread theorem relied upon.",
+      "items": [
+        {
+          "title": "Analytic results in intermediate volumes for pure SU(2) gauge theory",
+          "authors": ["J. Koller", "P. van Baal"],
+          "urls": ["https://cds.cern.ch/record/182683/files/198712340.pdf", "https://citeseerx.ist.psu.edu/document?doi=74e5b90c24e8c679c2f9d83d75309bd5e8b52ef0&repid=rep1&type=pdf"],
+          "read_scope": "Search-indexed abstract/introduction snippets only.",
+          "failures": ["CERN bot-wall response", "CiteseerX 403 Forbidden"],
+          "web_refs": ["turn812159129search7", "turn812159129search8", "turn942580106view2", "turn512952539view2"]
+        },
+        {
+          "title": "Weak coupling expansion of low-lying energy values in SU(3) gauge theory on a torus",
+          "authors": ["P. Weisz", "V. Ziemann"],
+          "url": "https://www-library.desy.de/preparch/desy/postpr/1986/desy86-109.pdf",
+          "read_scope": "First-page introduction/formula only; SU(3), not SU(2).",
+          "web_refs": ["turn942580106view1"]
+        },
+        {
+          "title": "Pierre van Baal publication list",
+          "url": "https://www.lorentz.leidenuniv.nl/research/vanbaal/DECEASED/HOME/publ.html",
+          "read_scope": "Bibliographic discovery of 1980s finite-volume papers; not their proofs.",
+          "web_refs": ["turn862326710view2"]
+        }
+      ]
+    },
+    {
+      "id": "other-discovery-only",
+      "items": [
+        {
+          "title": "Yang-Mills Measure on the Two-Dimensional Torus as a Random Distribution",
+          "url": "https://link.springer.com/article/10.1007/s00220-019-03567-5",
+          "read_scope": "Selected Section 5 heat-kernel/Wilson examples and conditions; not used for the exact partition identity.",
+          "web_refs": ["turn891611739view1"]
+        }
+      ]
+    }
+  ],
+  "independent_analytic_observations": [
+    "Conditional positive-ratio multiplier (1+eta)^2/(1-eta); coarse eta=1/2 gives 9/2, and rank-one-reference sufficient condition eta<sqrt(5)-2.",
+    "Noncompact Gaussian harmonic constant modes produce a divergent Lebesgue factor without a stated global-mode prescription; this is not a no-go theorem for compact SU(2).",
+    "Same-action compatible 1+1 SU(2) heat-kernel calibration: N by qN and N by 2qN lattices, x>=2, tail <3/10, ratio <169/100."
+  ],
+  "conclusion_scope": "No inspected source supplies the combined four-dimensional SU(2) two-period theorem. No claim that no such result exists anywhere; no claim of a four-dimensional mass-gap proof."
+}

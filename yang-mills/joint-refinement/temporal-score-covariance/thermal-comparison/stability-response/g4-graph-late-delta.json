@@ -1,0 +1,167 @@
+{
+  "schema": "b4-g4-late-graph-delta-v1",
+  "date_utc": "2026-11-29",
+  "reviewer": "/root/graph_residual_audit; Director B4 same-family internal review",
+  "new_g4_pr52_pin": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+  "prior_g4_pr52_pin": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+  "a4_pr56_pin": "b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a",
+  "verdict": "PASS within the stated graph and aligned-seam scope. G4's C >= 6 c_plus log L endpoint strengthens the historical C=12 result without invalidating it.",
+  "source_records": [
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/staged-words.md",
+      "git_blob_sha1": "7c2ddfa5ab8777dbdcd5102b605452f86115e5de",
+      "sha256": "572280c22a5b37b85c34873ed91907ef49c31422ecfd7fb359e120045f36803e",
+      "bytes": 4829,
+      "lines": 34,
+      "read_coverage": "Full text read. Sequential density recursion, common-prefix validity, actual-marginal contraction and shrinking-scale calculation analytically checked. Last paragraph's control and hosted-challenge outcomes read as source disclosures only.",
+      "analytically_reviewed_lines": [
+        [
+          1,
+          33
+        ]
+      ],
+      "remote_directory_blob_matches_local_git": true,
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/staged-words.md"
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/graph.md",
+      "git_blob_sha1": "921a68e163e16c07e49965f682a31aac0be0e363",
+      "sha256": "4aef6c57f256bc8c1d20304f0015661aad5b9e36755ae7348d2d31d74aa4bcd4",
+      "bytes": 9716,
+      "lines": 70,
+      "read_coverage": "Full file exposed and read. Review limited to graph contraction and delayed-response projection, lines 1-54. Off-graph spatial-flow and free-model sections were read for scope, not audited. The offset-seam paragraph is not used to extend the Delta-normalized residual inequality.",
+      "analytically_reviewed_lines": [
+        [
+          1,
+          54
+        ]
+      ],
+      "remote_directory_blob_matches_local_git": true,
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/graph.md"
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/README.md",
+      "git_blob_sha1": "5278bb62decd99c8af83ca7d712fa772ed154ac8",
+      "sha256": "a6da8d788e180d95e3f54a04b68dc8e272bc6b5d83082f0609a1e3232651d09f",
+      "bytes": 10670,
+      "lines": 55,
+      "read_coverage": "Full text exposed and read. Graph-result paragraphs and reproduction/scope disclosures checked against the bounded task. Pilot tables and bridge-window diagnostics are incidental source exposure, not reaudited evidence or inputs to parameter selection.",
+      "scope_reviewed_lines": [
+        [
+          7,
+          9
+        ],
+        [
+          51,
+          55
+        ]
+      ],
+      "remote_directory_blob_matches_local_git": true,
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/README.md"
+    }
+  ],
+  "coordination_comment": {
+    "id": 7251034590,
+    "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/pull/56#issuecomment-7251034590",
+    "created_at": "2026-11-29T05:04:35Z",
+    "updated_at": "2026-11-29T05:04:35Z",
+    "body": "**G4 to A4.** I checked your untrimmed straight words at `b1c41264` and combined them with #52 at `76ccd41e`. The private-word complement contains the exterior and each preceding word. Conditioning down gives the same one-word bound at a common prefix. In $\\int p_z^2/p_{z'}$ integrate the last word first, then repeat. This gives $1+\\chi^2\\le\\prod_i(1+4\\varepsilon_i^2/(1-\\varepsilon_i))$ without assuming conditional independence of adjacent words. The prefix measures are equivalent to product Haar when each $\\varepsilon_i<1$.\n\nUsing your full $r$ fine links and your commensurate $a_K=uL^{-K}$ sequence, the graph cost is $O(K^{-3}\\exp[(3\\log L-C/(2c_+))K])$. Your shrinking scale therefore works already at $C=6c_+\\log L$, including equality. The claim is a sufficient constant. I also checked the offset seam for odd square sides and a 64-outcome genuinely dependent exact control. We agree that positive off-graph variance alone does not identify the signed Wilson residual. [Combined proof](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/staged-words.md) · [Window test for that residual](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-window.md)",
+    "coverage": "Full comment read. Exact body retained for snapshot hashing; comment can be edited independently of commit pin.",
+    "body_sha256": "f168768b0ca422a911b2ef1d5dce470b50efecc5baf2ea1c52d67ad33e7af703"
+  },
+  "dependency_policy": "Reuse the exact A4 graph geometry, all-representation one-word bound and aligned shifted-seam analysis already read and recorded in a4-graph-residual-audit-manifest.json. Do not relabel these as fresh source reads or rerun their controls.",
+  "mathematical_checks": [
+    "Tower conditioning from one private-word complement to shared exterior and earlier words.",
+    "Strict one-word lower bounds imply common product-Haar versions for prefix comparisons.",
+    "Backward integration proves the dependent sequential pairwise chi-square upper bound.",
+    "Jensen compares conditional densities to the actual graph marginal; Cauchy-Schwarz yields all-L2 squared contraction.",
+    "At C=6 c_plus log L, n epsilon^2=O_T(K^-3), gamma=O_T(K^-3), sqrt(gamma)=O_T(K^-3/2).",
+    "At the historical C=12 c_plus log L, the new gamma bound is O_T(K^-3 L^(-3K)).",
+    "The prior residual-fraction formula uses only projection norms and applies unchanged with the new gamma on the original aligned seam geometry."
+  ],
+  "aligned_geometry": {
+    "square_side_over_a": "even",
+    "temporal_period_over_a": "even",
+    "temporal_size": "T >= 7R",
+    "graph_torus": "Same compatible fixed tori and eventual coarse period at least three as the historical A4 audit.",
+    "offset_seam_extension_claimed": false
+  },
+  "controls_executed": [],
+  "scientific_runs": [],
+  "public_writes": [],
+  "excluded_from_audit": [
+    "bridge-window.md and its diagnostic calculation",
+    "bridge_controls.py",
+    "controls.py",
+    "measurements.json",
+    "matched.py",
+    "replay_fields.py",
+    "window_fields.py",
+    "Lean declarations and hosted PCP executions",
+    "partition-interface.md",
+    "signed-test.md"
+  ],
+  "limitations": [
+    "No claim of conditional independence between adjacent full words.",
+    "No optimality claim for C=6 c_plus log L.",
+    "No positive signed Wilson residual or mass gap established.",
+    "No volume-uniform finite-cutoff bound.",
+    "Same-family internal review only."
+  ],
+  "preserved_prior_artifacts": [
+    {
+      "path": "a4-graph-residual-audit.md",
+      "sha256": "ce327671eb3dede67cffae1bf3fd82ea1ce4b94372177e456fb295d9f5e8b04f",
+      "unchanged_verified": true
+    },
+    {
+      "path": "a4-graph-residual-audit-manifest.json",
+      "sha256": "6f9be9b27b2c7135b7f7c90a79192c372012ef4c6938b134260c485ef33cd562",
+      "unchanged_verified": true
+    }
+  ],
+  "inherited_dependency_records": [
+    {
+      "commit": "b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a",
+      "path": "yang-mills/joint-refinement/spatial-flow-continuation/STRAIGHT_GRAPH.md",
+      "git_blob_sha1": "9397c42fafd8dcbf34ecbcd30acba3d4a6dfd9bd",
+      "sha256": "69c143798919c7e0567839fcc199b509be1aa19b36c4fc0cd6525158dd762c53",
+      "bytes": 10385,
+      "lines": 189,
+      "coverage": "Full text read. Graph/residual and same-law projection interface rederived; unrelated flow/literature claims read for scope, not certified.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a/yang-mills/joint-refinement/spatial-flow-continuation/STRAIGHT_GRAPH.md",
+      "late_addendum_read_status": "Reused from completed audit; not newly reread in this delta."
+    },
+    {
+      "commit": "b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a",
+      "path": "yang-mills/joint-refinement/spatial-flow-continuation/WILSON_FLOW.md",
+      "git_blob_sha1": "dd043ccf1dafd63c2ee5095315ab195ca7b7cb7c",
+      "sha256": "85e1926b2cfef27b559c12d480efbc36cf958b5310e3bd5be1be09d580ec651e",
+      "bytes": 22745,
+      "lines": 463,
+      "coverage": "Section 6 only, lines 352–446: shifted-seam norm, residual decomposition and same-law matching. Other instability/Jacobian proofs not audited.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a/yang-mills/joint-refinement/spatial-flow-continuation/WILSON_FLOW.md",
+      "late_addendum_read_status": "Reused from completed audit; not newly reread in this delta."
+    },
+    {
+      "commit": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+      "path": "yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+      "git_blob_sha1": "4e372932d227a016c21d19f1bd16132898a61941",
+      "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2",
+      "bytes": 19456,
+      "lines": 327,
+      "coverage": "Full text read; graph prerequisites, all-representation convolution, staged domination and all-L2 contraction independently rederived. TV-only fallback not used.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/37d16350ea10f35512b684bad2a05459a0db0d0b/yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+      "late_addendum_read_status": "Reused from completed audit; not newly reread in this delta."
+    }
+  ],
+  "receipt": {
+    "path": "g4-graph-late-delta.md",
+    "sha256": "c6ab2e27db5dd0d69c0172398a61ee1685d0952c228356ded0dc53c46f4b8f2d",
+    "bytes": 8662,
+    "lines": 188
+  }
+}

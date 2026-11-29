@@ -1,0 +1,60 @@
+{
+  "schema": "b4-closed-link-geometry-frozen-protocol-v1",
+  "frozen_utc": "2026-11-29T05:18:09.113773+00:00",
+  "program": "closed_link_geometry_control.py",
+  "program_sha256": "90ece036681f66d332464e3ed2270e03fb1f52b0f96b9f0059b415bbb72d0834",
+  "execution_authorized": "One initial exact finite geometry run; no old scientific controls to be rerun.",
+  "cases": [
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      4,
+      6,
+      8
+    ],
+    [
+      2,
+      4,
+      4,
+      6
+    ],
+    [
+      4,
+      4,
+      4,
+      6
+    ]
+  ],
+  "positive_predicates": [
+    "Every positive link under every axis and integer site-reflection plane has the stated reflected lower endpoint and doubled midpoint.",
+    "Alternating orientation exponent intertwines the physical normal-link inversion and tangent-link preservation, including periodic cuts.",
+    "Exactly-one-odd-coordinate midpoint sites and dummy sites are separately preserved.",
+    "For every plaquette orientation, disseminated closed-cube faces have V/2^(d-2) distinct entries with multiplicity 2^(d-2).",
+    "Enumeration counts equal the exact stated products."
+  ],
+  "negative_predicates": [
+    "Omitting the alternating exponent fails the normal-link orientation identity in every applicable case.",
+    "Using V distinct faces fails in dimensions three and four; dimension two is correctly excluded from that negative test."
+  ],
+  "acceptance": "All required finite predicates true and applicable negative defects detected. Failures retained; changing a predicate or program requires a separately labeled follow-up, not overwriting the initial record.",
+  "arithmetic": "Python integers; exhaustive finite indexing; no random draws or floating point",
+  "excluded_claims": [
+    "Reflection positivity",
+    "General chessboard theorem",
+    "Probability or partition estimates",
+    "Uniform continuum control",
+    "Independent model-family replication"
+  ],
+  "author_execution_status_at_freeze": "Child wrote code and did not run or compile it; root read the complete source before freezing."
+}
