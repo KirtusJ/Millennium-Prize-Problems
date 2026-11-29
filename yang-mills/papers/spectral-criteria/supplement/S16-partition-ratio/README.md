@@ -26,6 +26,8 @@ The docstrings refer to a working note by section and to its numbering. In the p
 | `rotor_slc.py`, `rotor_slc_result.txt` | curvature of the logarithm of the ground state of a compact rotor, computed directly; the expectation formally failed because the ground state underflows at the antipode |
 | `rotor_slc_v2.py`, `rotor_slc_v2_result.txt` | the same from the exact Riccati identity; control met. Command: `python3 rotor_slc_v2.py OUT` |
 
+Run `python torus_trace_checks.py` for the revised F.7 and F.8 constants. It checks the raw one-plaquette SU(2) trace against Haar commutator moments through degree 16, distinguishes it from the vacuum-normalized trace at coupling one, and encloses the constants using rational arithmetic.
+
 The Lean file for the algebraic steps is `../S7-lean/PartitionRatio.lean`.
 
 ## Outward bounds for the compact Villain example

@@ -2790,7 +2790,7 @@ satisfies
 \qquad\text{so that}\qquad
 -\log\frac{|\lambda|}{\lambda_0}\ \ge\ \frac1n\log\frac{1+\sqrt{1-R_n^2}}{R_n}
 \]
-when $R_n>0$. If $R_n=0$, then $T$ has rank one.
+when $R_n>0$, with $-\log 0=+\infty$. If $R_n=0$, then $T$ has rank one.
 \end{proposition}
 \begin{proof}
 Let $a_i=|\lambda_i|/\lambda_0\le1$ run over the eigenvalues other than one copy of $\lambda_0$, with
@@ -2803,21 +2803,26 @@ and $a_i^n\le S_n$. If $R_n=0$ this reads $S_n=0$: there is no other non-zero ei
 \end{proof}
 
 The bound is attained by an operator with two eigenvalues. In the other direction
-$R_n\le2S_n+S_n^2$, so $R_n$ is small exactly when $S_n$ is. For the transfer operator of a lattice gauge
-theory in a spatial box, $Z_n$ is the partition function of the torus with $n$ time steps (the trace over the
-gauge-invariant functions is the integral over the periodic lattice), and $1+S_n$ is the thermal partition
-function of the box at inverse temperature $n$ in lattice units, with energies counted from the vacuum. The vacuum energy, which
-diverges with the regulator, cancels in $R_n$ exactly.
+$R_n\le2S_n+S_n^2$, so $R_n$ is small exactly when $S_n$ is. For a lattice gauge theory in a spatial box, use the transfer operator $T$ with the scalar normalization
+of the bare weights. Its trace $Z_n=\operatorname{Tr}T^n$ on gauge-invariant functions is the integral over
+the periodic lattice with $n$ time steps. Counting energies from the vacuum instead gives the thermal
+trace $1+S_n=Z_n/\lambda_0^n$ at inverse temperature $n$ in lattice units. The two factors of
+$\lambda_0^n$ in the numerator cancel the factor $\lambda_0^{2n}$ in the denominator.
 
 \begin{hypothesis}[The time period of the torus; open]\label{h:ratio}
 For the Wilson theory in a fixed spatial box, along the refinement, there is a physical time $t$ such that
 the partition functions of the tori with time periods $t$ and $2t$ satisfy
 $\sup Z(t)^2/Z(2t)<2$, the supremum being over the lattices of the refinement.
+Both traces use the same spatial lattice and bare action. The common period $t$ is an integer
+multiple of each temporal mesh.
 \end{hypothesis}
 
 By Proposition~\ref{p:ratio}, Hypothesis~\ref{h:ratio} implies a gap in the box, uniform in the regulator,
-of at least $t^{-1}\log\big((1+\sqrt{1-R^2})/R\big)$ with $R$ the supremum minus one. Conversely a uniform
-gap implies the hypothesis for large $t$ if $S$ is bounded uniformly at one time. The trace bound controls multiplicities as well as the lowest excitation. For example,
+of at least $t^{-1}\log\big((1+\sqrt{1-R^2})/R\big)$ when $0<R<1$, with $R$ the supremum minus one. If $R=0$, all the transfer
+operators have rank one. Conversely, for a simple vacuum and a gap $\Delta>0$ uniform in the
+mesh, the excited trace obeys $S(t)\le e^{-(t-t_1)\Delta}S(t_1)$ for $t\ge t_1$. Suppose the meshes admit a common period $p>0$ and $\sup_{\rm mesh}S(t_1)<\infty$.
+Take $t=kp\ge t_1$ large enough that $e^{-(t-t_1)\Delta}\sup_{\rm mesh}S(t_1)<\sqrt2-1$.
+Then $R(t)\le 2S(t)+S(t)^2$ gives the hypothesis. The trace bound controls multiplicities as well as the lowest excitation. For example,
 $M$ independent two-level systems with $e^{-t\Delta}=1/3$ have gap $\Delta$ and ratio $(8/5)^M$.
 Thus even a volume-independent gap can coexist with a ratio growing exponentially in the volume.
 The requirement here is at fixed spatial volume.
@@ -2835,9 +2840,9 @@ is an integral, over a compact group, of a product of strictly positive continuo
 positive. In any case
 $1/(1+R)$ is the mean, over independent slices of two tori of period $t$, of
 $h(x,y)^2/(h(x,x)h(y,y))\in[0,1]$. A zero off-diagonal kernel contributes zero to this latter mean.
-Zero diagonal weights carry no mass under the single-period slice law. The logarithm of the last quantity is the part of the free energy of a
-slab of thickness $t$ with boundary fields $x$ and $y$ that is not a sum of a function of $x$ and a function
-of $y$. The hypothesis is a bound on a mean, so a bound that is uniform over all pairs of boundary fields is not
+Zero diagonal weights carry no mass under the single-period slice law. Where the kernels are positive, put $F_t(x,y)=-\log h(x,y)$. The logarithm of
+this last kernel ratio is $F_t(x,x)+F_t(y,y)-2F_t(x,y)$. Endpoint terms of the form
+$u(x)+u(y)$ cancel. The hypothesis is a bound on a mean, so a bound that is uniform over all pairs of boundary fields is not
 needed. Rare pairs are not negligible for that reason alone: in a reversible chain with two states, pairs whose
 probability tends to zero can carry the whole of a fixed excess of the mean (an example due to a reviewing
 system, Section~\ref{s:disc}). Conversely, a uniform bound $R_n\le r<1$ implies, for every coarse observation,
@@ -2908,8 +2913,7 @@ $-\log\tanh z\ge2e^{-2z}$.
 \end{proof}
 
 The corollary needs no positivity of $A$, no restriction on the coupling and nothing of the spatial weight.
-Its bound is exponentially small in the number of links and deteriorates along a refinement, like every
-bound for a fixed lattice (compare the explicit bound of~\cite[\S24]{Mih26} for the Hamiltonian in a box).
+Its bound is exponentially small in the number of links and deteriorates along a refinement (compare the explicit bound of~\cite[\S24]{Mih26} for the Hamiltonian in a box).
 It is stated because the same two steps apply to any chain whose interaction across a cut is bounded, which
 is the case of interest.
 
@@ -2965,25 +2969,40 @@ $N_sN_t\ge\beta$, then
 \[
 \frac{Z(N_s,N_t)^2}{Z(N_s,2N_t)}-1\ \le\ 2B+B^2<0.651,\qquad B=0.2847 .
 \]
-With $\beta=4/(g^2a^2)$ the second condition is $g^2Lt\ge4$ for a circle of length $L$ and a time $t$. So
-Hypothesis~\ref{h:ratio} holds at $t=4/(g^2L)$ on every lattice with $\beta\ge16$, and
-Proposition~\ref{p:ratio} gives a gap of at least $0.2487\,g^2L$ uniformly; the continuum value is
-$\tfrac38g^2L$.
+With $\beta=4/(g^2a^2)$, $L=N_sa$ and $t=N_ta$, the second condition is
+$t\ge t_*:=4/(g^2L)$. Hypothesis~\ref{h:ratio} holds at any such common lattice period
+along a refinement with $\beta\ge16$. On every spatial lattice with $\beta\ge16$ the energy gap is at least
+$0.2487\,g^2L$. The continuum value is $\tfrac38g^2L$.
 \end{proposition}
 \begin{proof}
-Two facts are used as cited and were not reread: the character expansion
-$Z=\sum_jc_j^{N_sN_t}$ with $c_j=I_{2j+1}(\beta)/I_1(\beta)$, $j=0,\tfrac12,1,\dots$, in which the
-eigenvalues of the transfer operator are the positive numbers $c_j^{N_s}$; and the bound
-$I_{\nu+1}(x)/I_\nu(x)\le x/(\nu+\tfrac12+\sqrt{x^2+(\nu+\tfrac12)^2})$ for $\nu\ge0$,
-$x>0$~\cite{Am74}. The bound gives $I_{\nu+1}/I_\nu\le x/(x+\nu+\tfrac12)$, hence
-$\log c_j\le-\sum_{\nu=1}^{2j}(\nu+\tfrac12)/(x+\nu+\tfrac12)$ with $x=\beta$, and for $n=N_sN_t\ge x$
+On a spatial circle a gauge-invariant slice function is a class function of its total holonomy.
+The characters $\chi_j$, $j=0,\tfrac12,1,\ldots$, give one physical basis vector per spin.
+There are no spatial plaquettes. The one-link convolution in Lemma~\ref{l:trace} acts with
+eigenvalue $b_j=2I_{2j+1}(\beta)/\beta$ on each matrix coefficient of spin $j$.
+Expanding the character of the link product into matrix coefficients therefore gives one-step
+eigenvalue $b_j^{N_s}$. With probability Haar measure, $A=N_sN_t$ and $c_j=b_j/b_0$,
+the raw trace and the vacuum-normalized trace are respectively
 \[
-c_j^{\,n}\le e^{-E_{2j}(x)},\qquad E_k(x)=\sum_{\nu=1}^{k}\frac{(\nu+\tfrac12)\,x}{x+\nu+\tfrac12},
+ Z(N_s,N_t)=b_0^{\,A}\sum_j c_j^{\,A},
+ \qquad \frac{Z(N_s,N_t)}{b_0^{\,A}}=\sum_j c_j^{\,A}.
 \]
-which increases with $x$. For $x\ge16$ therefore
-$S_n\le\sum_{k\ge1}e^{-E_k(16)}=0.25374+0.02920+0.00165+\dots\le0.2847$, the increments of $E_k(16)$ being
-at least $3.5$ from $k=4$ on, so that the terms from $k=4$ sum to less than $5.1\cdot10^{-5}$; and
-$R_n\le2S_n+S_n^2$.
+The factors $b_0^{2A}$ cancel in the ratio.
+Amos's upper bound~\cite[Eq.~(16)]{Am74} is
+$I_{\nu+1}(x)/I_\nu(x)\le x/(\nu+\tfrac12+\sqrt{x^2+(\nu+\tfrac12)^2})$ for $\nu\ge0$, $x>0$. The bound gives $I_{\nu+1}/I_\nu\le x/(x+\nu+\tfrac12)$, hence
+$\log c_j\le-\sum_{\nu=1}^{2j}(\nu+\tfrac12)/(x+\nu+\tfrac12)$ with $x=\beta$. Put $s(u)=\sum_{j>0}c_j^u$. For every real $u\ge x$,
+\[
+c_j^{\,u}\le e^{-E_{2j}(x)},\qquad E_k(x)=\sum_{\nu=1}^{k}\frac{(\nu+\tfrac12)\,x}{x+\nu+\tfrac12}.
+\]
+Each $E_k$ increases with $x$. Thus $s(u)\le\sum_{k\ge1}e^{-E_k(16)}$. The first three
+terms are respectively less than $0.25375$, $0.02921$ and $0.00166$. From $k=4$ on,
+each increment of $E_k(16)$ is at least $144/41$. Summing the resulting geometric bound gives a tail below
+$0.000051$. Hence $s(u)<B$. At integer lattice periods with $A\ge\beta$,
+the ratio excess is at most $2s(A)+s(A)^2$ since its normalized denominator is at least one.
+For the energy conclusion evaluate the vacuum-normalized semigroup at physical time $t_*$.
+Its eigenvalues are $c_j^{N_st_*/a}=c_j^\beta$, and the estimate just proved at real exponent
+$u=\beta$ makes their sum finite. Proposition~\ref{p:ratio}, applied to this positive trace-class
+operator at power one, gives $\Delta\ge t_*^{-1}\operatorname{arcosh}(1/(2B+B^2))>
+0.2487\,g^2L$. When $t_*/a$ is integral, its trace agrees with the vacuum-normalized lattice partition function at $t_*$.
 \end{proof}
 
 The $1+1$ Wilson theory is exactly solvable. Its known spectrum tests the uniformity of the
@@ -2996,10 +3015,10 @@ energies in lattice units are $\omega(m)=2\operatorname{arsinh}|s(m)|$, $s_i=\si
 $t=\tau L$, that is for $n=\tau N$ steps,
 \[
 \log(1+S_n)\ \le\ \frac{2}{1-e^{-c\tau}}\Big[\Big(\frac{1+q}{1-q}\Big)^{3}-1\Big],\qquad
-q=e^{-c\tau/\sqrt3},\quad c=\frac{4\operatorname{arsinh}\sqrt3}{\sqrt3}=3.0414\ldots,
+q=e^{-c\tau/\sqrt3},\quad c=\frac{4\operatorname{arsinh}\sqrt3}{\sqrt3}\simeq3.0414,
 \]
-for every $N$. At $\tau=3$ the right side is $0.0629$, so that $S_n\le0.0649$ and $R_n\le0.134$ on every
-lattice.
+for every $N$ with $n=\tau N$ a positive integer. At $\tau=3$ the right side is less than $0.06284$,
+so $S_n<0.0649$ and $R_n\le(1+S_n)^2-1<e^{2(0.06284)}-1<0.134$ on every lattice.
 \end{proposition}
 \begin{proof}
 $1+S_n=\prod_m(1-e^{-n\omega(m)})^{-2}$. Take $|m_i|\le N/2$. Then $\sin(\pi|m_i|/N)\ge2|m_i|/N$, and
@@ -3290,11 +3309,11 @@ violation, with the largest excess $3\cdot10^{-16}$. Proposition~\ref{p:ratio} h
 spectra. For the model of Table~\ref{tab:su2} at spin cut-off $2$ it returns, from two traces, lower bounds
 $0.8769$, $0.1506$, $0.0263$ for the gaps $1.0090$, $0.2434$, $0.0420$ at $\beta=1,2,3$ at the first $n$
 with $R_n<1$, and $1.0026$, $0.2425$, $0.04195$ at twice that $n$. For the Wilson theory with group
-$\SU(2)$ in $1+1$ dimensions on a torus, where $Z=\sum_j(I_{2j+1}(\beta)/I_1(\beta))^{N_sN_t}$ and the
-refinement is $\beta=4/(g^2a^2)$, the ratio at $t=4/(g^2L)$ converges to its continuum value: $R=0.4459$ at
-two sites and $0.468949$ at $4096$ sites, the continuum value being $0.468949$, and the gap certified from
-the two partition functions is $0.3476\,g^2L$ at every mesh from sixteen sites on, the true value being
-$\tfrac38g^2L$. That case is exactly solvable and its gap is not in question; it shows only that the
+$\SU(2)$ in $1+1$ dimensions on a torus, the calculation uses the vacuum-normalized trace
+of Proposition~\ref{p:twod}. Along the simulated refinement with $\beta=4/(g^2a^2)$, the ratio at $t=4/(g^2L)$ converges to its continuum value: $R=0.4459$ at
+two sites and $0.468949$ at $4096$ sites, the continuum value being $0.468949$, and the gap lower bound inferred from the two traces in this calculation changes from
+$0.347787\,g^2L$ at $16$ sites to $0.347562\,g^2L$ at $4096$ sites (rounded).
+The corresponding continuum excitation energy is $\tfrac38g^2L$. That case is exactly solvable and its gap is not in question; it shows only that the
 criterion is uniform along a refinement when the spectrum is. The two-sided bounds of~\cite{Am74} used in
 Proposition~\ref{p:twod} hold at $120{,}400$ points of a grid and at $30$ points in $40$-digit arithmetic, and the
 exact sums lie below the bound of that proposition for $\beta$ from $16$ to $10^8$. The mode inequality in the proof of Proposition~\ref{p:freeratio} holds for every momentum on ten lattices of
@@ -3314,7 +3333,7 @@ outputs are kept.
 
 \begin{thebibliography}{99}\raggedright
 \bibitem{Am74} D.~E.~Amos, \emph{Computation of modified Bessel functions and their ratios}, Math.\ Comp.\ 28 (1974)
-239--251 (cited for its bounds on ratios; not reread).
+239--251, \href{https://doi.org/10.1090/S0025-5718-1974-0333287-7}{Eq.~(16)}.
 \bibitem{BL76} H.~J.~Brascamp and E.~H.~Lieb, \emph{On extensions of the Brunn--Minkowski and
 Pr\'ekopa--Leindler theorems, including inequalities for log concave functions, and with an application to
 the diffusion equation}, J. Funct. Anal. \textbf{22} (1976), 366--389. Cited for the weighted inequality on
