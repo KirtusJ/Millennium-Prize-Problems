@@ -1,0 +1,32 @@
+[
+  {
+    "label": "negative_absorb",
+    "find": "p ≤ b / (1-q) := by",
+    "replace": "p ≤ b / (2-q) := by",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_score",
+    "find": "score ≤ 24*b*source := by",
+    "replace": "score ≤ 23*b*source := by",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_gain",
+    "find": "1/200000 < 2*energy",
+    "replace": "1/180000 < 2*energy",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_flux",
+    "find": "cost ≤ bound*scale*source/4 := by",
+    "replace": "cost ≤ bound*scale*source/8 := by",
+    "diagnostic": "error:"
+  },
+  {
+    "label": "negative_half",
+    "find": "14/1000000000000 <",
+    "replace": "15/1000000000000 <",
+    "diagnostic": "error:"
+  }
+]
