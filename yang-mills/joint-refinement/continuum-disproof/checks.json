@@ -1,0 +1,1131 @@
+{
+  "schema": "a4-continuum-disproof-checks-v1",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance",
+  "director": "A4",
+  "actual_model": "ChatGPT GPT-6 Astra Pro",
+  "assembled_at_utc": "2026-11-29T03:56:52.448167+00:00",
+  "review_relationship": "All delegated reviews are internal same-model-family analytical work. They are not external peer review, independent mathematical certification or a replication by a different laboratory.",
+  "disposition": "Scoped finite-Wilson observation obstruction plus exact counterexamples to specified stronger inferences. No disproof of Yang-Mills existence or mass gap, no refutation of the pinned full Wilson RG construction, and no withdrawal of the exact Gaussian calibration.",
+  "published_files_except_this_index": [
+    {
+      "path": "COUNTERFUNCTIONAL.md",
+      "bytes": 11780,
+      "sha256": "c8697e75728ea5e5f428232573ab5213623a1f3bcf1d193920938a39939d6039"
+    },
+    {
+      "path": "GAUSSIAN_CONTINUATION.md",
+      "bytes": 12469,
+      "sha256": "a38d26c939e508e3a230f48ddcad6df63da7eb25627039e558a446d7f9552bd5"
+    },
+    {
+      "path": "PRIVATE_ARCS.md",
+      "bytes": 19456,
+      "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2"
+    },
+    {
+      "path": "RADIAL_COUNTERMODEL.md",
+      "bytes": 10933,
+      "sha256": "398058933bfea90f546a74d5c07ab50c05065f5fba3169faba2565dab9bc06b2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10375,
+      "sha256": "41af5b8fdde73cbfc11a5be03f139a0abdcc34325796b07c19abb9c8501d01d0"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 8514,
+      "sha256": "507126f12387255a7a1fe7bcdbbb726a3a7ed11197c94f4e4a166f46419e3642"
+    },
+    {
+      "path": "controls/check.py",
+      "bytes": 9278,
+      "sha256": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8"
+    },
+    {
+      "path": "controls/plan.json",
+      "bytes": 1792,
+      "sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416"
+    },
+    {
+      "path": "controls/result.json",
+      "bytes": 3527,
+      "sha256": "d394e8158644994b07d8ac43956c0bdf0027147265d99ecc43fd923b26edbac1"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 30020,
+      "sha256": "77db9e05d228edf88cb783a5c5f661f44bb8b58d3e1f2faa27e901fca11ee8c9"
+    }
+  ],
+  "sole_new_control": {
+    "execution_actor": "Root Director A4",
+    "executions_performed": 1,
+    "observed_process_exit_code": 0,
+    "started_at_utc": "2026-11-29T03:45:07.212532+00:00",
+    "finished_at_utc": "2026-11-29T03:45:07.279281+00:00",
+    "reported_result_status": "pass",
+    "assertion_count": 80,
+    "positive_case_records": 7,
+    "negative_record_count": 6,
+    "distinct_negative_types": 4,
+    "arithmetic": "Exact rational and integer polynomial algebra; no random sampling",
+    "plan_sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416",
+    "script_sha256": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8",
+    "result_sha256": "d394e8158644994b07d8ac43956c0bdf0027147265d99ecc43fd923b26edbac1",
+    "frozen_before_execution": {
+      "at_utc": "2026-11-29T03:44:32.896226+00:00",
+      "plan_sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416",
+      "original_script_sha256": "a47681df33e1a941b5c921936b6d5a81118a9fab5af07d233bc980f22155e1cf",
+      "current_script_sha256": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8",
+      "delta": "Replace final write_text by exclusive open(x); mathematical inputs and predicates unchanged.",
+      "executions_before_delta": 0
+    },
+    "no_overwrite": "Initial existing-file guard and exclusive final open; no later execution or mathematical change. Failure serialization covers exceptions in the execution body, not unreadable-plan setup before that block.",
+    "verification_limits": "Static reviewers did not execute or import the program. The final prose reviewer inspected the retained result metadata. Finite S3 and two-state chains do not verify SU2 continuum estimates.",
+    "negative_controls": [
+      {
+        "kind": "independence invented for coupled selected links",
+        "actual_TV": "5/12",
+        "false_TV_bound": "5/24"
+      },
+      {
+        "kind": "one finite representation test promoted to Haar convergence",
+        "standard_matrix_average_on_centered_subspace": 0,
+        "sign_mean": "1/2",
+        "total_variation": "1/4"
+      },
+      {
+        "kind": "ordinary variance substituted for reflected norm",
+        "rho": "1/2"
+      },
+      {
+        "kind": "second periodic seam omitted",
+        "rho": "1/2"
+      },
+      {
+        "kind": "ordinary variance substituted for reflected norm",
+        "rho": "1/3"
+      },
+      {
+        "kind": "second periodic seam omitted",
+        "rho": "1/3"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "private_receipt": "square/private-arcs-public-review.json",
+      "private_receipt_sha256": "52ef87f46fcbbd3730dfd2ccaecd5645d19bdae5ae694337e2e1e3d6627b6f12",
+      "reviewer": "blind_calibration_assessor; same-party internal mathematical review, not independent external verification",
+      "scope_and_findings": {
+        "created_utc": "2026-11-29T03:49:00.128Z",
+        "initial_public_sha256": "cd7936aabce790efee678421eb23ca724e5df0ba4f8288fe8980201d6db9a151",
+        "final_public_sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2",
+        "coverage": "Complete diff of the first public adaptation against the previously fully derived/read candidate; then targeted final reread of k=0 handling, section5 lower-bound regime, and section7 thermal covariance definition. No new full-file re-audit was needed for the three final sentence-level changes.",
+        "disposition": "Pass on the stated observation class and normalized-pair premise; no required correction remaining.",
+        "corrections_and_clarifications_verified": [
+          {
+            "origin": "root",
+            "change": "E is explicitly a sub-sigma-field of the complete complement of the union of selected sets.",
+            "reason": "The earlier 'fixes no variable' shorthand could permit nonlinear information about selected variables and was not a sufficient general hypothesis. This precise complement condition justifies every tower step."
+          },
+          {
+            "origin": "root",
+            "change": "The introductory normalized-response exclusion is explicitly conditional on the original shorter-pair upper bound.",
+            "reason": "A density error alone must not be divided by a vanishing kappa."
+          },
+          {
+            "origin": "root",
+            "change": "Processed observations use push-forward Haar; loop geometry is rectilinear; seam S is an exact generated sigma-field; m=R/a is divisible by4 and M even.",
+            "reason": "These correctly specify the reference measure, sufficient private-set geometry and actual site-reflection planes."
+          },
+          {
+            "origin": "runtime cross-review, applied by root",
+            "change": "Assume eta_i<1 before iterating the lower inequalities; outside that regime use only the upper product bound.",
+            "reason": "Multiplying lower inequalities by a negative factor is invalid. The final eta<1 condition implies every eta_i<1, but the intermediate two-sided statement needed its domain made explicit."
+          },
+          {
+            "origin": "runtime cross-review, applied by root",
+            "change": "Define C(t)=E[(Q0-mu)(Qt-mu)] in the same thermal law and H_mir=C/|kappa|^2.",
+            "reason": "This makes the reflected conditional variance and shared thermal centering explicit."
+          },
+          {
+            "origin": "runtime cross-review, applied by root",
+            "change": "State the Bessel ratio for k>0 and r_d(0)=0.",
+            "reason": "I_1(0)=0; Haar at k=0 must be handled directly, as the corrected text does."
+          }
+        ],
+        "decisive_checks": [
+          "Haar cap lower bound gives c0=3 pi e/4.",
+          "Two endpoint L2 norms and middle mean-zero convolution contractions yield eta_i=c0(1+6 beta)^(3/2) r_*^(ell_i-2).",
+          "Staged domination preserves the original Wilson law even when different selected sets share plaquettes.",
+          "The observation density lower bound converts Haar variance to actual variance and gives gamma=eta^2/(1-eta).",
+          "The homogeneous supremum covers all finite-variance tests at each cutoff, even when their variance grows.",
+          "One intermediate seam pair yields the reflected increment norm [C(R/2)+C(3R/2)-2C(R)]/|kappa|^2<=H_mir(R/2).",
+          "No extension to dense PR49 aggregate, actual averaged P1, arbitrary spatial flow or the full Yang-Mills statement is made."
+        ],
+        "scope_of_new_citations": "The mathematical derivation was checked directly. Added historical/publisher-abstract and DLMF citations were not independently re-browsed in this targeted delta; they are not premises replacing the explicit derivation.",
+        "separate_controls": "The public scope now correctly distinguishes the analytic Wilson argument from separately documented finite-group/thermal checks. This reviewer performed none of those executions.",
+        "required_corrections": []
+      }
+    },
+    {
+      "private_receipt": "root/private-arcs-cross-review.json",
+      "private_receipt_sha256": "40dfd55b556c90a80786eaf54ec1a246a300a5867bc1677b4427272a633f555d",
+      "reviewer": "/root/runtime_discovery",
+      "scope_and_findings": {
+        "created_at_utc": "2026-11-29T03:49:17.084071+00:00",
+        "disposition": "QUALIFIED_ANALYTIC_PASS_IN_EXPLICIT_OBSERVATION_CLASS; three precision recommendations resolved. No substantive defect found in reviewed proof.",
+        "sources": {
+          "public_note": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+          "full_original_read_sha256": "cd7936aabce790efee678421eb23ca724e5df0ba4f8288fe8980201d6db9a151",
+          "full_original_lines_read": [
+            1,
+            327
+          ],
+          "final_reviewed_sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2",
+          "final_targeted_read_sections": [
+            3,
+            5,
+            7
+          ],
+          "delta_verification": "Reversing the four sentence-level replacements reconstructs the entire original fully read file hash exactly. Three change categories: zero-tilt coefficient convention, positive lower-product hypothesis, centered covariance/mirror definitions.",
+          "README_path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/README.md",
+          "README_inspected_sha256": "f7e1445cbbe535380934f39da61967afe3ccc5f060fafbe535bafdca3b64484a",
+          "README_read_scope": "Sections1 and4 plus the following Evidence and navigation tail; no claim to have reread sections2-3."
+        },
+        "analytic_checks": [
+          {
+            "topic": "Actual finite-law one-link factor",
+            "scope": "Sections1-2",
+            "finding": "Given the standard nondegenerate fine Wilson lattice and complete complement of selected links, no plaquette contains two selected variables, so the remaining action is a sum of one-link staple terms. With each unoriented plaquette counted once, staples have norm at most6, giving0<=k<=6beta. Inversion/translation preserve Haar and the stated norms. The argument is for the original measure before gauge fixing."
+          },
+          {
+            "topic": "Haar cap and polynomial L2 endpoint",
+            "scope": "Equations1-2",
+            "finding": "The cap integral lower bound follows from sqrt(u(2-u))>=sqrt(u) for0<=u<=d<=1. k/(1+k)<=1 gives e^(kq0)>=e^(k-1) on the cap. Thus c0=3pi e/4 and ||f-1||2^2<=c0(1+k)^(3/2) have the stated constants."
+          },
+          {
+            "topic": "All-mode contraction",
+            "scope": "Section3, equation3",
+            "finding": "For highest-weight degree d, normalized character integration gives I_(d+1)/I_1. The integral representation makes each successive ratio I_(nu+1)/I_nu a nonnegative mean t<1; their product is <=I_2/I_1. Integration by parts gives3r1=k E(1-t^2)<=2k(1-r1), hence r1<=2k/(2k+3)<=4beta/(1+4beta). Peter-Weyl and unitary translation factors make this an all-mode mean-zero L2 operator bound. Final source handles k=0 explicitly."
+          },
+          {
+            "topic": "Uniform convolution density",
+            "scope": "Section4, equations4-5",
+            "finding": "Two mean-zero endpoint densities and ell-2 middle mean-zero convolution contractions give the stated L-infinity error. Cauchy-Schwarz yields ||u*v||infinity<=||u||2||v||2 on normalized Haar. A single endpoint yields TV<=sqrt(3pi e)/4*(1+6beta)^(3/4)*r_*^(ell-1). Ordered noncommuting products and inverted variables are allowed; selected variables must appear exactly once."
+          },
+          {
+            "topic": "Staged domination and exterior sigma-field",
+            "scope": "Sections1,5, equations6-8",
+            "finding": "At stage i, later words are measurable on the full complement of A_i, and E is a sub-sigma-field of that complement because E is contained in the complement of the entire union. After Haar-integrating the ith word, the remaining test is still evaluated under the original Wilson law. Adjacent selected sets can interact through plaquettes; no independent adjacent-side marginal product is used. Ai are disjoint as a consequence of the later-word exclusion. Final source assumes eta_i<1 before iterating lower inequalities, then obtains1-eta<=k_e<=1+eta."
+          },
+          {
+            "topic": "All-L2 maximal correlation",
+            "scope": "Section6, equation9",
+            "finding": "Density domination gives L2(nu) inclusion in L2(product Haar). Conditional means differ from the Haar mean by at most eta*sqrt(Var_Haar g). Since nu>=(1-eta)Haar, Var_Haar g<=Var_nu g/(1-eta). This yields gamma=eta^2/(1-eta) uniformly over all tests, including cutoff-dependent/unbounded and rare-event tests. Push-forward/data processing and smaller exterior sigma-fields preserve the bound. The optional TV fallback8delta also follows from the two stated absolute-defect marginals."
+          },
+          {
+            "topic": "One-loop seam response",
+            "scope": "Section7, equation10",
+            "finding": "For both intermediate seams at tau/2 and tau/2+T/2, the original local Wilson halves are conditionally independent and reflection fixes the seam data. Thus Var(E[Q_tau|S])=Cov(Q_0,Q_tau), with the final source now explicitly using centered C and H_mir=C/|kappa|^2. Conditional Cauchy-Schwarz combines this with Var(E[F|S])<=gamma Var(F). There is no standalone TV-error/kappa division."
+          },
+          {
+            "topic": "Shifted increment and thermal return",
+            "scope": "Section8, equations11-12",
+            "finding": "Seams atR/4,R/4+T/2 reflect Q_(R/2)-Q_R to Q_0-Q_(-R/2), so the conditional norm is [C(R/2)+C(3R/2)-2C(R)]/|kappa|^2. With T>=4R and positive thermal transfer, all these lags lie before the midpoint; C(3R/2)<=C(R), giving J<=[C(R/2)-C(R)]/|kappa|^2<=H_mir(R/2). The response supremum equals Var(E[X|sigma(H)]) because EX=0. Both seams remain in the law."
+          },
+          {
+            "topic": "Connection with the earlier Delta witness",
+            "scope": "Section8 interpretation",
+            "finding": "The original seams at0,T/2 give a reflected increment norm [C(R)+C(2R)-2C(3R/2)]/|kappa|^2<= [C(R)-C(2R)]/|kappa|^2=Delta(R), when using the original normalization and same thermal law. This confirms why the new upper bound rules out this observation class as a positive lower witness without implying Delta=0."
+          },
+          {
+            "topic": "Refinement/volume quantifiers",
+            "scope": "Section9",
+            "finding": "If ell_min>=c*m and m/[(1+4beta_m)log m]->infinity, the exponential contraction dominates the polynomial endpoint factor and any polynomial family count. Hence sum eta_i->0. The normalized conclusion still needs the stated fixed-torus shorter-pair upper bound. Taking UV first and volume second needs no volume-uniform bound; simultaneous limits are not established."
+          },
+          {
+            "topic": "Observation exclusions and README",
+            "scope": "Sections10-11; README1,4",
+            "finding": "The hypotheses apply to selected-once private raw words and a separately defined raw coarse-edge graph only after verifying its private sets. They do not identify the actual twice-averaged P1, full overlapping PR47/49 aggregate, general smoothed boundary observable, or arbitrary joint observations of the two original seams with this class. README synopsis preserves these limits and the external pair-bound premise."
+          }
+        ],
+        "resolved_recommendations": [
+          "Require eta_i<1 before the two-sided product iteration.",
+          "Define centered C(t) and H_mir explicitly before the response calculation.",
+          "State Bessel quotient for k>0 and r_d(0)=0."
+        ],
+        "qualification": [
+          "Finite-law proof presumes the standard sufficiently fine lattice geometry with ordinary one-link staple conditional laws; no degenerate one-site-period lattice generalization was reviewed.",
+          "The external RG shorter-pair upper bound is an input, not certified by this cross-review.",
+          "Actual P1/aggregate source definitions were not independently reread in this task; the note correctly leaves their inclusion unproved.",
+          "No full continuum construction, local-field reconstruction, or mass-gap claim follows from this scoped result.",
+          "Same-family analytic cross-review, not independent external refereeing or empirical replication."
+        ],
+        "actions": {
+          "note_edits_by_reviewer": 0,
+          "control_executions": 0,
+          "control_imports": 0,
+          "control_result_reads": 0,
+          "Wilson_data_access": 0,
+          "runtime_checks": 0,
+          "new_remote_research": 0,
+          "public_posts": 0
+        }
+      }
+    },
+    {
+      "private_receipt": "external/counterfunctional-receipt.json",
+      "private_receipt_sha256": "f72c3c9131e83cd01475d4fac64b286cf512df0363206984dad43a2b71fac127",
+      "reviewer": "Internal helper for Director A4",
+      "scope_and_findings": {
+        "created_at_utc": "2026-11-29T03:38:17.885469+00:00",
+        "disposition": "Exact analytic counterfunctional disproves the promoted output-properties-to-nonzero-centered-reflected-sector implication. It does not refute the external theorem about the actual tuned Wilson sequence.",
+        "counterfunctional": {
+          "domain": "Contractible, admissible, small-diameter, pairwise disjoint loops in one fixed nontrivial representation and its conjugate. No winding/all-representation extension claimed.",
+          "formula": "F_T(C_1,...,C_n)=exp[-gbar^2 C2(pi) sum_i(P(C_i)/T)^3]",
+          "witness": "Y(F_T)=48 gbar^2 C2(pi)t^3/T^3",
+          "source_floor": "C2(pi)gbar^2 s^2t^3/(1344 e^2 T^5)",
+          "floor_comparison": "After cancellation,48 >=(s/T)^2/(1344 e^2); source has s/T<1/3.",
+          "centered_reflected_matrix": "identically zero",
+          "reflected_quotient_dimension": 1,
+          "fixed_loop_volume_limit": "F_T ->1 and Y(F_T)->0",
+          "normalization_convention": "Unit step factors realize structural level/perimeter/corner statements only; no actual RG/Wilson origin asserted."
+        },
+        "matched_output_properties": [
+          "Finite-ensemble convergence and summable cutoff differences via constant abstract cutoff sequence",
+          "Uniform boundedness by1",
+          "Perimeter-based torus symmetries, orientation/conjugation and ensemble ordering",
+          "Raw reflection positivity and centered positive semidefiniteness",
+          "Explicit short-ensemble nonvanishing floor1/2 in the fixed-representation sector",
+          "Growth upper bound and reflected-product lower bound",
+          "Level-independent ratios",
+          "All eleven translation identities, positive symmetric witness and quantitative source floor",
+          "Invariance of witness under allowed finite perimeter/corner renormalizations"
+        ],
+        "properties_not_supplied": [
+          "Actual Wilson finite-cutoff measure origin",
+          "Matched bare-coupling trajectory or RG induction",
+          "All representations or winding sectors",
+          "Coincident-loop character/fusion and path-concatenation consistency",
+          "Full local-field algebra and OS/Wightman axioms",
+          "Local field distributions, continuum rotational regularity, Yang-Mills dynamical identification",
+          "Nonzero centered state or nonvacuous excited spectrum"
+        ],
+        "adversarial_attempts": {
+          "discarded_as_new_defect": [
+            "The infinite-volume theorem expressly disclaims a lower bound/nontriviality; this is an acknowledged boundary, not a discovered theorem error.",
+            "The scalar Gaussian witness expressly does not exclude general Lie-algebra Gaussian path-ordered models; no stronger claim is attributed to it."
+          ],
+          "accepted_negative_result": "The additional rank-one construction passes the positive witness and the nonvanishing/RP outputs simultaneously, so those combined outputs still cannot imply centered nontriviality."
+        },
+        "same_family_analytic_challenge": {
+          "reviewer": "/root/protocol_calibration",
+          "no_execution": true,
+          "message": "Your perimeter-cube countermodel checks algebraically. For rectangle perimeters P_n=2(s+nt), the third finite difference is P_4^3−3P_3^3+3P_2^3−P_1^3=48t^3, giving the stated positive log ratio. With P=epsilon_q P_q and C2<=C_*(c), the proposed ell makes the total exponent <=log 2 by the l3-versus-l2 inequality, hence ensemble value >=1/2. Reflection preserves each factor, so admissible strictly separated reflected Gram matrices factor vv* and all their centered forms vanish. Essential scope: this is RP on that disjoint-loop test domain, not a consistent full Wilson character/path algebra or full OS field theory; the finite-box non-Gaussian witness also tends to zero for fixed loops as T grows. Under your explicit exclusions I find no algebraic defect; no execution.",
+          "independence_limit": "Separate same-family analytic challenge; not external independent refereeing or empirical replication."
+        }
+      }
+    },
+    {
+      "private_receipt": "square/counterfunctional-review.json",
+      "private_receipt_sha256": "938644ef5dcac479d873e4a9356c5dffbf81710e9dae9591ea48bc624b7ca6dc",
+      "reviewer": "blind_calibration_assessor; same-party internal mathematical review, not independent external verification",
+      "scope_and_findings": {
+        "created_utc": "2026-11-29T03:49:00.128Z",
+        "reviewed_sha256": "9a367e93144c4fed7130a7308b87845ff0545e870b58619799c759dc1bee6578",
+        "coverage": "Full166-line note plus decisive original TeX passages read. Polynomial coefficient and witness floor derived by hand; no script or result file executed or inspected.",
+        "disposition": "Qualified pass as a counterexample to the stated output-only implication on the explicitly restricted ensemble-symbol domain. No required mathematical correction found.",
+        "source": {
+          "repository": "MathePhysics/4D_Wilson_Loop_RG",
+          "pin": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+          "local_main": "reading/current-probe-20261128/probe/sources/external-finite-main.tex",
+          "main_sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b",
+          "inspected_main_lines": [
+            "158-184",
+            "198-242",
+            "5305-5323",
+            "5384-5415",
+            "5423-5502",
+            "5862-5878"
+          ],
+          "volume_excerpt": "reading/current-probe-20261128/probe/sources/external-volume-lines280-301.tex",
+          "volume_excerpt_sha256": "8340a3dd0a45c6cdd3ddddc49b37094c2419487ab6768c6f09e4d516d2f37706",
+          "volume_coverage": "Full retained excerpt, including the explicit non-assertion of volume-uniform nonvanishing/non-Gaussian exclusion.",
+          "retrieval_scope": "Pinned cached primary bytes were read. The note's fresh remote-main statement was not repeated independently in this review."
+        },
+        "checks": [
+          {
+            "claim": "Rank-one reflected form",
+            "result": "Pass",
+            "reason": "For positive-half ensembles D_a, product multiplicativity and reflection/conjugation invariance give F(D_a union theta bar D_b)=v_a conjugate(v_b). Empty ensemble value1 gives exactly one-dimensional quotient; every centered vector is null."
+          },
+          {
+            "claim": "Cutoff and normalization outputs",
+            "result": "Pass within declared abstraction",
+            "reason": "The constant cutoff-indexed sequence has zero summable differences and |F|<=1. Unit step factors match the structural level-change form. Neither assertion supplies the genuine Wilson-measure origin, as explicitly stated."
+          },
+          {
+            "claim": "Restricted nonvanishing floor",
+            "result": "Pass",
+            "reason": "sum_i P_q(C_i)^3 <= (sum_i P_q(C_i)^2)^(3/2). The displayed ell_pi then makes the negative exponent at most log2. The stronger source shape-plus-length premise implies the needed sum-of-squares condition. The claim remains in the fixed pi/bar-pi, admitted coupling/level sector."
+          },
+          {
+            "claim": "Growth and reflection products",
+            "result": "Pass",
+            "reason": "F<=1 satisfies the source upper floor21/20 times nonnegative exponentials; reflection-generated products factor exactly, giving the displayed2^-N floor when the base value is at least1/2."
+          },
+          {
+            "claim": "Eleven-diagram witness",
+            "result": "Pass",
+            "reason": "With weights1,-3,3,-1, the cubic width bracket is -6t^3; degree0,1,2 terms cancel. Multiplying by -8 gbar^2 c/T^3 gives48 gbar^2 c t^3/T^3. Both pair logarithms vanish exactly because F(P_k)=F(R1)^2."
+          },
+          {
+            "claim": "Source coefficient and eleven values",
+            "result": "Pass",
+            "reason": "The source half-floor is c gbar^2 s^2 t^3/(1344 e^2 T^5). The proposed witness exceeds it because s/T<1/3. The displayed small-coupling maximum controls the largest rectangle and both pair exponents, hence all eleven values are at least1/2."
+          },
+          {
+            "claim": "Symmetric weights and Gaussian-charge exclusion",
+            "result": "Pass at exact source scope",
+            "reason": "Translation equalities reduce the eleven symmetric weights to the six-term witness. Source index-sum cancellation forces zero for every scalar Gaussian-charge model and every componentwise nonzero limit thereof. This does not exclude general Lie-algebra-valued Gaussian fields with path ordering."
+          },
+          {
+            "claim": "Allowed finite counterterms",
+            "result": "Pass",
+            "reason": "For the rectangle family, oriented perimeter/corner logarithms are affine in width n and are annihilated by the third difference. Pair factors cancel because each pair contains two translates of R1."
+          },
+          {
+            "claim": "Volume and centered-sector interpretation",
+            "result": "Pass",
+            "reason": "At fixed geometric loops, F_T->1 and the witness tends to0 asT->infinity. The centered reflected sector stays zero. This is compatible with the source's explicitly nonuniform nonvanishing/non-Gaussian thresholds."
+          }
+        ],
+        "essential_limits": [
+          "The counterfunctional is on a restricted space of ensemble symbols, not a constructed Wilson lattice measure or a positive functional on the complete gauge-holonomy/path algebra.",
+          "No coincident character/fusion or concatenation identities, winding sectors, simultaneous arbitrary representations, matched coupling trajectory or RG induction are supplied.",
+          "The rank-one construction refutes the sufficiency of the listed output properties for a nonzero centered reflected sector. It does not refute the theorem about a particular tuned Wilson sequence.",
+          "No full OS/Wightman reconstruction, local fields, continuum rotational regularity or Yang-Mills dynamics are established.",
+          "The source itself limits the eleven-diagram result to scalar Gaussian-charge models; the counterfunctional review preserves that exact restriction.",
+          "No assertion about separate October existence submissions was assessed here."
+        ],
+        "required_corrections": []
+      }
+    },
+    {
+      "private_receipt": "current/audit.json",
+      "private_receipt_sha256": "5acbd1c54041151fc55cdbb268a5efe63c10b4a64337e6b185fbfdf08d5c98e1",
+      "reviewer": "/root/protocol_calibration for Director A4",
+      "scope_and_findings": {
+        "source": {
+          "repository": "KirtusJ/Millennium-Prize-Problems",
+          "pin": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+          "directory": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration",
+          "coverage_ledger": "source-acquisition.json",
+          "coverage_ledger_sha256": "e8968906be2774e30020ec095be430f8cf29f92e46d87f68f680e8bea204b357",
+          "files_fully_read": 9
+        },
+        "disposition": "QUALIFIED_PASS_OF_STATED_EXACT_GAUSSIAN_THEOREM; CONCRETE_STRONGER_CONTINUATIONS_FALSIFIED",
+        "required_source_corrections": [],
+        "reviewed_claims": [
+          {
+            "id": "domains",
+            "locator": "spectrum.md §§1–3",
+            "result": "survives",
+            "detail": "Weak aggregate divergence domain is explicit; total Hermite degree truncation is a graph core; each centered source is feasible. Disjoint source blocks include all divergence-free corrections, and fixed-cutoff raw metric coercivity assembles the optimizer in L²."
+          },
+          {
+            "id": "gaussian_spectrum",
+            "locator": "spectrum.md §§2–3",
+            "result": "survives",
+            "detail": "d_alpha = [sum_i alpha_i (1-q_i²)/(q_i²+lambda_alpha)]^-1 on full centered scalar Gaussian space. Vector-field metric uses the unprojected scalar transfer on components."
+          },
+          {
+            "id": "conditioned_norm",
+            "locator": "spectrum.md §4; README §1",
+            "result": "survives",
+            "detail": "Global SO(3), including oriented cubic invariants, has first nonconstant degree 2. Raw and conditioned operator norms equal q_*²/(1-q_*²). A bounded positive conditioned form avoids an unjustified global mixed-Hessian bound."
+          },
+          {
+            "id": "individual_excess",
+            "locator": "controls.md; spectrum.md §5",
+            "result": "survives",
+            "detail": "Quadratic equality, heterogeneous nongradient optimum and strict quartic conditioned excess are consistent. Radial homogeneous divergence-free fields are excluded by the actual L² domain, not by an unstated boundary condition."
+          },
+          {
+            "id": "retention",
+            "locator": "spectrum.md §6",
+            "result": "survives",
+            "detail": "No commutation of C and S is needed. Sharp compressed norm equality iff Ran(C) intersects the maximal invariant quadratic space, with actual CF=F. This is not a uniformity criterion from merely CF != 0 or failure of exact retention."
+          },
+          {
+            "id": "clock_and_dispersion",
+            "locator": "physical-clock.md §§1–6",
+            "result": "survives",
+            "detail": "Actual S11 discretized-time dispersion and k-step semigroup are used before coarse restriction. Uniformity is ultraviolet at fixed box and positive physical lag. Large-volume degradation is explicitly stated."
+          },
+          {
+            "id": "recorded_checks",
+            "locator": "controls.py; controls.results.json; evidence.json; review.md",
+            "result": "source_record_inspected_no_reexecution",
+            "detail": "The deposit records 31 rational checks passing in one execution; this audit inspected complete code and results and verified saved source bytes. No independent run or execution-history attestation. Analytically reviewed heterogeneous fixture and checker fixture are distinct and disclosed."
+          }
+        ],
+        "disproof_attempts": [
+          {
+            "id": "exact_source_theorem",
+            "target": "The stated full-source exact Gaussian formula and global-singlet norm",
+            "outcome": "NO_COUNTEREXAMPLE_FOUND",
+            "reason": "Independent block minimization, domain, conditioning, sharp witness and clock checks agree with the stated hypotheses."
+          },
+          {
+            "id": "gaussian_excess_accumulation",
+            "target": "A divergent current-family excess caused by infinitely many Gaussian modes",
+            "outcome": "ATTEMPT_FAILS_BY_UNIFORM_BOUND",
+            "result": "0 <= Q_raw-R <= I/2 on full centered scalar space; 0 <= Q_cond-R <= I/2 on invariants; retained clock-scaled excess <= C/(2k).",
+            "proof": "gaussian-excess-bound.md",
+            "scope": "Exact joint Gaussian endpoints only; no optimality or novelty claim."
+          },
+          {
+            "id": "volume_uniform_extension",
+            "target": "Uniformity also in L at fixed positive physical lag t",
+            "outcome": "FALSE_STRONGER_EXTRAPOLATION_ALREADY_EXCLUDED_BY_SOURCE",
+            "witness": "Complete singlet space C=I and normalized slow-radius source F_*; after UV limit norm = 1/(exp(4*pi*t/L)-1) ~ L/(4*pi*t).",
+            "source_not_refuted": true
+          },
+          {
+            "id": "loss_of_exact_retention",
+            "target": "Strictly smaller compressed source norm or loss of a maximizer implies a uniform budget",
+            "outcome": "FALSE_STRONGER_EXTRAPOLATION",
+            "witness": "One-triplet Gaussian, C conditional on A={|x|²>3}; centered rank-one range excludes F_* exactly but b=<F_*,G_A>>0 is fixed. Compressed inverse >= b²/(1-q²), current budget >= b² q²/(1-q²) as q -> 1.",
+            "source_not_refuted": true
+          },
+          {
+            "id": "global_to_local_gauge",
+            "target": "Global SO(3) invariance automatically identifies Wilson local SU(2) physical sources",
+            "outcome": "FALSE_WITHOUT_IDENTIFICATION",
+            "witness": "A single SU(2) edge between distinct vertices: trace is globally conjugation-invariant but varies under independent endpoint gauges; local action is transitive.",
+            "scope": "Action counterexample, not an identification of oscillator modes with Wilson links; source explicitly distinguishes actions."
+          },
+          {
+            "id": "finite_horizon_transfer",
+            "target": "Exact Gaussian marginals plus smooth positive reversible semigroup and arbitrarily accurate finite-horizon path/moment approximation imply uniform complete retained inverse/current estimates",
+            "outcome": "FALSE_STRONGER_CONTINUATION",
+            "witness": "radial-mobility-countermodel.md",
+            "result": "Exact N(0,I3) marginals; fixed-R smooth uniformly elliptic diffusion with compact resolvent and bounded centered inverse; path-TV <=18 exp(-c_T R²); all fixed polynomial time moments converge; normalized retained radial source has energy <=R^-2 and inverse norm >=R²/t.",
+            "all_orders": "R=1/g gives exp(-c_T/g²) approximation but at least 1/(t*g²) inverse budget.",
+            "limits": "Limiting OU remains gapped. This changes kinetic mobility and has no uniform ellipticity. It is not Wilson and does not refute a continuum mass gap or the exact Gaussian endpoint theorem."
+          }
+        ],
+        "remaining_Wilson_obligations": [
+          "The actual local gauge quotient and complete retained P1 source space must be identified; the global free sector does not do this.",
+          "An operator estimate over the complete normalized retained L² source sphere is needed for the sufficient current route; fixed-panel or fixed-test convergence does not provide it.",
+          "Separate intrinsic physical inverse from the chosen-current excess, with the physical clock normalization kept explicit.",
+          "Specify ultraviolet, fixed-volume and infinite-volume quantifiers, all zero-mode treatments, and the actual Wilson kinetic structure.",
+          "No actual interacting Wilson failure or continuum mass-gap disproof has been established."
+        ],
+        "non_actions": {
+          "remote_writes": false,
+          "source_edits": false,
+          "controls_rerun": false,
+          "Wilson_arrays": false,
+          "simulations": false,
+          "formal_build": false
+        },
+        "review_limits": [
+          "Standard finite-dimensional Gaussian Dirichlet-form and uniformly elliptic diffusion facts are used explicitly, not formally verified.",
+          "Same-family internal review is not external validation.",
+          "Original source records of execution are reported as such."
+        ]
+      }
+    },
+    {
+      "private_receipt": "current/analytic-cross-review-blind.json",
+      "private_receipt_sha256": "61fed2f01539226918e00d52b0fec8053f0fc6a331a4fb46f837b70df2acb111",
+      "reviewer": "blind_calibration_assessor; independent reasoning within the same party/model family, not external verification",
+      "scope_and_findings": {
+        "created_utc": "2026-11-29T03:55:45.170Z",
+        "disposition": "Qualified pass. No required mathematical correction identified at the exact reviewed hashes. The countermodel disproves a stronger uniform-source continuation principle; the exact jointly Gaussian theorem and the limiting OU gap remain intact.",
+        "required_corrections": [],
+        "reviewed_candidates": [
+          {
+            "path": "reading/continuum-disproof-20261128/current/radial-mobility-countermodel.md",
+            "sha256": "71c7c0a7f6f7aa6a372cd72c85a38177cb781acff7869f5cbfc2e7a95c5b2b88",
+            "coverage": "Full289-line note"
+          },
+          {
+            "path": "reading/continuum-disproof-20261128/current/gaussian-excess-bound.md",
+            "sha256": "dcb157e6e9afadd68e8aac387383fa8f9c600d90a6d3ddf0db21849d842d09f6",
+            "coverage": "Full127-line note"
+          },
+          {
+            "path": "reading/continuum-disproof-20261128/current/gaussian-source-audit.md",
+            "sha256": "4733fea1bf3a697cddccc7e2169a161d607b6ed395422b36dc669156ecc3cf27",
+            "coverage": "Full283-line note; author-attributed source reading and execution records were not represented as this reviewer's own coverage"
+          }
+        ],
+        "radial_checks": [
+          {
+            "item": "Smooth mobility and retained centered source",
+            "result": "Pass",
+            "detail": "The cutoff functions are constant near the origin, so radial smoothness is genuine. v_R,b_R are positive and finite. epsilon_R=R^-2 v_R/(b_R+v_R)>0 and a_R is bounded between epsilon_R and1. F_R is a centered unit radial H1 source. The completed note explicitly restricts every inverse and compressed norm to L2_0(nu), eliminating the constant-kernel ambiguity."
+          },
+          {
+            "item": "Closed form, generator and stationarity",
+            "result": "Pass",
+            "detail": "For each fixedR, epsilon_R times the Gaussian gradient form is below e_R and e_R is below that form; norm equivalence gives closedness on H1(nu). The displayed divergence-form generator is -a Delta+(a x-grad a) dot grad. The SDE generator has the opposite sign, with drift grad a-a x and covariance2aI. Integration by parts gives the Gaussian invariant law; symmetry and normal-contraction stability give a reversible conservative Markov semigroup."
+          },
+          {
+            "item": "Actual diffusion and compact/trace properties",
+            "result": "Pass under standard fixed-R diffusion theory",
+            "detail": "For fixedR the coefficients are smooth and globally Lipschitz: nonconstant derivatives occur in a compact annulus and the exterior drift is linear. Uniform ellipticity holds with the fixed positive epsilon_R, giving smooth positive transition densities. The Gaussian H1 embedding is compact, so L_R has compact resolvent. Min-max comparison with epsilon_R N gives Tr exp(-tL_R)<=(1-exp(-epsilon_R t))^-3. No uniform-in-R ellipticity, trace or inverse estimate follows."
+          },
+          {
+            "item": "Conjugated operator",
+            "result": "Pass",
+            "detail": "Multiplication by the Gaussian square-root density gives -div(a grad)+a|x|^2/4-(3a+x dot grad a)/2. Outside the transition annulus the potential is epsilon_R(|x|^2/4-3/2), consistent with compact resolvent. This check is algebraic, not a heat-kernel numerical verification."
+          },
+          {
+            "item": "Inverse and clock divergence",
+            "result": "Pass",
+            "detail": "grad f_R is supported in R+2<|x|<R+3, where a_R=epsilon_R. Thus e_R(F_R,F_R)=R^-2 b_R/(b_R+v_R)<=R^-2. Spectral calculus gives <F_R,(I-S_R(t))F_R><=t/R^2. Cauchy-Schwarz in the centered spectral measure yields the inverse Rayleigh lower boundR^2/t. At each fixedR the inverse exists by Gaussian Poincare and epsilon_R>0. For any current family satisfying the stated endpoint identities, Q_cur(a)>=S_R(a)(I-S_R(a))^-1 gives the clock lower boundR^2/t-1/k whenka=t. This does not establish a diverging additional field-current excess."
+          },
+          {
+            "item": "Path coupling and explicit exit constants",
+            "result": "Pass",
+            "detail": "Starting both processes from the samenu sample and Brownian motion makes their paths identical until OU first leaves radiusR, because their coefficients coincide inside that ball. In the time-change representation, |X0|>=R/2 has probability<=6 exp(-R^2/24). The Brownian supremum thresholdR/(2sqrt2), a three-coordinate union bound and reflection principle give12 exp[-R^2/(24(exp(2T)-1))]. Their sum is<=18 exp(-c_T R^2), with c_T=1/[24 max(1,exp(2T)-1)]. The bound is for each fixed finite horizon and stationary initial law, not uniformly over long horizons or a periodic Gibbs bridge."
+          },
+          {
+            "item": "All-orders-flat versus full-source scope",
+            "result": "Pass",
+            "detail": "Exact Gaussian one-time marginals give uniform higher moments of every fixed finite-time polynomial by Holder, so Cauchy-Schwarz on the coupling-failure event proves joint-moment convergence. R=1/g makes the fixed-horizon TV and fixed-polynomial errors smaller than every algebraic power, while the normalized moving radial source yields inverse growth at least1/(t g^2). This is not exact jointly Gaussian endpoint equality or a uniform estimate over the L2 unit sphere."
+          },
+          {
+            "item": "Strong convergence with a gapped limit, but no norm convergence",
+            "result": "Pass",
+            "detail": "For bounded fixedf, Jensen on the coupling gives ||S_R(t)f-S0(t)f||_2^2<=4||f||_infinity^2 times the exit probability. Approximation and contraction extend to every fixed L2f. Ordinary OU has centered radial gap2. On F_R, <F_R,S_R(t)F_R>>=1-t/R^2 while <F_R,S0(t)F_R><=exp(-2t), proving the displayed operator-norm lower bound. Therefore failure of the uniform finite-regulator inverse criterion does not disprove the limiting OU gap."
+          }
+        ],
+        "gaussian_excess_checks": [
+          {
+            "item": "Exact differentiated scalar inequality",
+            "result": "Pass",
+            "detail": "With z=exp(-2u), g_E'(u)=2z(1+lambda)/(z+lambda)^2. Subtracting2/(1+lambda) gives exactly2(1-z)(z-lambda^2)/[(1+lambda)(z+lambda)^2]. Active u_i<=E places z in[lambda^2,1], so summation gives d_alpha^-1>=2E/(1+lambda). Using E>=1-lambda gives d_alpha<=lambda/(1-lambda)+1/2."
+          },
+          {
+            "item": "Normalization of the excess and lower sandwich",
+            "result": "Pass",
+            "detail": "The pinned source defines current cost as ||F||^2+<F,Q_raw F>; its unrestricted-flow cost is<(I-S)^-1F,F>. Hence the relevant intrinsic excess is R=S(I-S)^-1, not the full inverse. This confirms0<=Q_raw-R<=I/2 on the full centered scalar Gaussian space. The specified invariant source sandwich gives0<=Q_cond-R<=Q_raw-R; subtracting the same R needs no commutation."
+          },
+          {
+            "item": "Dimensions, degrees, compression and clock",
+            "result": "Pass",
+            "detail": "The1/2 constant is independent of the finite number of modes, their q_i in(0,1), and the Hermite degree. At each finite cutoff the source operators are bounded. Compression by an arbitrary centered invariant orthogonalC preserves the form inequality and division byk gives(2k)^-1C. The bound controls the additional Gaussian current-family cost, not an interacting Wilson current family or an arbitrary infinite-dimensional operator limit."
+          }
+        ],
+        "combined_audit_checks": [
+          {
+            "item": "Volume limitation",
+            "result": "Pass",
+            "detail": "The pinned actual S11 oscillator frequency is2a^-1 asinh(sin(pi a/L)), tending to2pi/L. The complete stipulated global-singlet physical-lag budget tends to1/(exp(4pi t/L)-1), growing likeL/(4pi t) at fixed positivet. This refutes only a volume-uniform extension; the source explicitly restricts the ultraviolet bound to a fixed box."
+          },
+          {
+            "item": "Loss of exact maximizing source",
+            "result": "Pass",
+            "detail": "For A={|x|^2>3}, the centered normalized indicator has fixed positive overlapb with the slow radial quadratic but its one-dimensional range contains no nonzero quadratic. The pinned fixed-cutoff equality criterion therefore gives strict norm improvement at eachq, while the positive spectral term still gives inverse/current lower boundsb^2/(1-q^2) andb^2 q^2/(1-q^2). The general noncommuting-C bound||C(I-S)^-1C||>=||Ce||^2/(1-lambda) follows by compressing the positive rank-one spectral contribution."
+          },
+          {
+            "item": "Global versus local gauge action",
+            "result": "Pass",
+            "detail": "A one-edge trace is invariant under simultaneous conjugation but not under independent endpoint actions. The latter are transitive on the one-edge group variable, leaving only constants. The note correctly treats this as an action-identification control, not as a claim that oscillator modes are individual Wilson links."
+          },
+          {
+            "item": "Actual continuum claims",
+            "result": "Pass",
+            "detail": "The exact jointly Gaussian theorem is credited, its full-source and clock statements are not withdrawn, and the new radial model explicitly changes the kinetic mobility. No Wilson source identification, local-gauge intertwiner, prescribed Hamiltonian equivalence, Yang-Mills counterexample or continuum gap disproof is supplied."
+          }
+        ],
+        "primary_source_crosscheck": {
+          "pin": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+          "acquisition_ledger_sha256": "e8968906be2774e30020ec095be430f8cf29f92e46d87f68f680e8bea204b357",
+          "sources": [
+            {
+              "path": "reading/continuum-disproof-20261128/current/source/spectrum.md",
+              "sha256": "328c85e4ddc779ffba868fb49dae84b895a4bbd74103c989439c12bc130c88d0",
+              "git_blob_sha1": "07762f36ac346c94f08df7ac3caf7fc65c33093d",
+              "inspected_lines": [
+                "1-49",
+                "115-176",
+                "178-267",
+                "317-342",
+                "394-436"
+              ]
+            },
+            {
+              "path": "reading/continuum-disproof-20261128/current/source/physical-clock.md",
+              "sha256": "3b47d17a69e17e361794bc00db9520da82058d7b17695666c3997a701111fae0",
+              "git_blob_sha1": "a77fa4d411285a0c1e08049c35f10e6298d8e220",
+              "inspected_lines": [
+                "1-78",
+                "170-232"
+              ]
+            }
+          ],
+          "reading_limit": "This cross-review did not repeat the protocol reviewer's entire nine-file/embedded-report reading or the full noncompact optimization proof. It checked the decisive source definitions, formula, source sandwich, exact-retention criterion and physical clock used by the new arguments. No recorded31-check execution was independently attested."
+        },
+        "public_adaptation_attestation": {
+          "method": "Compared both candidates with their public versions after normalizing only inline/display Markdown math delimiters; inspected every remaining diff. Residual edits are attribution, source links and execution/publication wording. Mathematical bodies match.",
+          "root_receipt_sha256": "74f55929f26954b49de5f6c199dc09fca9b90b72d5f23e1d3b90ddb81db777be",
+          "public_files": [
+            {
+              "path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/GAUSSIAN_CONTINUATION.md",
+              "sha256": "a3d9dc7ccb224245c572af614e788320fe089df90f8668dff04e76354eec6089",
+              "candidate_sha256": "4733fea1bf3a697cddccc7e2169a161d607b6ed395422b36dc669156ecc3cf27",
+              "result": "Mathematical body unchanged"
+            },
+            {
+              "path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/RADIAL_COUNTERMODEL.md",
+              "sha256": "398058933bfea90f546a74d5c07ab50c05065f5fba3169faba2565dab9bc06b2",
+              "candidate_sha256": "71c7c0a7f6f7aa6a372cd72c85a38177cb781acff7869f5cbfc2e7a95c5b2b88",
+              "result": "Mathematical body unchanged; added endpoint-flow citation agrees with the checked source"
+            }
+          ],
+          "not_reviewed_as_part_of_adaptation": "The root receipt's separate README and VERIFICATION changes were not included in this requested two-file comparison."
+        },
+        "activity_limits": {
+          "scientific_or_control_executions": 0,
+          "simulations": 0,
+          "numerical_quadrature": 0,
+          "wilson_arrays_read": 0,
+          "source_builds": 0,
+          "remote_writes": 0,
+          "public_file_edits": 0,
+          "operations": "Read-only file/source inspection and mathematical reasoning; local hash/text comparison and this private receipt write."
+        }
+      }
+    },
+    {
+      "private_receipt": "root/control-review.json",
+      "private_receipt_sha256": "46b027376720a8fa8e63b3b793fe5786bf25c5824ff7ab0953144fb8ae463cb4",
+      "reviewer": "/root/runtime_discovery",
+      "scope_and_findings": {
+        "created_at_utc": "2026-11-29T03:44:39.337867+00:00",
+        "review_type": "Static source and exact-algebra review only; script never imported or executed.",
+        "scope": {
+          "plan_path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/controls/plan.json",
+          "plan_lines_read": [
+            1,
+            31
+          ],
+          "plan_sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416",
+          "script_path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/controls/check.py",
+          "script_lines_read": [
+            1,
+            230
+          ],
+          "script_sha256": "a47681df33e1a941b5c921936b6d5a81118a9fab5af07d233bc980f22155e1cf",
+          "current_plan_sha256_at_receipt": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416",
+          "current_script_sha256_at_receipt": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8"
+        },
+        "disposition": "NO_MATHEMATICAL_DEFECT_FOUND_IN_FROZEN_CASES; small no-overwrite hardening recommended before sole execution. No runtime outcome is asserted.",
+        "findings": [
+          {
+            "id": "S3-positive",
+            "locations": "42-64,132-169",
+            "verdict": "consistent",
+            "reason": "All four fixed cases have equal rho/shift lengths and rho in[0,1]. Ordered products are explicitly enumerated on S3. Haar absorbs convolution, so independent mixtures (1-rho_i)Haar+rho_i delta_gi yield the product-rho mixture at ordered g_1...g_n. Relative-density sup=5 product(rho), normalized-Haar L2 square=5 product(rho)^2, TV=5 product(rho)/6. The endpoint bound 5 rho_first rho_last max(rho)^(n-2) is valid. The fixed forward/reverse permutation checks distinguish noncommutative ordering."
+          },
+          {
+            "id": "S3-dependent",
+            "locations": "170-187",
+            "verdict": "meaningful false alternative",
+            "reason": "The joint inverse-pair mixture has uniform marginals and conditional nontrivial coefficients theta, but product law (1-theta)Haar+theta delta_identity. At theta=1/2 its TV is5/12, exceeding the falsely multiplied coefficient bound5/24. This is a dependence countercontrol; direct independence of its uniform marginals would predict the still smaller value0. The label should not be read as an actual independent product law."
+          },
+          {
+            "id": "S3-irrep",
+            "locations": "188-200",
+            "verdict": "meaningful false alternative",
+            "reason": "Density1+theta sign averages each permutation-matrix entry to1/3. Its restriction to the zero-sum standard-representation subspace is therefore zero, although the sign coefficient is theta=1/2 and TV=theta/2=1/4. This rejects promoting the tested proper representation subset to full Haar convergence; it does not claim every finite panel on S3 is insufficient."
+          },
+          {
+            "id": "thermal-law",
+            "locations": "79-94",
+            "verdict": "consistent",
+            "reason": "P is the symmetric two-state Markov matrix with eigenvalues1,rho. The normalized finite-circle trace law has Z=Tr(P^16)=1+rho^16 and meanQ=0 by spin flip. The trace contraction computes C_j=(rho^j+rho^(16-j))/(1+rho^16), retaining the return term."
+          },
+          {
+            "id": "shifted-two-seams",
+            "locations": "95-114",
+            "verdict": "consistent",
+            "reason": "For both fixed cases M=16,m=4, seams are at1 and9, insertions at2 and4, and reflection about1 sends them to0 and14. The reflected increment norm is C_2+C_6-2C_4. Endpoint mass P^8(a,b)P^8(b,a)/Z is the correct two-seam law; the bridge mean formula uses offsets1 and3. Enumeration of the four endpoint pairs computes the conditional norm and verifies its equality to the reflected norm. The bound0<=norm<=C_2 holds for these fixed positive-rho cases."
+          },
+          {
+            "id": "thermal-negative-controls",
+            "locations": "115-129",
+            "verdict": "consistent",
+            "reason": "Ordinary variance of Q_2-Q_4 is2(1-C_2), larger than C_2 for rho1/2 or1/3. Conditioning only on site1 gives norm(C_1-C_3)^2 because Q_1 is uniform and binary. If D=1+rho^16, the exact two-seam-minus-one-seam difference is rho^10(1-rho^2)^2(1+rho^4)^2/D^2>0. Thus the second omitted-seam countercontrol is computed from the same finite thermal law."
+          },
+          {
+            "id": "cubic-witness",
+            "locations": "203-215",
+            "verdict": "consistent",
+            "reason": "For weights1,-3,3,-1, the coefficients of minus sum_n w_n[2(nt+s)]^3 are -8 binomial(3,j) sum_n w_n n^j. They are0,0,0,48 for j=0,1,2,3. The separate constant and linear sums vanish. This checks the claimed formal cubic coefficient and allowed affine normalization cancellation; it does not test the entire counterfunctional or actual Wilson data."
+          },
+          {
+            "id": "plan-and-effects",
+            "locations": "all",
+            "verdict": "consistent fixed scope",
+            "reason": "All declared positive and negative classes are present. Computation uses integers/Fraction, standard-library imports, no RNG, network or Wilson arrays. Script reads only plan.json and its own source, checks existence of result.json, and writes that result. The fixed geometry is valid; this is not a general parameter-validation API."
+          }
+        ],
+        "predicted_counts_from_static_control_flow": {
+          "assertion_count_if_reaching_pass": 80,
+          "positive_case_records": 7,
+          "rejected_false_variant_records": 6,
+          "distinct_negative_kinds": 4,
+          "breakdown": "3 initial +4*6 S3-positive +4 dependent +2 irrep +2*(17 thermal-covariance +5 seam/negative checks) +3 polynomial =80. These are predictions, not executed results."
+        },
+        "operational_findings": [
+          {
+            "id": "O1",
+            "severity": "small pre-execution hardening recommendation",
+            "locations": "15-16,221-223",
+            "issue": "The no-overwrite promise is implemented by a precheck only; OUT.write_text later opens in overwrite mode. A result appearing between those points would be overwritten.",
+            "action": "Use exclusive creation at final serialization, e.g. with OUT.open(\"x\") as f: f.write(...), retaining the initial refusal. No mathematical change required."
+          },
+          {
+            "id": "O2",
+            "severity": "scope qualification; not a blocker for the frozen readable plan",
+            "locations": "19-25,132-223",
+            "issue": "The failure recorder catches exceptions raised inside the main try. Reading/parsing the plan and initial provenance capture occur before it, so setup/read/parse exceptions are not serialized by that handler.",
+            "action": "Describe preserved failures as failures inside the control body, or wrap initialization if a broader guarantee is intended. The inspected frozen plan is valid JSON and readable."
+          }
+        ],
+        "actions": {
+          "control_imports": 0,
+          "control_executions": 0,
+          "scientific_replays": 0,
+          "Wilson_data_reads": 0,
+          "runtime_checks": 0,
+          "public_edits": 0,
+          "remote_posts": 0,
+          "bookkeeping": "Only source reads, hashes, and this private JSON receipt were performed."
+        },
+        "review_limit": "Same-family static analytic review, not external refereeing or executed verification."
+      }
+    },
+    {
+      "private_receipt": "root/control-review-delta.json",
+      "private_receipt_sha256": "22867464eb496fc5ebab4fadcc93c7b54cbe064233d1bb3b0fe9dd371fdb9d75",
+      "reviewer": "Internal helper for Director A4",
+      "scope_and_findings": {
+        "created_at_utc": "2026-11-29T03:48:00.197665+00:00",
+        "review_type": "Static delta only; no import/execution or result read",
+        "current_sha256": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8",
+        "previous_full_review_sha256": "a47681df33e1a941b5c921936b6d5a81118a9fab5af07d233bc980f22155e1cf",
+        "plan_sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416",
+        "change": "Only final output serialization changes from OUT.write_text to exclusive OUT.open(\"x\") with the same JSON text. Reverse replacement reconstructs previously reviewed source hash exactly.",
+        "disposition": "NO_OVERWRITE_RECOMMENDATION_RESOLVED; no scientific arithmetic or test-plan changes.",
+        "remaining_scope": "Plan read/parse and initial provenance capture remain before the main try, so failure serialization covers control-body exceptions. Frozen plan is readable and valid; no blocking issue identified.",
+        "parent_run_report": "Parent separately reported its sole80-check run. This helper did not execute or inspect its result; this receipt stays static.",
+        "actions": {
+          "control_imports": 0,
+          "control_executions": 0,
+          "result_reads": 0,
+          "source_edits": 0
+        }
+      }
+    },
+    {
+      "private_receipt": "root/verification-static-review.json",
+      "private_receipt_sha256": "fe6504b7afee30c91e999bc4dde5a6d7245163c88ebab687a604816098e8fe9f",
+      "reviewer": "/root/runtime_discovery",
+      "scope_and_findings": {
+        "created_at_utc": "2026-11-29T03:55:32.456460+00:00",
+        "review_type": "Full prose read followed by static comparison with retained control source/plan/result metadata and private provenance receipts. No control import, execution or replay.",
+        "disposition": "VERIFIED_IN_CHECKED_SCOPE; public checks.json receipt-index assembly remains with root.",
+        "document": {
+          "path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/VERIFICATION.md",
+          "final_reviewed_sha256": "507126f12387255a7a1fe7bcdbbb726a3a7ed11197c94f4e4a166f46419e3642",
+          "full_original_read_sha256": "a471be572c1c4c0064a2967f6f61b75ae73323a6ea26cfc5623e0a92f26853da",
+          "final_delta": "Only the coupled-link false-bound explanation and Vancouver local-time display changed. Reversing both reconstructs the fully read original hash exactly."
+        },
+        "control_artifacts": [
+          {
+            "path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/controls/plan.json",
+            "sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416"
+          },
+          {
+            "path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/controls/check.py",
+            "sha256": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8"
+          },
+          {
+            "path": "continuum-disproof/yang-mills/joint-refinement/continuum-disproof/controls/result.json",
+            "sha256": "d394e8158644994b07d8ac43956c0bdf0027147265d99ecc43fd923b26edbac1"
+          }
+        ],
+        "retained_result_metadata": {
+          "started_at_utc": "2026-11-29T03:45:07.212532+00:00",
+          "finished_at_utc": "2026-11-29T03:45:07.279281+00:00",
+          "plan_sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416",
+          "script_sha256": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8",
+          "execution_count": 1,
+          "Wilson_data_access": false,
+          "random_sampling": false,
+          "arithmetic": "exact rational",
+          "assertion_count": 80,
+          "status": "pass"
+        },
+        "comparisons": {
+          "hash_table_matches_current_bytes_and_result_provenance": true,
+          "assertions": 80,
+          "positive_case_records": 7,
+          "rejected_variant_records": 6,
+          "distinct_negative_types": 4,
+          "scope_of_counts": "Four S3 products, two finite thermal cases and one formal cubic case; thermal false alternatives occur for both rho values.",
+          "thermal_rho_half": {
+            "two_seam_norm": "9252/65537",
+            "shorter_pair": "16388/65537",
+            "ordinary_variance": "98298/65537",
+            "one_seam_norm": "603684900/4295098369",
+            "comparison": "The three quantities printed in VERIFICATION match the retained result exactly; one-seam inequality is recorded rather than recomputed here."
+          },
+          "cubic_coefficients": [
+            0,
+            0,
+            0,
+            48
+          ],
+          "dependent_control": {
+            "actual_TV": "5/12",
+            "false_conditional_coefficient_product_bound": "5/24",
+            "uniform_marginal_independence_prediction": 0,
+            "wording_correction": "Final prose now distinguishes the two incorrect independence shortcuts."
+          },
+          "proper_irrep_panel": {
+            "sign_mean": "1/2",
+            "TV": "1/4",
+            "standard_restriction": 0
+          },
+          "execution_provenance": "Root reported actual exit0 and a sole run. The retained result says pass/execution_count1; the03:44:32 pre-execution revision precedes its03:45:07 start and records zero prior executions. This helper did not capture or repeat that process."
+        },
+        "local_time": {
+          "start_utc": "2026-11-29T03:45:07.212532+00:00",
+          "converted_America_Vancouver": "2026-11-28T20:45:07.212532-07:00",
+          "displayed_local_time": "28 November,20:45:07",
+          "matches": true,
+          "basis": "Installed IANA tzdata2026c via ZoneInfo; /usr/share/zoneinfo/America/Vancouver",
+          "zoneinfo_file_sha256": "e182e20ec67c46a7dd0aedb3d45fb1395edcb14ff2af2ac694a5776b307bed31",
+          "correction": "Initial display19:45 was wrong under the installed current zone data. Root corrected it to20:45 with UTC-07 offset."
+        },
+        "scope_assessment": [
+          "Static source review and actual root execution are not conflated.",
+          "Finite S3 and thermal controls are explicitly distinguished from the infinite-mode SU2 proof and from Wilson simulations.",
+          "External RG, full P1, overlapping aggregate, genuine continuum model and mass-gap conclusions remain excluded or conditional as appropriate.",
+          "Prior pilot population-calibration failure and runtime interruption/71-vs72 boundaries are retained.",
+          "Other reviewers Gaussian/diffusion proofs and NIST acquisition claims were not newly re-audited in this verification-metadata task."
+        ],
+        "packaging": {
+          "checks_json": "Absent when initially inspected; root explicitly reports it is being assembled. Its final public receipt-list contents are not certified by this receipt.",
+          "no_public_edits_by_reviewer": true
+        },
+        "actions": {
+          "control_imports": 0,
+          "control_executions": 0,
+          "scientific_replays": 0,
+          "new_Qwen_inference": 0,
+          "Wilson_array_access": 0,
+          "runtime_restarts": 0,
+          "runtime_setup_changes": 0,
+          "remote_posts": 0,
+          "public_document_edits": 0,
+          "runtime_observations_in_this_task": 1,
+          "retained_control_result_read": true
+        }
+      }
+    }
+  ],
+  "root_integration": {
+    "coverage": "Root read all final mathematical notes and checked the main finite-law density argument, original shifted-seam reflection and normalization, external eleven-diagram counterfunctional, Gaussian excess inequality and radial diffusion construction. Reviewed public source identity/scope and preserved corrections.",
+    "corrections_resolved": [
+      "Exterior sigma-field must be contained in the complete complement sigma-field of all selected links, not merely fail to determine each link.",
+      "Require each eta_i<1 for two-sided product iteration; beta0 uses exact Haar.",
+      "Define centered C and original normalized H_mir before the shifted-seam calculation.",
+      "Actual twice-averaged P1 is not identified with a raw coarse-edge graph.",
+      "All radial inverses and compressed norms are on centered L2.",
+      "Distinguish false product of conditional coefficients from independent uniform marginals in finite-group control.",
+      "Convert local time with installed IANA timezone data rather than assuming a historical offset."
+    ],
+    "adaptations": {
+      "created_at_utc": "2026-11-29T03:54:08.797963+00:00",
+      "public_adaptations": [
+        {
+          "source": "gaussian-source-audit.md",
+          "source_sha256": "4733fea1bf3a697cddccc7e2169a161d607b6ed395422b36dc669156ecc3cf27",
+          "public_file": "GAUSSIAN_CONTINUATION.md",
+          "public_sha256": "a3d9dc7ccb224245c572af614e788320fe089df90f8668dff04e76354eec6089",
+          "changes": "Markdown math delimiters, authorship and explicit links; audit-team reading attribution; no mathematical change"
+        },
+        {
+          "source": "radial-mobility-countermodel.md",
+          "source_sha256": "71c7c0a7f6f7aa6a372cd72c85a38177cb781acff7869f5cbfc2e7a95c5b2b88",
+          "public_file": "RADIAL_COUNTERMODEL.md",
+          "public_sha256": "398058933bfea90f546a74d5c07ab50c05065f5fba3169faba2565dab9bc06b2",
+          "changes": "Markdown math delimiters, authorship and explicit links; audit-team reading attribution; no mathematical change"
+        },
+        {
+          "public_file": "README.md",
+          "previous_sha256": "f7e1445cbbe535380934f39da61967afe3ccc5f060fafbe535bafdca3b64484a",
+          "public_sha256": "02f3c50e0358ea1f4c52ffaf8cdbf839a7c91f5b854291fdcd7a903f3c093ed7",
+          "changes": "Explicit beta=0 convention already in proof; navigation for full radial construction"
+        },
+        {
+          "public_file": "VERIFICATION.md",
+          "previous_sha256": "a471be572c1c4c0064a2967f6f61b75ae73323a6ea26cfc5623e0a92f26853da",
+          "public_sha256": "3437014b1aa9f13d998f938d8c681e7ff033c1dd49418dd0d5a6547193467c72",
+          "changes": "Distinguish false multiplication of conditional contraction coefficients from literal independence of uniform marginals, per static reviewer"
+        }
+      ],
+      "control_executions": 0,
+      "source_edits": 0
+    },
+    "local_time_correction": {
+      "at_utc": "2026-11-29T03:54:55.208576+00:00",
+      "basis": "Installed IANA timezone via Python zoneinfo; actual conversion retained, no assumed historical UTC offset",
+      "zone": "America/Vancouver",
+      "utc": "2026-11-29T03:45:07.212532+00:00",
+      "local": "2026-11-28T20:45:07.212532-07:00",
+      "previous_public_sha256": "3437014b1aa9f13d998f938d8c681e7ff033c1dd49418dd0d5a6547193467c72",
+      "public_sha256": "507126f12387255a7a1fe7bcdbbb726a3a7ed11197c94f4e4a166f46419e3642",
+      "change": "Local-clock metadata only; original UTC execution time unchanged",
+      "control_executions": 0
+    },
+    "source_index": "sources.json supplies explicit source reader, acquisition pin and actual read coverage; checks.json was assembled by root after the prose reviewer snapshot.",
+    "formal_build": false,
+    "final_whitespace_correction": {
+      "at_utc": "2026-11-29T03:58:15.008336+00:00",
+      "initial_gate": "git diff --cached --check reported two redundant blank lines at EOF",
+      "corrections": [
+        {
+          "file": "COUNTERFUNCTIONAL.md",
+          "reviewed_sha256": "9a367e93144c4fed7130a7308b87845ff0545e870b58619799c759dc1bee6578",
+          "published_sha256": "c8697e75728ea5e5f428232573ab5213623a1f3bcf1d193920938a39939d6039",
+          "removed_bytes": 1,
+          "difference": "Only redundant newline at EOF removed after git diff --check; mathematical text unchanged"
+        },
+        {
+          "file": "GAUSSIAN_CONTINUATION.md",
+          "reviewed_sha256": "a3d9dc7ccb224245c572af614e788320fe089df90f8668dff04e76354eec6089",
+          "published_sha256": "a38d26c939e508e3a230f48ddcad6df63da7eb25627039e558a446d7f9552bd5",
+          "removed_bytes": 1,
+          "difference": "Only redundant newline at EOF removed after git diff --check; mathematical text unchanged"
+        }
+      ],
+      "mathematical_changes": false,
+      "control_executions": 0
+    },
+    "late_readme_delta": {
+      "previous_sha256": "02f3c50e0358ea1f4c52ffaf8cdbf839a7c91f5b854291fdcd7a903f3c093ed7",
+      "final_sha256": "41af5b8fdde73cbfc11a5be03f139a0abdcc34325796b07c19abb9c8501d01d0",
+      "change": "Added source-pinned current G4 PR52 analytic handoff and explicit observation exclusion; no modification of the proved obstruction."
+    }
+  },
+  "runtime_observation": {
+    "observed_at_utc": "2026-11-29T03:53:27.097627+00:00",
+    "status": "LIVE_AT_OBSERVATION",
+    "controller": 52280,
+    "observation_sha256": "010256ba18238edc4e74ac0434faccbe7f65079421ac0f6a1426e82eb61d2d45",
+    "seven_ready_pairs": true,
+    "six_parent_receipts_unchanged": true,
+    "native_guest_qmp_running": true,
+    "serial_pass_fail": [
+      71,
+      0
+    ],
+    "README_expected_pass": 72,
+    "topology": "Seven hosted Rust PCP OS/Qwen2.5-0.5B-Instruct Q4_K_M CPU pairs in 1->(2,3), 2->(4,5), 3->(6,7); one separate native QEMU guest. This is not seven nested native kernels.",
+    "interpretation": "Observed orchestration only, not mathematical evidence. Prior interruptions retained; no restart, new inference, setup change or uninterrupted-lifetime claim in this continuation."
+  },
+  "remaining_obligations": [
+    "External fixed-torus upper bound for the correctly normalized shorter original mirror pair is an input, not independently certified by this deposit.",
+    "No private-set factorization proved for the full overlapping aggregate or actual twice-averaged P1; smoothed microscopic observations remain open.",
+    "A full-source interacting Wilson estimate must identify the actual local-gauge source space and prescribed kinetic structure; Gaussian approximation and fixed-test convergence do not do this.",
+    "The UV-first/volume-second quantifiers cannot be replaced by arbitrary simultaneous limits.",
+    "The counterfunctional lacks actual Wilson origin and full local-field/coincident representation identities.",
+    "The rare-tail countermodel changes kinetic mobility; its limiting OU gap survives.",
+    "External review and a rigorous solution or disproof of the Clay problem remain absent."
+  ],
+  "pilot_boundary": {
+    "production_arrays_accessed": false,
+    "rerun": false,
+    "retuned": false,
+    "extended": false,
+    "relabelled": false,
+    "population_calibration": "Unresolved failure retained"
+  },
+  "publication": "Draft research only; no merge requested or performed. Exact remote file/PR/comment readbacks are recorded after publication in the private continuity checkpoint.",
+  "late_current_handoff": {
+    "private_receipt": "current/pr52-handoff-review.json",
+    "private_receipt_sha256": "afce172d09bd92412819023ad609c2f896d1fd4d7934620d487b523553218c55",
+    "review": {
+      "schema": "a4-pr52-delayed-increment-scope-review-v1",
+      "reviewer": "/root/protocol_calibration for Director A4",
+      "relationship": "Internal same-model-family analytic scope check",
+      "source": {
+        "repository": "KirtusJ/Millennium-Prize-Problems",
+        "pin": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+        "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/cea9204e0c91829c8cf46c4f3b963119d285b290/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+        "git_blob_sha1_from_exact_directory": "e129011d2d31b54e007ed1952bb288fa0f8d4187",
+        "bytes_from_exact_directory": 9451,
+        "intentional_read_coverage": "Analytic prefix, original lines 1–29: target normalization, two-seam identity, delayed-window comparison, spatially flowed entrance observable and analytic conditional integration statement.",
+        "saved_excerpt": "pr52-analytic-prefix.md",
+        "saved_excerpt_sha256": "fd7ad8ec5fbe835962a3c26cc6938984da83e0c33d78d75ad97367c8c115fd1a"
+      },
+      "local_scope_source": {
+        "path": "research-a4/continuum-disproof/yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+        "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2",
+        "coverage": "Observation definition/private-set hypotheses and the arbitrary-measurable-processing scope in the initial 200 lines. No new proof audit."
+      },
+      "disposition": "PASS_OF_SCOPED_ANALYTIC_HANDOFF; NO_REQUIRED_THEOREM_CORRECTION",
+      "observation_class": {
+        "F": "Real normalized defining trace of the square formed after spatial Wilson flow of entrance-slice links at fixed physical s=R²/16; |F|<=1 for the SU(2)-valued flow.",
+        "measurability": "F is a function of the entrance spatial-link configuration and therefore of the full two-seam sigma-field. No temporal smearing is required.",
+        "PRIVATE_ARCS_relationship": "Not covered by the proved selected-original-link word theorem as defined. That theorem allows arbitrary L²/measurable processing of an admissible tuple of raw holonomy words, with long private original-link sets. Flow before contour multiplication depends on neighboring spatial links through the evolving staples and is not the stipulated postprocessing of such a tuple. No admissible private-word representation for the flowed observable has been established.",
+        "precision": "Do not describe PRIVATE_ARCS as excluding only deterministic weighted averages of thin traces: its theorem is stronger, covering every L² test of the stated raw-word observation. Its stronger scope still does not automatically include a link-flowed loop. This review does not prove an abstract impossibility of every conceivable alternative representation.",
+        "integrator_boundary": "A mesh integrator defines the same kind of bounded seam test if its outputs remain SU(2) and depend only on entrance-slice spatial links. Gauge covariance alone is not a substitute for these properties. No implementation was inspected."
+      },
+      "normalization": {
+        "Q": "Same original spatial square, placement, orientation, observation level and periodic Wilson law at all times.",
+        "C": "C(t)=Cov(Q_0,Q_t) with the actual thermal mean at that mesh.",
+        "kappa": "One common nonzero original thin-loop factor; Delta=[C(R)-C(2R)]/|kappa|².",
+        "F_centering": "Thermal stationarity gives E(Q_d-Q_(d+h))=0, so E[(F-EF)(Q_d-Q_(d+h))]=E[F(Q_d-Q_(d+h))].",
+        "no_extra_factor": "The mixed-response sufficient test contains one power of |kappa| in its denominator. No thin-loop factor is assigned to the bounded flowed F."
+      },
+      "analytic_check": {
+        "lattice_compatibility": "Write T=M a with M even. R,d,h must be actual lattice lags; let h=nR, integer n>=1, d>=R/2, and 4d+3h<=T. These conditions imply 0<d<d+h<T/2 and keep all covariance arguments strictly between 0 and T. If d=R/2 is used separately, R/(2a) must also be an integer.",
+        "conditional_identity": "With S the full spatial-link configurations on both reflection seams 0 and T/2, m_d=E[Q_d|S], J=E[(m_d-m_(d+h))²]=C(2d)-2C(2d+h)+C(2d+2h). This uses Wilson two-half conditional independence and reflection, preserving the thermal return.",
+        "comparison": "Positive physical transfer gives convex symmetric C at interior lags. Each length-R loss from 2d to 2d+h is <=C(R)-C(2R). The condition 4d+3h<=T ensures C(2d+2h)<=C(2d+h), including a possible crossing of T/2. Hence 0<=J<=n |kappa|² Delta.",
+        "cauchy": "For real seam F with 0<Var(F)<infinity, Delta >= J/(n |kappa|²) >= |E[F(Q_d-Q_(d+h))]|²/[n |kappa|² Var(F)].",
+        "chosen_window": "d=h=R, n=1 gives J=C(2R)-2C(3R)+C(4R). T>=7R, with M even and R/a integer, is sufficient; no evenness of R/a is required at this delayed window.",
+        "bounded_test": "Because |F|<=1, Var(F)<=1. Therefore Delta >= (|E[F(Q_R-Q_2R)]|/|kappa|)² whenever the response is nonzero; the zero-variance case has zero response.",
+        "reverse_window": "At d=R/2,h=R, pairing m_(R/2)-EQ with its increment gives Delta²<=H(R)J/|kappa|². To transfer positivity through both ordered limits by this reverse inequality, the required upper bound on H(R) must remain uniform over the regulators/volumes involved; a bound only at each fixed torus does not by itself ensure an infinite-volume lower bound.",
+        "zero_modes": "The spectral argument is confined to interior lags. Zero transfer eigenvalues cause no endpoint C(0) substitution."
+      },
+      "coordination_summary": "PR52's flowed entrance observable is outside the observation class directly certified by PRIVATE_ARCS. Its finite-period sufficient inequality has the correct one-factor normalization: at d=h=R, even temporal lattice period T>=7R, a uniform nonzero population response |E[F(Q_R-Q_2R)]|/|kappa| yields a positive lower bound on Delta. Establishing that uniform signed population response remains open; neither the private-arc exclusion nor the Gaussian comparator decides it.",
+      "exceptions": [
+        "An attempted metadata print inadvertently expanded the entire README after the intentional analytic-prefix display, exposing the later result section and table. This prevents claiming complete outcome blinding. Those entries were not analyzed or used in the mathematical disposition.",
+        "No raw Wilson samples, arrays, recorded-configuration files, result JSON, programs or formal files were opened. No simulation, numerical/control rerun or program execution was performed; only source retrieval, file saving and hashes.",
+        "The linked Maxwell comparison and implementation are not audited by this receipt. Linked primary papers were not reread, because the requested finite-cutoff algebra is self-contained in the analytic prefix."
+      ],
+      "required_public_corrections": [],
+      "recommended_handoff_precision": [
+        "Say that the new flowed test is not covered by the actual private-word observation theorem, while preserving that theorem's arbitrary-L²-test scope.",
+        "Keep the common original kappa, actual thermal centering, even temporal slice count and T>=7R conditions explicit.",
+        "Report the remaining task as a controlled uniform bound on the population mixed response, not a conclusion from finite-mesh point estimates."
+      ]
+    }
+  }
+}

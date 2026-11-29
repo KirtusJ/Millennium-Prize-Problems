@@ -1,0 +1,451 @@
+{
+  "schema": "a4-continuum-disproof-sources-v1",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance",
+  "director": "A4",
+  "actual_model": "ChatGPT GPT-6 Astra Pro",
+  "date_local": "2026-11-28",
+  "timezone": "America/Vancouver",
+  "assembled_at_utc": "2026-11-29T03:55:44.185126+00:00",
+  "base_commit": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+  "coverage_rule": "Digests identify acquired bytes. Only the explicit reading scope is claimed. The source-first audits are internal same-model-family work, not external peer review or certification.",
+  "wilson_observation_sources": [
+    {
+      "name": "PR49 conditional-side proof",
+      "pin": "0eafe209ab59ab5ca11069d7dddf5fc5c653a136",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/0eafe209ab59ab5ca11069d7dddf5fc5c653a136/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/local-probe/refinement/conditional-moments.md",
+      "sha256": "6293e07b7b870d7d699868b8516f54ecdb44acf9902088dfabe747d7d6c8bc15",
+      "coverage": "Prior full read reused; current targeted reread19-46. Source all-mode coefficient bound and original-law tower verified, then strengthened analytically to density domination."
+    },
+    {
+      "name": "PR49 overlap limitations and controls",
+      "pin": "0eafe209ab59ab5ca11069d7dddf5fc5c653a136",
+      "sha256": "32ce09997959768b2cd25fdea63abec73e38c2dd9a9161f2e8ba1301d9ab2632",
+      "coverage": "Prior full read reused; statement that four nearby translates can lack private full sides retained. No control programs or recorded numerical arrays read or replayed in this continuation.",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/0eafe209ab59ab5ca11069d7dddf5fc5c653a136/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/local-probe/refinement/controls.md"
+    },
+    {
+      "name": "PR47 aggregate, density and normalization",
+      "pin": "4d36bddf4e878985a250d5263209d91cbddc1a3d",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/4d36bddf4e878985a250d5263209d91cbddc1a3d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/local-probe/README.md",
+      "sha256": "75db816be58d2bbc18c56fc5c89a0ff8b317b7e3ac9209c9d059c9f5cddc60b4",
+      "coverage": "Prior full read reused; current reread1-35. The actual dense aggregate is explicitly excluded from the new family theorem until its geometry is proved."
+    },
+    {
+      "name": "Finite thermal spectral pairing",
+      "pin": "4d36bddf4e878985a250d5263209d91cbddc1a3d",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/4d36bddf4e878985a250d5263209d91cbddc1a3d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/fixed-cutoff.md",
+      "sha256": "b8b4093f5ff03267c09f7b3e285309630717ff91912739f55ab9d53d07649b5a",
+      "coverage": "Previously checked37-51 retained; monotonicity includes reciprocal thermal eigenvalue pairs and return term."
+    },
+    {
+      "name": "External Wilson action, coupling window and pair bound input",
+      "pin": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+      "sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b",
+      "coverage": "Previously inspected83-97,118-176 and5161-5173 reused. No new audit of the external RG induction or continuum construction.",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex"
+    },
+    {
+      "name": "Actual averaged P1 definition",
+      "pin": "f69e3d5615ece4087805bf49731f71b1f7ff2346",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/f69e3d5615ece4087805bf49731f71b1f7ff2346/yang-mills/joint-refinement/tree-coarse-decorrelation/README.md",
+      "sha256": "a959742b4d6058e19228d9aab4ac08def69636d6a943f37db25bafc853d2a655",
+      "git_blob_sha1": "b0a11576ed883269bc467ed80ca16af97d83d0a2",
+      "blob_matches_pinned_commit": true,
+      "coverage": "Definition at27 and neighboring scope statements inspected. Twice-averaged microscopic plaquette vectors, shared tree transport and joint SO3 orbit; no separate raw tree-link or holonomy coordinate."
+    },
+    {
+      "name": "G4 increment continuation",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7249853818",
+      "sha256": "248e34d01a157a38c73764e9f12f4d9ff622593552c92683342f27f79b202f37",
+      "coverage": "Full current comment previously acquired and read; fixed same-level original pair difference and smoothed-boundary proposal preserved."
+    },
+    {
+      "name": "A4 preceding original-increment response lemma",
+      "pin": "27d13ba1d56652f374c46e77f2c158c846e71abb",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/27d13ba1d56652f374c46e77f2c158c846e71abb/yang-mills/joint-refinement/bounded-boundary-response/THERMAL_INCREMENT.md",
+      "sha256": "79887274e3319dfcf5d1ffb56daccfa97290daa444532a4738c8234b080a2a33",
+      "coverage": "Previous fully reviewed and published result retained; original seams, exact thermal return and same original normalization. No program rerun."
+    }
+  ],
+  "root_additional_reading": [
+    {
+      "name": "G4 original centered-square README",
+      "pin": "4d36bddf4e878985a250d5263209d91cbddc1a3d",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/4d36bddf4e878985a250d5263209d91cbddc1a3d/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/README.md",
+      "coverage": "Fresh full source read. Existing compact energy-window implication and stable-ratio/null-norm control credited as prior work, not repackaged as this deposit."
+    },
+    {
+      "name": "PR49 conditional moments",
+      "pin": "0eafe209ab59ab5ca11069d7dddf5fc5c653a136",
+      "coverage": "Root reread the complete cached conditional-moments.md in this continuation, in addition to the helper scope above."
+    },
+    {
+      "name": "Averaged P1 definition",
+      "pin": "f69e3d5615ece4087805bf49731f71b1f7ff2346",
+      "coverage": "Root inspected the actual twice-averaged plaquette-field definition and adjacent exclusions; this removed an attempted identification with raw coarse-edge products before publication."
+    }
+  ],
+  "external_continuum_outputs": {
+    "repository": "MathePhysics/4D_Wilson_Loop_RG",
+    "reviewed_and_observed_main_pin": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+    "files": [
+      {
+        "bytes": 1451073,
+        "sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b",
+        "git_blob_sha1": "d1075ef7e8036afefe237e1d6db302ab167bf6a4",
+        "lines": 6520,
+        "path": "Continuum Limit Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex",
+        "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex"
+      },
+      {
+        "bytes": 71770,
+        "sha256": "dde7c9c356634d0e2077f36c7b3af93d3d04d4d5ca38bda4b55ac291611d4658",
+        "git_blob_sha1": "1f90d3340e607eba274b7e6bc28db0ae940a8c74",
+        "lines": 438,
+        "path": "drafts/INFINITE_VOLUME.tex",
+        "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/drafts/INFINITE_VOLUME.tex"
+      },
+      {
+        "bytes": 21592,
+        "sha256": "144e200582ab4aa0c593f45de0513753c6b6e8b3de99260a1ddb2693f91e5298",
+        "git_blob_sha1": "47fa2ec70cfa3e5b573f1032506b9cd6d038ab67",
+        "lines": 197,
+        "path": "README.md",
+        "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/README.md"
+      }
+    ],
+    "new_reading": [
+      {
+        "source": "finite-main",
+        "read_ranges_in_this_task": [
+          [
+            118,
+            251
+          ],
+          [
+            5305,
+            5332
+          ],
+          [
+            5387,
+            5415
+          ],
+          [
+            5425,
+            5496
+          ],
+          [
+            5862,
+            5884
+          ]
+        ],
+        "excerpt_sha256": "6354f91891cec56a5e2b0c337f8d33e147d2764a6d42bad3529c0a3985f44e2d"
+      },
+      {
+        "source": "infinite-volume",
+        "read_ranges_in_this_task": [
+          [
+            48,
+            80
+          ],
+          [
+            260,
+            305
+          ]
+        ],
+        "excerpt_sha256": "ccb00ede82d517cf4b6c1505a8ccc2669c07931011a7cd14a406f4d05c2f98e3"
+      },
+      {
+        "source": "current-README",
+        "read_ranges_in_this_task": [
+          [
+            22,
+            47
+          ]
+        ],
+        "scope": "Main Theorem section; unrelated README portions were acquired but not newly reviewed.",
+        "current_fetch_matches_cached_bytes": true,
+        "current_git_blob_matches": true
+      }
+    ],
+    "primary_locators": {
+      "finite_output_convergence": "main:160-175",
+      "normalization_level_quantifiers": "main:128-182",
+      "reflection_positivity_and_raw_floor": "main:211-221",
+      "eleven_diagrams_and_floor": "main:225-240",
+      "nonvanishing": "main:5305-5322",
+      "growth_and_reflected_products": "main:5387-5415",
+      "witness_weights_and_gaussian_cancellation": "main:5425-5495",
+      "Casimir_normalization": "main:5866-5874",
+      "IR_explicit_nonassertions": "INFINITE_VOLUME:295-301"
+    },
+    "limitations": [
+      "No full analytic RG proof, supplement, first-step manuscript or original Balaban proof-chain verification.",
+      "No Lean/TeX build, source/control replay, sampler run, Wilson array access or model prompt.",
+      "Search-engine result for the primary README was stale; current metadata rests on GitHub connector and git ls-remote, not that crawl.",
+      "Distinct October continuum-existence submissions and their prior review dispositions are unchanged and outside this counterfunctional audit.",
+      "Broad keyword-search and initial combined read outputs were tool-truncated; only explicit bounded ranges listed here are credited as new source reading."
+    ],
+    "scope": "Only specified output implications are falsified. The Wilson-origin RG construction and full continuum existence theorem are not refuted."
+  },
+  "gaussian_current_source": {
+    "repository": "KirtusJ/Millennium-Prize-Problems",
+    "pin": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+    "commit_url": "https://github.com/KirtusJ/Millennium-Prize-Problems/commit/497370dc96ae1397dd3603ae38d35b97eb060dbd",
+    "commit_author_time_utc": "2026-11-29T03:14:17Z",
+    "files": [
+      {
+        "name": "README.md",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/README.md",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/README.md",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/README.md?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "5bf1d41d8f4e7664f70255fb6cc9265557489255",
+        "sha256": "89ee738e37d9159e5e0789a9c83e7cabcb68a6679e5c280f990467a3d2aedc76",
+        "bytes": 7272,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "controls.md",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.md",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.md",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.md?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "02a38343fd4551c9e625df30c565d9615b6fc723",
+        "sha256": "9a5e8e40e30721581da977babddd63b0ae3f571e1502835c2c21762ed05b3ddc",
+        "bytes": 7192,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "controls.py",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.py",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.py",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.py?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "090bdc211a2f28701e7f0d09274d112c0a8799e6",
+        "sha256": "c62b42c3617ac2ca92b032c2cf820ce9eb642e5b4710b6fe59982024e2cf6053",
+        "bytes": 4547,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "controls.results.json",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.results.json",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.results.json",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/controls.results.json?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "ca2d847086b8415e4e1abccd3a4774ee305e4af5",
+        "sha256": "5756f742b39b8b21dbc62fb077682eb94417e4fcbbcbdd6d4ce09e713aa428a5",
+        "bytes": 5182,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "evidence.json",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/evidence.json",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/evidence.json",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/evidence.json?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "c38dd37e981289f30d1158912f492644717f1b58",
+        "sha256": "bf83c1383ba20b11ff903358c3a00b62d72b288206486334e053e029450fb304",
+        "bytes": 6090,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "internal-reviews.json",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/internal-reviews.json",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/internal-reviews.json",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/internal-reviews.json?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "c792e55a108cafee735909f6003e3e18c2082be8",
+        "sha256": "6ea258674903b48cbb4213378b1f3d10869f926fd2fc180774a49a663946da6c",
+        "bytes": 88775,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "physical-clock.md",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/physical-clock.md",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/physical-clock.md",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/physical-clock.md?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "a77fa4d411285a0c1e08049c35f10e6298d8e220",
+        "sha256": "3b47d17a69e17e361794bc00db9520da82058d7b17695666c3997a701111fae0",
+        "bytes": 9120,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "review.md",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/review.md",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/review.md",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/review.md?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "f3af265ccfd83cfc4986cad83d1e4b64973bce53",
+        "sha256": "579aee06249dd5301e66107678dcacd99ddd40364db84738dbd54819288f5319",
+        "bytes": 8746,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      },
+      {
+        "name": "spectrum.md",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/spectrum.md",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/497370dc96ae1397dd3603ae38d35b97eb060dbd/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/spectrum.md",
+        "contents_api": "https://api.github.com/repos/KirtusJ/Millennium-Prize-Problems/contents/yang-mills/joint-refinement/temporal-score-covariance/gaussian-current-calibration/spectrum.md?ref=497370dc96ae1397dd3603ae38d35b97eb060dbd",
+        "git_blob_sha1": "07762f36ac346c94f08df7ac3caf7fc65c33093d",
+        "sha256": "328c85e4ddc779ffba868fb49dae84b895a4bbd74103c989439c12bc130c88d0",
+        "bytes": 14654,
+        "byte_identity": "Local git hash-object matched the directory's expected blob SHA1",
+        "actual_read_coverage": "Entire file"
+      }
+    ],
+    "reader": "Internal protocol-calibration reviewer",
+    "reading_order": [
+      "README.md, spectrum.md, physical-clock.md: independent mathematical derivation first",
+      "controls.md and entire controls.py: analytical challenge; program not executed",
+      "review.md, evidence.json and every controls.results.json entry",
+      "All six complete report texts embedded in internal-reviews.json, after the independent core derivation"
+    ],
+    "dependencies": [
+      {
+        "pin": "045b1826186265a06a9b121f2eef0947175ca1c2",
+        "path": "yang-mills/papers/spectral-criteria/supplement/S11-free-theory/maxwell.py",
+        "sha256": "795372adec3489329e8f211a200b29b6a4b9c44ad781d28e8a586304a304bb02",
+        "git_blob_sha1": "29b5471bb7ab0460f98eee1e11a493f3a20a4bc5",
+        "bytes": 4655,
+        "actual_read_coverage": "Entire source; not executed",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/045b1826186265a06a9b121f2eef0947175ca1c2/yang-mills/papers/spectral-criteria/supplement/S11-free-theory/maxwell.py"
+      },
+      {
+        "pin": "045b1826186265a06a9b121f2eef0947175ca1c2",
+        "path": "yang-mills/joint-refinement/gaussian-orbit-observation/README.md",
+        "sha256": "546277aeda95295be6e3377c6ff7b4189fb60af5476411fc54be93cf518a5795",
+        "git_blob_sha1": "d90f4edef0ccd000257bc57d242097fcffc9e9df",
+        "bytes": 27661,
+        "actual_read_coverage": "Sections 5–7 (lines 173–298) in full and heading inventory in this task; do not infer a fresh full-file read",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/045b1826186265a06a9b121f2eef0947175ca1c2/yang-mills/joint-refinement/gaussian-orbit-observation/README.md"
+      },
+      {
+        "source_record_pin": "f287b0837fc5806e07fc35ce8271ff68de5ffb3a",
+        "previously_reviewed_pin": "ccc65bdfb442f4302b9413d8c8edf9311de77ca9",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gauge-conditioned-current/construction.md",
+        "sha256": "0be351e08bfc4b22b79ffbd2bb5604ab95924b630f6a3f770b8de03a6a2427b1",
+        "actual_read_coverage": "Previously fully audited bytes; current evidence.json cites the identical digest. No fresh f287 acquisition asserted.",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ccc65bdfb442f4302b9413d8c8edf9311de77ca9/yang-mills/joint-refinement/temporal-score-covariance/gauge-conditioned-current/construction.md"
+      },
+      {
+        "source_record_pin": "f287b0837fc5806e07fc35ce8271ff68de5ffb3a",
+        "previously_reviewed_pin": "ccc65bdfb442f4302b9413d8c8edf9311de77ca9",
+        "path": "yang-mills/joint-refinement/temporal-score-covariance/gauge-conditioned-current/optimization.md",
+        "sha256": "7d5ed8e266dd5ae6d21d61852d292129f9c76969df665bae54c972eda6ddaa8e",
+        "actual_read_coverage": "Previously fully audited bytes; current evidence.json cites the identical digest. No fresh f287 acquisition asserted.",
+        "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ccc65bdfb442f4302b9413d8c8edf9311de77ca9/yang-mills/joint-refinement/temporal-score-covariance/gauge-conditioned-current/optimization.md"
+      }
+    ],
+    "embedded_reports": [
+      {
+        "name": "gaussian-current-spectrum-derivation.md",
+        "phase": "derivation",
+        "sha256_as_recorded": "0b68c6d2253a3074b1a53b9e0ee3a2d851117b27dca05ed08189721fb75e57c5",
+        "bytes_as_recorded": 24456,
+        "coverage": "Complete report text read; enclosing JSON independently hash/blob verified; separate embedded text hashes not recomputed in this review"
+      },
+      {
+        "name": "gaussian-current-spectrum-controls.md",
+        "phase": "derivation",
+        "sha256_as_recorded": "65709825903262f506376b463cc10c08f512387a7720beab2c6e13fdc6bf3927",
+        "bytes_as_recorded": 13202,
+        "coverage": "Complete report text read; enclosing JSON independently hash/blob verified; separate embedded text hashes not recomputed in this review"
+      },
+      {
+        "name": "gaussian-current-clock-sources.md",
+        "phase": "derivation",
+        "sha256_as_recorded": "b3074f21c3c4854e1b38dec0871e2a4ec5f8cf29abc739e26a2105f0bedf7d98",
+        "bytes_as_recorded": 21190,
+        "coverage": "Complete report text read; enclosing JSON independently hash/blob verified; separate embedded text hashes not recomputed in this review"
+      },
+      {
+        "name": "gaussian-current-spectrum-integration-review.md",
+        "phase": "integration",
+        "sha256_as_recorded": "0357ab40ba050572458ef21a506ba73f88bdda9fbf2ef535d4ce66b384099042",
+        "bytes_as_recorded": 12179,
+        "coverage": "Complete report text read; enclosing JSON independently hash/blob verified; separate embedded text hashes not recomputed in this review"
+      },
+      {
+        "name": "gaussian-current-controls-integration-review.md",
+        "phase": "integration",
+        "sha256_as_recorded": "b6cf22692bc9a6e37e4de5298576170119bdaba27e4c09e2ca4393a6dcd2411d",
+        "bytes_as_recorded": 5201,
+        "coverage": "Complete report text read; enclosing JSON independently hash/blob verified; separate embedded text hashes not recomputed in this review"
+      },
+      {
+        "name": "gaussian-current-clock-integration-review.md",
+        "phase": "integration",
+        "sha256_as_recorded": "8a1c37da392e38db997fdcfab10715cd002e2f9515c1aeaf2ee1934178580d82",
+        "bytes_as_recorded": 7080,
+        "coverage": "Complete report text read; enclosing JSON independently hash/blob verified; separate embedded text hashes not recomputed in this review"
+      }
+    ],
+    "validation_scope": {
+      "source_record_reports_rational_checks": 31,
+      "independent_reexecution": false,
+      "simulations": false,
+      "Wilson_arrays_accessed": false,
+      "Lean_or_formal_build": false,
+      "new_numerical_tests": false,
+      "filesystem_acquisition_and_hashing_only": true
+    },
+    "root_reading": "Root read the final new notes in full and the pinned spectrum and physical-clock proofs in this continuation, with truncated spectrum passage reread explicitly. The helper, not root, supplies the all-nine-file coverage."
+  },
+  "primary_external_references": [
+    {
+      "title": "NIST DLMF section10.32",
+      "url": "https://dlmf.nist.gov/10.32",
+      "coverage": "Integral representations inspected for modified Bessel coefficients; the private-arc note also derives its own cap and integration-by-parts estimates."
+    },
+    {
+      "title": "NIST DLMF section10.37",
+      "url": "https://dlmf.nist.gov/10.37",
+      "coverage": "Monotonicity/comparison of modified Bessel functions inspected; only positive arguments and stated nonnegative orders used."
+    },
+    {
+      "title": "Simon and Yaffe, Rigorous perimeter law upper bound on Wilson loops",
+      "url": "https://doi.org/10.1016/0370-2693(82)90815-2",
+      "coverage": "Publisher abstract only; historical context, no full-paper proof dependency or novelty claim."
+    },
+    {
+      "title": "Jaffe and Witten, Quantum Yang–Mills Theory",
+      "url": "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+      "coverage": "Official target statement and requirements, not an asserted solution."
+    }
+  ],
+  "prior_recent_results_assessment": {
+    "pin": "1df88433c6c873e73e5910f0875500ca79b15252",
+    "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/tree/1df88433c6c873e73e5910f0875500ca79b15252/yang-mills/joint-refinement/recent-results-audit",
+    "scope": "Existing October/November survey and positive/qualified assessments retained. This turn does not recertify the full survey or retract separate existence and matching records."
+  },
+  "boundaries": {
+    "Wilson_pilot": "Completed pilot remains population-uncalibrated; no production arrays accessed, reruns, retuning, extensions or relabeling.",
+    "source_programs": "No upstream control program or S11 program executed.",
+    "formal_verification": "No Lean build or full external proof dependency replay.",
+    "new_control": "The distinct frozen finite-group/thermal/polynomial control is recorded separately in checks.json.",
+    "literature_priority": "No priority claim for the general perimeter-law method, Gaussian source algebra or rare-tail mechanism."
+  },
+  "late_current_handoff": {
+    "source": {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "pin": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/cea9204e0c91829c8cf46c4f3b963119d285b290/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+      "git_blob_sha1_from_exact_directory": "e129011d2d31b54e007ed1952bb288fa0f8d4187",
+      "bytes_from_exact_directory": 9451,
+      "intentional_read_coverage": "Analytic prefix, original lines 1–29: target normalization, two-seam identity, delayed-window comparison, spatially flowed entrance observable and analytic conditional integration statement.",
+      "saved_excerpt": "pr52-analytic-prefix.md",
+      "saved_excerpt_sha256": "fd7ad8ec5fbe835962a3c26cc6938984da83e0c33d78d75ad97367c8c115fd1a"
+    },
+    "root_reading": "Only analytic prefix before Bounded interacting check. Root checked target, delayed-window algebra and flowed-link observable definition.",
+    "helper_reading": "Analytic prefix, original lines 1–29: target normalization, two-seam identity, delayed-window comparison, spatially flowed entrance observable and analytic conditional integration statement.",
+    "exceptions": [
+      "An attempted metadata print inadvertently expanded the entire README after the intentional analytic-prefix display, exposing the later result section and table. This prevents claiming complete outcome blinding. Those entries were not analyzed or used in the mathematical disposition.",
+      "No raw Wilson samples, arrays, recorded-configuration files, result JSON, programs or formal files were opened. No simulation, numerical/control rerun or program execution was performed; only source retrieval, file saving and hashes.",
+      "The linked Maxwell comparison and implementation are not audited by this receipt. Linked primary papers were not reread, because the requested finite-cutoff algebra is self-contained in the analytic prefix."
+    ],
+    "scope": "No stream-result, implementation, linked Maxwell comparator or new Z4 F10/BZ-prime audit. Finite-period sufficient bound is credited at its stated normalization.",
+    "same_family_review_receipt_sha256": "afce172d09bd92412819023ad609c2f896d1fd4d7934620d487b523553218c55"
+  }
+}
