@@ -1,0 +1,323 @@
+{
+  "method": "hosted Python PCP OS",
+  "model_worker_hierarchy": "Director / program coordinator / child supervisor / hosted model",
+  "independent_party_review": false,
+  "method_calibration": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "model_tasks": [
+    {
+      "task": "columncouple",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "a4e095ab13e99a273099cc4333ba5f1a5a4fc5464298d58cd812ababa298df04",
+      "request": "Audit or break a Wilson anisotropic volume-uniform transfer bound. Temporal gauge finite open time interval [0,T], arbitrary fixed initial slice, free far end, spatial N>=5; independent temporal nearest-neighbour exp(b u dot v) and spatial weight exp(s sum normalized plaquettes). Heat bath updates one whole spatial-link time column. A single exterior change at time u affects one face and the marginal at u by TV <=tanh(s), conditional past/future given u otherwise coincide. Use endpoint-maximal coupling every m steps outward, then fill bridges, bound disagreement at distance j by theta^floor(j/m) times initial discrepancy. Intermediate fields on that line bounded by 4s. m-step positive kernel x,y compared to bare SU2 convolution k^m within exp(+-4(m-1)s), arbitrary terminal weights cancel in projective oscillation. Tilted endpoint Dobrushin theta <=(R-1)/(R+1), R=exp(8(m-1)s)*max k^m/min k^m. Gluing one-change couplings then random-column updating gives time n disagreement <= z^-n C when theta*z^m<1 and 12 tanh(s) sum_{j in Z} theta^floor(|j|/m) z^j<1. Initial boundary mismatch is injected into its own column, same theta tail. Uniform T; free endpoint limit yields PF chain. Spatial-volume prefactor harmless for extracting spectral radius for each finite N. Find first hidden issue, measurable simultaneous couplings, gauge or boundary. Propose correction.",
+      "candidate_sha256": "a4e095ab13e99a273099cc4333ba5f1a5a4fc5464298d58cd812ababa298df04",
+      "register_head": "f864ddddc0f76b2983349540fcd24a333cffadeb938c4e118e7818bc408fcb41",
+      "parent_receipt_sha256": "f8be41b2ce9ba0e863ad98fa9ac83fe6cfdcdf0352e77dfc4d2849925523ea34",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The step to check is whether the endpoint coupling controls disagreement **inside** each block. Maximal coupling at the block endpoints alone leaves this unverified. At distance \\(j=qm+r\\), with \\(0<r<m\\), the claimed bound uses the probability of disagreement at \\(qm\\), even though the site at \\(j\\) is sampled later as part of a bridge.\n\n**Correction.** Make equality absorbing at block boundaries. When the two current endpoints agree, draw the entire remaining path once and copy it. When they differ, maximally couple the next endpoints using their conditional laws with the actual terminal weights, then sample each bridge from its conditional law given its two endpoints. Apply the same copy rule to the final short block. This gives the claimed bound \\(\\Pr(X_j\\ne Y_j)\\le \\Pr(X_0\\ne Y_0)\\theta^{\\lfloor j/m\\rfloor}\\). Positive continuous Haar densities give a measurable maximal endpoint coupling via their pointwise minimum and residual laws.\n\n**Discrimination test.** Take \\(m\\ge2\\) and \\(T=u+m+1\\). Initialize the two paths with different values at \\(u\\), and examine outcomes where the coupled endpoints first agree at \\(u+m\\). The conditional probability of disagreement at \\(u+m+1\\) must be zero under the corrected construction. Independent draws for that final segment produce disagreement almost surely for finite couplings, because the conditional laws have Haar densities. This test checks the construction used to prove the tail.",
+          "reply_sha256": "91e2cce621739c3b67329441725b5be37f016e0537c54f87d3943335624aad69",
+          "prompt_sha256": "28048495aefd4f85df4c061fa4fce1879b3591a93b4fc74b8857f6dd1b2b85a9",
+          "child_receipt_sha256": "ebbd79ef3c60f8ecc319bfe7d02224a11733eff021cec1fc56186a2be906f43f",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Used endpoint maximal couplings and copied the entire suffix after equality, including each short terminal segment. Explicit row/column sums distinguish physical time from auxiliary updates."
+    },
+    {
+      "task": "trialtube",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "9dd0c447475a25d1ad9ab8cff117b5a048bb5510d1dccdbdff68fc3c1d849e97",
+      "request": "Audit bounds continuing actual side-10 vacuum trial from electric axis spatial s=0 at temporal b=3.493705679 into nonzero spatial s. Bare single-link normalized quaternion convolution K_b, spatial normalized trace action V (4 faces/link, coordinate oscillation <=8). Temporal gauge positive h(lambda x)=K_b^product(e^{sV} h), nu proportional to exp(sV)h^2. Set D= sup_e osc_e log h. Across m bare steps remove all faces involving e at intermediate times 1..m-1, bounded multipliers exp(+-4(m-1)s), so D<=8(m-1)s+theta_m(8s+D), theta_m=Birkhoff of bare m-fold one-link kernel (other lines can be weighted by all their intermediate interactions without e). Need check after decoupling all e-terms; endpoint e freely remains coupled in e^{sV}h. Endpoint weight's e-oscillation <=8s+D, survives integrating others. One-step log gradient of h at x bounded per link by 2 b tanh((8s+D)/4) comparing tilted one-link conditional to bare kernel (bare tangent mean zero). Each link's log nu gradient <=4s+4b tanh((8s+D)/4). Osc_e log nu <=8s+2D, hence marginal on 156 active links density ratio <=exp(156(8s+2D)). Positive Haar moment ratio A0/B0=37961852/623575. Can positive-ratio oscillation give sqrt(E_nu(Delta g)^2/B_nu)<=exp(156(8s+2D)/2)*sqrt(A0/B0)? Minkowski plus sqrt(156) gradient bound then target <16. Check exponent, normalizations, and limits. Look for improvement.",
+      "candidate_sha256": "9dd0c447475a25d1ad9ab8cff117b5a048bb5510d1dccdbdff68fc3c1d849e97",
+      "register_head": "23a92c3028815f008f55c7598f1c1482132a6d366c2bdc30200bdb1b463a8aca",
+      "parent_receipt_sha256": "6013d28936237e235df08f510a60b3737d33957e1070fd9a76f6cabe427e7a8e",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The weakest step is the one-link gradient bound. Assume the bare kernel is proportional to \\(\\exp(2b\\,x\\cdot y)\\) with normalized Haar measure. In a unit tangent direction \\(u\\), its score is \\(2b\\,u\\cdot y\\). Zero bare mean and a tilt of log-oscillation \\(\\delta=8s+D\\) give a total-variation bound of \\(4b\\tanh(\\delta/4)\\) on the gradient component. The claimed \\(2b\\tanh(\\delta/4)\\) needs an additional property of the quaternion kernel.\n\n**Discrimination test.** Under the bare law let \\(Z=u\\cdot Y\\), \\(R=e^\\delta\\), and \\(t=\\tanh(\\delta/4)\\). Evaluate\n\\[\n(R-1)\\mathbb E[(Z-t)_+] -t .\n\\]\nA nonpositive result proves the claimed bound uniformly over all allowed tilts. A positive result gives a violating tilt that takes weight \\(R\\) where \\(Z>t\\) and weight \\(1\\) elsewhere, with smooth approximations preserving a strict violation. The test is exact because this tilt maximizes \\(\\mathbb E[w(Z-t)]\\) over \\(1\\le w\\le R\\). A violation would defeat the uniform argument while leaving the actual eigenfunction tilt unresolved.\n\nThe marginal exponent is correct if both moments integrate nonnegative functions of the same 156 links against the same marginal. Bound the numerator by the density supremum and the denominator by its infimum, then take the square root. Using their ratio directly avoids doubling the exponent. At \\(s=0\\), the recurrence gives \\(D=0\\) for \\(\\theta_m<1\\), and the bound reduces to \\(\\sqrt{37961852/623575}\\approx7.80\\). The nonzero-\\(s\\) target remains unresolved.",
+          "reply_sha256": "4ddc27f5fc2789bdf34ae9dadf8482b98ca99ef93e7c9d1ad4efa7369e44416c",
+          "prompt_sha256": "07d0334263109ff925498586d76bea4f31efecdcc27e8b56ccb1c3c5996f4196",
+          "child_receipt_sha256": "9c3e43f7d2e894642ea6f1d3fe65e577a38e88e8d4a6638981aac2f9c5d7627c",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "The bare link exponent is b(x dot y), so its tangent score is b v dot y. The double-b coefficient in the challenge applies to a different normalization. The perturbed variance and generator use the same support marginal; the rational gain is retained."
+    },
+    {
+      "task": "striprefine",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "7f37c5b24f5d64dbd8950c76b8cfb73a4cc9afa503f8910f25cbfd10260693f2",
+      "request": "Challenge bare SU2 temporal convolution Fourier bound and extension along refining temporal coupling. k(x,y) proportional exp(b x dot y), normalized Fourier ratios r_l=I_{l+1}(b)/I_1(b). k^m wrt Haar has deviations <=sum_{l>=1}(l+1)^2 r_l^m. For all b>0 seek rigorous m=O(1+b) and constant theta<1 from explicit Bessel ratios to bound the time of mixing. For anisotropic spatial s<=delta/(1+b), column coupling of length m yields spectral gap >=c/(1+b) uniformly in spatial volume; thus along b~log N and k~N fixed physical time contraction tends to zero. Prove an elementary explicit ratio bound preferably from Bessel recursions, no implicit citation-only step. Investigate whether fixed physical gap here entails anything at isotropic s=b.",
+      "candidate_sha256": "7f37c5b24f5d64dbd8950c76b8cfb73a4cc9afa503f8910f25cbfd10260693f2",
+      "register_head": "b3a10803203c75d8701bbe555bbad116f3738483c19986d216915187d6cde8d0",
+      "parent_receipt_sha256": "62f8d81ddd5b397a857a26db92b7d910b754c10b9e93c13583064f017539bbf8",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The bare temporal bound holds with \\(m=\\lceil4(1+b)\\rceil\\) and \\(\\theta=1/10\\). The weakest premise is the claimed spatial-volume-uniform gap from column coupling.\n\nFor \\(n\\ge1\\), let \\(T\\) have density proportional to \\(e^{bt}(1-t^2)^{n-1/2}\\) on \\([-1,1]\\). Expanding the normalizing integral in powers of \\(b\\) gives a constant times \\(b^{-n}I_n(b)\\). Logarithmic differentiation and the Bessel derivative recurrence give \\(R_n=\\mathbb ET=I_{n+1}(b)/I_n(b)\\). Integrating the derivative of \\(e^{bt}(1-t^2)^{n+1/2}\\) gives\n\\[\n(2n+1)R_n=b\\,\\mathbb E(1-T^2)\\le2b(1-R_n).\n\\]\nHence \\(r_\\ell=\\prod_{n=1}^{\\ell}R_n\\le(1+3/(2b))^{-\\ell}\\). Since \\(\\log(1+3/(2b))\\ge3/(2b+3)\\), we get \\(r_\\ell^m\\le e^{-4\\ell}\\). The Fourier sum is bounded by \\(\\sum_{\\ell\\ge1}(4e^{-4})^\\ell<1/10\\).\n\n**Discrimination test.** Specify the transition operator and its time normalization. For the proposed column coupling, perturb one neighboring column at a time and bound the total influence on an updated length-\\(m\\) column, uniformly over boundary conditions and volumes. Establish contraction and derive its gap in the claimed time units.\n\nIf the claimed gap is an absolute discrete-time gap, its bound gives a contraction factor at most \\(e^{-ck/(1+b)}\\to0\\) for \\(k\\asymp N\\) and \\(b\\asymp\\log N\\). The isotropic line \\(s=b\\) eventually lies outside \\(s\\le\\delta/(1+b)\\). An isotropic gap requires a separate estimate or a comparison controlling the gap across that parameter change.",
+          "reply_sha256": "349fa5b77fd65559e3bb191a6cbfc6ddc2091258d025dfe57f5dd60c656fc2f9",
+          "prompt_sha256": "eedd397f1cd4744fd02960dab318f7c9129a516dd264b59cd84afa7ff840d391",
+          "child_receipt_sha256": "ac1a53edbd2257045a30cadd47cecee35710c3cacc07e5fa3d964636daa910b8",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Used the beta-integral bound on consecutive Bessel ratios, then certified m=ceil(3(1+b)) and a weighted influence strictly below one. The anisotropic spatial range shrinks as the temporal coupling increases."
+    },
+    {
+      "task": "tubefisher",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "004e2433fa77a6993616c30f8b586fcedfa400416390a530f3d23f54ba3d1671",
+      "request": "Adversarial audit of whole temporal-column heat-bath Poincare and Fisher for actual anisotropic SU2 Wilson temporal gauge lift. Finite slab with fixed or free time boundaries; d=3N^3 spatial link columns, resample one uniformly from its conditional path. A one-site exterior change at (f,u) causes disagreement at (e,t) <=tanh(s)L(|t-u|) if shares spatial face, with L(j)=theta^floor(j/m); <=12 neighbours. Uniform coupling row and column sums Q=12tanh(s)sum_{Z}L <1. Thus expected total Hamming after random update <=(1-(1-Q)/d) old. For finite d,T, TV after p updates <=dT times this factor^p; by spectral theorem gap of heat bath >=(1-Q)/d, conditional block projections positive. Hence Var(f)<=1/(1-Q) sum_e E Var(f|other columns). For f one central slice, the conditional law on one link of that slice relative Haar has density oscillation ratio <=V=exp(8s)R^2, since both m-step temporal messages have ratio <=R=exp(8(m-1)s) max k_b^m/min k_b^m. Therefore Var_nu f <= V/[3(1-Q)] E|grad f|^2 since Haar S3 gap=3 and unchanged as boundaries recede. With fixed entrance x, first-slice link relative bare exp(b x_e dot y_e) has ratio <=U=exp(8s)R. For arbitrary deterministic ambient tangents v_e at x, Var_raw(b sum_e v_e dot Y_e |x) <= U*b*rho/(1-Q) sum |v_e|^2 by same block Poincare; bare tangent variance=rho/b. Thus O(b) for all directions throughout explicit wedge s=O(1/(1+b)), m=O(1+b). Combining genuine elliptic inverse bound gives I(grad L^-1h)<=const b ||h||^2 uniformly for every centered source. Identify first gap, constants, TV-to-spectrum for nonatomic configurations, physical vs auxiliary transfer, order limits and Gauss projection. 240 words max.",
+      "candidate_sha256": "004e2433fa77a6993616c30f8b586fcedfa400416390a530f3d23f54ba3d1671",
+      "register_head": "5e011688a89ac0c5b64646d827c350249f6da6847fca05594c4fead6d39fe62f",
+      "parent_receipt_sha256": "13866cd2e2e2e1f7a4030eca989c1597e0dfafdb5b42135eed3a39ca9937fb19",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "**CONDITIONAL.** The first gap is the influence estimate. A single shared plaquette gives \\(\\tanh(s)\\) by the conditional log-density oscillation bound \\(4s\\). Count shared plaquettes with multiplicity, especially on small periodic lattices. To obtain \\(L\\), couple at the changed time and prove a uniform \\(m\\)-step contraction in both directions for the conditional chains, including their boundary messages. Bare-kernel mixing alone does not prove this.\n\n**Control.** Bound the weighted \\(m\\)-step kernel above and below using the \\(m-1\\) interior spatial weights. If its global max/min ratio is at most \\(R\\), tilting by a common terminal message gives a shared minorizing measure of mass \\(1/R\\). Verify the bare convolution ratio uniformly for the chosen \\(m\\asymp 1+b\\), then choose the coefficient in \\(s\\le c/(1+b)\\) so \\(Q=12\\tanh(s)[2m/(1-\\theta)-1]<1\\) uniformly. The stated big-O bounds alone leave these conditions unresolved.\n\nOn nonatomic paths, Hamming counts exact mismatches. The coupling bounds TV uniformly, hence bounds \\(\\|P^p\\|_{\\infty\\to\\infty}\\) on centered functions. For bounded centered \\(f\\), positivity and the spectral theorem exclude spectral mass above the contraction factor. Density extends the gap to \\(L^2\\).\n\nThe Fisher estimate controls the raw fixed-entrance lift. A physical claim needs the Wilson transfer identification with boundary weights and residual Gauss projection. Score variance contracts under parameter-independent observation. Apply the inverse bound in the matching entrance law. First establish finite-slab bounds, then pass to identified limits.",
+          "reply_sha256": "5f2c55f4a89c3ba44a275ec7413db94eadccd14b89a38b33b16426f233467cc7",
+          "prompt_sha256": "ee3897a2a4357791d63052287ffc7645df86c5f7bb0030fdadc857759adb5c35",
+          "child_receipt_sha256": "a46feb10a1fed02d4ba3034030e15c7090195959e64eb8e136c5dfe5b49ba9c9",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Kept both boundary messages in each interior block kernel. Positive heat-bath projections and bounded test functions give the spectral Poincaré bound on nonatomic paths. The physical transfer follows separately on the temporal-gauge lift."
+    },
+    {
+      "task": "tubebad",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "9df7e37c133305017ef9f010698eed3f37a4b1fa3837ccb1056544dda7f22544",
+      "request": "Try to disprove a lower obstruction to any coordinatewise worst-case column Hamming-TV Dobrushin comparison at the actual matched isotropic SU2 Wilson. In open temporal gauge fix all spatial columns except one edge e, N>=5. At each time four three-link spatial staples share no exterior links; pick two +I and two -I so their sum vanishes, retain one spectator staple +I. At a chosen central time u take the three nonchanged staples to be +I, exp(+2pi i sigma3/3), exp(-2pi i sigma3/3), sum zero. Switch just one of the three links of the fourth staple so that this staple moves from I to -I (or an imaginary unit). All temporal weights e^{b x dot y} on e are independent of these exterior links. Free ends make bare underlying column Haar stationary, with single insertion exp(s u dot a). The unchanged spectator plaquette trace has conditional means differing by 2 rho(s) rho(b)^|t-u| for the opposite switch. Its range length 2 implies a TV lower bound rho(s)rho(b)^|t-u|. For the switch I to a pure imaginary unit, the squared spectator trace in [0,1] gives lower r2(s)r2(b)^|t-u| using 4z²-1=chi2 and r_l=I_{l+1}/I_1. This applies separately to each of twelve distinct exterior neighbours, regardless whether worst cases agree. At beta=3.493705679, 12rho>7 and 12r2>3, so no positive diagonal reweighting makes this worst-case comparison contract, already at one time. The obstruction affects an invariant observable, not a demonstration of a slow physical mode or failure of a shape-specific averaged scheme. Check boundary half-weights, gauge frames and simultaneous realizability; propose control. 200 words.",
+      "candidate_sha256": "9df7e37c133305017ef9f010698eed3f37a4b1fa3837ccb1056544dda7f22544",
+      "register_head": "017b9d18600fc7273ca4c37db6c3d1e60a8a9857b60549f0848c0ed12aab06ac",
+      "parent_receipt_sha256": "c5dd58671a06a9357674a88cdf7c23ed6a0590b61856e4711f5a683bf0115455",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The obstruction survives at a time slice with full Wilson weight. For normalized plaquette trace, the matched isotropic couplings there are \\(s=b=\\beta\\). Temporal boundary half-weights affect the spatial insertion only at the ends. At every other slice the staples cancel, so normalized temporal kernels preserve Haar measure even with free ends.\n\nThe four staples of an interior spatial edge have disjoint exterior links. Set two links per staple to identity and use the third to prescribe its product, inverting it if its orientation requires. These assignments can vary independently by time. Open temporal gauge uses a common frame along the column, so changing an exterior spatial link leaves its temporal couplings intact. The spectator trace is gauge invariant.\n\nAt \\(t=u\\), the opposite switch gives the TV bound \\(\\rho(s)\\). The imaginary switch gives \\(r_2(s)\\) for the squared trace, since the degree-two character takes values \\(3\\) and \\(-1\\) on the two insertion directions. The matrix takes separate suprema, so simultaneous realization across entries is unnecessary. Even with open spatial boundaries, an interior cube gives six such neighbours per edge and \\(6r_2(s)>1\\), ruling out positive diagonal reweighting.\n\nAs a control, compare the two single-slice tilted Haar marginals directly with all temporal bonds removed.",
+          "reply_sha256": "5f1b98d02ecbb219afaf780da4d79540fe2b56330bec1030f14e25dbf87a1a56",
+          "prompt_sha256": "c5989953b1b38131152767da778ab15583378a71c0a5d7c133eeaa29adc32b5a",
+          "child_receipt_sha256": "ff95dd7e27e77b591187452b8328fbeb218e269232969d28ecb556bbce4da177",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Verified all four spatial staples are disjoint outside the marked edge. Exact quaternion tests switch each of its twelve neighbours at a seam. An unchanged gauge-invariant spectator trace and its square give distinct TV obstructions; no vacuum slow mode is inferred."
+    },
+    {
+      "task": "cyclecut",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "061eb38ec54c7f674db82c3a72af680a0d29b9f7939153806bd79b9c3665d1ce",
+      "request": "Disprove or audit: Fundamental (single trace) SU2 Wilson gauge theory on a simple four-edge cycle with one spatial face, temporal coupling=spatial=b. Gauge reduction class q=Sc(product U), W=e^{bq/2}, Omega=W h, h=lambda^-1 K_b^4(e^{bq} h) where K_b is normalized central convolution and irrelevant scalar absorbed. h nondecreasing in q by Perron iteration, since spherical reflection exchanging x,x' shows K preserves radial monotonicity on S3. At X=(I,I,I,-I), unit horizontal tangent v_i=X_i k/2. Raw joint temporal tilt with u_i=X_i^-1Y_i has density proportional exp(b sum Sc u_i -b cos phi) h(-cos phi), phi=angle(product u_i). At fixed P, max sum cos a_i=4cos(phi/4) (triangle inequality sum>=phi; scale down to sum phi<=pi, pairwise smoothing), all maximizing increments equal along one geodesic even at P=-I. Uniform conditional concentration near maximizers by eliminating u4, Haar ball in u1..u3, compactness and uniform gap. Baseline marginal phi concentrates at 4pi/5; increasing h can only push phi up. Global conjugation averages direction, so at central entrance raw variance divided by b² = E|sum Im u_i /2|²/3 has liminf >=4 sin²(pi/5)/3 and limsup <=2/3. Effective score of gauge-projected kernel identically zero there by central singular orbit. Move entrance by o(1/b) along the same horizontal geodesic: true conditional changes in TV by o(1) since only temporal dot action changes. Then unit direction is normalized gradient of q on a regular orbit, and smooth invariant trial fields can be localized there to violate any volume-independent C b energy comparison over all trial gradients. The vacuum probability of q<-1/2 is exponentially small; source-normalized true Poisson estimate and 4D Wilson remain open. Check signs, positivity, factor of two, and possible transfer/horizontal mistakes. 230 words.",
+      "candidate_sha256": "061eb38ec54c7f674db82c3a72af680a0d29b9f7939153806bd79b9c3665d1ce",
+      "register_head": "312c2c619c40ca2e0524462aa2dc64c4e4dea562116afb15458c8ff5ebf8fefd",
+      "parent_receipt_sha256": "be28c3305bc55c9d0d9bad8a8ac1ab59defb41a784aef85e11dbcb82a294513e",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "**SUPPORTED_IN_SCOPE** for the raw-versus-projected conditional score-energy comparison on this cycle.\n\nWith normalized Haar measure, the transfer operator is \\(T=W K_b^4 W\\) on class functions, giving the stated equation for \\(h\\). Spherical reflection orders the paired weights \\(e^{b x\\cdot y}\\), so Perron iteration preserves monotonicity for \\(b>0\\). The central entrance gives \\(q(Y)=-\\cos\\phi\\), confirming the tilt’s sign.\n\nFor fixed product, the triangle inequality followed by rescaling and pairwise averaging gives \\(4\\cos(\\phi/4)\\). Equality forces four equal increments along a minimizing geodesic, with arbitrary axis at \\(\\phi=\\pi\\). Eliminating the fourth increment gives uniform concentration by compactness and Haar support. The baseline exponent peaks at \\(4\\pi/5\\). The nondecreasing weight \\(h(-\\cos\\phi)\\) only raises its lower-tail concentration.\n\nThe horizontal vector has product-metric norm one. Its centered raw score is \\(b\\,k\\cdot\\sum_i\\operatorname{Im}u_i/2\\). Conjugation gives the factor \\(1/3\\) and both stated variance bounds. The projected score vanishes by symmetry.\n\nAt displacement \\(t=o(1/b)\\), temporal likelihood ratios are uniformly \\(1+O(b|t|)\\), also after conditioning on the output class. Bounded normalized scores therefore give a projected score \\(o(b)\\) uniformly. For the stronger comparison, choose \\(t=b^{-2}\\), giving projected score \\(O(1)\\) while raw variance remains \\(\\Omega(b^2)\\). The direction is parallel to \\(\\nabla q\\), so continuity permits localization by invariant trial gradients. Monotone \\(h\\) gives exponentially small vacuum mass below \\(-1/2\\). Poisson and 4D claims remain unresolved.",
+          "reply_sha256": "2e868824d72cb874c481dbc3a9ad00adf7dbe389df7b37fb45727ba307efd8aa",
+          "prompt_sha256": "69fa4c565e98e0437b03cb78a53361d6efe775f65a36e67fa37ea78a8ac6b43a",
+          "child_receipt_sha256": "d0cfab207d090f48d56960e3bd201d812bd34fa4ebad2e5d09c8ecc1d896b377",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Matched B4's independent antipodal scope and sent the sharper baseline to B4. Eliminating the fourth quaternion gives uniform conditional concentration, with free maximizing axis only at the antipode. The nearby regular direction can be localized; this defeats gradient-energy normalization, not source normalization."
+    },
+    {
+      "task": "cycleflux",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "3256bfcec423a91dc5a81d1a4b793ea14ae3fd2ae5700f885ade74f1934701c0",
+      "request": "Independently falsify this new all-centered-source isotropic fundamental Wilson cycle bound. Four unit S3 links, one spatial face, b temporal=spatial. q=cos theta is gauge-invariant class variable; centered invariant source F, L=-4/w(d/dtheta)(w d/dtheta), w=normalized sin²theta exp(b cos theta) h(theta)², h future message. h nonincreasing by radial convolution/Perron. Let J(theta)=conditional raw temporal score variance on unit horizontal radial v_i=X_i k/2 on uniformly split entrance. Its exact Fisher identity J=4(log h)''+ b d(theta), |d|<=1, log h derivative zero at both ends by smoothness. Thus (log h)''>=-b/4 and int_0^pi J<=pi b. For u=L^-1F, 4w u'=int_theta^pi Fw, also minus left integral. Hence w(u')²<=D(theta)||F||²/16 with D=min(left mass,right mass)/w. Show sup D<=90/sqrt(max(1,b)). For b>=1, inner theta<arcsin(1/sqrt b), sin increasing, log w density apart sin² drops from t<=theta by <=3b theta²/4 (semiconvexity and l'(0)=0), so D<=theta exp(3b theta²/4). Outer cap symmetric width: w decreasing there, D<=pi-theta. In middle sin theta>=1/sqrt b; t=theta+y, cos theta-cos t>=sin theta*y/pi and sin t<=sin theta+y; monotonic h gives D<=pi/(b sin theta)[1+2pi/(b sin²theta)+2pi²/(b² sin^4theta)]. When b<=1 split at pi/2, inner bound <=13, outer <=pi/2. Therefore I(grad u)=4 int J(wu'^2) <=(90pi/4) b/sqrt(max(1,b))||F||², simultaneously all centered invariant sources. Localized cap π−δ gives I_cap<=b²δ²||F1cap||²/2 using crude J<=4b². Although antipodal raw variance order b², no bad normalized source from this cycle. Check factors, domains, regular vs singular, signs, geometric cosine inequality and spectral consequence. 260 words.",
+      "candidate_sha256": "3256bfcec423a91dc5a81d1a4b793ea14ae3fd2ae5700f885ade74f1934701c0",
+      "register_head": "c26a681595358c88bef64cdf6d79f93ae1509ebc451f686577a83597c29f0034",
+      "parent_receipt_sha256": "b9023c1402aec3bed7f30ef8918dc22ffa74851311501af6b359c8d3748c2fd3",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "**SUPPORTED_IN_SCOPE** for the global bound, taking the stated Fisher identity and positive, smooth, nonincreasing \\(h\\) as premises. The cap proof applies for \\(0\\le\\delta\\le\\pi/2\\).\n\nWrite \\(\\ell=b\\cos\\theta+2\\log h\\). Since \\(J\\ge0\\) and \\(d\\le1\\), \\(\\ell''\\ge-3b/2\\). With \\(\\ell'(0)=0\\), this gives \\(\\ell(t)-\\ell(\\theta)\\le3b\\theta^2/4\\) for \\(t\\le\\theta\\). For \\(b\\ge1\\), the inner cap therefore contributes at most \\((\\pi/2)e^{3\\pi^2/16}/\\sqrt b\\), using \\(\\arcsin x\\le\\pi x/2\\). On the outer cap, \\(w\\) decreases, so the right mass divided by \\(w\\) is at most \\(\\pi-\\theta\\). The same arguments split at \\(\\pi/2\\) give \\(D\\le13\\) for \\(0\\le b\\le1\\).\n\nFor \\(0\\le y\\le\\pi-\\theta\\), concavity gives \\(\\sin(\\theta+y/2)\\ge\\sin\\theta/2\\), and \\(2\\sin(y/2)\\ge2y/\\pi\\). The cosine difference thus has the claimed lower bound. Integrating the exponential times the quadratic yields the middle constant \\(\\pi(1+2\\pi+2\\pi^2)<90\\).\n\nFor the natural zero-flux realization, integrating the equation gives the stated positive right flux and negative left flux. Centering makes both formulas agree. Cauchy–Schwarz applies to every centered \\(L^2(w)\\) source, including unbounded sources. The endpoint derivative conditions eliminate the boundary term in \\(\\int J\\), giving the stated \\(90\\pi/4\\) factor. On the antipodal cap, using only the right flux gives \\(4(4b^2)/16\\) times \\(\\int_0^\\delta s\\,ds\\), yielding the claimed localized coefficient.\n\nThe bound controls the squared norm of \\(2\\sqrt J\\,\\partial_\\theta L^{-1}\\). Separately, integrating the flux estimate with energy \\(4\\int w(u')^2\\) gives a spectral gap of at least \\(4\\sqrt{\\max(1,b)}/(90\\pi)\\).",
+          "reply_sha256": "583e1fe4cfd86fad6b135b39f5a44624a85fb3ed95cad9148a390fe7ca165e1f",
+          "prompt_sha256": "0a7b0c8f60df1fc19960ae7dd4aedeac87c153423b11ead676d99be02585ebc7",
+          "child_receipt_sha256": "caf0882d0d8492f8f83d83a21ef80d4938af46fdc43e3255c68e68d5c33f196e",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Used the fixed-tail Fisher identity, angular semiconvexity at zero, and the integrated Fisher density under ordinary angular length. The flux bound covers the entire radial interval and every centered invariant L² source. Checked the cap separately and retained the quadrature resolution discrepancy."
+    },
+    {
+      "task": "fullfisher",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "7b62f14cc89ea7f16492d2bbe93ce0b78e0768019c2f1b0cf7c620ca108af810",
+      "request": "Audit exact SU2 full periodic 3+1 Wilson vacuum identity at all couplings and deterministic body-frame tangents. Let D move each positive spatial link x_e exp(t a_e), constant imaginary a_e in its head-vertex frame. Spatial V=sum normalized plaquette traces, h=e^{-s V/2}Omega, nu=e^{sV}h². With J_x(a)=raw transported one-step score variance, J=D²log h + b sum |a_e|² E[x_e dot Y_e|x]. Haar D has zero divergence, hence E_nu J + (1/2)E_nu (D log nu)^2=b u_t sum|a_e|² - (s/2)E_nu D²V. Averaging independent vertex gauge rotations kills cross terms on different head vertices pointwise orbit-averaged. On one positively oriented mu-nu face only the links terminating together at x+mu+nu survive, with opposite traversal and adjacent insertions exp(t a) exp(-t a'). Averaging holonomy conjugation gives +2(a dot a')Sc(U_p) in D²w_p. All four diagonal terms give -sum|a|² w_p. Translation and cubic symmetry therefore -E D²V=u_s[5 sum|a_e|² - sum_v |sum of the three incoming a_e|²]. At matched s=b the annealed raw covariance has norm <=7b/2 for every deterministic coherent direction independently of spatial volume. For a field supported on a fixed block with coefficients depending only on its exterior one still has E J <=(b+8s)E|a|² by conditional Haar integration. Scalar amplitudes multiplying constant direction add at most E(D amplitude)²/2 by completing a square. No inference to all adaptive Poisson fields. Check sign, Gauss orientation, conditional mixed moment and coefficient. 200 words.",
+      "candidate_sha256": "7b62f14cc89ea7f16492d2bbe93ce0b78e0768019c2f1b0cf7c620ca108af810",
+      "register_head": "b4075b4b77bca21ef1d6ce88b29c4cf673f280be606c8568e5d0d62a18e839e8",
+      "parent_receipt_sha256": "76a7352048c7cdd9ab7852a2f2e74557d36535ab0272d5753c258b9eeaadf5bb",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The signs, orientation, and \\(7b/2\\) bound check for nonnegative Wilson couplings and normalized plaquette traces. **Explicit failure:** the supplied argument does not derive the vacuum-to-conditional-score identity. The conclusions below take that identity as given.\n\nWith \\(L=D\\log\\nu\\), Haar integration gives \\(\\mathbb E D^2\\log\\nu=-\\mathbb E L^2\\). Since \\(\\log h=(\\log\\nu-sV)/2\\), the Fisher term moves left with coefficient \\(+1/2\\).\n\nUnder independent vertex gauge rotations, each insertion transforms at its link’s head. Only the far corner shares two heads on a face. Opposite traversal gives the mixed insertion \\(-2aa'\\), whose conjugation average is \\(+2(a\\cdot a')I\\). Each link has four diagonal incidences. The three incoming pairs per vertex therefore give\n\\[\n-\\mathbb E D^2V=u_s\\left(5\\sum_e|a_e|^2-\\sum_v\\left|\\sum_{e:\\,\\mathrm{head}(e)=v}a_e\\right|^2\\right).\n\\]\nThe bracket lies between two and five times the squared norm, yielding \\(7b/2\\) at \\(s=b\\).\n\nConditioning on the exterior freezes the coefficients. The conditional temporal moment is bounded above by one pointwise. Each face contributes at most four times its squared coefficient sum, yielding \\(b+8s\\). For scalar \\(A\\), the mixed term \\(-\\mathbb E[A(DA)L]\\) combines with \\(-\\mathbb E[A^2L^2]/2\\), leaving at most \\(\\mathbb E[(DA)^2]/2\\).",
+          "reply_sha256": "cc418fab1842cde6919331a7f2f041936f068c7cd7c0f407cf83b5716106f92c",
+          "prompt_sha256": "60e4369ed3ee6e30c120918bbf0ccd1207fc675d3c69450703a0d4fff9654b59",
+          "child_receipt_sha256": "82bc9937e543cd64d5f19ca445a36b84a6fb2ea8990326c13c4d0654abf006cc",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Derived the conditional Fisher formula by differentiating the aligned joint endpoint density. The exact quaternion twirl checks the common-head signs and all six cross terms; sum-of-squares and conditional extensions retain their distinct hypotheses."
+    },
+    {
+      "task": "radialface",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "fe8b40cd2e7bd24b5613fbc8ee301fc682e409e607f06be2f40236f86f64feb3",
+      "request": "Audit the following adaptive-direction estimate for the full 4D matched SU2 Wilson vacuum. Let theta=acos normalized trace of a single spatial plaquette, U=grad theta/2 on smooth interior. Unit norm since each of four links moves an isometric holonomy, Hess theta(grad theta,.)=0, geodesic U. Haar divergence div U=4 cot theta (Delta F(theta)=4(F''+2cot theta F')). F=q squared shape 1-q² with q=cos theta, grad F=A U, A=4q sin theta. Joint Fisher raw J(U)=Hess log h(U,U)+b E temporal align, log h=(log p-sV)/2. Integrate A² U²log p by parts in true p Haar law. Complete negative square to upper bound E(A²J(U)) <=(b+7s/2)E A² + 1/2 E(UA+A div U/2)². The Hess of V on U bounded by 7: target face abs 4, its twelve distinct neighbouring faces with one overlapping edge each abs 1/4, all other faces constant. Thus charged raw cost <=(b+7s/2)B + 32 E(3q²-1)^2, B=16 E[q²(1-q²)]. Singular endpoints fluxes vanish for smooth radial test F; product Haar projects to sin²theta. This applies to actual field with direction chosen by holonomy, though solves no prescribed Poisson source. Check coefficient, singular set, face overlap, and possibility of sharpening to a useful uniform normalized bound. 160 words.",
+      "candidate_sha256": "fe8b40cd2e7bd24b5613fbc8ee301fc682e409e607f06be2f40236f86f64feb3",
+      "register_head": "0c2e6869dc88368729845bcd6a2c22efd2e510b3fdfcfe1293fd0619ffe468d3",
+      "parent_receipt_sha256": "faac7abb2078c6ca746e96df2b7df8f3e76ec480a950376c9e7eeb7333d78fe8",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The square-completion coefficient is correct. With \\(L=U\\log p\\), Haar integration by parts gives\n\\[\n\\tfrac12\\mathbb E[A^2U L]\n=\\tfrac12\\mathbb E[(UA+\\tfrac12A\\,\\mathrm{div}U)^2-(AL+UA+\\tfrac12A\\,\\mathrm{div}U)^2].\n\\]\nThe first square contributes \\(32\\mathbb E(3q^2-1)^2\\). At either endpoint, \\(A=O(\\sin\\theta)\\) and Haar contributes \\(\\sin^2\\theta\\), so boundary flux vanishes for smooth positive \\(p\\).\n\nThe face count depends on \\(V\\). On a lattice without periodic identifications causing additional overlaps, a spatial-only potential has twelve one-edge neighbors. A four-dimensional plaquette potential has twenty, including eight temporal faces. For unit plaquette coefficients, the Hessian bound is then \\(4+20/4=9\\), giving \\(b+9s/2\\) for \\(s\\ge0\\). Thus the claimed coefficient is conditional on the spatial-only convention.\n\nThe remainder divided by \\(B\\) has no density-independent bound. Smooth positive densities concentrating near \\(q=0\\) send \\(B\\) to zero while the remainder tends to \\(32\\). A uniform bound for the actual vacuum remains unresolved without vacuum-specific control or a sharper estimate retaining the negative square. Reasoned review only. The remaining Core clauses were uninspected.",
+          "reply_sha256": "2b1dab4433ba4bb0e7f7341a083c05b6bb583dcfc49747f0f0e4306382fd6d1d",
+          "prompt_sha256": "3189b1e0dc8f886503100c949909035da89ef086a2859125f5ee0810c8a5e600",
+          "child_receipt_sha256": "13e972f18f0290ab038bbe1a880c9203c257735fd15f600304a6861f4b2e4d62",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "The spatial action V has four incident faces per link; temporal faces enter through the separate b term in the endpoint Fisher identity. The geodesic field proof keeps the divergence term and the singular-end suppression. A universal remainder-to-energy ratio for arbitrary densities is not used."
+    },
+    {
+      "task": "evencolour",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "2b17e773a0f2db61c19736720794d83af81a5a425919cb125dd3eae507d481ae",
+      "request": "Audit new actual matched isotropic Wilson bound: every real linear combination f=sum c_p (1-q_p²) of all spatial elementary squared traces, including overlaps, has A_f+2I_f<= (4*45+18 beta)B_f<243 B_f at beta=3.493705679, in any even spatial side>=6. Consequently c=1/128 descends on the full subspace. Work in the central spatial slice with both temporal neighbors/transporters fixed. Four colors in F2²: c_mu(x)=t_mu xor sum_n x_n A_mun (parity); A_xy=1,A_xz=2,A_yz=3, A symmetric, diagonal zero; t=(0,2,3). Each spatial face uses all 4 colors. Conditional on other colors in one slice, links of a color independent S³ tilts with k<=6beta. Each h_j=X_j f is a sum of even quadratics, one coordinate per face per given color, hence conditionally additive across that color. Link Lie differentiation preserves ambient parity and degree. For any even quadratic plus constant, D_k<=45 Var_k on k<=21; numeric max near 43.44, rational proof in progress via sectors m=0 (1,t²), m=1 (t sqrt(1-t²)Y1), m=2 ((1-t²)Y2). Thus sum_i |X_i h_j|² integrates <=4*45 E h_j². Conditional weighted Bochner gives Hess V expense <=18beta B as in PR37. Nonzero B for any nonzero coefficients: fix e in p, e' another edge in p, for e-gradient h_j other terms independent of e'. Haar e' makes X_e F_p=-2zw with orthonormal coordinates; sum_a Dirichlet energy in e' of this e-gradient is 4 c_p². Degree-two two-sided tilted comparison yields B_f>=sum c_p²/[2(1+3beta)^4] after summing over incidences. Test color assignments, tangent mix, variance and constants. The target twice-averaged original shape also contains distinct-path cross terms. 220 words.",
+      "candidate_sha256": "2b17e773a0f2db61c19736720794d83af81a5a425919cb125dd3eae507d481ae",
+      "register_head": "624b49cab46a94f9733e81cf1e104c4e69b0146013fa6482a2a11c642de18a0b",
+      "parent_receipt_sha256": "fb13e3c059a5c3dc7d321871bf6b76607501baec4b14953891bf73bb2dda823e",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "**UNRESOLVED.** The supplied argument establishes the reduction to a one-link inequality. The bound for the full quadratic form and the descent claim still need checks.\n\n- The \\(xy,xz,yz\\) faces have color sets \\(\\{0,1,2,3\\}\\), \\(\\{0,2,3,1\\}\\), and \\(\\{2,1,3,0\\}\\) at the origin. Translation XORs a common offset within each face, including across periodic seams on even sides.\n- Conditional on the other colors, \\(X_jf\\) is additive across links of the selected color. Lie differentiation preserves even quadratic dependence. Independence makes the component variances add, so the proposed one-link inequality gives \\(180B_f\\) for arbitrary real coefficients, including overlapping faces. Rotational symmetry around the tilt axis separates the three sectors, so mixtures introduce no additional quotient. The estimate near \\(43.44\\) does not certify a uniform bound of \\(45\\) on \\([0,21]\\). The required tilt range ends at \\(6\\beta=20.962234074\\).\n- The Haar mixed-derivative energy checks out. Each of the three \\(-2zw\\) components has squared norm \\(1/6\\) and spherical eigenvalue \\(8\\), giving total energy \\(4\\). The tilted comparison and incidence count still need justification for the stated coefficient bound.\n- The arithmetic gives \\(180+18\\beta=242.886702222\\). Strictness requires \\(B_f>0\\), so the literal strict inequality fails at \\(f=0\\). The cited Bochner estimate and control of distinct-path cross terms in the twice-averaged shape remain unchecked. Consequently, \\(c=1/128\\) remains unresolved.",
+          "reply_sha256": "b57b2016d4af7691ab9a8e64e34a29c2b96af56110700fd9367b3c197919feb4",
+          "prompt_sha256": "7da31016347bfbeaa448b3aa4af17c22cac844cf19295d9fe910b33f9e4d75ef",
+          "child_receipt_sha256": "ff4aafa19c6c82e9b1ab7780bf13dd499d7ff9cac8a65d55463b5d391ac7a78e",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "The even and mixed parity pencils were checked over every rational subinterval through k=21. The four face labels were verified across even seams and one odd-side negative control. Strict descent is only asserted when the coefficient vector is nonzero. The full generator ratio also uses the independently enumerated source trace support."
+    },
+    {
+      "task": "facevariance",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "8b04a0f6246a75fddcd11b1b2e3c9a7984a40c3206d779fdadf60e868b4eda56",
+      "request": "Challenge full matched 4D SU2 isotropic extensive variance-energy floor: for f=sum_p c_p(1-q_p²), fixed central link e belongs to four faces. Release their four opposite parallel edges, condition all other spacetime variables including e. The opposite parallel edges are pairwise non-sharing of a square for N>=5 and in one central slice, so conditionally independent tilts of strength <=6beta. Component X_e,a f is exactly additive across these 4 moving links, each -2c_p zw up to sign with z,w orthogonal Haar coordinates, hence Haar variance c_p²/6. A uniform lower Var_k(p)>=Var_Haar(p)/24 on even quadratics k<=21 (exact pencils m0 {1,t²} m1 {t sqrt(1-t²)} m2 {1-t²}), so all 3 components lower bound sum c_p²/48 for edge e; sum all e gives B>=sum_p c_p²/12. For linear traces, Var_k>=1/100 Haar gives 3/100 summed. At any tilt lower variance factors (1+k/2)^-2 linear and (1+2k/9)^-2 even quadratic by Beta mixture j, exact normalized variance ratios (t axial var,1-t² transverse; t² radial var,t²(1-t²), (1-t²)²). Clear (j+3)_4² and use Newton coefficients through degree10 to prove each component >=(1+j/4)^-2 or (1+j/9)^-2 of Haar value. Variance concave/Jensen with E J<=2k. Uniform all momentum, source coefficients deterministic real. Different angles/axes all allowed. Haar projection of g onto all elementary squares has coefficient 16 E(g F_p) because separate face squares orthogonal; only face with all edges in support can contribute. Check product independence, double-counting and distinction from mass gap. 180 words.",
+      "candidate_sha256": "8b04a0f6246a75fddcd11b1b2e3c9a7984a40c3206d779fdadf60e868b4eda56",
+      "register_head": "3a46ccbfeb9f9fb896175fcb96be0a1518e25b439973c358e7de86f8d46fcda4",
+      "parent_receipt_sha256": "0db56fe5914ccd2059d15f473ff9de0e9a8b3bf4f033419fe09640d13684e947",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "**UNRESOLVED.** The four-face argument covers spatial plaquettes incident to a spatial link. A link in the full four-dimensional lattice has six incident plaquettes. A floor for arbitrary spacetime coefficients therefore needs a six-edge release argument or another check covering temporal plaquettes.\n\nFor \\(N\\ge5\\), no elementary square contains two of the released opposite edges. With a plaquette-local Wilson action, conditioning on the remaining links thus gives a product law. Each component has Haar variance \\(4c_p^2\\mathbb E[z^2w^2]=c_p^2/6\\). Conditional variance and summation over three components give \\(c_p^2/48\\) per incidence if the \\(1/24\\) comparison holds. Each covered plaquette contributes four incidences, yielding \\(c_p^2/12\\).\n\nAt \\(k=21\\), the stated general tilt bounds give \\(4/529\\) for linear traces and \\(9/289\\) for even quadratics. Both fall short of the respective sharp constants. The sharper pencil inequalities and Newton coefficients remain unchecked.\n\nFor \\(F_p=q_p^2-1/4\\), Haar orthogonality and \\(\\|F_p\\|_2^2=1/16\\) justify the projection factor. Every edge must occur in the support of \\(g\\) because integrating any missing edge annihilates \\(F_p\\). The resulting lower bound concerns a specified observable family, whereas a mass gap requires a global inequality.",
+          "reply_sha256": "222ef7f869a46c98e38646d1fa593efccd66255ed20f81d390c5595f712b3880",
+          "prompt_sha256": "770a2130dc2b7f461effd5e80d2b9480deb0a1d65bc2738d909f3cb830719f3f",
+          "child_receipt_sha256": "28d919091be2758005af1325963649cf63051e951e66b503b16f23ca4a749eb1",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "All coefficients are on spatial faces at one central time. The two temporal faces touching each released link remain in the Wilson tilt. An exact variance pencil verifies 1/24 and 1/100 on the bounded interval. Five exact Newton polynomials prove the all-tilt floors; the finite Haar projection has its own denominator."
+    }
+  ],
+  "lean": {
+    "source_sha256": "b75556e9c37b250187bfd35bfa95e28b282bb34961729912f4ce2c8409864380",
+    "mutations_sha256": "25a3131bd964adab040b63436ed258bf6818ff2311f8a224049520f003439847",
+    "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+    "parent_receipt_sha256": "26f2de42a836f365a0ba67a65e406bd7526efb8ca0c4d1aef5195813c74879fd",
+    "child_receipt_sha256": "4b6c1e5cbea9979db412dfab0e6d4f5d88c558c542b271a36d886f1867db5689",
+    "checks": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "control_passed": true,
+        "output_sha256": "15c1833342ea032f680c0e41d221bcab7030d7926b14f5998a0b0fcc4832a944",
+        "diagnostic": "'Millennium.G4.Columns.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.poissonScore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.chargedGain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.fluxCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.halfShape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.matchedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_absorb",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "aa9c1cef87bb6d44e222393307d115bd7e54e6d0f3894cf63033e95d0e62d84f",
+        "diagnostic": "[worker]\\child\\negative_absorb.lean:10:2: error: tactic 'apply' failed, failed to unify\n  ?m.301 ≤ ?m.302 / (1 - q)\nwith\n  p ≤ b / (2 - q)\np b q : ℝ\nhp : p ≤ b + q * p\nhq : q < 1\n⊢ p ≤ b / (2 - q)\n'Millennium.G4.Columns.absorb' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.poissonScore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.chargedGain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.fluxCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.halfShape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.matchedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_score",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "473a34884a4f21218c147d6bf611d7fcdc540526d1f4f5d807bd6592601d6412",
+        "diagnostic": "[worker]\\child\\negative_score.lean:17:2: error: linarith failed to find a contradiction\ncase a\nb score energy source : ℝ\nhb : 0 ≤ b\nhs : score ≤ 6 * b * energy\nhe : energy ≤ 4 * source\na✝ : score > 23 * b * source\n⊢ False failed\n'Millennium.G4.Columns.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.poissonScore' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.chargedGain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.fluxCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.halfShape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.matchedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_gain",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "8d89c00fee070ab676319103255f6f56407c24959caf6d4e89e3833ef387bc30",
+        "diagnostic": "[worker]\\child\\negative_gain.lean:22:2: error: linarith failed to find a contradiction\ncase h\na energy : ℝ\nh : a ≤ 243 * energy\nhe : 1 / 155 < energy\na✝ : 1 / 180000 ≥ 2 * energy / 128 - a / 128 ^ 2\n⊢ False failed\n'Millennium.G4.Columns.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.poissonScore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.chargedGain' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.fluxCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.halfShape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.matchedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_flux",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "b7077e68fb17612572796f6c34a74d063a5c09e833b5c7184a368d7cd4092b05",
+        "diagnostic": "[worker]\\child\\negative_flux.lean:30:2: error: linarith failed to find a contradiction\ncase a\ncost bound jintegral scale source : ℝ\nhc : cost ≤ bound * jintegral * source / 4\nhb : 0 ≤ bound\nhs : 0 ≤ source\nhj : jintegral ≤ scale\na✝ : cost > bound * scale * source / 8\n⊢ False failed\n'Millennium.G4.Columns.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.poissonScore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.chargedGain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.fluxCost' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.halfShape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.matchedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_half",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "da5aaf30696ddfd4768e5f053262123fbdf2f97e11485b7d5e705be7017073c6",
+        "diagnostic": "[worker]\\child\\negative_half.lean:37:2: error: linarith failed to find a contradiction\ncase h\nm e : ℝ\nh : m ≤ 25507 / 100 * e\nhe : 17 / 65536000 ≤ e\na✝ : 3 / 200000000000 ≥ 2 * e / 128 - m / 16384\n⊢ False failed\n'Millennium.G4.Columns.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.poissonScore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.chargedGain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.fluxCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.halfShape' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'Millennium.G4.Columns.matchedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ]
+  },
+  "artifacts": {
+    "certificates.json": "bde1832aed7c26ba8eb4017ca4d2e766309205d68309d3b9b14242b631678e73",
+    "certificates.py": "969aa49203c82e62dfaf1c3621ff4b2bfa830e1a0f300a08d6e2f3ed27555304",
+    "column-mutations.json": "25a3131bd964adab040b63436ed258bf6818ff2311f8a224049520f003439847",
+    "column-proof.md": "f4e72e622d812d6cdbf05bb5bd1f25f7d4a9b3ec4245eb981aad72d20cbd47fe",
+    "Columns.lean": "b75556e9c37b250187bfd35bfa95e28b282bb34961729912f4ce2c8409864380",
+    "cycle-results.json": "4d9c76bb72a2bef2bdaa25b612cf6f941f53a3b44dcb38bdcef8cc2ac053e0f9",
+    "cycle.md": "4652b0a5f01b28afc9b34112b14cea268d814e3e5fa4adefb373be4ae5ea20cf",
+    "cycle_check.py": "fef37bf5d4bb84364d15fb8440a424ea4ee6df3926304ffc63a0d47398d8b817",
+    "face-projection.json": "22cb5d5fa2709c33bd27670ffdc6b33582d5e27fccd0049abc742cba0db90de7",
+    "face_projection.py": "a100c993245495608d9fee07bd76515cb7874ab2d6060f59d73b767e3b905883",
+    "figures/cycle-raw.svg": "7a3e0f85b61f7fe0080d574107a0afc4ddafb07907c0712bb4fc3eaa0cd3a6cd",
+    "figures/cycle-source.svg": "a616add22552d734a5520e49bfe90608c7d589af6b975f4ef2f4a49b46053a9e",
+    "figures/plots.json": "a91bfb5f199e4e305805375c4498b3544f37b54c367670bf20bff1970fb141c1",
+    "four-colours.json": "969b14686d4feb24d8453d321e3d9c7bbe19a1e8e479848b7428a78b09960d88",
+    "four_colours.py": "87fe185984a7a4ddd6f59f3d91436d6464b42ee56ac3c567d03f1841aa1353d8",
+    "fractional-cover.json": "4f2765260e646366abeec15fbe3818cc4a258e9252dba57f62905633e7a40519",
+    "fractional_cover.py": "f62957b64a6015ec190d5d8f6d255200e6bdc6c2d8b371c293f86fffbcdda297",
+    "geometry.py": "f453d503af9985e35569c38d549d6f4b67a686ce90962581f44f2121f2a591a7",
+    "parity_variance.py": "94362394cb8e96ba2593dcdb98df164a4e44db42aecac2b7430ef0698265ca6b",
+    "plaquette-families.md": "5920add696ccf4aa6ded96e02c394e2389c37b9dd0e290840cc6e0685a465f1d",
+    "plot_cycle.py": "1b7ceb896e3a03eac66748f81c513c338eba4a5e88deff0873336ff237966bea",
+    "README.md": "24944f70bdc1d71c708dfa4f06dc141a5cf4fd84ea118612eaa42d5cae03454a",
+    "review.md": "5115eb7e231ada8c7748452ffaa6d0b10ff2271c52706b8aafef4de55a56f32a",
+    "seam_check.py": "7beefbbbf4db770e086c39dec1229f42a47751b556279905a5e7811754251c58",
+    "trial.md": "c215fbef5130ca20db349f2c286658cf491e4e7ce7f11b2132096003ac493930",
+    "variance-minors.json": "07ba77b7ac6a29146ff1c731fa501695fe149d68d9448dcafe310ccd67b85bc4"
+  }
+}

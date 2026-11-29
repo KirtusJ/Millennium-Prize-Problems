@@ -1,5 +1,7 @@
 # Relative colour orientation and fixed-time Wilson decorrelation
 
+**Isotropic Wilson trials and temporal score.** At matched side ten the charged ratio for the full twice-averaged shape is below 1370; the $1/128$ threshold is 256. That coefficient is certified through isotropic $\beta=1/2$ for the full shape and at the match for arbitrary sums of squared elementary plaquettes. The vacuum score identity, volume-uniform anisotropic region and all-source fundamental-cycle estimate have separate proofs. [Results and scope](temporal-columns/README.md)
+
 **Matched side-ten vacuum.** The twice-averaged shape trial at coefficient $1/1024$ improves the zero trial even after paying twice its temporal-score variance. The $1/128$ coefficient is proved through $\beta=1/3$ and remains open at the matched coupling. [Proof, exact Haar benchmark and signed certificates](vacuum-moments/README.md)
 
 **Side-10 multi-link comparison.** Exact Wilson integrals give common counterexamples for 576 outer link pairs and for 16 internal pairs. Releasing the full 156-link support gave positive sample means even on the adverse boundaries. The new conditional bound retains both temporal marks and gives an explicit error for the remaining polynomial integral. The vacuum sign is open. [Proofs, signed intervals and full-block measurements](multi-link/README.md)
