@@ -95,3 +95,9 @@ At this stage T1 is a perturbative extension of a known compact-U(1) theorem. Th
 
    So the continuum of compact U(1)₃ depends on which quantity is held fixed. Neither limit is interacting.
 3. **For T3** this is the template: the Polyakov gap survives in the continuum only if the monopole fugacity is held fixed in physical units. In deformed Yang–Mills that is automatic, because the monopole action `S₀ = 8π²/g²(L)` depends on `L` and not on `a`. GM's Theorem 4 is the abelian prototype of the statement T3 needs.
+
+**Published version read (CMP 82 (1982) 545–606, 62 pp.; copy from the principal, not stored).** It is the same paper as DESY 81-036, with an OCR text layer, so it can be searched.
+- Appendix A, eq. (A.4)–(A.3b): the authors state the Wilson action and then *choose* the Villain action, so that the duality is exact. No extension to the Wilson action is given. Remark B mentions Wilson only through Padé analysis of high-temperature series, from another source.
+- Two passages bear on Route A:
+  - Remark B: "we do not have the region of intermediate `β/a` under control". Even this model's rigorous treatment avoids the crossover. Its small parameter is `e^{−βv/2}` at large `β/a` (dilute monopoles), and strong coupling covers small `β/a`.
+  - Remark C: the choice of block spin is "absolutely crucial". Integrating out the low-lying excitations (here the spin waves, i.e. the dual photon) produces nonlocal effective actions of range `m_D^{−1}`. Route A's T2/T3 must keep the dual photon, not the monopole integers, as the block field.
