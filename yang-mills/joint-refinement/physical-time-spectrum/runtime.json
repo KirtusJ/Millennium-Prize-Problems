@@ -1,0 +1,227 @@
+{
+  "schema": "a4.physical_time_runtime.v1",
+  "run": "run012",
+  "scope": "Infrastructure-only recovery, separate from mathematical evidence",
+  "observation_at_utc": "2026-11-29T11:47:50.822701+00:00",
+  "observation_at_client": "2026-11-29T04:47:50.822701-07:00",
+  "client_timezone": "America/Vancouver",
+  "owner": "/root/runtime_recovery",
+  "exec_session_id": 59451,
+  "ready_alive_pairs": 7,
+  "exact_parent_readbacks": 6,
+  "startup_model_calls": 14,
+  "scientific_jobs": 0,
+  "scientific_prompts": 0,
+  "new_builds": 0,
+  "new_downloads": 0,
+  "hosted_model": {
+    "name": "Qwen2.5-0.5B-Instruct Q4_K_M",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  },
+  "source_pins": [
+    {
+      "label": "hosted_os",
+      "head": "18b35b4f7101e9402a93dbd86356c970c4b62eea",
+      "tracked_worktree_clean": true
+    },
+    {
+      "label": "method",
+      "head": "c0fbde739b4cc3bc409878d901de0974702c506e",
+      "tracked_worktree_clean": true
+    }
+  ],
+  "topology": [
+    {
+      "node": 1,
+      "parent": null,
+      "port": 26601,
+      "ready_alive": true,
+      "startup_check_sha256": "c3dc25162e987f3d4b676132045e4c83df56362793700265103a909382c0f7a9"
+    },
+    {
+      "node": 2,
+      "parent": 1,
+      "port": 26602,
+      "ready_alive": true,
+      "startup_check_sha256": "f571fbc27ec8ffe6615239b7d90f788ab8c38481a65e143d6c0fe77119f7de24"
+    },
+    {
+      "node": 3,
+      "parent": 1,
+      "port": 26603,
+      "ready_alive": true,
+      "startup_check_sha256": "c1476e0c2916ba6993bce2b29066d248ade5b95b45b9602d884bc29ae58056ef"
+    },
+    {
+      "node": 4,
+      "parent": 2,
+      "port": 26604,
+      "ready_alive": true,
+      "startup_check_sha256": "04446c99135100da35d668e03f35100e0b846b528ea53b61c0ffc47ac9b5f5f4"
+    },
+    {
+      "node": 5,
+      "parent": 2,
+      "port": 26605,
+      "ready_alive": true,
+      "startup_check_sha256": "c36bc2cdda3a63e41d174b16a6ece0a00275fc52d613f21995d7de4fb4d0bba7"
+    },
+    {
+      "node": 6,
+      "parent": 3,
+      "port": 26606,
+      "ready_alive": true,
+      "startup_check_sha256": "1f9ec27a95dc390243cb50e5eed5af44b1f96e503f0d80c18f857e9df5574c2f"
+    },
+    {
+      "node": 7,
+      "parent": 3,
+      "port": 26607,
+      "ready_alive": true,
+      "startup_check_sha256": "eb9bf69688d61d92ba56e2a779599fa07471b172ad56b83ffabb37f79fc34bbf"
+    }
+  ],
+  "parent_readbacks": [
+    {
+      "parent": 1,
+      "child": 2,
+      "sha256": "d3049a9d3ae1034d6810786bedd806004599525662f1876f8e75be9c4a94219f",
+      "full_result_object_matches": true,
+      "hash_matches": true
+    },
+    {
+      "parent": 1,
+      "child": 3,
+      "sha256": "b733cfdf71f6e409a1b2a3ffc5efae913a4aa49f1c3ea25c43d5f68718e2c348",
+      "full_result_object_matches": true,
+      "hash_matches": true
+    },
+    {
+      "parent": 2,
+      "child": 4,
+      "sha256": "cf0e3fbadb3ecee891ee3bb7c6264d5d233f3d723b488881db32b0b7e03b1e6c",
+      "full_result_object_matches": true,
+      "hash_matches": true
+    },
+    {
+      "parent": 2,
+      "child": 5,
+      "sha256": "1757fad6e3beba9388bda4d20c7f85dc58e8367baf71825627859bb64f088b6b",
+      "full_result_object_matches": true,
+      "hash_matches": true
+    },
+    {
+      "parent": 3,
+      "child": 6,
+      "sha256": "8a0519b082d8903bd4c452221cd3c3765fbafe96b5cda1239ce4cc497167c260",
+      "full_result_object_matches": true,
+      "hash_matches": true
+    },
+    {
+      "parent": 3,
+      "child": 7,
+      "sha256": "61e1568b972b08b4876b4da879da90b799fbf810b92ba1049933c8359a43c348",
+      "full_result_object_matches": true,
+      "hash_matches": true
+    }
+  ],
+  "native_qmp_running": true,
+  "serial_counts": {
+    "pass": 71,
+    "fail": 0,
+    "readme_expected_pass": 72,
+    "discrepancy_resolved": false
+  },
+  "registers": "All 7 six-event chains intact, 0 replay problems; exit 1 retains one relayed/unobserved adoption attention per node.",
+  "module_profile": "All-module user contract retained; native workspace profile unset.",
+  "modules": [
+    {
+      "id": "acr.core",
+      "sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+      "matches": true
+    },
+    {
+      "id": "acr.mathematics",
+      "sha256": "8da02f39bd7f91a6f3768644695e6d51739ac9cd5216f606f32647eac5c03361",
+      "matches": true
+    },
+    {
+      "id": "acr.science",
+      "sha256": "e1a3466816fb4b57e787ed91e51dd2f1c3a67eca5fb8d033900e31f07c5b417e",
+      "matches": true
+    },
+    {
+      "id": "acr.engineering",
+      "sha256": "a7a9b21b2c73753510c9fa854fbd2c96cbec6c7f4ebdd5c69b783c1f5ef3b28e",
+      "matches": true
+    },
+    {
+      "id": "acr.cryptography",
+      "sha256": "601502fa38d246c8c84a64ad5afd410023d3256f38ba56a1c3bc84683691efc7",
+      "matches": true
+    },
+    {
+      "id": "acr.statistics",
+      "sha256": "da11d9702d69c2d168c60ac63801be6c78c208677dc5f153106d83ba04378643",
+      "matches": true
+    },
+    {
+      "id": "acr.quality_assurance",
+      "sha256": "60f22e0318c87b5151f7498010fc9161b488568ac0d42b28050e0188e39c34c2",
+      "matches": true
+    }
+  ],
+  "method_check": {
+    "exit_code": 0,
+    "stdout": "manifest 7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707 (is the release this core implements); 58 file(s) listed: 42 present and equal, 16 absent (all of them the packet's programs and probes, which a plugin does not carry), 0 differing\n",
+    "stderr": ""
+  },
+  "changed_source_identities": {
+    "adapter_original_sha256": "652fcf5b44b2ebe54f76a928e873581c0c341571f23af2d852df96790e33c3ed",
+    "adapter_sha256": "9b30bac507430cc4ac1b57ba2625021f7c32db3c98f7ae15734eca0194505649",
+    "adapter_change": "Only the port-base literal 23600 to 26600 changed.",
+    "controller_previous_run011_sha256": "7eff3f3c57a60ae45fc11071b5cc034cf81907f25ec5b2e79228657097acae09",
+    "controller_sha256": "7b43ebf412c76fffeb9bdcf000d7c9f2986472550018094ef9b84279ea218e0c",
+    "controller_change": "Only the BASE and RUN path literals changed from run011 to run012."
+  },
+  "ports": [
+    26601,
+    26602,
+    26603,
+    26604,
+    26605,
+    26606,
+    26607
+  ],
+  "limits": [
+    "Run011 control lost; old descendant death and inaccessible duplicate absence remain unknown.",
+    "Fresh isolated run012 on ports 26601–26607; no uninterrupted survival claim.",
+    "All-module user contract retained; native workspace profile unset; relayed/unobserved adoption attention remains.",
+    "Native serial 71 passes/0 failures versus README 72 remains unresolved.",
+    "Point-in-time health only; future runtime lifetime and previous loss cause unproven.",
+    "Seven hosted PCP/Qwen process pairs and one separate model-free native guest; not seven native VMs or independent scientific certification."
+  ],
+  "receipts": {
+    "recovery-receipt.json": {
+      "bytes": 3200,
+      "sha256": "41527d8ed80b48072d556dded6bfc0350d4a3d08d5cdf827254f428d664c2867"
+    },
+    "initial-live-observation.json": {
+      "bytes": 14357,
+      "sha256": "fa4692d784951e3c1fc59d5f7752fb0e58b83734a7e98b53bff5f675235686a3"
+    },
+    "preparation.json": {
+      "bytes": 10578,
+      "sha256": "9f87eaf85d65ef6ae778f31e1442392b075a260696274e3db94694eecbb1eecd"
+    },
+    "register-replay.json": {
+      "bytes": 19725,
+      "sha256": "1c89d51b0c9fccc25934b836d48654c969126ae648830a16cfa3a9cfa8bcfdc1"
+    }
+  },
+  "prior_interruption_receipt_sha256": "f149b956ac89a49008b05a71259a79f9eed41ae172263dcebb6ebbd3b4e4b12e",
+  "pre_run009_hosted_binary_identity_differences": "Retained in preparation provenance; cached run009/run011 identities matched, not asserted equal to earlier binaries.",
+  "root_adoption": "Root read the recovery and initial observation receipts and retained every stated caveat.",
+  "future_lifetime_guaranteed": false
+}
