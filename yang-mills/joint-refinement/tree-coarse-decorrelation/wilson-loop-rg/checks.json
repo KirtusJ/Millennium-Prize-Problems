@@ -1,0 +1,92 @@
+{
+  "external_commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+  "inspected_source_and_reference_blobs": {
+    "main": "d1075ef7e8036afefe237e1d6db302ab167bf6a4",
+    "first": "d0f3f934a23736b2def76f5e21585078636852f1",
+    "pair": "1a9da4575ba274209698c3ac12dc4fae0d8d12e8",
+    "infinite": "1f90d3340e607eba274b7e6bc28db0ae940a8c74",
+    "lean": "8eda949a9ec458e1d3e96b0a4c15af3a4008ae95",
+    "readme": "47fa2ec70cfa3e5b573f1032506b9cd6d038ab67",
+    "supp": "c6f0aa396fb7c30b366d83d6322c921ab44b9dbe",
+    "core": "b410e0be7607d8f453c3fa028e7a692eff6eebf8"
+  },
+  "external_lean_rebuilt": false,
+  "external_rg_proof_reproduced": false,
+  "internal_lean": {
+    "compiler": "Lean 4.19.0, Mathlib",
+    "parent_register": "d4819d588ecfe5718c4a39609a08653994a6b314c5dbfbe4b98434fe382427a3",
+    "child_register": "a5c85829960a231e468ef2be59dea2167feb8bf5a6ea77c559a5fc72ff58c262",
+    "parent_receipt_sha256": "948c469398a860ea0d0032782cb4b18713d39b8dbe612c332f15a8093416883a",
+    "source_sha256": "48c161841ba16ec8bb7a7d99dbc6f1b2bc8b1d2bf6092967f921721790cc754e",
+    "runs": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "log_sha256": "f56d092039f8f972094225c66a0d58b5065f4c2d00241d4df91407353f36e9b7"
+      },
+      {
+        "label": "negative_margin",
+        "exit_code": 1,
+        "log_sha256": "e4265dea8e0cafced1395b1e50759af80b0bf871ce3d1c0f8e749b2b18aaad64"
+      },
+      {
+        "label": "negative_character",
+        "exit_code": 1,
+        "log_sha256": "5a5b8012bfef32ae44b892253552c19e53bdb329ca8a3fdc70f03b909b46773f"
+      }
+    ],
+    "positive_log": "'Millennium.G4.LoopComparison.compareAll' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.LoopComparison.absorbTails' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.LoopComparison.centeredAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.LoopComparison.oneStepBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "pcp_execution": "Hosted Python PCP OS coordinator, child supervisor and model worker; internal same-model-family challenges",
+  "method_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+  "worker_readbacks": {
+    "g4rgbridge": {
+      "parent_register": "337eeaa0d0aeab29dd34895c8cb03acea798b8f4d9f04b2e10fedacacdc10fdf",
+      "child_register": "82de8364cee25b774959d10fdcdcbd83c84da26116b1eaa445a94e0189d041cc",
+      "candidate_sha256": "49b3b866ba8a2c0a570ad53f596be958c4d2f6d4633ec3db18a06edd4759b880",
+      "response": "The inference survives. For \\(q=\\tfrac12\\operatorname{Tr}U\\), the normalized spin-one character is \\((4q^2-1)/3\\), giving the stated \\(-3/4\\) after centering. Closed-loop traces are gauge invariant. A transfer-matrix argument must still use the gauge-invariant sector and justify vacuum projection.\n\nAt a common admissible level and finite cutoff, shared invertible diagonal congruence preserves the supremum of \\(v^*C_2v/v^*C_1v\\) over positive denominators by a change of variables. This requires matching counterterms at both lags. In the stationary binary model, for \\(n\\ge2\\), \\(C_t=\\operatorname{diag}(2^{-t},n^{-2}(1-1/n)^t)\\). The second diagonal entry vanishes at each fixed lag as \\(n\\to\\infty\\), while the maximal ratio \\(C_2/C_1\\) in the generalized sense tends to one.\n\nThe excerpts establish UV convergence for each fixed admissible ensemble on a fixed torus and centered reflection positivity under the stated small-diameter and half-torus conditions. The first open step toward vacuum decay is control of the time-circle-to-vacuum limit, including its order relative to the UV and large-lag limits.\n\nA discriminating control is \\(C_{t+\\Delta}\\preceq e^{-m\\Delta}C_t\\) with a common \\(m>0\\) uniform in the cutoff, time period, and tested loop families over the lag range used in the limit.",
+      "response_sha256": "5f27c52a6085553bb941c8c594b1caa5c91ff6fcc3a8e21353f1d68d20e2f418",
+      "parent_receipt_sha256": "7ada6bdf24ad10f70f08dc36982c1f256bf56d3dd0ed7eb2b43c487feb6031e7",
+      "child_receipt_sha256": "d86b6c994d18ac90f89a290029390507fce4d91d7c8f4fba334819671120b426",
+      "exited_and_read_back": true
+    },
+    "g4rgpair": {
+      "parent_register": "04782e6eae4729d73152597aa56db5660f37f6531e7c1b2d9b0694dbdcce7d7b",
+      "child_register": "0d8863ab7e06c81a5bd7c836a8e0b7230e048f14c5cf0b119c0f770420bc9443",
+      "candidate_sha256": "555a5a6659e5833ae7664e3d0f043d7df5108e0d7ba1b394b00bde0f65268455",
+      "response": "The common-stop normalization gives the stated bilinear covariance, and the large-field mixture estimate gives the factor \\(6\\). The all-small-field and large-field terms provide distance-independent bounds. The theorem gives scalar convergence for each admissible ensemble, with ensemble-dependent constants.\n\nThe first unsupported step would be promoting those bounds to a positive transfer gap or a uniform Poisson score estimate. The excerpts supply neither a transfer operator on the physical gauge-invariant sector nor uniform control of its inverse on centered, projected unit sources. Uniform termwise weights could help, but “only if” is too strong. A uniform bound on the summed source-weighted contributions could suffice.\n\nFor a counterexample, take the symmetric two-state chain with flip probability \\(1/(K+2)\\). Its stationary law is fixed and all fixed-time correlations converge, while its centered transfer gap is \\(2/(K+2)\\). For the centered unit source \\(f(\\pm1)=\\pm1\\), \\(\\|(I-P_K)^{-1}f\\|_2=(K+2)/2\\). Gauge projection is trivial here. Taking \\(K\\to\\infty\\) first leaves correlation \\(1\\) at every fixed time. This defeats the scalar-to-spectral implication without identifying a defect in the authors’ proof.\n\nA discriminating control is a uniform centered Rayleigh-quotient bound after gauge projection in physical time units, together with the projected resolvent tested on the selected sources through the claimed limits.",
+      "response_sha256": "70140ff533d64cdbc04c1f3382ff3baf1ae58a150f9a81c0a50bde34efc7d025",
+      "parent_receipt_sha256": "d21793db19134b8429fa8b47aaaf2350eb492619905f8c01064bf37600371553",
+      "child_receipt_sha256": "d9d667624506e64f251e46ef6227a3817653a3757fce425f1c9f2511d4077566",
+      "exited_and_read_back": true
+    },
+    "g4rghankel": {
+      "parent_register": "4fb58d16f323a89aec0711e01dad3abbf76b3f3d6158f97b7d85d81af03eae42",
+      "child_register": "99b386eb59cdb86b2e4e7746a0daf08dfd6c97a4585f552b153f21eaf3d518bd",
+      "candidate_sha256": "30fb71a9e2eee2f9f63c0b26cb50b7c6374211d686c99585189606e5a3329454",
+      "response": "At fixed \\(q\\), after taking the pinned infinite-volume subsequence, translation invariance preserves the centering and gives the sum-of-shifts Hankel kernel. The mirror bound and Cauchy–Schwarz bound every polynomial orbit. Log-convexity then gives contraction and null preservation. The generalized quotients are exactly \\(\\|Sv\\|^2/\\|v\\|^2\\), so their supremum is \\(\\|S\\|^2\\) on the generated space. One quotient above \\(e^{-2m\\varepsilon_q}\\) falsifies that rate there. Finitely many small quotients give no lower bound on the gap.\n\nThe first open spectral hypothesis is positivity of the one-step shift, if it is to represent \\(e^{-\\varepsilon_q H}\\). Site reflection allows \\(h(n)=(-a)^n\\), \\(0<a<1\\). Its Hankel blocks are positive, while its one-step shifted block at degree zero is negative. Test \\((h_{ab}(i+j+1))\\succeq0\\) at every degree. Independently, exhibit a centered vector with strictly positive norm. The Wilson-loop construction probes only the generated gauge-invariant sector.\n\nThe gapless control works. Its shifted-monomial quotient is \\((1+2r\\varepsilon_q)/(1+(2r+2)\\varepsilon_q)\\to1\\). Any cross-level inference must separately justify how the level factors act on centered kernels before exchanging refinement and long-time limits.",
+      "response_sha256": "6595749a9c5af89fbe9d168e91e632962cfef822d423e939596abf398f2932b7",
+      "parent_receipt_sha256": "ea862a192c19387d439816104c618317b60acc105f1727cf437db2d8ded52c5c",
+      "child_receipt_sha256": "d2e424de5fe4b54fd1b276a57cd7d8ec150edb42768ff520eb69e37ad08c33fd",
+      "exited_and_read_back": true
+    },
+    "g4rgpositive": {
+      "parent_register": "daf361a455bd1c2e26c04fcdaabccc568a558af7eb67f1479b3717ad53e214e6",
+      "child_register": "2d6b19b596a6c7ff9917d7626a7c764ca5b81e775f5d76383809d1c84aac7333",
+      "candidate_sha256": "392e661c97c7356f881c9087f0bca7c7044728cfd8dab6e71a4bd62b54808693",
+      "response": "The thermal trace gives both ordinary and shifted Hankel positivity at interior separations. Gauge projection preserves the spectral expansion if the loop multipliers preserve the invariant subspace. The stated limit order preserves each finite block provided that, for each degree, the seam inequality holds for all sufficiently large boxes and then all sufficiently fine cutoffs in each such box.\n\nThe first open step is contractivity. Thermal ratios can exceed one, and Hankel positivity alone permits limiting spectral mass above one. For each level and each finite linear combination \\(F\\) of loop multipliers, verify that the limiting diagonal moments \\(m_{2n}(F)\\) are bounded in \\(n\\), with the same mirror origin and normalization. This forces the positive moment measure onto \\([0,1]\\). A bound that holds only below a fixed seam or only separately at each displacement does not suffice.\n\nWith that check, the one-step estimate survives. To compare arbitrary grid points, place both on a common finer grid and verify that its zero-displacement mirror norms rescale by the stated level factors for the same vectors. Then telescoping gives the claimed bound and parity agreement. A limiting diagonal moment \\(m_{2n}(F)>m_0(F)\\) would directly falsify contractivity.",
+      "response_sha256": "f39a00e2e37b1df2983c91e6680cea370eefe0d15773ec90be284ab9b82b6d40",
+      "parent_receipt_sha256": "04decb7db2e0fff5262a9071567d145348183552eb1fc083b12c71e86a504aaa",
+      "child_receipt_sha256": "88be375e465f21df9057e8726c5610776e84e6f5813f7ae41c4c8171fe4617d1",
+      "exited_and_read_back": true
+    }
+  },
+  "exact_control_output": "Ten covariance coefficients, perimeter and corner counts verified.\nPeriod-six ratio 10/17. Vacuum slow ratios 2/3, 7/8, 63/64, 1023/1024.\nThree physical grids and both parities checked. Last unit-grid ratio 257/259.\nAll 36 entries of the odd-shift thermal Gram matrix reproduced.",
+  "artifact_sha256": {
+    "check.py": "ec5d174fb6927be88d6b3578cb7ea0598e340991e29f261bd8c875992ae0e4c9",
+    "Comparison.lean": "48c161841ba16ec8bb7a7d99dbc6f1b2bc8b1d2bf6092967f921721790cc754e",
+    "mutations.json": "119ab61ec2409e75c2102bd3115b558c87c1d622a59d4378267bda7ff5753115",
+    "README.md": "92d72a5dbb2ec948ed4065be38a1af509b417f60089e94f74ae99e33d6cec903",
+    "spatial-shift.md": "f006df3cf932d7dd21ce21786a32247e3f7d8d5d9d3b0d2163ec111fd9ca3653"
+  }
+}
