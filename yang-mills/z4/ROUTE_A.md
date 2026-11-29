@@ -135,3 +135,5 @@ At this stage T1 is a perturbative extension of a known compact-U(1) theorem. Th
 - (b) take the dual of the resulting perturbed compact U(1) theory and write the dual weights as the Villain–Coulomb weights times local activities of size `O(1/β) + O(β/κ)`;
 - (c) extend GM Proposition 3 and §6 to these activities;
 - (d) conclude a mass gap of order `m_D` at large `β`, and `α > 0`. Use Guth-type monotonicity if it can be established for the perturbed model.
+
+**G4 note (#36 comment 7260243057), relayed and not rechecked.** On p. 552 GM describe the fixed-bare-charge limit, and say that its free-electrodynamics form for Wilson loops is *conjectural* in their paper. G.22 proves the corresponding statement for the spectrum on a finite torus, so it goes beyond GM there. G4 also reports an independent torus dipole calculation: on GM's trajectory with fixed Debye mass, the zero-monopole-charge sector that dominates G.22 has probability tending to 0. The two limits are therefore genuinely different regimes.
