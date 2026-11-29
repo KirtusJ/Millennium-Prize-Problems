@@ -68,5 +68,29 @@ def relative_gap():
     return rows
 
 
+def semigroup():
+    rng = np.random.default_rng(6801)
+    # Work on the vacuum complement. An orthogonal unit vacuum can be adjoined.
+    coarse, score, _ = np.split(np.linalg.qr(rng.normal(size=(8, 8)))[0], [3, 5], axis=1)
+    u = np.array([.9999, .993, .96, .8, .65, .2, .04, .005])
+    p = score @ score.T
+    q = np.eye(8)-coarse @ coarse.T
+    form_cost = np.linalg.eigvalsh(score.T @ (score/(1-u[:, None])))[-1]
+    errors = []
+    for k in (1, 4, 16, 64):
+        s = (u**k)[:, None]*coarse
+        d = coarse.T @ s
+        d2 = s.T @ s
+        via_score = s.T @ p @ s
+        via_remaining = s.T @ (q-p) @ s
+        err = np.linalg.norm(d2-d@d-via_score-via_remaining)
+        assert err < 1e-12
+        ceiling = form_cost*(np.eye(3)-d2)/(2*k)
+        assert np.linalg.eigvalsh(ceiling-via_score).min() >= -1e-12
+        assert np.linalg.eigvalsh(via_remaining).min() >= -1e-12
+        errors.append(float(err))
+    return dict(noncommuting_projector_residual=max(errors))
+
+
 if __name__ == "__main__":
-    print(json.dumps(dict(slab=slab(), rayleigh=relative_gap()), indent=2))
+    print(json.dumps(dict(slab=slab(), rayleigh=relative_gap(), semigroup=semigroup()), indent=2))
