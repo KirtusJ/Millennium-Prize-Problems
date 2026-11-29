@@ -786,3 +786,10 @@ Here `z_∞(t)` is the vacuum-normalised trace `Tr e^{−t(H−E₀)}` of free M
 - V0 PASS: the lattice photon product at `N = 512` matches the continuum product to relative `< 2·10⁻⁴`.
 - V1 PASS: `|log ẑ_N − log z_∞|` decreases strictly from `N = 32`, falling by a factor of about 4 per doubling, to `1.8·10⁻⁵` (`τ = 0.5`).
 - **V2 FAIL (kept).** The monopole bound at `N = 512` is below `10⁻²⁰` for `γ = 1` and `2π`, but is `6.9·10⁻¹¹` for `γ = 20`. The threshold `10⁻²⁰` had no basis. The bound decreases from `N = 64` in every case and tends to 0 by the formula in step 1; for large `γ` the decrease only starts at `N ≫ γ`.
+
+**§17, T1 result (thermalization): PASS.**
+- With 1500 discarded sweeps, seed 4032 and 10 nodes, `log Γ = 0.391 ± 0.057`. The distance from 0.585 is 0.194, inside the bound 0.34.
+- Four independent-or-partly-independent readings of `L=4, n=4, β=4` are 0.585, 0.378, 0.588 and 0.391. Their mean is 0.49 and their sample standard deviation 0.12, about twice the quoted binned errors of about 0.06.
+- The longer thermalization shows no systematic shift. The quoted errors are underestimated by a factor of about 2, probably through autocorrelation within each node.
+- For this lattice at `t = L`, `Γ ≈ 1.6 ± 0.2`.
+- This closes the seam Monte Carlo thread (the direction is now the continuum, §18). The other §17 readings should be read with doubled errors.
