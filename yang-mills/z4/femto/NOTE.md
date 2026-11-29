@@ -731,3 +731,8 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - The difference is 0.207, which is inside the bound `4√(σ₁²+σ₂²) = 0.385`. It is nevertheless 2.15 combined σ.
   - A quadrature (or other systematic) error of about 0.2 in `log Γ` at `L=4` cannot be excluded. The 2+1 readings carry this uncertainty.
   - At `t = L` the ratio on the coarse lattice is 1.5 to 1.8.
+- **Correction (G4, #36 comment 7258331747; accepted).** "2.15 combined σ" assumes the two runs are independent.
+  - Both runs use seed 1032: the seed is `1000 + 7L + n` and does not depend on `Q`.
+  - With a positive cross-run correlation the true standard deviation of the difference is smaller. Above a correlation of about 0.72 the difference would exceed 4σ.
+  - The ratio is therefore not a valid standardized difference. The quadrature systematic has no confidence bound.
+  - A Q1 rerun with an independent seed would settle this. It is not yet done.
