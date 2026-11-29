@@ -60,3 +60,18 @@ This is cheaper in computation (exact transfer matrices of short rings, Monte Ca
    Record whether each criterion separates O(3) from O(2).
 2. **Route A in 2D.** Write the ℤ-twisted O(3) on `ℝ × S¹_L` as the analogue of T1–T3, where fractional instantons play the monopoles. Check the literature for any rigorous treatment.
 3. Continue Route A T1 (3D Georgi–Glashow) only if step 2 shows the mechanism can be made rigorous in the simpler setting.
+
+## First testbed run: `testbed/rotorchain.py` (result file `rotorchain_result.txt`)
+
+- **R0 FAIL (kept).** The O(2) single-rotor control gave `0.1727`, not `0.5`. With `L = 1` the ring term couples the site to itself, `−(1/g)(n_x² + n_y²)`, and in the charge truncation `|q| ≤ 4` this is not the identity at the edges. The control was mis-specified; the program logic for `L ≥ 2` is unaffected. O(3) passes (`1.000`), because `n · n = 1` exactly on `l ≤ 2`.
+- **O(3).**
+  - At `g = 1.5` the gap saturates at about `1.08` for `L = 3, 4, 5`. This is massive behaviour, with a correlation length below the ring size.
+  - At `g = 0.8` the gap is still falling with `L` (`0.55 → 0.27`). The correlation length exceeds `L ≤ 5`, as expected from asymptotic freedom.
+- **O(2).**
+  - Even `L`: the gap falls roughly like `1/L`. At `g = 0.8`, `L·gap ≈ 0.40` for `L = 4, 6`. This is massless behaviour, as expected for the Kosterlitz–Thouless phase.
+  - Odd `L` gives near-zero gaps (`0.007`, `0.002`) at `g = 0.8`. This is not understood; suspected to be a truncation or sector artefact. **Not trusted.**
+- **Thermal correction `D_L(T₀ = 2)`.** It grows linearly in `L` for both models: about `0.19 L` for O(3) at `g = 1.5`, and about `0.8–1.0 L` for O(2). At a single `T₀` the two models differ only quantitatively.
+  - The (B*)-type ascent distinguishes them only through how the density `γ(T₀)` depends on `T₀`: exponential in the massive case, a power `T₀^{−2}` in the massless case.
+  - Needed next: a scan in `T₀` and larger `L`, which needs a better truncation (`lmax`) and sector-resolved spectra.
+
+Small rings and crude truncations; a pilot only.
