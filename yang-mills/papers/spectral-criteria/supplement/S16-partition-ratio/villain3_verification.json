@@ -74,6 +74,19 @@
       28
     ],
     "log_checks": "No overfull boxes or undefined references; all text and link rectangles fit their pages.",
-    "sha256": "c20a729aac9f9da999e4d8393a7147836f7bfd14e407b2300e720a97834aab55"
-  }
+    "sha256": "2c868d2b07070eacb68badf66141adcf90851a92276933222de8ab4a24891220"
+  },
+  "combined_replays": {
+    "Villain": {
+      "compilation_exit": 0,
+      "axioms_output": "'Villain.sq_sub_one_ge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Villain.term_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Villain.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Villain.log_coth_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Villain.ratio_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Villain.cube_exp_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Villain.denom_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "source_sha256": "0bd36f40a8c33048824fc3d02320d7df837aa24d6468dbfa0423ef556ae843f4"
+    },
+    "PartitionRatio": {
+      "compilation_exit": 0,
+      "axioms_output": "'PartitionRatio.tv_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.abs_chord' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.ratio_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.ratio_two_solved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartitionRatio.ratio_k' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "source_sha256": "1606ec9d4aec84f961a683907952adfc361ef71ed0a7dab4cca6d6327bfaf4cc"
+    }
+  },
+  "replay_note": "The first attempt to reread the second Villain file encountered a transient Windows file lock during toolchain compression. The rerun after compression exited zero and matched the seven deposited axiom lines."
 }

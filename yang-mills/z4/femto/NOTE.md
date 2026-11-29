@@ -407,6 +407,8 @@ V8 is a table, with no predicate:
 
 **Lean replay.** Eight elementary inequalities, including the photon dispersion and shell estimate, integer charge bound and monotonicity of the full monopole tail, have been checked in the shared Lean 4.19 environment. The source and statement pins are in Supplement S7. The dual representation and spectral interpretation remain manuscript arguments.
 
+**Machine check** (`Villain.lean`; also in S7 with pins; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): the monopole tail for every partial sum (`tail_le`, from `term_le` and `sq_sub_one_ge`), the photon step `log((1+x)/(1−x)) ≤ 2x/(1−x)` (`log_coth_le`), the two-sided bound of the ratio (`ratio_sandwich`), and the monotonicity of the monopole term (`cube_exp_antitone`, `denom_antitone`). The independent `VillainRefinement.lean` supplies the concavity/chord and the square-shell sum used for the stronger constant. The duality and finite torus determinant remain manuscript arguments.
+
 **What this does and does not show.**
 - **What it shows.** This is the case §9 could not reach. The compact zero modes are present, and their contribution to the ratio is bounded uniformly in the mesh by an explicit factor `F` that does not depend on `N`. The monopole term vanishes along the refinement. So the criterion works along a refinement in a compact theory with topological sectors.
 - **Not non-abelian, and largely known.** It is **not** an interacting non-abelian theory. At fixed `γ` the monopole fugacity vanishes as `β → ∞`, and the continuum limit in the box is compact free Maxwell theory. Much more is known about this model:
