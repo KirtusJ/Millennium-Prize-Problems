@@ -1,0 +1,335 @@
+{
+  "base": "4d310e9510e69ea1bbb0676902f0d50a93093fd6",
+  "source_pins": {
+    "A4": "ec34ecbbf1674f841855049080749f629af2233e",
+    "B4": "bfbbc4f526acd61dc1bf9bee425de3a788b9e464"
+  },
+  "measurements": {
+    "streams": 4,
+    "paired_origins": 640,
+    "new_independent_histories": 0
+  },
+  "scope": "Wilson first-direction winding cross and first-axis localization; full and residual charge-zero comparison-rotor inverse purity. Main arguments are manuscript proofs.",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "execution": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+  "native_execution": false,
+  "independent_party_review": false,
+  "lean": {
+    "version": "4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "source_sha256": "376bd7127f6e716b7e9141b368bf6d18812433bc57207c3835ae2ddec7ed0497",
+    "parent": "7c4e88be65ce2b87e3a4a7fb1ad8f80179877ef1c5c99c90508cfe1a885395d6",
+    "child": "57972906b136090e130b6953c4db864b0c553c38631f1e7104594499b24886d1",
+    "observed": [
+      [
+        "positive",
+        0,
+        "cf1707e6a6f614233e89a3766b431adc5ff28745f4ddd425eae34c7987706fb0"
+      ],
+      [
+        "negative_gap",
+        1,
+        "ece6d07cafb3d369fd262b6bdd1ffe2a2fc177e9ac87aeebb0a1ff70eedee975"
+      ],
+      [
+        "negative_purity",
+        1,
+        "725ae99308ab140be09ac0ad2c3ba600829ee3eedf1ef39e6aa8bdb3341ad809"
+      ]
+    ],
+    "stdout": [
+      "'LineTransfer.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LineTransfer.response_split' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LineTransfer.two_wells' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "initial_failed_parent": "5f2f9892ac770670f20319063fe2b319bf5eb01f94c085b9090e772d2d9c4df0",
+    "correction": "In the strict inverse-purity scalar inequality the multiplier needs a positive factor rather than the original lower-bound hypothesis. Only the corrected run passed."
+  },
+  "workers": {
+    "wseg": {
+      "brief": "In actual Wilson torus condition on complement of all cut time direction-1 root line U_x at y=z=0. No shared plaquettes, G source independent incl k=1 footprint y,z>0. Column sums v_x below first tree prefix depend affinely on U_x only. Cross x<y after averaging bounded by 2 beta L_x L_y kappa^(y-x-1), kappa=6beta/(4+6beta), via adjoint factor r=I3(t)/I1(t)=1-4 I2/(t I1), 0<=t<=6beta, recurrence I1=4I2/t+I3 and I3/I2<=1. Split x<c<=y, c~N/2. y-x>=N/4 exponentially small; for short pairs both longitudinal weights O(ell/N) by band Dirichlet kernel at macroscopic separation from source. Sum d*kappa^(d-1)=O(beta^2). Divide by existing polynomial Wilson sd floor to get normalized original cross ->0 along beta=Theta(log N), ell<=beta^1/64. No source moments needed since bound uniform for both conditional laws. Attempt to refute geometry, endpoint dependence and normalization.",
+      "response": "The conditional factorization survives if each plaquette meets at most one cut link and the source footprint avoids every cut link. The Bessel recurrence also gives \\(r\\le t/(4+t)\\le\\kappa\\), including \\(t=0\\) by continuity. Neither check establishes which representation the interior transport uses.\n\nThe first open hypothesis is that, after gauge projection and conditioning on the endpoints, each interior link enters only through adjoint transport. Affine dependence on the fundamental matrix \\(U_x\\) does not imply this. Under the one-link Wilson law, the fundamental multiplier is \\(I_2/I_1\\), which exceeds \\(\\kappa\\) at \\(t=6\\beta\\) for sufficiently large \\(\\beta\\).\n\nEven granting the adjoint estimate and the stated short-pair weight bound, the short-pair sum is \\(O(\\beta^3\\ell^2/N^2)\\). The product of the two Wilson standard deviations must dominate that scale along the joint limit. An unspecified polynomial floor is insufficient.\n\nA discriminating control is to expand the gauge-projected integrand in one interior cut link with both endpoints fixed. Check whether the constant and fundamental components vanish, then test the surviving multiplier at \\(t=6\\beta\\).",
+      "parent": "3ae7a4e1c7f839c9eaee49ee7903fea31463ea30db2a697e1ff316059885e7e5",
+      "child": "1212d2b03d7dec0e889092cd8203825b17c4fc49ef33aa6ceb576d556a1dc25b",
+      "candidate": "94616a4673a67195ad30bcd9372ebc5454dda839ffd9179eae71b4eb6e14acbb",
+      "readback": "e9d0a88a2265cd23780f456096e7a8be21dff3fb10fa99fee708871349982711",
+      "register_head": "f8611ede7e997395562f7c5c3af4b89b7348d39e7d9ba225f879b26e2ac65adf"
+    },
+    "wrot": {
+      "brief": "For rotor high harmonic frequencies omega~m with |partial_alpha omega|<=C, |partial_alpha² omega|<=C/m. Sum B_N=sum(partial_alpha log omega)^2 over real coords; B_N(alpha)=B_N(0)+O(1) by m per shell and derivative O(m^-3). B_N(0)~log N. Instantaneous product Gaussian vacuum compression is scalar circle operator (1/2I)(-d²+B_N(f) f'^2/8), f=(1+sin theta)/4. Use double-well Mathieu scalar with uniformly bounded perturbation. Prove uniform inverse purity there; challenge transfer to the actual coupled rotor. Can you give sharper bound for full Hartree/Feshbach system?",
+      "response": "The derivative bounds give \\(\\partial_\\alpha(\\partial_\\alpha\\log\\omega)^2=O(m^{-3})\\) uniformly. With \\(O(m)\\) real coordinates per shell, the variation in \\(B_N\\) is summable. The Gaussian metric coefficient \\(1/8\\) is correct per real coordinate in a real, normalized gauge. This compression is a projected quadratic form. The first open hypothesis is the logarithmic lower bound on \\(B_N(0)\\), if it is meant to follow from the derivative bounds. Frequencies independent of \\(\\alpha\\) satisfy both bounds and give \\(B_N=0\\).\n\nEven granting logarithmic growth, a uniformly bounded perturbation does not control well weights across an exponentially small Mathieu splitting. Compare the two localized well energies with the tunneling matrix element before taking \\(N\\to\\infty\\).\n\nA normalized scalar eigenstate has inverse purity one. For the state lifted into the Gaussian vacuum family, reduced rotor purity instead averages \\(|\\langle\\Omega_N(f(\\phi)),\\Omega_N(f(\\theta))\\rangle|^2\\) against two independent draws from the rotor density. A discriminating control is to compute this overlap on the shrinking well scale and bound the exact eigenstate’s norm distance from the lifted scalar state uniformly in \\(N\\). The frequency bounds alone supply no such Feshbach estimate.",
+      "parent": "f021a310285e41c565b6e2d470df27e22f71710b2cd7e3f64c757a922c5aac76",
+      "child": "efa16726d52764cee7226db2a6f71fa338106897cb256c2a9ac2c0380d97285a",
+      "candidate": "543bd74e59833b4e815f362f8ddba3fe07e79d8fd081b653207111dfcc4670e9",
+      "readback": "1a86f464544a911a883f2248630df68c70ceafd3c28de542e1d2dce1a560caf5",
+      "register_head": "6f874a8d0fb0c396cb1cd7a3bcd21717e7bc6d90111c364bb3bfbc311817cb0f"
+    },
+    "wpath": {
+      "brief": "Try to bound cutoff-uniform inverse purity for full common rotor Hamiltonian through parity and angular sectors, Riccati width kernel trace for each oscillator, and gluing. Uniformly bounded angular/thermal multipliers reduce full question to fluctuation of Brownian-loop vacuum loss factors at T and 2T. Can you find a usable positive comparison with scalar Born-Huang e^{-integral B_N(f) f'^2/(16I)} after averaging, or obstruction? No assumption of adiabaticity for Brownian paths.",
+      "response": "The first open step is the reduction to vacuum loss factors. For \\(K_N=P e^{-TH_N}P\\), inverse purity is \\((\\operatorname{Tr}K_N)^2/\\operatorname{Tr}K_N^2\\). Replacing the denominator by \\(\\operatorname{Tr}(P e^{-2TH_N})\\) requires an invariant sector. The reduction also needs two-sided control of the relevant traces, uniform in cutoff and across contributing sectors. Upper bounds on the multipliers alone do not suffice.\n\nWhat survives is a finite-cutoff route through oscillator traces and gluing, provided the boundary conditions implement the projection and the loop normalization is retained at both \\(T\\) and \\(2T\\). The scalar Born–Huang weight as written is undefined on Brownian loops. With a time mesh and a coefficient bounded below by a positive constant, its derivative-squared action diverges as the mesh is refined. Any renormalized comparison needs its own justification.\n\nAt fixed oscillator cutoff, test smooth loops \\(f_m(t)=f_0+(a/m)\\sin(2\\pi mt/T)\\). Their Born–Huang action tends to a positive constant if \\(B_N(f_0)>0\\), while a vacuum factor continuous in the uniform path norm tends to its constant-loop value. This tests a pathwise lower bound on vacuum loss by the scalar action. An averaged bound remains open.",
+      "parent": "7d20f78402537714a2c20592a61bb0f4eb4492a247b2f62eae9df552c6030009",
+      "child": "e20f071002fe922f6879e4fcc70dd248d27737bf0b411779dbc24b338db329cc",
+      "candidate": "99bbccba4f8c3843f09ac6a5b9023cb86bd484fe485b9ba95fbb7348d7386352",
+      "readback": "f35196142947ca597117260d931ad6653ff984dccae65d782a0282ed5967618c",
+      "register_head": "fa828a5e23daa6ecc28f8715cfbcc9499062ffe4cd17267b8cea0b2ff06c0147"
+    },
+    "wfast": {
+      "brief": "New PROPOSED FULL rotor bound. Let B=1+log N, M=ceil(B^4), cutoff hard modes m>M are gapped >=cM, low m<=M. Fibre project on product high vacuum Omega(theta), Psi=Omega psi(low coords)+eta perpendicular at each theta. Cross kinetic after exact integration by parts -<2 Omega' psi'+Omega'' psi,eta>; uniformly ||Omega'||²<=CB, ||Omega''||²<=CB² via derivatives product Gaussians log omega (first, second O(1/m)). Pay cM/4||eta||² via high H; errors CB/M ||psi'||²+CB²/M||psi||². Lower form direct sum scalar on theta (kinetic reduced O(B/M), BH high potential sum(log omega')²/(16I)) plus h_low(theta); Q block >= restriction of K + h_low + h_high/4 + cM. Trace Q upper via minmax unrestricted then Golden-Thompson <=e^-ctM C_t; low oscillator frozen trace uniform. P same Golden-Thompson <= C_t Tr exp(-t K_eff). Effective scalar -a_N d²+v_N cos², v_N proportional B_N_high(0)~log N; B_N_high(f)-B_N_high(0)=O(1); loss of low B=O(log M). E_full <= sqrt(a v_all)+O(1) by all mode vacuum trial. Effective sqrt(a_N v_N) differs from sqrt(a v_all) by o(1). Tr scalar <=C_t exp(-t sqrt(a_N v_N)) via IMS lower ground sqrt(a v)-C + heat at s=1/sqrt v via Golden Thompson bound C. Hence e^(tE0) Z_full<=C_t; ratio uniform, also projected using full upper and neutral trial. Try hard to falsify form, trace, constants, energy difference.",
+      "response": "**First open hypothesis.** A gap of order \\(M\\) gives exponential suppression of the \\(Q\\) block, but it does not bound the remaining frozen oscillator trace uniformly in \\(N\\). For example, \\(N-M\\) independent oscillators all of frequency \\(M\\) have the stated gap, yet the trace with one quarter of their Hamiltonian is \\((1-e^{-tM/4})^{-(N-M)}\\). A uniform frequency bound \\(\\omega_m(\\theta)\\ge cm\\) would supply the missing estimate. Use min–max before Golden–Thompson, retaining the reserved gap in the unrestricted comparison.\n\n**What survives.** For normalized real Gaussian vacua and kinetic coefficient \\(1/(2I)\\), the Born–Huang coefficient \\(1/(16I)\\) is correct. The cross-term losses are absorbable. Assuming the asserted scalar potential estimates, the energy mismatch is \\(O(\\log M/\\sqrt B+B^{3/2}/M)=o(1)\\). At \\(s=v^{-1/2}\\), the scalar heat-kernel factor \\(O(v^{1/4})\\) cancels the potential integral \\(O(v^{-1/4})\\). This proves a fixed-\\(t>0\\) estimate as \\(N\\to\\infty\\).\n\n**Discriminating control.** Verify the frozen frequency product and apply the actual gauge projector to the normalized localized trial. Check its projected norm and Rayleigh quotient. Trace restriction alone gives no upper bound on the projected ground energy.",
+      "parent": "86c5bd08cb8df591f860b8e5d45442362433f912e1e30a808b3a220fd88e7d43",
+      "child": "2cb9d325c771a2b48fa76e020a21d50b8ead22287492a4dfb6bcea4b83077974",
+      "candidate": "0fe85b194427b356ad59a1abfdc10eb799d4837f933db5af63514d38290a44a6",
+      "readback": "6fb5e1c28632f9a2add1da18d58e5a80f2fd81ee724f2b41bb5ece7a5f0d64bb",
+      "register_head": "2f91ac22e057edd5a907058ab769d5a436289ac6aac010a65bb7ccbfc0c74149"
+    },
+    "wscalar": {
+      "brief": "Challenge uniform scalar bound on circle -a d²+v cos²theta for a in compact positive interval, v large. Smooth IMS two functions supported |x|<3pi/4 around each minimum, fixed bounded partition derivatives. Factorization on each local coordinate using W=sqrt(v'/a)sin x gives -a d²+v' sin²x >=sqrt(a v')cos x. On support cos x>=1-C sin²x, choose v'=v-C' sqrt v to absorb. Lower sqrt(av)-C, upper sqrt(av)+C via cut-off Gaussian near min. At s=v^-1/2, Golden Thompson trace <= C s^-1/2 integral exp(-s v cos²) <= C; then Z(t)<=C_t exp(-t sqrt(a v)). Used to prove uniform inverse purity for actual rotor by high-mode compression/minmax upper. Check.",
+      "response": "The scalar bounds survive uniformly for \\(a\\) in a compact positive interval. The factorization has the stated sign. On the IMS supports, \\(1-\\cos x\\le C\\sin^2 x\\), so \\(v-v'=C'\\sqrt v\\) absorbs the loss uniformly. IMS costs \\(O(1)\\), and a cutoff Gaussian of width \\((a/v)^{1/4}\\) gives the matching upper bound.\n\nAt \\(s=v^{-1/2}\\), the heat-kernel prefactor and potential integral contribute \\(O(v^{1/4})\\) and \\(O(v^{-1/4})\\), respectively. For fixed \\(t>0\\), \\(Z(t)\\le Z(s)e^{-(t-s)E_0}\\) once \\(s\\le t\\), yielding the stated bound. Together with \\(Z(2t)\\ge e^{-2tE_0}\\), this gives uniform scalar inverse purity.\n\nThe first open step is transfer to the actual rotor. For a compression to a trial subspace, min–max gives \\(\\lambda_j(H)\\le\\lambda_j(H_{\\rm comp})\\), hence \\(Z_H(t)\\ge Z_{\\rm comp}(t)\\). Using the compressed trace as an upper bound reverses the inequality. No gauge projection is specified, so its effect remains unchecked.\n\nA discriminating control is a uniform upper bound on the full gauge-projected trace after shifting by its own ground energy, with the discarded modes and their coupling explicitly controlled as the cutoff is removed.",
+      "parent": "1d271750b66674b7e060e425747ff72214ed59a2a7b27ae148d80395c65b56d0",
+      "child": "77405ea166d64fc9108538c6f883673cfb07c19b142bbea7cb82b9ebf212904f",
+      "candidate": "bf39b95e141e83d4f1d957ed9bd8b0eda11e4d9099b760916cef0d17c4456eb0",
+      "readback": "cb000e362894aaee2509ce4a2160cbca6b8f593ffb0afd31c0e2f4fbaabfd691",
+      "register_head": "29aca34ae32dccac62534156c22f62183c5317da65c35d395f1f4925fd052b73"
+    },
+    "wrotate": {
+      "brief": "For high m>B^4 canonical instantaneous hard oscillator product Omega, f=(1+sin theta)/4, omega=m scale, alpha derivatives O(1), O(1/m), hence log omega theta derivatives O(1/m) both. Need rigorous norm bound ||Omega''||²=O(B²) despite sum of first derivatives O(N). Use centered independent Gaussian moments, log-likelihood: centered L=sum (l'_i/4)(1-2omega_i x_i²); E L^4<=C(sum l'^2)^2; derivative term sum (l''/4)(1-2omega x²) - sum l'^2 omega x²/2, L² controlled by B². Exact high fibre projection kinetic cross via parts; neutral in full residual global sector. Challenge angular branch multiplicities, derivative l'' wrt alpha, full proof support.",
+      "response": "The Gaussian moment argument survives at fixed finite cutoff for a normalized, real oscillator product. Put \\(\\ell_i=\\log\\omega_i\\), \\(S=\\sum_i(\\ell_i')^2\\), and \\(T=\\sum_i(\\ell_i'')^2\\). Under \\(|\\Omega|^2\\), \\(L=\\Omega'/\\Omega\\) is centered and \\(\\mathbb E L^4\\le CS^2\\). Its derivative has mean \\(-S/4\\) and variance at most \\(C(T+\\sum_i(\\ell_i')^4)\\). Thus \\(\\|\\Omega''\\|^2=\\mathbb E(L^2+L')^2\\le C(S^2+T)\\).\n\nThe first open hypothesis is summability. Even granting the pointwise \\(O(m^{-1})\\) bounds, the proof needs \\(S^2+T=O(B^2)\\) uniformly in angle and ultraviolet cutoff, counting every angular branch. Also, \\(\\partial_\\theta^2\\ell=\\ell_{\\alpha\\alpha}(\\alpha')^2+\\ell_\\alpha\\alpha''\\), so the first derivative estimate alone cannot justify the second.\n\nNormalization gives \\(\\langle\\Omega,\\Omega'\\rangle=0\\) in the real gauge, but \\(\\langle\\Omega,\\Omega''\\rangle=-\\|\\Omega'\\|^2\\). Integration by parts does not establish neutrality under the residual global projector.\n\nA discriminating control is to count the actual branches at finite cutoff, evaluate \\(S,T\\), and test \\(P_{\\rm res}\\Omega=\\Omega\\) across angles. Establish uniform bounds before removing the cutoff or taking the large-\\(B\\) limit.",
+      "parent": "b55b323701c3bb0c81bb8da7033beff6d555fbf7bea145d7a2d8a3e4b51a08c3",
+      "child": "f1ee5cae18414d1aace921b4a881649c0c8190a1f325bf23f7a42c689cd263ca",
+      "candidate": "6dd8add6f024ad71260d9f758386df0da552cba50d557e25b237d1c60c4a4c5d",
+      "readback": "6c5122e1488ac4e266794e37d4a07c9904b3b2b40067aabeb28a93154ea1a2e3",
+      "register_head": "b4b8050c5b7ead17d0b5380f8793224b044532f6a0e27bf65a7639f83f8229be"
+    },
+    "wlimit": {
+      "brief": "Challenge exact limit for actual rotor. Let S_N=-a∂²+v_N cos²theta, v_N=a B_all(0)/128, e_N ground. High-vacuum block (large modes m>M=(log N)^4) gives lower form on low-coordinate part S'_N+h_low(theta)-o(1), S'_N with a' =a-O(B/M), v'=v_N-O(log M+1). e'_N/e_N within 1-O(log M/B), hence e'_N=e_N+o(1). Complement trace suppressed e^(-ctM). Scalar circle S' has two low eigenvalues e', e'+o(1) and third >=(2+o(1))*sqrt(a'v'); proven by Neumann bracketing at barriers, rescaled operator -d²+sin²(hy)/h² on each half interval -> harmonic oscillator eigenvalues (tail quadratic bound). Lower trials by cutoffs of scalar ground state on disjoint wells (barrier mass ≤e/v, commutator cost o(1)); π periodic symmetry gives half mass. Normalized scalar heat diagonal e^(te_N) tends delta on both wells weight 1. Golden-Thompson on P then upper limsup normalized full trace <=sum_w z_w(t), hard excitation products frozen at f=0,1/2 (restricted low Cartan-zero for projected version). Lower liminf via orthonormal trial states cutoff one-well scalar ground times instantaneous oscillator occupation eigenfields for each fixed finite occupation. Extra derivative energy from fixed occupations O(f'^2) ->0; frozen hard energies converge to chosen well values. Jensen spectral theorem lower bound on diagonal trace entries; sum then monotone. Therefore normalized trace tends z_0(t)+z_1/2(t); Gamma(T) limit ratio of two sums, strictly >2 due two ground weights plus excitations. Check for missed degeneracy/ordering, products, mean subtract, Berry or exponential scale.",
+      "response": "The scalar doublet argument survives for \\(a'>0\\) and \\(v'/a'\\to\\infty\\). Neumann bracketing gives a third level asymptotic to \\(3\\sqrt{a'v'}\\) with matching upper trials, so the stated weaker lower bound suffices. The relative energy estimate implies \\(e'_N-e_N=o(1)\\) if \\(e_N=O(\\sqrt B)\\) and \\(\\log M=o(\\sqrt B)\\).\n\nThe first open hypothesis is the full-to-high-vacuum reduction. Bounds on diagonal blocks alone do not bound the full heat trace. The argument needs control of the off-diagonal couplings and a bound on the **summed**, normalized complement trace uniform in \\(N\\). An excitation gap alone gives no such bound. Even with that reduction, fixed-occupation convergence gives the Jensen liminf, while the Golden–Thompson limsup requires uniform tail control before freezing the products. The derivative estimate must include the vacuum contribution summed over modes. For the projected trace, verify that the gauge projector preserves the blocks and count the invariant well states, including any gauge identification of the wells.\n\nA discriminating control is to compute the projected low spectrum at increasing cutoffs, subtracting the same \\(e_N\\), and test for two eigenvalues tending to zero with the predicted hard multiplicities. The strict ratio bound requires two surviving unit ground weights and a nonzero excitation contribution.",
+      "parent": "4fcf62278af9c47f4d84184f554e2a315cab7f9130ceff34d064579ddbf737c5",
+      "child": "78e7b5d2779aeb305ea79827c85a93431f1c36271b41e38f0da09799aa3b4388",
+      "candidate": "6e65dd3635b6bc720b95141e3f6b26fe57dc017992092d747ffb2dde055f85d4",
+      "readback": "7b1dd55a118ad2c83c48b828d8913658918383ab0ec609fe76b767037b571010",
+      "register_head": "d5076f1f251c780c6328eee51c173b7b99adefb8a6c76644f2db8d488ec3a6f4"
+    },
+    "wspectrum": {
+      "brief": "Challenge 2-well heat localization precision o(1): compare operators -a d²+v cos² on circle v~B->infty. e<=sqrt(av)+O(1) localized Gaussian. S ground unique π symmetric, cutoff disjoint wells gives two trial states of energy e+O(v^-1/2) since barrier mass O(e/v), exact eigenfunction localization identity. Third >=(3-o(1))*sqrt(av) by Neumann bracketing into two cells, second Neumann eigenvalue after h=(a/v)^1/4 rescale tends 3 (compactness of two orthonormal bounded-energy states, global L² tightness, interval potential≥4y²/pi²). Short-time trace <=C at s=1/sqrt v (Golden-Thompson circle), hence tail exp(-c t sqrt v) after normalization. Low scalar heat diagonal converges to one unit at each minimum by symmetry and vanishing barrier mass. Apply uniformly to a'→a, v'/v=1−O(log B/B) with e'−e=o(1). Test for loopholes.",
+      "response": "The two-well argument survives for fixed \\(a>0\\) and fixed \\(t>0\\). The cutoff identity and min–max give a second eigenvalue within \\(O(v^{-1/2})\\) of the ground energy. Neumann bracketing separates the third at the claimed scale. After multiplication by \\(e^{te}\\), the heat diagonal converges **as a measure** to one unit atom at each minimum. Each low eigenfunction has equal mass in the two wells by \\(\\pi\\)-translation symmetry, and each normalized heat weight tends to one.\n\nThe first open hypothesis is \\(e'-e=o(1)\\) if it is meant to follow from \\(a'\\to a\\). The leading energy depends on \\(a'\\) at scale \\(\\sqrt v\\). If the energy shift is assumed separately, the comparison survives for fixed \\(t\\). No gauge projection is specified. For varying \\(t\\), the two weights require \\(t(e_2-e)\\to0\\), and tail suppression requires \\(t\\sqrt v\\to\\infty\\).\n\nA discriminating control is \\(v'=v,\\ a'=a+\\kappa/\\sqrt v\\). Concavity of the ground energy in \\(a\\), together with \\(e/\\sqrt v\\to\\sqrt a\\), gives \\(e'-e\\to\\kappa/(2\\sqrt a)\\). With the original energy normalization, each atom then has weight \\(e^{-t\\kappa/(2\\sqrt a)}\\).",
+      "parent": "0c5e82269f3fb2488436edacfb2180879e87f769f903d34357513ccbf5a35f8e",
+      "child": "c1bfd53c8e7501d4622bd8a6d38c9be1af823139cca6198b377dca97107e0bad",
+      "candidate": "f4385ef6b38438ab33c9901b5e69ded23523890b10ebbdc10d12a4f18ed63e72",
+      "readback": "d0efec949e790af80b6bab8d98950921fea6ca40ec73a5b084ae8e399ba8d735",
+      "register_head": "06c866c9b237b5714390785b75d60d2cca43fb110a52a52f1e0ee319bbbd2b20"
+    },
+    "wdiag": {
+      "brief": "Check full rotor lower trace with actual theta-dependent oscillator instantaneous Hermite basis product. For finitely many fixed charged circular occupations, sums of hard energies converge uniformly to frozen continuum well values near concentrated wells. Norm derivative of each instantaneous state changes vacuum sum by O(f'^2) uniform for fixed finite occupations, normalization + fixed phase gives zero diagonal connection. Remaining product Gaussian derivative all modes gives B(f)f'^2/8. Multiply disjoint cutoff scalar ground states; different occupation labels pointwise orthonormal, cross terms not needed for Peierls trace Jensen. Charge-zero labels yield projected lower bound. Recover z_0+z_1/2(T) after normalized e^(t e_N). Challenge addressing Cartesian vs conjugate Fourier real modes, trace and unbounded t.",
+      "response": "Peierls–Jensen gives a projected lower bound from any finite orthonormal family of trial states in the form domain of the charge-zero Hamiltonian. Disjoint well cutoffs and pointwise orthogonal occupations give orthogonality. Cross matrix elements between trials are unnecessary. Charge projection works if each trial has the asserted total charge in the actual real-mode representation.\n\nThe first gap is the derivative normalization. Unit norm makes the diagonal connection purely imaginary, and a parallel-transport phase sets it to zero. A fixed phase alone does not establish this. For one real Gaussian with exponent \\(-\\omega q^2/2\\), the squared derivative norm is \\((\\partial_\\theta\\log\\omega)^2/8\\). A non-self-conjugate Fourier pair contributes two real coordinates, while a self-conjugate mode contributes one. Thus \\(B(f)\\) must count real degrees of freedom, and the energy correction must include the rotor kinetic prefactor. The claimed uniform occupation correction also needs bounds on the occupied modes’ logarithmic frequency derivatives.\n\nAs a control, compute the derivative norm and charge-zero trace for one conjugate pair in Cartesian and circular coordinates. For each fixed \\(t=T>0\\), take the normalized liminf on finite trial families, then exhaust the labels. This gives a lower bound. Uniformity for unbounded \\(t\\) needs separate estimates.",
+      "parent": "c9812b92805f4f441b938e0e79abe97355a303007a82421bb80a752a62a96d23",
+      "child": "c7c6d981cd047411e39313de217e74176dabb35e2c07e663d4249c7cc53efa19",
+      "candidate": "df60f49f071dda41901135326362eec2cef9c0d85413df25e9288ccebd7534bc",
+      "readback": "22ad639fcfde9b4a4665009a9ff3b5640a8c941323342853ae4486763c22d27d",
+      "register_head": "365b2ec4a5e0f6bc890b9a685b6650cb97e5d833326abdcd5b58206b73047caf"
+    },
+    "wlocal": {
+      "brief": "Challenge first-coordinate localization in actual periodic Wilson: L_x <= C log² N min(1,ell/(1+d_x)), d circular distance to source interval. Within either original high/low group E|sum_{x in S} sqrt beta Ad(P_x)v_x|² <= C beta (1+beta) sum L_x² by exponential pair bound, true in both source laws. Tail d>=R/(endpoints) sum L²<= C ell² log⁴/R, total <=C ell log⁴. With original sigma>=c beta(1+beta)^-16 ell^-4 and cutoff R=(1+beta)^48, replaces original F by sum of two squared partials in x<ell+R and x>=N-R, using shortcut in entire high square; normalized mean change error o(1) if beta=Theta(log N), ell<=beta^1/64. Are near-negative x and wrapped positive tree still nonlocal? Other transverse segments unmodified, high group common W cancels; physical first length aR ->0. Assess exact estimates.",
+      "response": "The cutoff estimate survives if the stated pair bound holds uniformly for the actual transported fields, in each group and under both source laws. Writing \\(A\\) for a group sum and \\(T\\) for its discarded tail, Cauchy–Schwarz gives\n\\[\n\\mathbb E\\big|\\|A\\|^2-\\|A-T\\|^2\\big|\n\\le 2\\|A\\|_{L^2}\\|T\\|_{L^2}+\\|T\\|_{L^2}^2.\n\\]\nAfter division by the stated \\(\\sigma\\), the two terms are bounded by \\(C(1+\\beta)^{17}(\\ell^{11/2}/\\sqrt R+\\ell^6/R)\\). Both vanish under the proposed scaling. Also \\(R/N\\to0\\), so the two windows are disjoint and \\(aR\\to0\\) at fixed physical circumference.\n\nThe first open step in the locality conclusion is the shortcut identity. A single common left adjoint factor cancels in the whole high-group square, even if it is random. A factor that varies with \\(x\\) can survive in the relative transports. Near-negative sites are close across the seam, but their transport paths may still wind. The unchanged transverse segments also limit the conclusion to first-coordinate localization.\n\nA discriminating control is to compare the original and shortcut relative transports on a flat periodic field with noncentral first-cycle holonomy. Choose color vectors sensitive to any difference in their adjoint actions.",
+      "parent": "8280767767b4ba40ca477139ca0673ab4a42c06f9b9a3fa28a7496461ac617ea",
+      "child": "f47b83cbe091dee58887aa85a413192eab4ab0ff48d5221e3e07abdde4ba6b46",
+      "candidate": "44f192581c417ba526c9a4d5e4cb060473a63468d6a94cd9c7a585b28f01f6ac",
+      "readback": "adae464af39466e16ceffd1f7b3afaec02bed7779a52968a7e4bb18264fa39d4",
+      "register_head": "52a9286c56054577a6cbfa4c582e4f60a612f98ad22316bb6ac9e1f704b8ed59"
+    },
+    "wproof": {
+      "brief": "For SU(2) whole winding-root-line conditional analytic integration + source checkerboard and cut checkerboard: all chosen direction1 edges on one transverse parity including root line have no common action plaquette. Observed time adjacent to source excludes footprint (root transverse 0,0 unaffected). Column sums before prefix are affine in own independent root link U_x and selected non-tree links; no shared plaquette, common local transverse tree paths independent. Replace non-tree linears by their conditional means, add their per-column variance traces on diagonal only. Orientation-dependent 2 endpoints for an ordered pair, interior r Ad(p) (adjoint) only. Reversed-cut cyclic order [s,...,N-1,0,...,s-1] yields shortcut middle mixed term. Check no leftover relative endpoint conjugation, gauge invariance, and comparison group self squares. Challenge direct replacement formula.",
+      "response": "The first missing hypothesis is that the transverse checkerboard survives the periodic seams. If all direction‑1 links on one transverse parity are selected, an odd periodic transverse extent puts two selected links on opposite sides of the same seam plaquette. With even transverse periods and the other links fixed, the Wilson action does factor over the selected links. An adjacent observation time alone does not establish footprint exclusion. List the links entering each observable and its tree paths.\n\nThe diagonal variance correction survives if, **with the root links still fixed**, each selected non-tree link contributes to only one column. Otherwise the exact correction includes off-diagonal conditional covariances. When integrating the root links, average each endpoint insertion jointly with any transporter containing that same link. Each independent interior link contributes its normalized adjoint mean, with the inverse used for reverse traversal. Gauge invariance requires contracting endpoints in a common frame. A cyclic relabeling alone does not justify dropping a relative conjugation.\n\n**Discriminating control.** On a small even periodic lattice with fixed generic noncommuting staples, directly quadrature-integrate the selected links. Compare both ordered-pair orientations across the cut and the diagonal self-squares, using identical trace normalization. Check agreement at finite volume before taking any limit.",
+      "parent": "7cdce99b9513e3dd7f0f94db2e7a50b24cfa0c15a4364597f798931bf1868481",
+      "child": "f97728ce72eef01dc6a372632fb234c25f3a98a50135ec41f274f8cfb23a01dd",
+      "candidate": "5ec45849d75b0ff3b77cebe111b6868a102a95423867d395c2cd643d82129829",
+      "readback": "fed070aff829cd870b48ec38a91ca613f1ea3f4b9afbffe53b06b8b7721de090",
+      "register_head": "3de18db6e819148bc1b902ab726142827d5029125f09564d00444c7a4b208125"
+    }
+  },
+  "controls": {
+    "line_checks": {
+      "endpoints": {
+        "exact_assignments": 7776,
+        "product_errors": [
+          0.0,
+          1.4210854715202004e-14
+        ]
+      },
+      "torus": [
+        {
+          "ell": 2,
+          "n": 14,
+          "conditional_error": 2.0816681711721685e-17,
+          "gauge_error": 1.1102230246251565e-16
+        },
+        {
+          "ell": 4,
+          "n": 28,
+          "conditional_error": 1.9081958235744878e-17,
+          "gauge_error": 1.8388068845354155e-16
+        }
+      ],
+      "angular_order_error": 1.1546319456101628e-14
+    },
+    "rotor_checks": {
+      "metric": [
+        [
+          16,
+          13.56053134692627,
+          14.35760150841093
+        ],
+        [
+          32,
+          22.027590845293382,
+          22.80754195278596
+        ],
+        [
+          64,
+          30.676820210620907,
+          31.452297294112185
+        ],
+        [
+          128,
+          39.37186767135981,
+          40.146214047570155
+        ],
+        [
+          256,
+          48.07838667609987,
+          48.85244961223434
+        ]
+      ],
+      "coupled_control": [
+        {
+          "v": 16.0,
+          "sector": "all",
+          "normalized": [
+            2.3095831114314906,
+            1.9967851015587676
+          ],
+          "frozen_limit": [
+            2.0869421428829433,
+            1.9933191571619482
+          ],
+          "relative_error": 0.10668286579377173,
+          "scalar_doublet": 0.021335917741377664,
+          "inverse_purity": 2.6713811839068224
+        },
+        {
+          "v": 256.0,
+          "sector": "all",
+          "normalized": [
+            2.0870411128813813,
+            1.9935487293015561
+          ],
+          "frozen_limit": [
+            2.0869421428829433,
+            1.9933191571619482
+          ],
+          "relative_error": 0.00011517078877365527,
+          "scalar_doublet": 7.426947945532447e-12,
+          "inverse_purity": 2.184918052333337
+        },
+        {
+          "v": 4096.0,
+          "sector": "all",
+          "normalized": [
+            2.0869619551487677,
+            1.9933858319707058
+          ],
+          "frozen_limit": [
+            2.0869421428829433,
+            1.9933191571619482
+          ],
+          "relative_error": 3.344913859781862e-05,
+          "scalar_doublet": 1.6271428648906294e-11,
+          "inverse_purity": 2.184930851009667
+        },
+        {
+          "v": 16.0,
+          "sector": "neutral",
+          "normalized": [
+            2.2100274873595653,
+            1.9946254637577698
+          ],
+          "frozen_limit": [
+            1.996652206197997,
+            1.9911184184966562
+          ],
+          "relative_error": 0.10686652412433673,
+          "scalar_doublet": 0.021335917741377664,
+          "inverse_purity": 2.448691036804081
+        },
+        {
+          "v": 256.0,
+          "sector": "neutral",
+          "normalized": [
+            1.996806681668854,
+            1.9913578070538076
+          ],
+          "frozen_limit": [
+            1.996652206197997,
+            1.9911184184966562
+          ],
+          "relative_error": 0.00012022818679580105,
+          "scalar_doublet": 7.426947945532447e-12,
+          "inverse_purity": 2.002270465826759
+        },
+        {
+          "v": 4096.0,
+          "sector": "neutral",
+          "normalized": [
+            1.9966856673220907,
+            1.9911874886748997
+          ],
+          "frozen_limit": [
+            1.996652206197997,
+            1.9911184184966562
+          ],
+          "relative_error": 3.468913631743398e-05,
+          "scalar_doublet": 1.6271428648906294e-11,
+          "inverse_purity": 2.0021990278487425
+        }
+      ],
+      "limiting_products": [
+        {
+          "T_over_L": 0.25,
+          "unrestricted": 4855.342525252488,
+          "charge_zero": 340.31324451911775,
+          "mesh_check": 1.3678513877124487e-09
+        },
+        {
+          "T_over_L": 0.5,
+          "unrestricted": 2.5226958801809456,
+          "charge_zero": 2.1400847753669785,
+          "mesh_check": 0.0
+        },
+        {
+          "T_over_L": 1.0,
+          "unrestricted": 2.001249878937484,
+          "charge_zero": 2.000163333931257,
+          "mesh_check": 0.0
+        }
+      ]
+    }
+  },
+  "artifact_sha256": {
+    "integrate.py": "43878c5b0240c0856fac8d30cfb450601304d64ee298b74fbe9a0437c05785a9",
+    "line_checks.py": "fff03368037dfd9faa346070979161bf8bf38617423d0aa33a9167ea9d80fa7e",
+    "measurements.json": "15854a71aac96e095f04cfa0b84edf048ef5ee1f5d05be18d3ad43d3db9b9966",
+    "mutations.json": "0ce1a059b2fa5a6779e53028ab889192e011dd57a95246c66556542939581e0e",
+    "readings.md": "c14ab5902f10c7f5fdfa12e9ebd21e7e76234fe466ca6fb63f33f3229c9ecddc",
+    "README.md": "8dc104102bdda88922fdbea455d8dc60097fcd698d096c5c7959a3cc284d0aed",
+    "rotor.md": "c94048caebbbc3fec4ac3650be527eef546d33473a065675df854730472697b4",
+    "rotor_checks.py": "9853b200a94163b4771dd9e2b02f479db7282b69ffb72f17aa890ecc25924b1b",
+    "summarize.py": "101d6067e3de58df70875937b7712bc579ddf7561702cb826d2aae5feb4de586",
+    "Transfer.lean": "376bd7127f6e716b7e9141b368bf6d18812433bc57207c3835ae2ddec7ed0497",
+    "two-wells.md": "bd22dab94c78be173d9db9754cd97aa23682bc1f2f86a21a1e32e943aab53504",
+    "wilson.md": "eeb43b486fae0d1d470704f6b17e28b74f084e9580ffdbadb7a5982238f920d5"
+  }
+}
