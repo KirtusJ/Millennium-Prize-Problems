@@ -725,3 +725,4 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
 - **Q1.** `python3 seamratio_v2.py meas 3 4 4 4.0 16 300 6000` (16 nodes) satisfies `|log Γ(Q=16) − log Γ(Q=10)| ≤ 4√(σ₁² + σ₂²)`.
 - If Q1 fails, the quadrature error of the 10-node 2+1 readings is not negligible.
 - Reruns in fresh directories of the `L=6, n=6` and `L=4, n=8` runs are compared byte for byte.
+- **Fresh-directory reruns.** The `L=6, n=6` and `L=4, n=8` runs were rerun in fresh directories. Each rerun's result file is identical to the original except for the wall-clock `time` field on one line (1051 s against 1006 s, and the corresponding pair for `L=4, n=8`). Every number in the results is reproduced exactly.
