@@ -720,3 +720,8 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
 - The largest node deviations are 2.0 and 1.8 binned errors.
 - This does not bound the 2+1 quadrature error.
 - The `L=4, n=8` reading lies 1.42σ below the floor `log Γ ≥ 0`. It is kept as an observation.
+
+**Quadrature check, predicate fixed before the run (29 November).**
+- **Q1.** `python3 seamratio_v2.py meas 3 4 4 4.0 16 300 6000` (16 nodes) satisfies `|log Γ(Q=16) − log Γ(Q=10)| ≤ 4√(σ₁² + σ₂²)`.
+- If Q1 fails, the quadrature error of the 10-node 2+1 readings is not negligible.
+- Reruns in fresh directories of the `L=6, n=6` and `L=4, n=8` runs are compared byte for byte.
