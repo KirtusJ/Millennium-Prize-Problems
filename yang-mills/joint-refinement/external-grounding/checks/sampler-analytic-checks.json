@@ -1,0 +1,339 @@
+{
+  "scope": "Deterministic density/normalization audit; no RNG or Markov transitions.\n\nThe fixed formulas are independently integrated at 80 decimal digits. These\nnumerical cross-checks accompany, and do not replace, the algebraic derivation.\nNo production array is read, edited, replayed or extended.\n",
+  "precision_decimal_digits": 80,
+  "fixed_tolerance": "1.0e-60",
+  "source_index_sha256": "262b7fe09b261a452459ead2d03b4887144ecb267ad481d49bb705c905b0b943",
+  "program_sha256": "4b75d09b10f2461753c2e2a06ceaa103070fdc5409f6c6f5e584ffc60220febf",
+  "source_provenance": [
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen_slice_probe.py",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/frozen_slice_probe.py",
+      "expected_sha256": "428757ca489452efd42fb6081b2f17e5e7f59879afc33ac63a3722c480addd3b",
+      "original_sha256": "428757ca489452efd42fb6081b2f17e5e7f59879afc33ac63a3722c480addd3b",
+      "archived_sha256": "428757ca489452efd42fb6081b2f17e5e7f59879afc33ac63a3722c480addd3b",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen_score_pilot_executor.py",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/frozen_score_pilot_executor.py",
+      "expected_sha256": "6aebc6a2253e04cc3a6346294926639cdca6001bdfdb3237ab3c7ffefe513829",
+      "original_sha256": "6aebc6a2253e04cc3a6346294926639cdca6001bdfdb3237ab3c7ffefe513829",
+      "archived_sha256": "6aebc6a2253e04cc3a6346294926639cdca6001bdfdb3237ab3c7ffefe513829",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen_slice_controls.py",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/frozen_slice_controls.py",
+      "expected_sha256": "1ddd7a207cf0e8281fcabf225a6bf38883d10ef58686774efad4c9371342e688",
+      "original_sha256": "1ddd7a207cf0e8281fcabf225a6bf38883d10ef58686774efad4c9371342e688",
+      "archived_sha256": "1ddd7a207cf0e8281fcabf225a6bf38883d10ef58686774efad4c9371342e688",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-slice-controls.json",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/prior-frozen-slice-controls.json",
+      "expected_sha256": "2a351faf49e4b22eb2f946b8183307a84527b53080693364bb42c6bb29ee25ed",
+      "original_sha256": "2a351faf49e4b22eb2f946b8183307a84527b53080693364bb42c6bb29ee25ed",
+      "archived_sha256": "2a351faf49e4b22eb2f946b8183307a84527b53080693364bb42c6bb29ee25ed",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-prespecified.json",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/analysis-prespecified.json",
+      "expected_sha256": "6c79cdbd9f174f7de1c07e48692df06dd65ff9c303e648ff808b321c140246aa",
+      "original_sha256": "6c79cdbd9f174f7de1c07e48692df06dd65ff9c303e648ff808b321c140246aa",
+      "archived_sha256": "6c79cdbd9f174f7de1c07e48692df06dd65ff9c303e648ff808b321c140246aa",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-code-lock.json",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/analysis-code-lock.json",
+      "expected_sha256": "74b4eadf0dce92909dd93090f4b331fd4928b05bd652c8fc539e8d6a95dcb7a5",
+      "original_sha256": "74b4eadf0dce92909dd93090f4b331fd4928b05bd652c8fc539e8d6a95dcb7a5",
+      "archived_sha256": "74b4eadf0dce92909dd93090f4b331fd4928b05bd652c8fc539e8d6a95dcb7a5",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/g4-latest/yang-mills/z4/reviews/r9-mc/mc.py",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/g4/yang-mills/z4/reviews/r9-mc/mc.py",
+      "expected_sha256": "478b295ae43c1961d43851bfb748ece09be15a788d05142eb795ae8ee4fc0755",
+      "original_sha256": "478b295ae43c1961d43851bfb748ece09be15a788d05142eb795ae8ee4fc0755",
+      "archived_sha256": "478b295ae43c1961d43851bfb748ece09be15a788d05142eb795ae8ee4fc0755",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/g4-latest/yang-mills/joint-refinement/tree-coarse-decorrelation/pilot.py",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/g4/yang-mills/joint-refinement/tree-coarse-decorrelation/pilot.py",
+      "expected_sha256": "f397d0b5c1d6217b20788f2dbcebdcb7f096d586317f81f052a879738783f054",
+      "original_sha256": "f397d0b5c1d6217b20788f2dbcebdcb7f096d586317f81f052a879738783f054",
+      "archived_sha256": "f397d0b5c1d6217b20788f2dbcebdcb7f096d586317f81f052a879738783f054",
+      "passed": true
+    },
+    {
+      "original_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/g4-latest/yang-mills/joint-refinement/tree-coarse-decorrelation/finite-time-residual/matched_ring.py",
+      "archived_path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/source-snapshots/g4/yang-mills/joint-refinement/tree-coarse-decorrelation/finite-time-residual/matched_ring.py",
+      "expected_sha256": "aa83aededd70a421538333080a6c011787b90a561b5c78514943867be369f2b0",
+      "original_sha256": "aa83aededd70a421538333080a6c011787b90a561b5c78514943867be369f2b0",
+      "archived_sha256": "aa83aededd70a421538333080a6c011787b90a561b5c78514943867be369f2b0",
+      "passed": true
+    }
+  ],
+  "tilts": [
+    {
+      "tilt": "0",
+      "direct_partition": "1.0",
+      "mean": "0",
+      "vector_component_second_moment": "0.25",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "3.20023138755e-88",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "3.20023138755e-88",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "1",
+      "direct_partition": "1.13031820798497005441539205521972661465779924324218401896059",
+      "mean": "0.240193723870089741105220641729829772027246867290393653544778",
+      "vector_component_second_moment": "0.240193723870089741105220641729829772027246867290393653544778",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "2.63554948581e-82",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "1.999",
+      "direct_partition": "1.58994818473509551490649371108142527855620159405626510217578",
+      "mean": "0.432964687145457720930790734364566071307197891586800676122887",
+      "vector_component_second_moment": "0.216590638892174947939365049707136603955576734160480578350619",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "2",
+      "direct_partition": "1.59063685463732906338225442499966624795447815949553664713229",
+      "mean": "0.433127426722311758317183455775991820431512767905980523434429",
+      "vector_component_second_moment": "0.216563713361155879158591727887995910215756383952990261717214",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "2.001",
+      "direct_partition": "1.59132608175377249827693521030449866210141518849204890588865",
+      "mean": "0.433290106132612373412163318756632727975349558869062976619557",
+      "vector_component_second_moment": "0.21653678467396920210502914480591340728403276305300498581687",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "5.27109897162e-82",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "3.5",
+      "direct_partition": "3.54619138414763741349863385865647541914156795531980316026316",
+      "mean": "0.617485333735454034389416275047207750526548711132592941174228",
+      "vector_component_second_moment": "0.176424381067272581254118935727773643007585346037883697478351",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "8",
+      "direct_partition": "99.9682841956400245547707715364556887224071109760169118266436",
+      "mean": "0.819249410355620542583299979378889507353930335696835956916027",
+      "vector_component_second_moment": "0.102406176294452567822912497422361188419241291962104494614503",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "tilt": "24",
+      "direct_partition": "176912324.440609479250148210769439167571576633563213971866634",
+      "mean": "0.938179768848059558067131460231441703098689772501075404573797",
+      "vector_component_second_moment": "0.0390908237020024815861304775096434042957787405208781418572415",
+      "checks": [
+        {
+          "name": "normalized_haar_partition",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        },
+        {
+          "name": "mean_scalar",
+          "absolute_or_relative_error": "1.05421979432e-81",
+          "passed": true
+        },
+        {
+          "name": "second_scalar_moment",
+          "absolute_or_relative_error": "0.0",
+          "passed": true
+        },
+        {
+          "name": "conditional_link_ward",
+          "absolute_or_relative_error": "3.16265938297e-81",
+          "passed": true
+        },
+        {
+          "name": "kp_accepted_mass",
+          "absolute_or_relative_error": "2.10843958865e-81",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "deterministic_check_count": 37,
+  "passed": true,
+  "limits": [
+    "Arbitrary precision numerical integration, not interval arithmetic.",
+    "No new random sample, Markov update, or production-data read.",
+    "Target/invariance agreement does not certify finite-chain stationarity."
+  ]
+}
