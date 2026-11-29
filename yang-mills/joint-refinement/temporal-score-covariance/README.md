@@ -1,18 +1,25 @@
-# Invariant temporal-score covariance: identities and a cycle countermodel
+# Invariant temporal-score covariance: identities and prescribed-action countermodels
 
 **Author:** Kirtus Justus. Prepared with ChatGPT research assistance, 28 November 2026. Draft research note, not externally peer reviewed. Part of *From Prephysical Hypotheses to Physical Models*.
 
-The conditional covariance in the directional refinement criterion can be reduced to the covariance of a **transfer-weighted gauge-orbit mean**. This reduction removes noise that cannot couple to invariant predictions. It does not by itself give the desired weak-coupling bound: an explicit positive analytic tail on four SU(2) links has effective score variance asymptotic to
+The conditional covariance in the directional refinement criterion can be reduced to the covariance of a **transfer-weighted gauge-orbit mean**. This removes noise that cannot couple to invariant predictions. It does not itself give an order-$\beta$ bound. Two finite-dimensional examples make the missing assumptions concrete.
+
+The first specifies a positive analytic tail on four SU(2) links. Its unit-horizontal effective score variance is asymptotic to $(2-\sqrt{2+\sqrt2})\beta^2$. An exact positive reversible transfer realizes that tail, but its constructed spatial half-weight has logarithmic curvature of order $\beta^2$.
+
+The [prescribed-action followup](prescribed-spatial-weight/README.md) closes that particular escape: prescribe the local half-weight $W_\beta=e^{\beta q^2}$ before solving for its true Perron vacuum. Its sharp global bound is $\|\operatorname{Hess}\log W_\beta\|\le8\beta$, yet
 
 $$
-\left(2-\sqrt{2+\sqrt2}\right)\beta^2,
+4\sin^2(\pi/9)
+\le\liminf_{\beta\to\infty}\frac{H_{\rm eff}(v,v)}{\beta^2}
+\le\limsup_{\beta\to\infty}\frac{H_{\rm eff}(v,v)}{\beta^2}
+\le2-\sqrt2.
 $$
 
-in a unit horizontal direction. The example is an assumption test for the covariance step. It is not a Wilson-vacuum counterexample or a mass-gap result.
+The same bracket holds for the raw score covariance and the vacuum logarithmic Hessian in that direction. No exact limiting coefficient is asserted. The proof uses monotonicity of the actual vacuum under central convolution, and has a separate weaker proof using only its eigenfunction equation.
 
-The exact scope is sharpened below. Any positive invariant tail has a positive reversible transfer/vacuum realization with the same temporal kernel. For this example, however, the realized spatial weight has curvature of order $\beta^2$, whereas the prescribed Wilson half-weight has curvature bounded by a constant times $\beta$. The example therefore does not settle what the additional Wilson structure implies.
+The prescribed action is a double-trace plaquette interaction with an extra center-flip symmetry. It differs from the fundamental Wilson action. The results rule out inferring an order-$\beta$ unweighted score or vacuum-curvature bound from positivity, gauge invariance, locality, the actual Perron vacuum and the spatial $8\beta$ curvature estimate alone. They do not resolve the Wilson fibre-weighted estimate, an average against actual Poisson fields, a continuum construction or the Yang–Mills mass gap.
 
-A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/92520136ae4734c89e4ea5a1bfeb030bea1b863a/yang-mills/joint-refinement/gauge-score-calibration/README.md) was deposited while this draft was being completed. It establishes the same orbit reduction and gives a one-holonomy conjugation-rotor countermodel. This contribution supplies a simple four-edge cycle with the full vertex gauge group, its critical window, the quantitative spatial-curvature distinction, and an averaged prediction-class sufficient condition. The overlap is acknowledged; no priority claim is made. A [scoped review of PR41](companion-review.md) accompanies this deposit.
+A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/92520136ae4734c89e4ea5a1bfeb030bea1b863a/yang-mills/joint-refinement/gauge-score-calibration/README.md) was deposited while this draft was being completed. It establishes the same orbit reduction and gives a one-holonomy conjugation-rotor countermodel. This contribution supplies a simple four-edge cycle with the full vertex gauge group, its critical window, the quantitative spatial-curvature distinction, and an averaged prediction-class sufficient condition. The overlap is acknowledged; no priority claim is made. The later prescribed-action theorem is documented separately and is not attributed to that earlier parallel note. A [scoped review of PR41](companion-review.md) accompanies this deposit.
 
 ## Contents
 
@@ -21,6 +28,9 @@ A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Priz
 | [identities.md](identities.md) | Raw and effective score identities; gauge Ward identity; precise insertion into Proposition 3.7; distinction from the endpoint-current cost |
 | [countermodel.md](countermodel.md) | Complete cycle proof, invariant witness, critical window, fixed-tail positive control, and exact class-angle integral |
 | [transfer-realization.md](transfer-realization.md) | Positive transfer and normalized vacuum for any positive tail; explicit distinction from the Wilson spatial weight |
+| [prescribed-spatial-weight/README.md](prescribed-spatial-weight/README.md) | Prescribed local $W$, sharp $8\beta$ spatial curvature, true-vacuum quadratic score and vacuum-curvature bounds, and larger-graph embedding |
+| [prescribed-spatial-weight/alternative-proof.md](prescribed-spatial-weight/alternative-proof.md) | A separate eigenfunction-equation proof with an explicit probability bound |
+| [prescribed-spatial-weight/numerics.md](prescribed-spatial-weight/numerics.md), [review](prescribed-spatial-weight/review.md) | Actual-transfer Galerkin diagnostics, exact arithmetic controls and same-family proof review |
 | [sources.md](sources.md) | Pinned program interfaces and primary literature, with assumptions and limits |
 | [companion-review.md](companion-review.md) | Scoped analytic challenge and executable replay of the parallel PR41 calibration |
 | [review.md](review.md) | Same-session review, corrections, reproducibility controls, and unresolved Wilson obligations |
@@ -157,6 +167,42 @@ $$
 
 It therefore fails the order-$\beta$ spatial-curvature bound of the prescribed Wilson weight. Positive transfer, a unique vacuum, and gauge invariance alone do not exclude the example. The known Wilson action supplies additional structure that still has to be used quantitatively.
 
+### 3.1. A prescribed local weight with order-beta curvature
+
+On the same four-cycle prescribe
+
+$$
+W_\beta(Y)=e^{\beta q(Y)^2},\qquad T_\beta=W_\beta K_\beta W_\beta,
+$$
+
+and let $\Omega_\beta$ be its actual normalized positive Perron eigenfunction. Use the true tail $W_\beta\Omega_\beta$ and the same frozen field and unit horizontal direction as Section 2.
+
+The [complete proof](prescribed-spatial-weight/README.md) establishes a sharp global bound $\|\operatorname{Hess}\log W_\beta\|\le8\beta$ by an explicit quaternion Hessian calculation. The cycle transfer reduces to four central convolutions. A nonnegative even-power cone is preserved by that convolution and by multiplication by $e^{\beta q^2}$. Perron iteration therefore proves that $\Omega_\beta$ is even and nondecreasing in $|q|$ at every fixed beta.
+
+The true conditional law consequently places at least as much mass at large $|q|$ as the explicit baseline law with tail $W_\beta$. The baseline maximizers have holonomy angles $\pi/18$ and $17\pi/18$. Uniform orbit-conditional concentration, including the singular endpoint classes, converts this stochastic comparison into
+
+$$
+4\sin^2(\pi/9)\simeq0.4679111137620439
+\le\liminf \beta^{-2}H_{\rm eff}(v,v)
+\le\limsup \beta^{-2}H_{\rm eff}(v,v)
+\le2-\sqrt2\simeq0.5857864376269050.
+$$
+
+The proof controls the genuine vacuum without assuming an asymptotic eigenfunction or interchanging the fixed-beta Perron iteration with the beta limit. An [alternative proof](prescribed-spatial-weight/alternative-proof.md) obtains the weaker positive bound $4\sin^2(1/64)$ using only a logarithmic Lipschitz estimate and the exact eigen-equation.
+
+The within-orbit variance tends to zero uniformly in class angle, so the raw and effective covariances have the same leading normalized lower and upper limits. Moreover,
+
+$$
+\operatorname{Hess}\log\Omega_\beta(v,v)
+=H_{\rm raw}(v,v)+(8-D_\beta)\beta,\qquad |D_\beta|\le1.
+$$
+
+Thus the same bracket holds for the positive vacuum logarithmic curvature. An order-beta spatial bound alone does not control that unknown vacuum term.
+
+A single active plaquette embeds the example into any nondegenerate periodic cubic graph; the true vacuum factorizes, the spatial curvature constant stays eight, and conditioning on the full invariant sigma-algebra preserves both coefficient bounds. That embedded action is local but not translation invariant. It has a double-trace term and a one-edge center-flip symmetry absent from the fundamental Wilson interaction on that plaquette.
+
+The [finite spectral diagnostics](prescribed-spatial-weight/numerics.md), with the tail recovered from the prescribed transfer's Galerkin eigenvector, give $H_{\rm eff}/\beta^2\simeq0.4926871$ at beta 64 and $0.5094108$ at beta 128. They are compatible with the analytic bracket; they neither establish its asymptotic statement nor identify an exact limiting coefficient. Numerical residuals and resolution agreement are recorded with their limitations.
+
 ## 4. The remaining Wilson estimate
 
 Let $M_c(x)$ be the invariant fibre-Poincaré matrix weight of [Proposition 3.7 at PR36 head](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ee8310f5788bb20410b283830eff58d09f01be51/yang-mills/papers/spectral-criteria/source/main.tex). Its proof works with the improved quantity
@@ -191,6 +237,6 @@ python yang-mills/joint-refinement/temporal-score-covariance/check.py
 python yang-mills/joint-refinement/temporal-score-covariance/cycle-quadrature.py --betas 32,128,512,1024
 ```
 
-The first checker uses the Python standard library. The quadrature uses `mpmath`; its exact version is recorded in the results. It evaluates the full SU(2) orbit formula, not a Wilson-chain sampler. Resolution and precision agreement are numerical diagnostics, not certified integration-error bounds. The complete asymptotic theorem is proved in the mathematical note.
+The first checker uses the Python standard library. The quadrature uses `mpmath`; its exact version is recorded in the results. It evaluates the full SU(2) orbit formula, not a Wilson-chain sampler. Resolution and precision agreement are numerical diagnostics, not certified integration-error bounds. The original asymptotic theorem is proved in the mathematical note. The prescribed-action followup has its own [reproduction commands and diagnostic records](prescribed-spatial-weight/review.md); its spectral program solves the prescribed transfer's finite Galerkin problem, and its exact checker validates separate curvature and spherical-moment fixtures.
 
 No new continuum theory, uniform Wilson covariance bound, or Yang–Mills mass gap is established by this contribution.

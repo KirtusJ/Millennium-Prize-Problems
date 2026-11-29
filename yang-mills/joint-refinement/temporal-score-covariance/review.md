@@ -2,7 +2,7 @@
 
 **Author:** Kirtus Justus. Prepared with ChatGPT research assistance, 28 November 2026, America/Vancouver. The final numerical replay ran on 29 November UTC. This record documents same-session mathematical and computational review; it is not external peer review, independent model-family replication, or formal proof verification.
 
-## Reviewed result
+## Original reviewed result
 
 The main finite-dimensional statement is the explicit square-cycle limit
 
@@ -26,7 +26,7 @@ Three delegated ChatGPT agents handled the score identities, a separate counterm
 | Pointwise failure was not yet explicitly connected to essential suprema | Added continuity and positive-density neighborhood arguments, without claiming uniform neighborhood mass or an averaged lower bound |
 | Generic nonlocality of the realization could obscure the one-cycle geometry | Stated that the cycle weight is a function of one holonomy, and proved its order-$\beta^2$ curvature violates a known Wilson order-$\beta$ bound |
 
-The last correction also strengthens the scope statement. It identifies a property of the prescribed Wilson weight that is absent from this realized countermodel. No conclusion is drawn about whether that property suffices to control the unknown vacuum factor.
+The last correction also strengthens the scope statement. It identifies a property of the prescribed Wilson weight that is absent from this realized countermodel. At that stage no conclusion was drawn about whether the spatial-curvature property suffices to control the unknown vacuum factor. The subsequent [prescribed-action followup](prescribed-spatial-weight/README.md) supplies a separate countermodel satisfying that property.
 
 A final integration pass also checked the four mathematical documents against the original derivations. The [companion review](companion-review.md) records the subsequent PR41 challenge and keeps its provenance separate.
 
@@ -68,6 +68,14 @@ The executable records post-exploration practical regression tolerances: $10^{-1
 
 The following are analytic results in the written notes, internally reviewed but not machine-checked: the global maximizing configurations, concentration and equal limiting masses, effective covariance limit, fixed-tail comparison, exact transfer realization, Ward/Hessian identities, and sufficient prediction inequalities. The executable evidence checks normalization and concrete consequences; it does not replace those proofs.
 
-No new Wilson Monte Carlo run, vacuum approximation, Lean verification, external reviewer decision, or local Qwen research result is claimed for this contribution. The finite graph is a designed model; the known Wilson half-weight is not substituted into it.
+No new Wilson Monte Carlo run, Lean verification, external reviewer decision, or local Qwen research result is claimed for this contribution. The original tail quadrature does not approximate an unknown vacuum. The prescribed-action followup does solve a finite Galerkin approximation of its own Perron vacuum, with the operator and error limitations stated explicitly. Both finite graphs use designed interactions; the known Wilson half-weight is not substituted into them.
 
 The unresolved research obligation is to control the actual $\phi=W\Omega$, jointly with the invariant fibre-Poincaré weight or uniformly over the averaged prediction class, at the required couplings and limits. The existing endpoint-current route instead requires its specified raw covariance averaged against full-slice Poisson fields. Neither obligation is discharged by these results. Refinement, continuum reconstruction and the infinite-volume mass gap remain separate requirements.
+
+## Prescribed-action continuation
+
+The new [proof and review](prescribed-spatial-weight/review.md) address the exact limitation identified by the original realization: its order-beta-squared spatial curvature. Prescribing $W=e^{\beta q^2}$ instead gives the sharp global $8\beta$ bound, while the true-vacuum effective and raw score covariances and the directional vacuum logarithmic Hessian still have positive order-beta-squared coefficients. The note supplies an interval between a lower limit and an upper limit, not an exact asymptotic coefficient.
+
+The stronger proof, its independent-formulation fallback, the exact quaternion/moment checker and the actual-transfer Galerkin diagnostics are documented there. All reviewers are ChatGPT agents in the same model family. The new result retains the fundamental-Wilson, fibre-weight, averaged-current, refinement and continuum exclusions of the earlier work.
+
+The [PR41 companion review](companion-review.md) remains pinned to 92520136ae4734c89e4ea5a1bfeb030bea1b863a. It is not a review of the later locked Wilson pilot at f04617fc041a9cdbccc7a30022acbd7e3ac789d4. That pilot's [coordination report](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248000623) records unresolved Ward calibration/nonstationarity; its integrity-check count is not population validation. No pilot arrays were rerun or used in this prescribed-action theorem.

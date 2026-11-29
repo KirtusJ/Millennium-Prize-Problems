@@ -60,3 +60,11 @@ Alexander Kolesnikov and Emanuel Milman, [*Brascamp–Lieb type inequalities on 
 On a compact manifold without boundary, a positive weighted Ricci tensor gives a variance bound with its inverse as a matrix weight. A lower bound $\mathrm{Ric}-\operatorname{Hess}\log p_x\succeq\rho I$ would yield a conditional score bound $\beta^2/\rho$. This is a sufficient hypothesis, not evidence that it holds in the required Wilson regime. A quotient or coarse fibre with singular geometry needs its own hypotheses; the ambient theorem cannot simply be transferred to it.
 
 The external sources are used only in these stated roles. No claim of novelty over the entire literature, external replication, or formal verification is made for the new cycle argument.
+
+## Sources for the prescribed-action continuation
+
+The [new theorem](prescribed-spatial-weight/README.md) uses the same metric, aligned conditional law and spatial-curvature comparison as the pinned interfaces above. Its sharp quaternion Hessian bound, central-convolution reduction, Gaussian moment formula, vacuum monotonicity, stochastic comparison and uniform orbit concentration are derived in the note itself. The separate [eigenfunction-equation proof](prescribed-spatial-weight/alternative-proof.md) derives its logarithmic Lipschitz estimate and exact rational comparison without importing a weak-coupling statement.
+
+The character eigenvalues used for the [Galerkin calculation](prescribed-spatial-weight/numerics.md) have the E2 normalization already cited above. The Gram matrix, vacuum recovery and score prefactor are derived there, including the distinction between odd characters in the vacuum and even characters in the derivative at a frozen angle of $\pi/2$.
+
+Coordination status was read from the [locked-pilot report](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248000623) and [signed-defect report](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7247951145). Neither numerical program supplies evidence for the present proof. The earlier scoped PR41 review is not extended to either newer program by those status reads.

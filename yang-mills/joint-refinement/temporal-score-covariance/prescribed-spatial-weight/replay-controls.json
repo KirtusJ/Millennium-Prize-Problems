@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "deposited_result": "spectral-results.json",
+      "deposited_sha256": "89e6da8ed338fb3bc0f5d50b51a5dd09a67583870dcac19d6b34896179d10f9a",
+      "replay_elapsed_seconds": 1.580245,
+      "replay_sha256": "389da8313c0b6a0790dde0be9a5ee7e61b1b43e389f34d7a507e40abb4e1ac89",
+      "scientific_fields_equal": true
+    },
+    {
+      "deposited_result": "spectral-residual-results.json",
+      "deposited_sha256": "cc47a60f5bfb4087c59db9040857738e021826e2f7b2aab2d8b1506afd0fa670",
+      "replay_elapsed_seconds": 0.834325,
+      "replay_sha256": "b06077c83d262fd9f0849788c46ca5b892f882c1ab35fd4d8d5c3899dc9b789d",
+      "scientific_fields_equal": true
+    }
+  ],
+  "comparison_exclusions": [
+    "elapsed_seconds at any depth",
+    "provenance timestamps and labels"
+  ],
+  "scope": "Root replay of the final numerical programs in the same runtime and model family; reproducibility check, not independent external replication or a rigorous numerical error enclosure",
+  "sources": {
+    "spectral-residual.py": "3f2c95b3ac79d882aa480a3c358b5fd8d61237f515496a93d3db05ce0d63f59b",
+    "spectral.py": "c61aad563f1fb35118b5c8bdaf2d93474ee75116ffcbdc5a1d0940a16e3e4fce"
+  }
+}
