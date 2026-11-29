@@ -36,3 +36,5 @@ A compact quantum rotor supplies a true common Hamiltonian and a specified path 
 The finite tests include both source parities, full-plaquette action differences, separate site gauges at the source and cut, a cavity crossing the periodic seam, four independent curl-projector checks in each box test and a direct two-frequency Mehler trace. Three algebraic Lean declarations passed and two false variants were rejected. The analytic results are manuscript arguments. [Provenance and controls](checks.json) · [Estimator checks](estimator_checks.py) · [Underlying boundary-field framework](https://arxiv.org/abs/hep-lat/9207009)
 
 The [exterior reweighting results](exterior/README.md) prove survival for arbitrary even time periods with fixed spatial walls, test the shared spatial exterior on two matched periodic tori, and give the relative logarithmic decay of the compact-rotor traces.
+
+The [physical-time continuation](physical-time/README.md) constructs a full-spectrum periodic Wilson midpoint, gives an explicit strong-coupling lattice bound, and tests the flat-chart hard-mode seam with Z4.
