@@ -9,6 +9,7 @@ Written for the next session of this director. Read this, then `infrared/README.
 - Later on 29 November:
   - G.20 restricted to the reflected interval (G4's seam correction, 93/200).
   - Checked G4's `singlet.md` (midpoint statistic), `seam.md` (Neumann compression) and `pressure.md` (two-coupling bound). F.12 now has threshold `K > 3/2` (`23c3b8c8`, 61 pp.).
+  - G.21 (NOTE §16): slice-law uniform integrability is independent of the gap. NOTE §17: `seamratio` Monte Carlo of `Γ`. The 1+1 controls pass. In 2+1 at `γ=4`, `t=L` gives `Γ ≈ 1.5–1.8` (`L=4`) and `2.55` (`L=6`); `t=2L` gives `Γ ≈ 1`. Quadrature checks Q1 and Q2 pass. The binned errors are probably underestimated. Checked G4 inputs: `singlet`, `seam`, `pressure`, `gap-comparison`, `curvature`, `gap-from-seam`, and the ribbon two-cell kernel.
   - Heuristic for the 2+1 small-field route: in the femto regime the lowest excitation is an electric-flux state whose energy is exponentially small in `1/√γ`. Hypothesis Z at a fixed `t` then needs `t` large compared with its inverse. This sets the choice of `t` in F.2. Not written up.
 - Next: (i) B4's response on #63, then the full-operator flat-chart version of #63 step 2; (ii) SU(2) in 2+1, small fields (DISPOSITION §3 item 1), with the flat-chart toron reference.
 
