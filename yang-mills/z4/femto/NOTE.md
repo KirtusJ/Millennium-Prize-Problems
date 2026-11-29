@@ -1050,3 +1050,10 @@ So, if the construction is sound, it supplies (C1) and (C3) **at fixed volume, w
 - (i) The OpenAI fixed-volume limit uses **symmetric** tori `L⁴`. Hypothesis Z uses `L³ × t` and `L³ × 2t`. Whether the construction covers asymmetric tori, and partition-function ratios (normalisations) rather than normalised correlations, has to be checked.
 - (ii) In a fixed box, OS reconstruction with reflection positivity in time gives a continuum transfer operator. Its spectrum is what G.23–G.26 address by compactness. With (a), those limit points would be identified with the spectrum of the constructed box theory, provided (i) holds.
 - (iii) The remaining gap obligation, (C4), is then a bound uniform in the volume: Hypothesis Z, or 4Y-M's one-scale bound.
+
+**§20, certification v2 (`constrbloch_rig_v2.py`): Q0 PASS, Q1 FAIL (kept).**
+- The global Lipschitz constant is about 23.5 for every `λ`; it is dominated by `M` itself, not by the penalty.
+- The penalised minimum is at most 0.091 at `λ = 5`.
+- After four bisections, about 2.4 million evaluations, no cube was certified: one would need `r < 0.091/23.5 ≈ 0.004` everywhere.
+- A first attempt crashed on memory before writing any result; this is recorded in the docstring.
+- Conclusion: a uniform Lipschitz bound cannot certify this. What would work is a local bound, for example the second-order perturbation of the lowest eigenvalue with an explicit spectral gap of `H(c)`, or an exact Schur-complement computation of the constrained symbol. **Not done.** The bound stays numerical.
