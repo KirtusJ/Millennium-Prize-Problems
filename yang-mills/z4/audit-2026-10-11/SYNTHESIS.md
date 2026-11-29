@@ -23,7 +23,7 @@ None of the works establishes a 4-d Yang–Mills mass gap, and none claims to ex
    - C's §46 and G4 (7245958280) agree that Dobrushin-type single-link or whole-block comparisons fail in the relevant regime.
 3. **Statement (i) for SU(2)** is supplied by no audited work.
    - C's per-link oscillation bound, `log h` varying by `O(β)` along one link, is consistent with our NOTE §9a. It concerns oscillation, not curvature.
-   - B's extensive large-field cost and A's polynomial low-energy bounds agree with our finding that rough configurations are typical at matched coupling (PATHS §14).
+   - B's extensive large-field cost and A's polynomial low-energy bounds are compatible with PATHS §14. (Corrected after B4's review, 7249136661: §14's claim that rough configurations are typical is a heuristic, not a finding, and an upper bound on a cost is not a lower bound on a probability.)
 4. **The "same theory" question** (#1, opening). B and A each give a candidate continuum from the Wilson lattice family our Prop. 5.9 concerns. B in a fixed torus, with a loop algebra. A in infinite volume, with a selected phase and a local-insertion algebra. Neither identifies its observable algebra with `P₁`. Linking either to (i)/(ii) needs the transfer operator of the lattice theory and its restriction to `P₁`. Neither work provides that.
 
 ## 3. Action taken on our side

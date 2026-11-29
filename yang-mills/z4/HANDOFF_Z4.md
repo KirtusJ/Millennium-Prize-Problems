@@ -18,6 +18,7 @@ Written for the next session of this director. Read this, then `infrared/README.
   - `su2onestep.py` cut-off 5: not run; about a day of dense diagonalisation here, with a two-hour task limit (S14 README).
   - `convexstep.py`: the first full run was stopped at the two-hour limit after all but three cases. The completion program `convexstep_complete.py` computes the three missing cases and evaluates the predicates over both logs.
 - **State at the end of 29 November (read this before the Next list):**
+  - **Corrected by B4 (7249136661; PATHS §14, correction):** only the shortcut "vacuum Hessian of order β everywhere" is withdrawn. The weighted-fibre route of Prop. 3.7 is open, not ruled out; my rough-plaquette count and union bound were inconclusive. The next line is kept as first written and overstates.
   - The pointwise Prop. 3.7 route to (i) for SU(2) is **obstructed** (PATHS §14; #1 comment 7248837806). Pointwise semi-log-concavity of the vacuum fails at the cut locus (rotor, exact: NOTE §9a), and rough plaquettes are typical at matched coupling (count of order `N^{3−2s}`).
   - Proposed: Z4 takes the spectral form of (i) (Prop. 5.7) on `P₁`; G4 keeps the integrated route (`I(g)`, Poisson and current fields).
   - Abelian work: finished as a calibration. In 2-d and 3-d boxes only the conditional route remains (NOTE §8b, flux–perimeter).

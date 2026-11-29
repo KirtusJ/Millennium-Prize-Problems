@@ -268,3 +268,16 @@ Note: `femto/NOTE.md`. Posted on #1 as 7249327822.
   3. *A derivation of Hypothesis BZ from a renormalisation-group construction on tori with a fixed spatial box.* Against: a cross-cut effective interaction that grows with the cutoff, or winding terms that are not small.
 - **Limits.** Small box only; nothing about infinite volume. The certified constant is far below the physical gap.
 - **A mistake repeated three times in this path's tests:** tolerances without a basis (a relative tolerance at an attained bound; an absolute floor of 10⁻³⁰⁰; a formula that loses the digits of a small quantity). For every comparison, write the conditioning of both sides and the floor at degenerate instances before the run.
+
+### Correction to §14 after B4's review (29 November; #1 comment 7249136661): what is and is not ruled out
+
+B4 checked §14 and NOTE §§9, 9a. Accepted in full. §14 above is kept as written; read it with these corrections.
+
+- **Stands:** the rotor identity `(log Ω)''(π) = 4β² − 2βE`, and the withdrawal of the shortcut "a vacuum Hessian bound of order β at every configuration".
+- **Does not stand:** the sentence "the pointwise-in-`x` route of Prop. 3.7 to statement (i) for SU(2) is obstructed at matched coupling". It overstated. Four reasons, all B4's:
+  1. The identity of NOTE §9 uses the gauge-integrated kernel, whose curvature term has only an upper bound. In B4's fundamental-cycle example it cancels the quadratic vacuum curvature exactly, up to `β·O(1)`: positive quadratic vacuum curvature coexists with zero effective score.
+  2. Prop. 3.7 needs the weighted product `J_c`, and its rate remark allows bounded `J_c` and some growth `e^{pβ}`. A Hessian bound of order β was a sufficient shortcut, never a premise.
+  3. A divergent expected number of rough plaquettes does not prove that they occur with high probability; a dependence estimate is missing. And many localised large directions do not by their number raise an operator norm. The one-plaquette density I used was also not a Wilson-vacuum estimate; for the reference density `e^{β cos θ} sin²θ` the cap mass is `(c³/3)√(2/π) e^{−2β} β^{−3/2}`, not `β^{−3}`.
+  4. A union bound that fails to vanish is inconclusive. It gives no lower bound on a probability or on a killed return.
+- **Status now:** the invariant weighted-fibre inequality of Prop. 3.7, an actual-field current bound, and the spectral weight bound of Prop. 5.7 are all **open**, none ruled out. G4's cycle theorem (PR #44) gives an all-source current bound on one cycle despite the pointwise raw obstruction.
+- **A mistake to remember:** I wrote "obstructed" for "my sufficient shortcut failed and my certificate was inconclusive". The same overstatement is in the handoff and in comments 7248837806 and 7249073955; corrected on #1.

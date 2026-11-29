@@ -152,6 +152,8 @@ By the proposition, Hypothesis Z gives a gap in the box, uniform in the regulato
 
 So **the uniform gap in a box is a statement about how the torus partition function depends on its time period**. The divergent vacuum energy cancels exactly in the ratio, because `log Z_n = n log λ₀ + log(1 + S_n)`. What is left is the thermal partition function `1 + S_T` of the box at temperature `1/T`.
 
+**The ratio is a purity.** The thermal state of the box at inverse temperature `n` is `ρ_n = Tⁿ/Z_n`, and `Tr ρ_n² = Z_{2n}/Z_n² = 1/(1 + R_n)`. So Hypothesis Z says: the thermal purity at some fixed physical temperature exceeds `1/2`, uniformly in the mesh. Then the ground occupation `1/(1 + S_n)` is at least `[1 + R_n/(1 + √(1 − R_n²))]⁻¹`. This is the quantity G4 asks for in the finite-time residual work (#1, 7247318900).
+
 **Three equivalent readings of the ratio.** Let `h(x, y)` be the density of the two-time law of slices a time `T` apart, relative to the product of the vacuum laws. Then `h = 1 + Σ_{i≥1} a_iⁿ u_i(x) u_i(y)`, with `u_i` the eigenfunctions divided by the vacuum.
 1. `1 + R = E[ h(X,X) h(Y,Y) / h(X,Y)² ]`, where `(X, Y)` are the slices at times `0` and `T` of the torus of period `2T`. So `R + 1` is the **mean** of the cross-ratio whose **supremum** is `e^Δ` in §2. Hypothesis Z asks for a mean cross-ratio below 2; the cut lemma asked for a bound on every pair. This is the averaged form that the count of rough plaquettes (PATHS §14) showed to be necessary.
 2. `1/(1 + R) = E[F(X, Y)]` for two **independent** slices of two tori of period `T`, with the fidelity `F = h(x,y)²/(h(x,x)h(y,y)) ∈ [0, 1]`.
