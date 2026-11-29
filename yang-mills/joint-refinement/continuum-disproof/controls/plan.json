@@ -1,0 +1,31 @@
+{
+  "schema": "a4-continuum-disproof-control-plan-v1",
+  "purpose": "Exact finite-group convolution, shifted thermal-seam, and cubic-witness boundary checks. These are not Wilson simulations or a proof of the analytic SU(2) theorem.",
+  "execution_count_authorized": 1,
+  "arithmetic": "Integers and rational fractions only",
+  "s3_cases": [
+    {"rho": ["1/2", "1/3"], "shift_indices": [1, 3]},
+    {"rho": ["1/2", "1/3", "2/5"], "shift_indices": [1, 3, 2]},
+    {"rho": ["2/3", "1/4", "1/2", "1/3"], "shift_indices": [5, 1, 4, 2]},
+    {"rho": ["1/2", "0", "3/4", "1/5", "2/3"], "shift_indices": [2, 5, 1, 3, 4]}
+  ],
+  "s3_negative_controls": {
+    "dependent_links": "Uniform-marginal inverse-pair mixture with theta=1/2; false independence gives a too-small contraction.",
+    "finite_representation_panel": "Density 1+(1/2)sign on S3; standard-representation average vanishes while total variation and sign coefficient do not."
+  },
+  "thermal_cases": [
+    {"rho": "1/2", "period": 16, "m": 4},
+    {"rho": "1/3", "period": 16, "m": 4}
+  ],
+  "thermal_negative_controls": [
+    "Replace the reflected increment norm by ordinary variance in the shorter-lag upper bound.",
+    "Drop the return seam while claiming the same finite-period conditional norm."
+  ],
+  "polynomial_check": "Expand the rectangle-perimeter cube under weights (1,-3,3,-1) in the independent formal monomials t^j s^(3-j); the negative weighted sum must be 48 t^3. Check constant and linear counterterm cancellation.",
+  "exclusions": [
+    "No production Wilson arrays, chain runs, tuning or pilot relabeling",
+    "No source proof build or replay",
+    "No numerical Bessel integration or Gaussian-diffusion simulation",
+    "No inference that these finite controls prove the analytic continuum statements"
+  ]
+}

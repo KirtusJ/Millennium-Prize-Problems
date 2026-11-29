@@ -1,0 +1,150 @@
+{
+  "schema": "a4-continuum-disproof-control-result-v1",
+  "started_at_utc": "2026-11-29T03:45:07.212532+00:00",
+  "plan_sha256": "f873226dd69882d3402b6357737b60d9cf33837d3d8a050253986b39f5fa5416",
+  "script_sha256": "205536d946c33b61db783d7af0438f7086a7ceaa7fa6e1d222424cb970c781c8",
+  "execution_count": 1,
+  "Wilson_data_access": false,
+  "random_sampling": false,
+  "arithmetic": "exact rational",
+  "assertion_count": 80,
+  "positive_cases": [
+    {
+      "kind": "S3 independent product",
+      "rho": [
+        "1/2",
+        "1/3"
+      ],
+      "shift_indices": [
+        1,
+        3
+      ],
+      "enumerated_words": 36,
+      "density_sup_error": "5/6",
+      "endpoint_bound": "5/6",
+      "haar_l2_squared": "5/36",
+      "total_variation": "5/36"
+    },
+    {
+      "kind": "S3 independent product",
+      "rho": [
+        "1/2",
+        "1/3",
+        "2/5"
+      ],
+      "shift_indices": [
+        1,
+        3,
+        2
+      ],
+      "enumerated_words": 216,
+      "density_sup_error": "1/3",
+      "endpoint_bound": "1/2",
+      "haar_l2_squared": "1/45",
+      "total_variation": "1/18"
+    },
+    {
+      "kind": "S3 independent product",
+      "rho": [
+        "2/3",
+        "1/4",
+        "1/2",
+        "1/3"
+      ],
+      "shift_indices": [
+        5,
+        1,
+        4,
+        2
+      ],
+      "enumerated_words": 1296,
+      "density_sup_error": "5/36",
+      "endpoint_bound": "40/81",
+      "haar_l2_squared": "5/1296",
+      "total_variation": "5/216"
+    },
+    {
+      "kind": "S3 independent product",
+      "rho": [
+        "1/2",
+        "0",
+        "3/4",
+        "1/5",
+        "2/3"
+      ],
+      "shift_indices": [
+        2,
+        5,
+        1,
+        3,
+        4
+      ],
+      "enumerated_words": 7776,
+      "density_sup_error": "0",
+      "endpoint_bound": "45/64",
+      "haar_l2_squared": "0",
+      "total_variation": "0"
+    },
+    {
+      "kind": "finite thermal shifted-seam comparison",
+      "rho": "1/2",
+      "period": 16,
+      "m": 4,
+      "two_seam_norm": "9252/65537",
+      "shorter_pair": "16388/65537",
+      "ordinary_variance": "98298/65537",
+      "one_seam_norm": "603684900/4295098369"
+    },
+    {
+      "kind": "finite thermal shifted-seam comparison",
+      "rho": "1/3",
+      "period": 16,
+      "m": 4,
+      "two_seam_norm": "1889856/21523361",
+      "shorter_pair": "2391489/21523361",
+      "ordinary_variance": "38263744/21523361",
+      "one_seam_norm": "40669700198400/463255068736321"
+    },
+    {
+      "kind": "formal cubic rectangle-perimeter expansion",
+      "coefficients_t_power_0_through_3": [
+        0,
+        0,
+        0,
+        48
+      ],
+      "degree_at_most_one_counterterms_annihilated": true
+    }
+  ],
+  "rejected_false_variants": [
+    {
+      "kind": "independence invented for coupled selected links",
+      "actual_TV": "5/12",
+      "false_TV_bound": "5/24"
+    },
+    {
+      "kind": "one finite representation test promoted to Haar convergence",
+      "standard_matrix_average_on_centered_subspace": 0,
+      "sign_mean": "1/2",
+      "total_variation": "1/4"
+    },
+    {
+      "kind": "ordinary variance substituted for reflected norm",
+      "rho": "1/2"
+    },
+    {
+      "kind": "second periodic seam omitted",
+      "rho": "1/2"
+    },
+    {
+      "kind": "ordinary variance substituted for reflected norm",
+      "rho": "1/3"
+    },
+    {
+      "kind": "second periodic seam omitted",
+      "rho": "1/3"
+    }
+  ],
+  "status": "pass",
+  "finished_at_utc": "2026-11-29T03:45:07.279281+00:00"
+}
