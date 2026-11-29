@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "prepared_at_utc": "2026-11-29T02:40:55.016140+00:00",
+  "author": "Kirtus Justus, with ChatGPT research assistance, Director A4",
+  "disposition": "Draft source and mathematical-interface audit; no global mass-gap proof or full external proof certification",
+  "content_validation": {
+    "utf8": true,
+    "json_and_python_syntax": true,
+    "local_links_resolve": true,
+    "prohibited_control_bytes": 0,
+    "unresolved_publication_placeholders": 0,
+    "source_receipts_with_verified_local_bytes": 188,
+    "limitation": "Local formatting/content integrity, not validation of external theorem dependencies"
+  },
+  "files_except_this_manifest": [
+    {
+      "path": "CONSTRUCTIVE.md",
+      "bytes": 12088,
+      "sha256": "1058660f3acc1b03f80bf60316cff074033126602f105c35788b38967e723707"
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 20062,
+      "sha256": "3b6717562e03118ad8d63dce6a71948ab723930b51c4340390294b3303cd01ad"
+    },
+    {
+      "path": "MATHEMATICS.md",
+      "bytes": 14954,
+      "sha256": "033159b682f53f018444db1d00da3d5f1018e4c37b35c61fd0b7c35a09aa2cee"
+    },
+    {
+      "path": "MILLENNIUM.md",
+      "bytes": 14832,
+      "sha256": "8834bf865db42bb00e7413eb2847e088ce4c5f08157aac7d525aa2320da9c466"
+    },
+    {
+      "path": "PHYSICS.md",
+      "bytes": 15651,
+      "sha256": "cbb66d18bfbde700e6d79428e0009c394219e9cd8022e18475956de409fcad77"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10248,
+      "sha256": "a15dbc389946439143a2814c89a139e9359ba82bcb941563ea209b4dbdc9810a"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 11694,
+      "sha256": "37e4e9e42905e78ff301f2cbdf436d7615bda73cded28b4ad6935fa695835652"
+    },
+    {
+      "path": "YANG_MILLS.md",
+      "bytes": 13372,
+      "sha256": "6d0e527a9039f38aab652d7ce5aeba3ccac3c42ac46c75646b55b9e3719b416c"
+    },
+    {
+      "path": "controls/seam.py",
+      "bytes": 4251,
+      "sha256": "d99c42a984711db3dfa8ebe2ec2eb6064afb1ea9e6ec0faacc7fc76a533e2cef"
+    },
+    {
+      "path": "controls/seam_plan.json",
+      "bytes": 1241,
+      "sha256": "349202d4864a715f128a4ad7bc66e45515eebbb8bc52eab8d3de29071a77f302"
+    },
+    {
+      "path": "controls/seam_result.json",
+      "bytes": 1028,
+      "sha256": "0d52ff42bd1d71afa81eafc54ea7c323469c96cff7a99b8d5b1d4258bfd26ddb"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 76641,
+      "sha256": "9d266db19800457de1cbce9e96be758963be6e42e321734a2158054ed9fb98ff"
+    }
+  ],
+  "fresh_execution": {
+    "scope": "Exact non-Wilson three-state seam control; run once after freezing plan",
+    "result": "PASS within the frozen finite-control scope",
+    "plan_sha256": "349202d4864a715f128a4ad7bc66e45515eebbb8bc52eab8d3de29071a77f302",
+    "program_sha256": "d99c42a984711db3dfa8ebe2ec2eb6064afb1ea9e6ec0faacc7fc76a533e2cef",
+    "result_sha256": "0d52ff42bd1d71afa81eafc54ea7c323469c96cff7a99b8d5b1d4258bfd26ddb",
+    "negative_controls": {
+      "discard_return_factor": true,
+      "wrong_mirror_separation": true,
+      "omit_centering": true,
+      "wrong_counterterm_power": true
+    },
+    "wilson_sampling_or_continuum_validation": false
+  },
+  "additional_algebraic_counterexample": {
+    "scope": "Inverse cross-ratio needs a kernel-support hypothesis; positive-transfer spectral criterion remains valid",
+    "transfer": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        10,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "n": 1,
+    "leading_principal_minors": [
+      1,
+      9,
+      8
+    ],
+    "eigenvalues": [
+      "1",
+      "(11+sqrt(89))/2",
+      "(11-sqrt(89))/2"
+    ],
+    "vacuum": "simple and strictly positive, proportional to (1,lambda0-1,1)",
+    "Z_n": 12,
+    "Z_2n": 106,
+    "R_n": "19/53",
+    "forward_mean": "53/72",
+    "inverse_mean": "71/53",
+    "claimed_inverse_without_support_condition": "72/53",
+    "checking": "Root-derived exact algebra, checked by another internal same-family assessor; no program execution"
+  },
+  "internal_review_receipts": [
+    {
+      "record": "constructive/public-draft-and-yang-review.json",
+      "bytes": 8891,
+      "sha256": "0d6991ffbddae2a6ec34a9b1046c62f28e4f9cfae2692b32b889ccb3bf1f385d",
+      "kind": "bounded same-model-family review; exact inspected versions retained in private record"
+    },
+    {
+      "record": "constructive/final-readme-constructive-review.json",
+      "bytes": 5841,
+      "sha256": "d1b147067cb1fa5d4e5aca31667821771236a041bd828ac66d0681a7cf79cba1",
+      "kind": "bounded same-model-family review; exact inspected versions retained in private record"
+    },
+    {
+      "record": "millennium/mathematics-draft-review.json",
+      "bytes": 9370,
+      "sha256": "a8db9102a3a2f1d73b501ffcf938641e0425a763e474175c8093d8e6207760a7",
+      "kind": "bounded same-model-family review; exact inspected versions retained in private record"
+    },
+    {
+      "record": "millennium/millennium-publication-review.json",
+      "bytes": 1375,
+      "sha256": "744aae2b7cfb346df8d0f4a19c5db84b11448f9460602480a869c17479d61ac8",
+      "kind": "bounded same-model-family review; exact inspected versions retained in private record"
+    },
+    {
+      "record": "reviews/coordination-seam-review.json",
+      "bytes": 11854,
+      "sha256": "8fea0569272448e4f58648e5f7687844ffe99b6db249d6035bac32ae0a751754",
+      "kind": "bounded same-model-family review; exact inspected versions retained in private record"
+    },
+    {
+      "record": "reviews/partition-ratio-review.json",
+      "bytes": 11825,
+      "sha256": "a386ed69234c681b1c75ad9cf5d492f7eee2de487cf8a7990d05cfeaeb93fd99",
+      "kind": "bounded same-model-family review; exact inspected versions retained in private record"
+    }
+  ],
+  "incorporated_review_changes": [
+    "Narrowed the Zenodo archive heading to actual endpoint and metadata claims.",
+    "Corrected Weak ETH range to 0<eta<1 and distinguished a runtime upper bound from actual runtime.",
+    "Separated November4 YM/QCD receipt dates from November15 chiral receipt.",
+    "Made boundary measurability, positive spectral measure and strict operator/trace assumptions explicit.",
+    "Added the kernel-support condition and exact three-state counterexample.",
+    "Fixed integration spacing and normalized GitHub math delimiters; added authorship disclosure to physics note."
+  ],
+  "runtime_observation": {
+    "observed_at_utc": "2026-11-29T02:37:48.140502+00:00",
+    "observation_sha256": "e5fadd70843f1bf1cc6f70216cece3e8b41f1c319f71390cd1a919c3633f1248",
+    "status": "LIVE_AT_OBSERVATION",
+    "controller_exec_session_id": 52280,
+    "ready_pcpos_qwen_pairs": 7,
+    "parent_receipts_unchanged": true,
+    "native_guest_qmp_running": true,
+    "serial_pass_fail": [
+      71,
+      0
+    ],
+    "max_node_heartbeat_age_seconds": 7.140502,
+    "all_scoped_checks_passed": true,
+    "continuity": "Fresh read-only observation; prior interruptions preserved."
+  },
+  "limitations": [
+    "No new external Lean build or independent kernel replay.",
+    "Source acquisition is not full proof reading.",
+    "No complete analytic RG construction or full Appendix F paper certification.",
+    "No Wilson pilot arrays opened, no Wilson measurements, no retuning or relabeling.",
+    "The raw full-P1 score estimate and surviving normalized loop contrast remain open.",
+    "The root and internal assessors are one model family; external checking is attributed to its actual authors.",
+    "Remote exact-byte readback is recorded after publication in the completion receipt, outside this prepublication manifest."
+  ]
+}
