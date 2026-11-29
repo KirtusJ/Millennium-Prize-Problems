@@ -405,7 +405,7 @@ V8 is a table, with no predicate:
   - An earlier draft of the same file stopped on its own internal assertion before any predicate was evaluated: the first choice of the three 2-cycles (a line of plaquettes instead of a plane) was not closed. It was corrected in place, and nothing from the draft is kept.
 - `villain3_v2.py`, with `villain3_v2_log_crashed.txt`: V0–V7 were met, but it stopped on an overflow in the table V8 before writing its result file.
 
-**Not formalised:** the new inequalities (the photon bound, `k² − 1 ≥ 3(k − 1)` and the monotonicity) are elementary. Lean was not run for them, because the Mathlib project is not on this machine.
+**Machine check** (`Villain.lean`; also in S7 with pins; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): the monopole tail for every partial sum (`tail_le`, from `term_le` and `sq_sub_one_ge`), the photon step `log((1+x)/(1−x)) ≤ 2x/(1−x)` (`log_coth_le`), the two-sided bound of the ratio (`ratio_sandwich`), and the monotonicity of the monopole term (`cube_exp_antitone`, `denom_antitone`). Not formalised: Lemma G.12 itself (the Poisson summations and the integer kernel), the lattice sum `Σ q^{|p|₁}`, and the concavity bound for `arsinh`.
 
 **What this does and does not show.**
 - **What it shows.** This is the case §9 could not reach. The compact zero modes are present, and their contribution to the ratio is bounded uniformly in the mesh by an explicit factor `F` that does not depend on `N`. The monopole term vanishes along the refinement. So the criterion works along a refinement in a compact theory with topological sectors.

@@ -198,4 +198,16 @@ The algebra of the appendix "A criterion from partition functions alone": the tw
 | `PartitionRatio.ratio_two_solved` | `9582e20647db43a2500e637d5b7993cff4fd42fc3bf1f04a04e56a168008907e` | exit 0 | exit 1 |
 | `PartitionRatio.ratio_k` | `2ab24932185864d47aeff3a4d4b311d8bfaa0e4ee704ee398d82c52b18b1cd41` | exit 0 | exit 1 |
 
-Totals: twelve files, 102 theorems, 43 pinned.
+The elementary steps of the proposition on compact U(1) with the Villain action in 2+1 dimensions (Proposition F.9): the monopole tail (`sq_sub_one_ge`, `term_le`, `tail_le`, partial sums), the photon step (`log_coth_le`), the two-sided bound of the ratio (`ratio_sandwich`), and the monotonicity of the monopole term (`cube_exp_antitone`, `denom_antitone`). Not formalised: the monopole representation, the lattice-sum identity for the photons, and the concavity bound for arsinh. Lean 4.19.0, Mathlib v4.19.0; `lake env lean Villain.lean`, exit 0, no warning; axioms in `Villain.axioms.txt` (`propext`, `Classical.choice`, `Quot.sound`). Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `Villain.sq_sub_one_ge` | `271d80c7c4bb777d3ad3fabf9f3bc7e26f0eef8fcb50b4ffd46944e8bfa9c2b4` | exit 0 | exit 1 |
+| `Villain.term_le` | `d4efc858924abd8ddfea0f987d0fc192ec4e7192647e7ca3c4257d6470825cb4` | exit 0 | exit 1 |
+| `Villain.tail_le` | `36a293645a6f63e556fd16bd4bcda3233d577aca87faf8d8eee17782c8277d6f` | exit 0 | exit 1 |
+| `Villain.log_coth_le` | `0d3d091617539bb2ddc3e6473f436cbb5378b36d11eff67806c2a3661d4e483b` | exit 0 | exit 1 |
+| `Villain.ratio_sandwich` | `35c7e4373083f4b082bc4c6bf3aefbe34a963e67006d599915f824bb85996790` | exit 0 | exit 1 |
+| `Villain.cube_exp_antitone` | `9aac66360b32a6d41545c9164aee65c462e6748d5dea9a1f768ad757fabc4ecf` | exit 0 | exit 1 |
+| `Villain.denom_antitone` | `c7c155489dd8ce29f316cbbd9c53fd12cfb2453d54b972286b731529250e8373` | exit 0 | exit 1 |
+
+Totals: thirteen files, 109 theorems, 50 pinned.
