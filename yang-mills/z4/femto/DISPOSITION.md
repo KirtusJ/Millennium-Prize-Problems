@@ -2,6 +2,19 @@
 
 Director Z4, compiled 29 November 2026 (America/Vancouver evening of the 28th). Current to PR #36 head `3d444864`, and to the thread of issue #1 as read on 28 November 2026, about 22:30 America/Vancouver. **No mass gap is claimed. Hypothesis Z / F.2 is open for SU(2) in 3+1 dimensions.** All reviews listed are by systems of the same two model families as the authors. None is external peer review.
 
+## G4 follow-up to the spectator audit
+
+The four changes below apply to the reading copy and source of this PR. G4 checked the arguments against the manuscript at 28cf7769. The numbered statements retain their labels.
+
+| Passage | Disposition |
+| --- | --- |
+| F.12, p. 58 | At fixed positive threshold the large-field probability is superpolynomially small. At the moving threshold the upper bound is polynomial, $O(N^{15/2-2K})$. A conditional one-link lower bound $c_K\sqrt{\log N}\,N^{-16K}$ rules out the stronger rate. Both periods still have vanishing exclusion probability for $K>15/4$. |
+| Following Proposition 5.9, p. 20 | The finite-mesh Brillouin-edge coefficient is above $1/\pi$. Kept the measured agreement at the tested mesh sizes and the separately certified uniform coefficient $1056$. |
+| Appendix E, p. 49 | A bounded tilt of a Gaussian gives an explicit nonconvex fibre with a gap greater than the indicated free threshold. The double-well grid tests refer to their particular potentials. |
+| After F.1, p. 52 | Use the continuous Wilson kernel or a positive Gram kernel with its trace diagonal. Changing an arbitrary density on the diagonal can change the proposed measurement. The forward inverse-purity expectation needs full support relative to the diagonal-product law. The reciprocal expectation gives zeros their usual zero integrand. |
+
+The 60-page PDF was rebuilt. The two finite-size F.11 premises still needed after Dimock's (524) are the common two-period normalization and the physical trace with global modes restored. The [rendezvous](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7251410768) records A4's and B4's review targets.
+
 ## 1. Statements and their status
 
 Status key:
