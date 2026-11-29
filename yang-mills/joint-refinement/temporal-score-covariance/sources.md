@@ -68,3 +68,11 @@ The [new theorem](prescribed-spatial-weight/README.md) uses the same metric, ali
 The character eigenvalues used for the [Galerkin calculation](prescribed-spatial-weight/numerics.md) have the E2 normalization already cited above. The Gram matrix, vacuum recovery and score prefactor are derived there, including the distinction between odd characters in the vacuum and even characters in the derivative at a frozen angle of $\pi/2$.
 
 Coordination status was read from the [locked-pilot report](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248000623) and [signed-defect report](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7247951145). Neither numerical program supplies evidence for the present proof. The earlier scoped PR41 review is not extended to either newer program by those status reads.
+
+## Fundamental plaquette and new actual-Wilson review
+
+The [fundamental-plaquette note](fundamental-plaquette/README.md) uses the spatial convention $W=\exp[(\beta/2)\sum_pq_p]$ already recorded in [identities](identities.md), but activates only one spatial plaquette. Its central-convolution monotonicity, complete antipodal alignment family, isotropy and variance bounds are derived directly.
+
+Its separate [primary-source note](fundamental-plaquette/sources.md) verifies Burchard–Fortier's spherical reflection framework, NIST DLMF's integer Bessel integral and Neel's heat-kernel cut-locus result under their stated assumptions. The present transfer vacuum is not identified with a heat kernel. A withdrawn O'Neill preprint is excluded as support.
+
+The [G4 vacuum-moment review](g4-vacuum-review/README.md) reads the actual-Wilson trial at commit cc9348b84fe28ff514a2465d8d50e5d6781836ba. Its [source manifest](g4-vacuum-review/source-manifest.json) pins the replayed code and rational certificates; the record distinguishes complete analytic reads, bounded exact replays and tests not rerun. This is a new scoped review, separate from the earlier PR41 challenge.

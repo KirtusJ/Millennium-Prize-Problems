@@ -2,7 +2,7 @@
 
 **Author:** Kirtus Justus. Prepared with ChatGPT research assistance, 28 November 2026. Draft research note, not externally peer reviewed. Part of *From Prephysical Hypotheses to Physical Models*.
 
-The conditional covariance in the directional refinement criterion can be reduced to the covariance of a **transfer-weighted gauge-orbit mean**. This removes noise that cannot couple to invariant predictions. It does not itself give an order-$\beta$ bound. Two finite-dimensional examples make the missing assumptions concrete.
+The conditional covariance in the directional refinement criterion can be reduced to the covariance of a **transfer-weighted gauge-orbit mean**. This removes noise that cannot couple to invariant predictions. It does not itself give an order-$\beta$ bound. Three finite-dimensional examples make the missing assumptions concrete.
 
 The first specifies a positive analytic tail on four SU(2) links. Its unit-horizontal effective score variance is asymptotic to $(2-\sqrt{2+\sqrt2})\beta^2$. An exact positive reversible transfer realizes that tail, but its constructed spatial half-weight has logarithmic curvature of order $\beta^2$.
 
@@ -19,6 +19,8 @@ The same bracket holds for the raw score covariance and the vacuum logarithmic H
 
 The prescribed action is a double-trace plaquette interaction with an extra center-flip symmetry. It differs from the fundamental Wilson action. The results rule out inferring an order-$\beta$ unweighted score or vacuum-curvature bound from positivity, gauge invariance, locality, the actual Perron vacuum and the spatial $8\beta$ curvature estimate alone. They do not resolve the Wilson fibre-weighted estimate, an average against actual Poisson fields, a continuum construction or the Yang–Mills mass gap.
 
+A further [fundamental single-plaquette test](fundamental-plaquette/README.md) uses $W_\beta=e^{(\beta/2)q}$, with sharp spatial curvature bound $2\beta$. At antipodal frozen holonomy, its actual vacuum has raw-score and logarithmic-Hessian coefficients between $(5-\sqrt5)/6\approx0.4606553371$ and $2/3$ in the lower/upper-limit sense. The strengthened lower coefficient is credited to [G4's coordination check](https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7248507924). The **entire effective score is zero** at that same background. Thus the raw and observed targets can separate completely even without the double-trace interaction's extra center-flip symmetry. This single active plaquette is still distinct from the full isotropic cubic Wilson model.
+
 A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/92520136ae4734c89e4ea5a1bfeb030bea1b863a/yang-mills/joint-refinement/gauge-score-calibration/README.md) was deposited while this draft was being completed. It establishes the same orbit reduction and gives a one-holonomy conjugation-rotor countermodel. This contribution supplies a simple four-edge cycle with the full vertex gauge group, its critical window, the quantitative spatial-curvature distinction, and an averaged prediction-class sufficient condition. The overlap is acknowledged; no priority claim is made. The later prescribed-action theorem is documented separately and is not attributed to that earlier parallel note. A [scoped review of PR41](companion-review.md) accompanies this deposit.
 
 ## Contents
@@ -31,6 +33,8 @@ A parallel [calibration note in PR41](https://github.com/KirtusJ/Millennium-Priz
 | [prescribed-spatial-weight/README.md](prescribed-spatial-weight/README.md) | Prescribed local $W$, sharp $8\beta$ spatial curvature, true-vacuum quadratic score and vacuum-curvature bounds, and larger-graph embedding |
 | [prescribed-spatial-weight/alternative-proof.md](prescribed-spatial-weight/alternative-proof.md) | A separate eigenfunction-equation proof with an explicit probability bound |
 | [prescribed-spatial-weight/numerics.md](prescribed-spatial-weight/numerics.md), [review](prescribed-spatial-weight/review.md) | Actual-transfer Galerkin diagnostics, exact arithmetic controls and same-family proof review |
+| [fundamental-plaquette/README.md](fundamental-plaquette/README.md), [review](fundamental-plaquette/review.md) | Fundamental single-plaquette raw-score and vacuum-curvature obstruction at antipodal holonomy; exact vanishing of the orbit-observed score; primary-source and numerical checks |
+| [g4-vacuum-review/README.md](g4-vacuum-review/README.md) | Scoped review of G4's actual-Wilson trial at a pinned head; exact cap/budget replay, raw-current charge and finite-cutoff physical consequence |
 | [sources.md](sources.md) | Pinned program interfaces and primary literature, with assumptions and limits |
 | [companion-review.md](companion-review.md) | Scoped analytic challenge and executable replay of the parallel PR41 calibration |
 | [review.md](review.md) | Same-session review, corrections, reproducibility controls, and unresolved Wilson obligations |
@@ -202,6 +206,32 @@ Thus the same bracket holds for the positive vacuum logarithmic curvature. An or
 A single active plaquette embeds the example into any nondegenerate periodic cubic graph; the true vacuum factorizes, the spatial curvature constant stays eight, and conditioning on the full invariant sigma-algebra preserves both coefficient bounds. That embedded action is local but not translation invariant. It has a double-trace term and a one-edge center-flip symmetry absent from the fundamental Wilson interaction on that plaquette.
 
 The [finite spectral diagnostics](prescribed-spatial-weight/numerics.md), with the tail recovered from the prescribed transfer's Galerkin eigenvector, give $H_{\rm eff}/\beta^2\simeq0.4926871$ at beta 64 and $0.5094108$ at beta 128. They are compatible with the analytic bracket; they neither establish its asymptotic statement nor identify an exact limiting coefficient. Numerical residuals and resolution agreement are recorded with their limitations.
+
+### 3.2. Fundamental single plaquette: the raw and observed scores separate
+
+Prescribe the fundamental half-weight $W_\beta=e^{(\beta/2)q}$ and its actual Perron vacuum. At $x_i=u(\pi/4)$, the frozen holonomy is $-1$. The circulation $v_i=x_i e_3/2$ is unit and horizontal, and
+
+$$
+L\le\liminf_{\beta\to\infty}\beta^{-2}H_{\rm raw}(v,v)
+\le\limsup_{\beta\to\infty}\beta^{-2}H_{\rm raw}(v,v)
+\le\frac23,
+\qquad L=\frac{5-\sqrt5}{6}\approx0.460655337083368384.
+$$
+
+Here $L=\tfrac43\sin^2(\pi/5)$. The sharp spatial bound is $\|\operatorname{Hess}\log W_\beta\|\le2\beta$, and
+
+$$
+\operatorname{Hess}\log\Omega_\beta(v,v)
+=H_{\rm raw}(v,v)+(2-D_\beta)\beta,\qquad |D_\beta|\le1.
+$$
+
+The same coefficient bracket therefore holds for the vacuum logarithmic Hessian. A reflection-pairing argument proves monotonicity of the true vacuum in $q$. The identity $W\Omega=W^2Z/\lambda$ and monotonicity of central convolution then compare the actual tail with the explicit $W^2$ baseline. Its phase is maximized at displacement $4\pi/5$, giving the strengthened coefficient supplied by G4 and rederived here. The older $W$-baseline coefficient remains a weaker algebraic control in the note and numerical record. At fixed target class, the antipodal temporal maximum has a sphere of common-axis configurations. Stabilizer isotropy and uniform concentration of the squared transported sum give the raw lower bound.
+
+The full stabilizer also forces each orbit-conditional link mean to be radial. Hence **$H_{\rm eff}(x)=0$ exactly**, for every finite beta. This is an explicit distinction between the raw current's cost and the invariant prediction tensor.
+
+At the singular configuration every smooth invariant gradient vanishes, so the chosen nonzero unit direction is not the value of such a gradient field there. Strict pointwise violations extend by continuity to nearby regular backgrounds, where the direction is the normalized gradient of the loop trace. This still gives no lower bound against a specified Poisson field or after a vacuum average.
+
+The [complete note](fundamental-plaquette/README.md) includes the larger-graph single-active-plaquette embedding and its limits. The [spectral diagnostics](fundamental-plaquette/numerics.md) recover the actual approximate vacuum using all character indices; the [primary-source check](fundamental-plaquette/sources.md) distinguishes spherical reflection and heat-kernel cut-locus results from this separate transfer theorem. The action is fundamental, but its geometry and inactive exterior interactions do not represent the full isotropic cubic Wilson system.
 
 ## 4. The remaining Wilson estimate
 

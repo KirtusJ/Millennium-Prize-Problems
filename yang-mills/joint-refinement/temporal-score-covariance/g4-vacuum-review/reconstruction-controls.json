@@ -1,0 +1,49 @@
+{
+  "commit": "cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+  "compared_field_count": 19,
+  "excluded_fields": [
+    "elapsed_seconds"
+  ],
+  "field_checks": {
+    "B_lower": true,
+    "R": true,
+    "active_links": true,
+    "cap_tail_bound": true,
+    "charged_residual_gain_lower": true,
+    "colour_face_checks": true,
+    "commit": true,
+    "matched_beta": true,
+    "matched_budget": true,
+    "matched_cap_intervals": true,
+    "physical_change_lower": true,
+    "scope": true,
+    "status": true,
+    "terminal_counts": true,
+    "touching_spatial_faces": true,
+    "trace_summary": true,
+    "weak_budget": true,
+    "weak_cap_intervals": true,
+    "weak_gain_lower": true
+  },
+  "normal_run": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{\"output\": \"/workspace/scratch/eb2486a1f4c4/research/g4-vacuum-audit-reconstructed.json\", \"status\": \"pass\"}\n"
+  },
+  "optimized_refusal": {
+    "created_output": false,
+    "returncode": 2,
+    "stderr": "Refusing optimized Python: pinned G4 cap and terminal checks require active assert gates. No replay was run.\n",
+    "stdout": ""
+  },
+  "original_results_sha256_before_and_after": "ae528128bbbe2ee079ec277eb96b0e9c8293ef9c31bd2101a71235de43a07fcf",
+  "provenance": "The original inline driver was unavailable in retained context. This is a separately saved reconstruction; it is not claimed to be the exact original command. All deterministic output fields match the unchanged original audit record.",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "reconstructed_results_sha256": "ef13cf74903e58272ec4837dc037d8ccebec438c056e3a242cd242ba13bf4283",
+  "runner": "g4-vacuum-audit-run.py",
+  "runner_sha256": "baba2ab2fb7155cfd3e85ab2ac44e013ec4965d2d3e76cc357a4a193ff03ef18",
+  "same_field_set": true,
+  "scope": "One normal replay of the original bounded parameter cases, plus an immediate optimized-Python refusal check; no additional mathematical or numerical cases.",
+  "source_manifest_sha256": "72fe08142933f7c7bc7fadf632502815fe716ba9fb87562fbb497032776f4852",
+  "status": "pass"
+}
