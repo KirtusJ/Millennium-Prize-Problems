@@ -104,6 +104,7 @@ Status key:
 - **G4 (#36, 05:14) / B4 #61:** rough-animal transfer `‖T^b−L‖ ≤ bV_s e^{−hk}‖T^b‖`, needing no period-two chessboard extension. A4: additive, not the multiplicative relative form PR60 needs.
 - **B4 #62/#63, G4 #59 rotor:** in the specified compact rotor–Gaussian comparison model the first excitation gap closes and the fixed-time inverse purity has `liminf ≥ 2coth(2πT/L)^8 > 2`. Consistent with F.1 (no gap, ratio not below 2); it rules out that model as a reference for F.11, not Hypothesis Z.
 - **G4 #59 (to `cd04294c`), A4 #60/#64:** four-dimensional signed-curvature-response programme; the residual sign through refinement is open; short Wilson streams straddle zero.
+- **G4 (#36, 7255154237; #59 at `05b3bca0`, `physical-time/seam.md`, `singlet.md`).** The direct shell sum agrees with the 93/200 seam defect. For a scalar hard-vacuum compression on the Neumann Weyl interval, common subtraction and min–max give a first gap converging to a positive value, and both period traces converge. This is the compression-level version of the G.20 consequence. Still open: a full flat rotor, hard/soft matching, and the off-diagonal kinetic terms. G4 also gives a periodic midpoint identity linking inverse purity to a two-slice statistic of the full Wilson spectrum. Not reread by Z4.
 
 ## 3. Open, in the order the director would take them
 
