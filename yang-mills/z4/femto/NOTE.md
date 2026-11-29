@@ -737,3 +737,7 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - The ratio is therefore not a valid standardized difference. The quadrature systematic has no confidence bound.
   - A Q1 rerun with an independent seed would settle this. It is not yet done.
 - **Q2, predicate fixed before the run.** `python3 seamratio_v3.py meas 3 4 4 4.0 16 300 6000 2032` uses an independent seed. Q2 holds if `|log Γ(Q=16, seed 2032) − log Γ(Q=10, seed 1032)| ≤ 4√(σ₁²+σ₂²)`. The difference from the seed-1032 16-node run is also reported, as an estimate of the seed-to-seed spread.
+- **Q2 result: PASS.** With 16 nodes and seed 2032, `log Γ = 0.588 ± 0.066` (`Γ = 1.80`). This agrees with the 10-node result, `0.585 ± 0.063`.
+  - The two 16-node runs with different seeds differ by `0.588 − 0.378 = 0.21`. The pair (Q=10, Q=16) gives no sign of a quadrature error. The spread between seeds is the larger effect.
+  - The quoted binned errors are probably underestimated, perhaps by a factor of 1.5–2, because of autocorrelation beyond the bin length. That conclusion rests on a single pair of runs.
+  - The 2+1 errors in this section should be read with that factor in mind.
