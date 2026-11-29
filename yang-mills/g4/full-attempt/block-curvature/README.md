@@ -1,5 +1,13 @@
 # A negative Wilson curvature direction that leaves the coarse links fixed
 
+## What survives in the physical vacuum
+
+Integrating the time neighbors leaves many horizontal directions of negative log-density curvature on a typical spatial slice. Nevertheless physical time suppresses fluctuations supported by deleting one link, in operator norm at fixed positive time. Up to five links can be deleted together for all finite-energy vectors in any one momentum sector. A growing set of links with no shared plaquette can be deleted for time-evolved inputs with a uniform $L^p$ bound for some $p>2$. These results use the interacting gauge-invariant vacuum and the specified bare refinement slope. They leave the propagation of collective normalized fluctuations open. [Vacuum curvature](vacuum-slice.md) · [One-link comparison](temporal-innovation.md) · [Finite-energy and momentum estimates](finite-energy.md) · [Growing sets and bounded Wilson observables](growing-links.md) · [Verification scope](vacuum-verification.json)
+
+The [temporal-gauge estimate](temporal-gauge.md) gives the sharper growing-set range $k=o(\beta)$ and proves a volume-uniform $O(1/\beta)$ bound on average spatial action in every normalized finite-energy state.
+
+## The bare spacetime action
+
 On a four-dimensional $SU(2)$ Wilson torus there are typical refinements on which the bare action has many spatially separated negative second variations, each supported on eight crossing links and preserving one gauge-covariant blocking exactly. The fraction of small eigenvalues of the compressed ambient Hessian nevertheless goes to zero. The two statements concern **fine configurations sampled from the Wilson law**, including rare local defects. They leave open the Hessian at a constrained minimizer, the Hessian of the integrated effective action, and the positive-energy spectrum of physical time translation.
 
 ## Gauge-covariant observation and tangent space

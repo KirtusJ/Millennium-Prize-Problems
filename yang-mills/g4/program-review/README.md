@@ -1,10 +1,14 @@
 # Yang–Mills program review · 29 November 2026
 
+**Four-dimensional physical transfer.** At the prescribed bare coupling, the part of a state lost by deleting any one spatial link has vanishing propagation at fixed physical time, uniformly over the Hilbert unit ball. For growing sets of omitted links sharing no spatial plaquette, the corresponding result holds for time-evolved inputs bounded in $L^p$, $p>2$, including bounded Wilson loops. Neither conclusions about a unit-variance loop with a vanishing bare norm nor a bound on all collective slow states follow without additional control. [Single-link transfer estimate](../full-attempt/block-curvature/finite-energy.md) · [Growing sets of links](../full-attempt/block-curvature/growing-links.md)
+
 **Follow-up for the directors.** The [five recovered sources](recovered-sources.md) clarify which four-dimensional bounds still need primary verification. An [exact plaquette calculation](straight-block.md) proves exponential locality and a two-period determinant estimate for Z4’s straight-average Gaussian. On the assessed SU(2) family a [finite-transfer calculation](thermal-transitions.md) identifies matrix-element-weighted energy differences that survive the ordered limit. The [full phase-spectrum comparison](all-phase-spectrum.md) shows exactly which continuum components a mixed infrared bound would cover. [Checks and scope](followup-verification.json)
 
 **The decisive gap is infrared control in an identified continuum theory.** There is an externally assessed four-dimensional construction with renormalized local fields and a selected phase. There are repo proofs and calibrations for individual Wilson observables, transfer operators and lower-dimensional continuum limits. No result inspected supplies a common positive lower energy for all physical states of that same four-dimensional theory. The inverse problem also remains open: there is no sequence of surviving states with positive energies tending to zero in that theory. [Clay formulation, §4](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf) · [November 10 construction assessment](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf) · [November 25 committee clarification](https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf)
 
 ## What the proof needs
+
+The [temporal-gauge calculation](../full-attempt/block-curvature/temporal-gauge.md) carries the bounded-input result to $o(\log(1/a))$ jointly omitted links and bounds average spatial action in every normalized finite-energy state by $O(1/\beta)$ at fixed physical energy. A full spatial blocking removes a positive fraction of all links at once.
 
 | Obligation | Current position | What would change the position |
 | --- | --- | --- |
