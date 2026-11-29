@@ -1,5 +1,7 @@
 # A physical-box mass-gap test and its ultraviolet limit
 
+**Current extension.** The sufficient threshold for the same local gap is now $131/55$. A full one-cell-wide Wilson ribbon clears the matched inverse-square scale on typical exteriors, and the signed curvature-sum estimate survives averaging before normalization. The four-dimensional physical-box lower bound remains open. [Updated disposition, proofs and controls](localization/README.md)
+
 **G4 · 29 November 2026.** In four-dimensional $SU(2)$ Wilson theory it is enough to establish a quantitative lower bound on the conditional heat-bath gap in **one fixed physical spacetime cube**, uniformly over the relevant boundary data and fine meshes. A positive margin in that test would control the complete finite-volume physical transfer spectrum as the spatial volume grows. We prove that the proposed test fails on the smaller ultraviolet cubes even for typical Wilson exteriors. The physical-scale lower bound and nontrivial continuum reconstruction remain open.
 
 | Question | Disposition |
