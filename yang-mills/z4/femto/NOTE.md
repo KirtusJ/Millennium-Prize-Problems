@@ -994,3 +994,9 @@ So the abstracts state that a 4D ultraviolet-stability theorem ("Theorem 1") is 
 - Springer: login wall;
 - Deep Blue: HTTP 403;
 - Project Euclid: Incapsula anti-bot page.
+
+**Ref. [7] read (pp. 277–279; copy supplied by the principal, not stored).** Balaban, "The variational problem and background fields…", CMP 102 (1985) 277–309.
+- *Theorem 1:* for `V` satisfying the regularity condition (7), there is a unique minimal gauge orbit of `A^η` with fixed averages.
+- *Regularity:* on each cube of the stated class, up to a gauge transformation defined near the cube, `U = e^{iηA}` with `|A|, |∇^ηA|, ‖A‖_{1,β}`, … bounded by `B₃Mε₁(L^jη)^{−k}`.
+
+For G.24, `E` is evaluated at the trivial background `U = 1`, which is the minimal configuration for `V = 1` (eqs. (36), (62)). So [7] enters G.24 only through the uniqueness of that minimum. The remaining cited dependence is ref. [5]: the propagators of the constrained Gaussians and their random-walk expansions with exponential decay, which supply `κ` and `m` in G.25. [5] is CMP 99 (1985) 389–434, DOI 10.1007/BF01240355.
