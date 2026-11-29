@@ -1,6 +1,6 @@
 {
   "base": "137bc0f20c0860b6eb8dc7cacc5c1b10e5528d3e",
-  "Z4": "aa0a3a81d55bc3b160f5624ae88fc71d51b1d966",
+  "Z4": "967b6ad629f89b7b3f50cdcd686bc3b805c7bbf2",
   "A4": "1af8c10378dc024626e0dae6d8cfd2578dfae5cd",
   "B4": "88018800ea96a8f71798b54e2a13da58d96382c1",
   "method": {
@@ -205,6 +205,24 @@
       "verified_head": "437997be997394a7e45cda26d326fcd137ed66d364f39e5d4ce5e933e0989143",
       "reply_sha256": "70d666dec969ef2181cc78de3d14d8751d7cf36bf3ee0abe40a644c3d2a4a83d",
       "response": "The semigroup-defect inequality is correct at one mesh, provided \\(U\\) is the positive self-adjoint contraction normalized by the fine-vacuum transfer eigenvalue, \\(J\\) is isometric for the actual fine-vacuum marginal, and the stated score form bound holds on the Hilbert space used in the compression. The estimate controls the contribution through \\(P\\). It gives no small bound on the full defect, even for coarse states with persistence arbitrarily close to one.\n\n**Proof and normalization.** For integer \\(k\\ge1\\), isometry gives \\(J^*J=I\\), and self-adjointness gives\n\\[\nX=D_{2k}-D_k^2=(QU^kJ)^*(QU^kJ).\n\\]\nSince \\(P\\preceq Q\\) are orthogonal projections, \\(X-Y=(PU^kJ)^*(PU^kJ)\\). For \\(0\\le x\\le1\\),\n\\[\n2k x^{2k}(1-x)\\le (1-x)\\sum_{j=0}^{2k-1} x^j=1-x^{2k}.\n\\]\nApplying the spectral calculus to the sandwiched score bound gives \\(X-Y\\preceq \\frac{K}{2k}(I-D_{2k})\\). The last displayed inequality in the source follows from \\(X\\succeq0\\). Transfer positivity supplies the lower spectral bound. The upper bound \\(U\\preceq I\\) needs the contraction normalization, and the identity term in \\(I-D_{2k}\\) uses the isometry.\n\n**Concrete failure mode for the full defect.** Take an abstract normalized transfer with orthonormal eigenvectors \\(\\Omega,e,f,g\\) and eigenvalues \\(1,a,0,0\\), respectively, where \\(0<a<1\\). Include the coarse space as the span of \\(\\Omega\\) and \\(v=\\sqrt{1-t}\\,e+\\sqrt t\\,f\\), with \\(0<t<1\\). Let \\(P\\) project onto \\(g\\). Then \\(P\\preceq Q\\), \\(P\\preceq I-U\\), and \\(X=Y\\). On the vacuum-orthogonal coarse state \\(v\\), the persistence is \\((1-t)a^{2k}\\) and\n\\[\n\\frac{\\langle v,Xv\\rangle}{\\langle v,(I-D_{2k})v\\rangle}\n=\\frac{t(1-t)a^{2k}}{1-(1-t)a^{2k}}.\n\\]\nAlong a family with \\(k\\to\\infty\\), \\(t\\to0\\), and \\(1-a^{2k}=o(t)\\), the persistence tends to one and the ratio also tends to one, even though \\(K/(2k)=1/(2k)\\to0\\). This is an operator example showing what the stated hypotheses permit. The source itself leaves the Wilson remainder open.\n\n**Order of limits and physical sector.** The proof takes no limit. At fixed mesh and finite \\(K\\), the coefficient tends to zero as the integer lag grows. In a joint mesh and lag limit, suppression from this estimate requires \\(K_{\\rm mesh}/k_{\\rm mesh}\\to0\\). For example, with temporal spacing \\(a_{\\rm mesh}\\) and a fixed positive physical lag \\(k_{\\rm mesh}a_{\\rm mesh}\\to\\tau\\), that requires \\(a_{\\rm mesh}K_{\\rm mesh}\\to0\\). The supplied text establishes no such scaling.\n\nThe computed operator acts on the coarse observation space with the **fine-vacuum marginal**, through its inclusion in the fine transfer Hilbert space. Calling this a physical Wilson compression requires \\(U\\) and \\(J\\) to be realized in the physical Wilson Hilbert space and the score projection and form bound to hold there. If \\(J\\) maps coarse constants to the fine vacuum, the estimate also restricts to the vacuum-orthogonal coarse subspace. The supplied excerpt does not establish that the cited score spaces are realized in that sector or give an identification with a separately defined coarse Yang–Mills transfer. The algebraic claim is proved under its operator hypotheses. The Wilson-sector identification and any continuum inference remain unverified from the supplied text."
+    },
+    "thermal-feature-final": {
+      "candidate_sha256": "b64ba4c20d979f23779d05f278d1618fde151f4e8ff02d533fa03bcb8e493f11",
+      "source": "thermal-feature.md",
+      "parent": "832886f876c73b2405d6dc6e1a74bf6c9e85e6f00fb10a9ea953fc29a0a1327c",
+      "child": "e9e8044e4eefaaa18e69b6be8ff49d4f0dbde77e57af7255e379d8c68bccdd1e",
+      "verified_head": "289f1b2bedeed1217a4fcdf5dd3629936ad20a64e9e0b21df5d200566d459518",
+      "reply_sha256": "d63e9e99e9e14752fa0c78e98a4ccd07fcb65c8ad7764f8e76ca03dda61c3df4",
+      "response": "The bounded Wilson statistic has the claimed overlap under uniform integrability at fixed physical volume and time. The two-point example refutes the inference from bounded inverse purity alone in the class of positive reversible Markov transfers. The trace comparison also works, provided the score-space control behind \\(K\\) is stated and verified.\n\n### Normalization and overlap\n\nWith the true slice vacuum \\(\\nu\\), the vacuum-normalized physical transfer satisfies \\(U1=1\\). Self-adjointness and the semigroup identity give \\(h_s(x)=J_{2s}(x,x)\\) in the Gram representation. Since \\(J_s(x,\\cdot)\\) has integral one, \\(h_s(x)\\ge 1\\). The normalized features \\(J_s(x,\\cdot)/\\sqrt{h_s(x)}\\) have unit norm, so \\(|B_s(x,y)|\\le 1\\), and their Gram operator is \\(B_s=M U^{2s}M\\).\n\nWriting \\(Q=I-\\Pi_1\\), feature centering gives the operator \\(QB_sQ\\). Its stationary lag expectation is \\(\\operatorname{Tr}[(U^l-\\Pi_1)B_s]\\), and a vector orthogonal to the vacuum retains its original quadratic weight. The bound of one applies to the uncentered kernel. The centered two-slice reading has an absolute bound of four.\n\nThe overlap constant follows from the stated tail estimate. If \\(\\epsilon\\le 1/(4\\sqrt R)\\), the mass of \\(v\\) on \\(\\{h_s>R\\}\\) is at most \\(1/8+2\\epsilon^2\\le1/4\\). Hence\n\\[\n\\|U^sMv\\|\\ge \\frac{3}{4\\sqrt R}-\\epsilon\n\\ge \\frac{1}{2\\sqrt R},\n\\qquad\n\\langle v,B_sv\\rangle\\ge\\frac1{4R}.\n\\]\nThus the source’s \\(1/(16R)\\) bound holds. For a Ritz vector this controls its quadratic weight. An individual lag contribution \\(x^l\\langle v,B_sv\\rangle\\) requires an exact eigenvector, or a separate estimate that transfers the weight to a spectral band.\n\n### Concrete failure and order of limits\n\nTake \\(s(a)=\\lfloor t/a\\rfloor\\) for a fixed \\(t>0\\), let \\(x(a)=e^{-a^2}\\), and let the rare-state probability \\(u(a)\\) tend to zero. Then \\(x(a)^{s(a)}\\to1\\), the inverse purity tends to two, and the diagonal mean tends to two. Yet every kernel bounded by one has excited-state weight at most \\(4u(a)(1-u(a))\\to0\\). On the rare state,\n\\[\nu(a)h_{s(a)}(A)=u(a)+x(a)^{2s(a)}(1-u(a))\\longrightarrow 1.\n\\]\nThat mass escapes every fixed diagonal threshold. Bounded means therefore fail to give the uniform integrability the overlap proof needs, even along refinement at a fixed positive physical time.\n\nThe Wilson implication remains conditional on a cutoff-independent tail threshold at the chosen physical box and time. A fixed-box threshold can depend on the box size, so the argument supplies no volume-uniform overlap or local continuum observable. The two-point model establishes the failure of the trace-only inference at its stated level of generality. Whether Wilson vacuum measures exhibit this concentration remains unresolved by the supplied evidence.\n\n### Trace comparison and physical sector\n\nThe trace comparison needs an explicit projector hypothesis. One sufficient form is\n\\[\n\\langle e,Pe\\rangle\\le K(1-x)\n\\quad\\text{for each normalized transfer eigenvector }Ue=xe.\n\\]\nThis follows from \\(P\\le K(I-U)\\) if that is the intended score-space estimate. It implies \\(P1=0\\), which is what preserves the vacuum eigenvalue. Inserting the bound in the eigenbasis proves the first trace inequality. The exact second-loss identity then proves the second one. Without a score-space bound of this kind the displayed inequalities do not follow from a thermal trace bound. For example, a projector onto the vacuum produces a first trace loss of one even for \\(U=\\Pi_1\\), where the proposed upper bound is zero.\n\nWith that hypothesis and \\(Z_m\\le A\\), the quoted quotient error is valid. Along refinement at fixed \\(ak>0\\), it vanishes if \\(K/m\\to0\\). A uniform margin below two is necessary for the proposed gap test. In the full physical trace, an excited eigenvalue \\(x\\) gives \\(Z_k^2/Z_{2k}\\ge Z_k\\ge 1+x^k\\), so a mode with \\(x^k\\to1\\) rules out such a margin.\n\nAll these formulas compute the intended sector when \\(U\\), \\(\\nu\\), and the traces belong to the same gauge-invariant physical Hilbert space. A link-space implementation must represent the physical projection with the correct vacuum measure. Likewise, the compressed trace must come from a score-space projection within that physical space. The supplied argument proves the conditional identities in that sector. It supplies neither the Wilson diagonal tail estimate nor the uniform thermal and score-space bounds needed to turn them into a gap conclusion."
+    },
+    "thermal-calibration-final": {
+      "candidate_sha256": "6711a33cb08828ac74d6b4d9ce78e223f5cbf21fbb5646bda17a51b85bc2ab2a",
+      "source": "thermal-calibration.md",
+      "parent": "8ce389e17a175fc18808663fa3911b989d58732bb6c03e4013cdce2b8dd9c581",
+      "child": "fda8f5252fc669a848a6d6df3b8b3f18d33ab8b549679708cd51ec223892fa6b",
+      "verified_head": "1154a2b8185cf80c2ed7e1667cb5195fe41cfb37070606b220ee67c99f4c07d4",
+      "reply_sha256": "7b273655e71fae9da4236a6c883961b04b75653785d93af604e6b9369d41cb31",
+      "response": "**SUPPORTED_IN_SCOPE** for the free transverse Maxwell oscillator theory with harmonic modes removed, at fixed physical spatial side \\(L\\) and fixed positive physical half-period \\(t=as\\). The slice-law normalization and entropy estimate are correct in that scope. **UNRESOLVED** for the analogous Wilson bound.\n\n### Normalization\n\nWith the vacuum eigenvalue of \\(U\\) normalized to one, let \\(K_{2s}^{\\mathrm{phys}}(q,q)\\) be the diagonal transfer kernel relative to the original slice measure \\(dq\\), and let \\(\\psi_0\\) be the normalized vacuum wavefunction. The two slice laws have densities \\(K_{2s}^{\\mathrm{phys}}(q,q)/Z_{2s}\\) and \\(|\\psi_0(q)|^2\\) relative to \\(dq\\). Thus their density ratio is \\(h_s/Z_{2s}\\), where \\(h_s=K_{2s}^{\\mathrm{phys}}(q,q)/|\\psi_0(q)|^2\\) on the vacuum support. The vacuum term in the spectral diagonal gives \\(h_s\\ge 1\\) in this representation.\n\nFor a single vacuum-whitened real coordinate, multiplying the stated Mehler diagonal by the standard normal density changes the exponent to\n\\[\n-\\frac{x^2}{2}+\\frac{r x^2}{1+r}\n=-\\frac{1-r}{2(1+r)}x^2.\n\\]\nThe resulting integral is \\((1-r^2)^{-1/2}\\sqrt{(1+r)/(1-r)}=(1-r)^{-1}\\). Dividing by this trace gives the centered Gaussian with variance \\(b=(1+r)/(1-r)\\), and its forward relative entropy is \\((b-1-\\log b)/2\\).\n\nThe absolute-continuity criterion also follows with the stated trace ceiling. In one direction, \\(\\nu(h_s>R)\\le A/R\\) lets uniform absolute continuity control \\(\\int_{\\{h_s>R\\}}h_s\\,d\\nu\\). In the other direction, for any slice event \\(E\\), \\(Z_{2s}\\ge1\\) gives\n\\[\n\\sigma_{2s}(E)\\le R\\nu(E)+\\int_{\\{h_s>R\\}}h_s\\,d\\nu.\n\\]\nThe forward entropy tail estimate therefore suffices for uniform integrability of the unnormalized diagonal.\n\n### Refinement and order of limits\n\nAt fixed \\(t/L>0\\), the claimed dispersion bound gives \\(r_n\\le \\rho=e^{-ct/L}<1\\) for every retained mode. On \\(0\\le r\\le\\rho\\),\n\\[\n-\\log(1-r)\\le\\frac{r}{1-\\rho},\n\\qquad\n\\frac{b-1-\\log b}{2}\\le\\frac{r}{1-\\rho}.\n\\]\nThe second inequality uses \\(b\\ge1\\). Both sums are bounded by a constant times \\(\\sum_{j\\ge1}(1+j)^2e^{-c(t/L)j}\\), uniformly in the mesh. The real-coordinate counting is correct. A conjugate pair supplies two real coordinates per transverse polarization, equivalent to one per Fourier label when summed over both labels.\n\nHolding \\(s\\) fixed during refinement gives a concrete failure mode. For a fixed lowest nonzero momentum, the lattice transfer frequency is of order \\(a/L\\), so \\(as\\to0\\), \\(r\\to1\\), and \\(b\\to\\infty\\). The one-mode trace and forward entropy both diverge. More directly, the slice events \\(\\{|x|>b^{1/4}\\}\\) have vacuum probability tending to zero and periodic-slice probability tending to one. Uniform absolute continuity itself fails in that order of limits.\n\n### Physical sector\n\nThe product computes the trace and slice law of the retained **transverse real oscillators**. Its derivation removes longitudinal gauge coordinates and omits the harmonic sector by hypothesis. If a periodic Maxwell formulation includes compact holonomies or global flux sectors, their contributions require a separate calculation before drawing a conclusion about that formulation’s full trace or slice law. The scope of “whole free theory” here is the specified oscillator sector. The Wilson claim would require control of its own physical periodic-slice law relative to its own vacuum marginal."
     }
   },
   "lean": {
@@ -390,6 +408,61 @@
           "uniform_mode": 0.9937694906233947
         }
       ]
+    },
+    "thermal_check": {
+      "rare": [
+        {
+          "rare_mass": 0.1,
+          "weight": 0.1686227947819068,
+          "inverse_purity": 1.9944751381215469,
+          "thermal_rare_mass": 0.4580110497237569,
+          "forward_entropy": 0.4220967704324888
+        },
+        {
+          "rare_mass": 0.002,
+          "weight": 0.003991285888984361,
+          "inverse_purity": 1.999997995996,
+          "thermal_rare_mass": 0.499003004001996,
+          "forward_entropy": 2.4089659145752047
+        },
+        {
+          "rare_mass": 1e-05,
+          "weight": 1.9999798735101588e-05,
+          "inverse_purity": 1.999999999949999,
+          "thermal_rare_mass": 0.4999950000750005,
+          "forward_entropy": 5.063262988286317
+        },
+        {
+          "rare_mass": 1e-07,
+          "weight": 1.999999799873509e-07,
+          "inverse_purity": 1.999999999999995,
+          "thermal_rare_mass": 0.4999999500000075,
+          "forward_entropy": 7.365899889014566
+        }
+      ],
+      "trace_loss_error": 6.661338147750939e-16,
+      "maxwell": [
+        {
+          "n": 8,
+          "log_trace": 1.6519760319199954,
+          "forward_entropy": 0.03922067239209295
+        },
+        {
+          "n": 16,
+          "log_trace": 1.1015110875972602,
+          "forward_entropy": 0.02955893031002156
+        },
+        {
+          "n": 32,
+          "log_trace": 1.0113818946735147,
+          "forward_entropy": 0.027498629664884693
+        },
+        {
+          "n": 64,
+          "log_trace": 0.9912487879519465,
+          "forward_entropy": 0.027001442598554037
+        }
+      ]
     }
   },
   "artifact_sha256": {
@@ -404,10 +477,13 @@
     "maxwell_check.py": "bcfed6dfe77e3b9f8fdf7595b60b80087fa03bdc6f9018f04356ab1a9626c276",
     "multiplicity.md": "033842e49b87fd4914e309df86005afc22d04f1fcc12de479feb69aa2cb47030",
     "mutations.json": "129aeb9597cb17a5f6946a4c34025726d48f6a53e854666acc6a4cea5acd81b3",
-    "README.md": "93d2e2d130d35bf52faf02c194058c42605b6ca907c39daf10055b78d181aec3",
+    "README.md": "8ec01b0e3fdc778945bbcfded9198902e6fde0a7045eddb99d194dff16707c5e",
     "scalar.md": "58072cfa044cfaa4b829a0c0e9627bafec6236c02143950f5ab5560c64672674",
     "scores.md": "f0f639dc4134be96d6a619d2e6f5e3f07a079e35e5612e0d93430e94bd70ec8f",
     "semigroup.md": "2ee440d1bd5a0d77db4292ec1cd55c67b97d1ce7d3491999354abb32b340b40d",
+    "thermal-calibration.md": "6711a33cb08828ac74d6b4d9ce78e223f5cbf21fbb5646bda17a51b85bc2ab2a",
+    "thermal-feature.md": "b64ba4c20d979f23779d05f278d1618fde151f4e8ff02d533fa03bcb8e493f11",
+    "thermal_check.py": "c556c348d5375723bc67a7cde7148a14978ee233864470581c0fd5a886e9a0bb",
     "transport.md": "16552010c1a65e826d92782f7fdb70088481e43f3238fb859df166007bcc91f2",
     "transport_check.py": "782218515e61b7d24dd0528738e197e31bb6df0ca8fd72acdc2ac5fdde95578a"
   }
