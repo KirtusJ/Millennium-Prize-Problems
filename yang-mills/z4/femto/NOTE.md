@@ -755,3 +755,4 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - The value is consistent with the `L=4, n=8` reading (`−0.13 ± 0.09`).
   - At `t = 2L` both meshes are consistent with `Γ = 1`, which is the behaviour Hypothesis Z asks for at this `t`. The caveats stand: two meshes, small lattices, and uncalibrated errors.
   - Command: `python3 seamratio_combine.py 6.0 10 seamratio_v4_meas_d3L6n12b6Q10s3048nodes*_result.txt`.
+- **T1 (thermalization), fixed before the run.** The command is `seamratio_v4.py meas 3 4 4 4.0 10 1500 12000 4032 <nodes>`, with 1500 discarded sweeps instead of 300, split over three processes. T1 holds if `|log Γ(T1) − 0.585| ≤ 4√(σ_T1² + 0.063²)`. Distances to the two 16-node values, 0.378 and 0.588, are also reported.
