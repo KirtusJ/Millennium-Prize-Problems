@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-29",
+  "reviewer": "/root/threshold_audit",
+  "director": "Director B4",
+  "validation_class": "Internal same-model-family analytic review; not independent external validation",
+  "disposition": "No required correction identified within the exact reviewed scopes",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "assigned_repository_commit": "4d310e9510e69ea1bbb0676902f0d50a93093fd6",
+  "reports": [
+    "threshold-and-rotor-audit.md",
+    "rotor-gap-manuscript-audit.md"
+  ],
+  "repository_files_completely_read": [
+    {
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/global.md",
+      "acquisition": "GitHub connector fetch_file at exact commit",
+      "git_blob_sha1": "13338f3090cc2ce938558c26deb56681136ade7f",
+      "sha256": "bf44591df4473d7614e31e649e543c581dfb78b80c5074f86e0dad57c7385022",
+      "bytes": 9080,
+      "local_snapshot": "threshold-sources/global.md"
+    },
+    {
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/rotor.md",
+      "acquisition": "GitHub connector fetch_file at exact commit",
+      "git_blob_sha1": "e755e6f0913fe1f99714e9b20fab86524e236fd6",
+      "sha256": "94f5d7ba0470bd0d2a6b246d3c00f047525d44fad1a9b469930b09946835c33d",
+      "bytes": 4862,
+      "local_snapshot": "threshold-sources/rotor.md"
+    }
+  ],
+  "additional_local_manuscript_completely_read": {
+    "path": "/workspace/scratch/eb2486a1f4c4/millennium-b4/yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/rotor-spectrum/rotor-gap.md",
+    "status": "Local working manuscript, not assumed committed",
+    "acquisition": "Single byte read; hash and decoded text emitted from those bytes",
+    "sha256": "5c8d7be23807045587e0fa4a1863186f4cf494c905f9aa4d9b7ce622a5a242e6",
+    "bytes": 19685,
+    "local_snapshot": "threshold-sources/rotor-gap-audited.md",
+    "root_file_modified": false
+  },
+  "primary_references_inspected": [
+    {
+      "title": "Simple Explicit Formulas for Gaussian Path Integrals with Time-Dependent Frequencies",
+      "authors": [
+        "H. Kleinert",
+        "A. Chervyakov"
+      ],
+      "version": "arXiv:quant-ph/9803016v2",
+      "url": "https://arxiv.org/html/quant-ph/9803016v2",
+      "scope": "Abstract, Sections I-II and VII; additional Section IV search context returned. Not a complete-paper proof audit.",
+      "use": "Periodic time-dependent oscillator determinant context; exact positive-loss formula independently derived.",
+      "retrieval_refs": [
+        "turn435783314view0",
+        "turn725597094view2",
+        "turn981546676view1",
+        "turn981546676view2"
+      ]
+    },
+    {
+      "title": "A Feynman-Kac Formula for Unbounded Semigroups",
+      "authors": [
+        "Barry Simon"
+      ],
+      "version": "arXiv:math-ph/9907022v1",
+      "url": "https://arxiv.org/pdf/math-ph/9907022v1",
+      "scope": "PDF extraction of 5 pages returned; Theorem 1.1 and equations (1.1)-(1.3) inspected for applicability.",
+      "use": "Brownian-bridge representation for a continuous bounded-below potential at fixed cutoff.",
+      "retrieval_refs": [
+        "turn725597094view0"
+      ]
+    },
+    {
+      "title": "Modulation spaces, Wiener amalgam spaces, and Brownian motions",
+      "authors": [
+        "Arpad Benyi",
+        "Tadahiro Oh"
+      ],
+      "version": "arXiv:1007.1957v2",
+      "url": "https://arxiv.org/pdf/1007.1957v2",
+      "scope": "Abstract and returned excerpts in Section 2.1, Theorem 2.1 and its proof; not the entire 35-page paper.",
+      "use": "Corroboration of critical local Sobolev exclusion; the almost-sure Brownian proof was independently recomputed.",
+      "retrieval_refs": [
+        "turn981546676view0",
+        "turn248665497view0",
+        "turn248665497view1",
+        "turn248665497view2"
+      ]
+    }
+  ],
+  "reference_access_limitations": [
+    {
+      "title": "Continuous integral kernels for unbounded Schrodinger semigroups and their spectral projections",
+      "authors": [
+        "Kurt Broderix",
+        "Hajo Leschke",
+        "Peter Muller"
+      ],
+      "doi": "10.1016/j.jfa.2004.01.009",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022123604000758",
+      "outcome": "Direct opening returned 403; primary publisher search metadata and abstract identified the citation. No full-paper read claimed.",
+      "retrieval_refs": [
+        "turn435783314view1",
+        "turn996443894search0"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/1007.1957v2",
+      "outcome": "HTML fetch DisabledError; PDF was used."
+    },
+    {
+      "url": "https://www.mathematik.uni-muenchen.de/~mueller/pub.php",
+      "outcome": "Timeout; not relied on."
+    }
+  ],
+  "negative_read_scope": [
+    "No old control source",
+    "No production arrays",
+    "No scientific executables",
+    "No G4 rotor-rates.md",
+    "No B4 gaussian-metric-and-trials.md companion",
+    "No prior B4 Gaussian-vacuum source file",
+    "No issue #61 content"
+  ],
+  "permitted_local_operations_performed": [
+    "Read the exact assigned mathematical source text",
+    "Write internal report artifacts and byte-exact source snapshots",
+    "Compute SHA-256 and Git blob SHA-1 fingerprints",
+    "Inspect whether AGENTS.md was present; none found in the then-current scratch tree"
+  ],
+  "public_writes": false,
+  "numerical_or_scientific_runs": false,
+  "exclusions_preserved": [
+    "No local nonabelian Gauss-law identification",
+    "No physical Wilson or Yang-Mills construction",
+    "No exact inverse-purity limit",
+    "No uniform excitation-count theorem",
+    "No external independence claim"
+  ]
+}
