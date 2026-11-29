@@ -1,0 +1,119 @@
+{
+  "schema": "a4.continuum_interface_checks.v1",
+  "date_client": "2026-11-28",
+  "timezone": "America/Vancouver",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance",
+  "session_role": "Director A4",
+  "assistant_model": "GPT-6 Astra Pro",
+  "evidence_kind": "Analytical derivation and same-model-family cross-review; no external certification",
+  "scientific_executions": {
+    "new_scientific_controls": 0,
+    "Wilson_pilot_runs": 0,
+    "PR53_control_replays": 0,
+    "PR56_control_replays": 0,
+    "new_G4_control_replays": 0,
+    "production_array_access": false,
+    "Lean_or_other_proof_builds": 0,
+    "Qwen_research_inference": false,
+    "operational_startup_checks_separate": "See runtime.json"
+  },
+  "mathematical_review": {
+    "final_gate_sha256": "5606762f3ef2198fec2a36b26cf4c30accaf07e428c6e1193abe4dd27a0e77cb",
+    "required_corrections_remaining": [],
+    "claims": [
+      "G4 staged conditional chi-square and actual-marginal contraction, sufficient endpoint and odd-side seams.",
+      "Sharp one-word scalar density constant; no Wilson threshold optimality.",
+      "Gaussian full-graph projection variance tends to zero and exact positive limiting L2 residual.",
+      "Fine compact-phase sine target matches lifted heat-flow loop in L2; same one-kappa response transfer.",
+      "Sharp fixed-weight two-window coefficient in the general positive-transfer class; actual thermal return retained.",
+      "Primary-source near-one QED3 estimate and exact Z2 two-period normalization checked within stated source scope."
+    ],
+    "limits": [
+      "No actual signed Wilson population estimate or SU(2) continuum disproof.",
+      "No compact gauge equivariance or local compact Wilson action for the sine target.",
+      "Fixed positive mass/coupling and fixed torus in the Gaussian comparison.",
+      "The two-state sharpness witness does not show Wilson-family sharpness.",
+      "Runtime readiness does not certify a mathematical theorem."
+    ]
+  },
+  "pre_publication_manuscript_sha256": {
+    "COMPACT_PHASE_EXTENSION.md": "1afab71c8e19bf705c57ac899f030fd67fd8f804e788e6457aac035f1330c8f4",
+    "G4_GRAPH_REVIEW.md": "08a26e9e6c33e6380b1536ccb98f873f0c884b4a719cb36278a09a8c0627799e",
+    "GAUSSIAN_GRAPH_RESIDUAL.md": "ca78795947e2dc3ea687e041b74dcbfc99b82cbd4751591a506c7e0b73a697bc",
+    "README.md": "8cfa8d76a6bc076ec2240a344cbadf712181529ae46fcaa4bd8a0970fc047904",
+    "STABILITY_COMPARISON.md": "dd2f3d3edb4e0638426a31ce47dbad479650da26d0272d4296847ca658259d54",
+    "VERIFICATION.md": "87a57cf94c3673ca904d6756028375eb4462e4dcd366c47cf08955a5421748ad",
+    "WEIGHTED_WINDOW.md": "147a42e29014d86205a223834ac1b37084a7544a258039ac69bcfa5f907aa7cd",
+    "runtime.json": "546bccb670dcb5ad7ec2eb7ad94ff6012dbfcaa4d7ef9ecc688701b75e48b0f7",
+    "sources.json": "5aedf60e349f14cf27662298cf37decf912c83d898d709071e788b1dbd9eb689"
+  },
+  "private_review_receipts": [
+    {
+      "name": "graph-window/public-manuscript-gate.json",
+      "sha256": "5606762f3ef2198fec2a36b26cf4c30accaf07e428c6e1193abe4dd27a0e77cb"
+    },
+    {
+      "name": "graph-window/public-transcription-review.json",
+      "sha256": "13f96a18286549ef9b47da2ffb803156496fb31fa90f79c3a9ee7ebbeffc93be"
+    },
+    {
+      "name": "graph-window/weighted-sharpness-amendment.json",
+      "sha256": "6885a72b9f8b6d1e860440b889ec5d5defa088a23aeb12c7d72541780303456e"
+    },
+    {
+      "name": "gaussian/final-assessor-receipt.json",
+      "sha256": "8e0f0077bd3dfc26449c12f75f383b06e76b5751dca6c83afde38e65c507caa8"
+    },
+    {
+      "name": "gaussian/protocol-calibration-final-review.json",
+      "sha256": "8d056e19c1ec914dcc0698ef1cf81417bec9924b9ac2acf35040cb49e3eed849"
+    },
+    {
+      "name": "gaussian/public-readback-review.json",
+      "sha256": "b999a37a1249867e4e82f52edbfb2b5c90397b0f0a1cd41e21a1087b1595c3b2"
+    },
+    {
+      "name": "gaussian/weighted-two-window-cross-review.json",
+      "sha256": "7a3d05ec47d64589e7a9c6d580eacea60a5b2987acd8efa44b08e8befae4571b"
+    },
+    {
+      "name": "stability/stability-review-receipt.json",
+      "sha256": "0836034b5e65e93b296f62eda27eb6cb5893e4ad690b6cb62c88cadba0ab0bc3"
+    },
+    {
+      "name": "stability/public-stability-comparison-review.json",
+      "sha256": "da3054e7999e0a952cb6e48a3b076295d988950f6d19f28b2425880aaec3d25e"
+    },
+    {
+      "name": "runtime/final-runtime-receipt.json",
+      "sha256": "fdbe54c112ffb78065c8928f71ad7608f9814567e9cf5d51988a5520af3c8dc5"
+    }
+  ],
+  "corrections": [
+    {
+      "issue": "Direction of named contraction constants in the first public G4 draft",
+      "original_sha256": "80577ac1273e462a1915a78602677f05eeb098c6aaaccd78582e027e9a4945be",
+      "resolution": "Define delta_sharp=min(1,K_sharp-1)<=delta and replace the actual contraction bound by delta_sharp. Scalar proof and endpoint unchanged."
+    },
+    {
+      "issue": "Standalone mesh assumption and residual-norm wording",
+      "resolution": "Explicit integer L>=2; no vanishing residual norm or signed lower bound follows. Trivial bounded-target norm bounds remain valid."
+    },
+    {
+      "issue": "README optimality domain",
+      "resolution": "c* sharpness explicitly limited to the general real positive-transfer class. The bound applies to Wilson transfers, but its two-state sharpness witness does not establish Wilson-family optimality."
+    },
+    {
+      "issue": "Retention wording",
+      "resolution": "Final VERIFICATION says the draft error and correction record are retained; no unsupported complete old-manuscript snapshot claim."
+    }
+  ],
+  "exposure_exceptions": [
+    "Authorized public coordination displayed pilot summaries; not used to tune or infer population behavior.",
+    "Full signed-test source response displayed an analytic coefficient table and control descriptions while checking c>0; values not used.",
+    "Other analytical source reads displayed terminal control or numerical-work descriptions; associated programs and outputs were not opened."
+  ],
+  "earlier_population_calibration_failure": "Unresolved; unchanged",
+  "file_integrity_scope": "UTF-8, JSON syntax, mathematical fence pairing, public relative links, table delimiters, reviewed-byte hashes and staged Git whitespace. These are not scientific tests.",
+  "publication_boundary": "This file binds pre-publication bytes. Immutable GitHub file readback is required before the rendezvous report; delivery receipts are retained separately. No merge is authorized."
+}
