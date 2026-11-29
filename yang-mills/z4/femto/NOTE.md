@@ -1094,3 +1094,8 @@ So the 4Y-M ascent (B*) ⇒ gap on all large tori ⇒ Theorem F is checked, exce
 - *The attempt.* `z ≤ Γ` gives `D_s(t) ≤ Γ_s(t) − 1 = R`, and F.1 gives `r₁^t ≤ ρ(R) = (1 − √(1 − R²))/R`. Hence `D_s(T₀) ≤ R ρ(R)^{T₀/t − 1}`. That is below `γV(s) ≥ y₀/221184` once `T₀/t ≥ 1 + log(R/2.26·10⁻⁷)/log(1/ρ(R))`, which is about 13 for `R = 1/2`.
 - *Why it fails.* (B*) concerns spatial tori with sides in `[2T₀, 48T₀)`, i.e. much longer than `t`. For such tori `z_s(t)` grows like `exp(cV(s)/t³)` (Stefan–Boltzmann), so `Γ_s(t) < 2` is false for any real theory. The hypothesis of the attempted lemma is vacuous.
 - *Conclusion.* The single-box criterion F.1–F.2, which needs `t` comparable to the box, and the one-scale window bound (B*), which needs `T₀` much shorter than the boxes, control different regimes. No implication is claimed.
+
+**Interface (i) settled at the statement level.** OpenAI-YM-20261028 at `3456e5e`, `PublicWilson.lean`: `Site (l) := Axis → ZMod l`. All four axes have the **same** period `period p * denominator N`, so the lattices are symmetric hypercubic tori, and the moments are normalised Wilson expectations (`finiteMoment`, `smear`).
+- The formal statement covers neither the asymmetric tori `L³ × t`, `L³ × 2t` of Hypothesis Z, nor ratios of partition functions.
+- So the claimed continuum (W) does not, as stated, provide the box spectrum to which G.23–G.26 or F.1–F.2 refer.
+- The 4Y-M Theorem F uses (W) only for the reconstruction and the identification of phases (their Theorem E). Its lattice part, (B*) together with the ascent, concerns arbitrary tori of the lattice theory, which is consistent with this.
