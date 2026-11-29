@@ -180,3 +180,43 @@ Not formalised: the spectral facts themselves, and the measure theory of Lemma G
   - the gap certified from the two partition functions is 0.3476 at every mesh from `N_s = 16` on, against the true 0.375.
 
   Controls (Bessel ratios against 30-digit arithmetic; hand values of the continuum sums) are met. This is two-dimensional, where the theory is exactly solvable and the gap is trivial. It shows that the criterion is uniform along a refinement when the physics is. It says nothing about four dimensions.
+
+## 7. The conditional theorem: a uniform gap in a box from the structure of the partition function
+
+**Lemma G.6 (a chain with a bounded kernel).** Let `K` be a self-adjoint integral operator on `L²(S, q)`, `q` a probability measure, with a positive kernel of projective diameter `Δ < ∞`. Let `μ₀` be its largest eigenvalue, `a_i = |μ_i|/μ₀` and `S_n = Σ_{i≥1} a_iⁿ`. Then, with `τ = tanh(Δ/4)`:
+
+- `a_1 ≤ τ`;
+- `S_2 ≤ (e^Δ − 1)(1 − e^{−Δ})`;
+- `S_n ≤ τ^{n−2} S_2` for `n ≥ 2`.
+
+*Proof.* Let `φ₀ > 0` be the top eigenfunction and `ν = φ₀² q`. In the representation on `L²(ν)` the operator `K/μ₀` has the kernel `h = k/(μ₀ φ₀(x) φ₀(y))`, which is the density of the stationary two-step law with respect to `ν ⊗ ν`, and has the same `Δ`.
+- The first claim is Corollary G.2.
+- For the second: `1 + S_2` is the squared Hilbert–Schmidt norm `∫∫ h² dν dν`, and `∫∫ h = 1`, so `S_2 = ∫∫ (h − 1)²`. A variable with values in `[e^{−Δ}, e^{Δ}]` (proof of G.2) and mean 1 has variance at most `(e^Δ − 1)(1 − e^{−Δ})`.
+- The third is `a_iⁿ ≤ a_1^{n−2} a_i²`. ∎
+
+**Hypothesis BZ (structure of the torus partition function; open, and a statement about a renormalisation-group construction).** There are a compact space `S` with a probability measure `q`, a coarse time step `u`, and numbers `Δ < ∞`, `ω < 1`, such that for every mesh of the refinement and every even number `n ≥ n₀` of coarse steps,
+
+`Z_mesh(box × n u) = e^{n c_mesh} · Tr(K_meshⁿ) · (1 + ω_mesh(n))`, with `|ω_mesh(n)| ≤ ω`,
+
+where:
+- `c_mesh` is any number. It carries the divergent vacuum energy and cancels in the ratio;
+- `K_mesh` is a self-adjoint integral operator on `L²(S, q)` with a positive kernel of projective diameter at most `Δ`;
+- `ω_mesh(n)` collects what is not of this form: the terms that wind around the time circle, and the error of replacing an effective interaction of all ranges in time by a chain with one-step memory.
+
+**Theorem G.7 (conditional).** Under Hypothesis BZ let `s_n = τ^{n−2}(e^Δ − 1)(1 − e^{−Δ})` with `τ = tanh(Δ/4)`. For every mesh and every even `n ≥ n₀`,
+
+`R_mesh(n) ≤ (1 + s_n)² (1 + ω)²/(1 − ω) − 1`.
+
+If the right side is below 1 for some `n`, then the transfer operator of the box has a gap, in units of the coarse step `u`, of at least `(1/n') log[(1 + √(1 − R²))/R]`, uniformly in the mesh, where `n'` is the number of **fine** steps in `n u` divided by the number in `u` (that is, the gap per coarse step is this with `n' = n`).
+
+*Proof.* `Z(n)²/Z(2n) = [Tr Kⁿ]²/Tr K^{2n} · (1 + ω(n))²/(1 + ω(2n))`. The first factor is `(1 + S_n^K)²/(1 + S_{2n}^K) ≤ (1 + s_n)²` by Lemma G.6. Then Proposition G.5 for the fine transfer operator, whose torus partition functions are the `Z`. ∎
+
+**What is proved and what is not.**
+- Proved here: Lemma G.1, Corollaries G.2 and G.3, Proposition G.4, Proposition G.5, Lemma G.6, and the implication of Theorem G.7. The algebra of G.1 and G.5 is machine-checked.
+- **Not proved: Hypothesis BZ.** It is a statement about the output of a renormalisation group for the partition function on tori of different time periods at a fixed small box. I have not derived it from any published or stipulated construction. In particular:
+  - an effective interaction with exponential tails in time is not a one-step chain, and the error `ω` of that replacement has to be bounded by a separate (standard, but not written here) argument, or the lemma has to be extended to interactions of all ranges;
+  - a uniform projective diameter needs lower as well as upper bounds on the effective density, including where the coarse field is large. Renormalisation-group proofs give upper bounds there. The averaged form (reading 1 of §6) would need less, but I have no statement of that kind to offer;
+  - the box must be small in the sense of §1.
+- So the theorem moves the open problem. It does not solve it. What it changes: the missing statement is about partition functions on tori, with no observables, no vacuum and no fine-detail estimate.
+
+**Test** (`chain_v2.py`, `chain_v2_result.txt`, rerun byte-identical): the three bounds of Lemma G.6 and the bound on `R_n` hold in 3,000 random finite chains. The largest ratios of left side to right side are 0.99996 for `a_1 ≤ τ` and 1.000000 for `S_n ≤ τ^{n−2}S_2`. `chain.py` (kept, K1 FAILED) used an absolute tolerance without a basis: its failures were rank-one instances with both sides zero.
