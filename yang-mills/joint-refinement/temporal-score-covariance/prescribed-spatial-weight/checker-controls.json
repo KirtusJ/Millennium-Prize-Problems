@@ -1,0 +1,49 @@
+{
+  "arithmetic": "stdlib Fraction; no floating-point calculations",
+  "assert_statement_count": 0,
+  "checker_sha256": "a447f5277f87f972a5763886c27d5e1fdeff0155c6bba1a7b8596e9c6a4c49fa",
+  "checks": 202,
+  "commands": [
+    "python check.py",
+    "python -O check.py",
+    "python <temporary-sign-mutant>",
+    "python -O <temporary-sign-mutant>"
+  ],
+  "cross_term_mutant": {
+    "mutant_sha256": "4cd1156db4dec7a7ad47b64219d28fcc5569f52decddb20049a33f6cf3d5e226",
+    "mutation": "Reverse only the -4*c*(h dot sum cross(a_i,a_j)) term in the transported q^2 second-derivative formula.",
+    "original_source_unchanged": true,
+    "rejected_in_both_modes": true,
+    "runs": [
+      {
+        "exit_code": 1,
+        "failure": "RuntimeError: n=3, fixture=0: jet and transported q^2 second derivatives agree",
+        "mode": "normal"
+      },
+      {
+        "exit_code": 1,
+        "failure": "RuntimeError: n=3, fixture=0: jet and transported q^2 second derivatives agree",
+        "mode": "optimized"
+      }
+    ],
+    "temporary_mutant_removed": true
+  },
+  "normal_and_optimized_identical": true,
+  "positive_runs": [
+    {
+      "exit_code": 0,
+      "mode": "normal",
+      "stdout_sha256": "fe9aa575dfbdd92415af8957ab75e083067ff8fe2fe6c4bfb13b86b17a390a27"
+    },
+    {
+      "exit_code": 0,
+      "mode": "optimized",
+      "stdout_sha256": "fe9aa575dfbdd92415af8957ab75e083067ff8fe2fe6c4bfb13b86b17a390a27"
+    }
+  ],
+  "python": "3.12.14",
+  "results_sha256": "fe9aa575dfbdd92415af8957ab75e083067ff8fe2fe6c4bfb13b86b17a390a27",
+  "schema": "prescribed-cycle-checker-controls-v1",
+  "scope": "Bounded regression controls for exact finite fixtures and algebraic enclosures. These are not a formal universal proof, an eigenfunction/vacuum computation, numerical sampling, or a Wilson mass-gap result.",
+  "status": "pass"
+}

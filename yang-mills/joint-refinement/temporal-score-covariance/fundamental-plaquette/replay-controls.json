@@ -1,0 +1,18 @@
+{
+  "exact_checker_byte_identical": true,
+  "exact_checker_normal_and_optimized_identical": true,
+  "exact_checker_output_sha256": "3fe5d8ebccfa10b6075653bb67554970ffe625492b4aaabdd8669ecfbb3e3684",
+  "exact_checker_replay_provenance": "Fresh delegated checker-owner replay and separate supervisor replay in the same runtime after adding the G4 sharpening; both outputs equal the deposited result byte for byte. No spectral rerun for the sharpening.",
+  "exact_checker_sha256": "188446703af38d1c177932f6b34fc329906d02c9e20ef90a11f682f51d93acac",
+  "exact_checks": 295,
+  "scope": "Same-runtime and ChatGPT model-family replay; exact component refreshed after the G4 sharpening, spectral component retains the prior root replay. Not external replication or rigorous numerical error certification.",
+  "spectral_comparison_exclusions": [
+    "elapsed_seconds at any depth",
+    "provenance"
+  ],
+  "spectral_record_sha256": "5c5bc1bf444b808a038e9fdad01aedeccac4245bd7e6959c27ee93ed3105344c",
+  "spectral_replay_elapsed_seconds": 15.648706,
+  "spectral_replay_sha256": "ad92e5a01dbb47d44d050c22da81c7fbc445515caa3863b6c886d9b13f55192f",
+  "spectral_scientific_fields_equal": true,
+  "spectral_source_sha256": "d48d11b4961b7fad08f80a5a00f2cabd8a4b9a829ed71352f6e27e7b09931196"
+}

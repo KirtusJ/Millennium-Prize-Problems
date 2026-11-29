@@ -1,0 +1,158 @@
+{
+  "schema": "b4-gaussian-current-evidence-v1",
+  "author": "Kirtus Justus with ChatGPT research assistance",
+  "role": "Director B4",
+  "date_local": "2026-11-28",
+  "timezone": "America/Vancouver",
+  "date_utc": "2026-11-29",
+  "parent_commit": "f287b0837fc5806e07fc35ce8271ff68de5ffb3a",
+  "coordination_issue": 1,
+  "checkin_comment": 7249743658,
+  "sources": [
+    {
+      "commit": "f287b0837fc5806e07fc35ce8271ff68de5ffb3a",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gauge-conditioned-current/construction.md",
+      "sha256": "0be351e08bfc4b22b79ffbd2bb5604ab95924b630f6a3f770b8de03a6a2427b1",
+      "git_blob": "732388c7ab1adc8aa5e26cfdc45ab55735387761",
+      "bytes": 12541
+    },
+    {
+      "commit": "f287b0837fc5806e07fc35ce8271ff68de5ffb3a",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/gauge-conditioned-current/optimization.md",
+      "sha256": "7d5ed8e266dd5ae6d21d61852d292129f9c76969df665bae54c972eda6ddaa8e",
+      "git_blob": "d4dfb06f727652c76340c7c89366cc90f5697c9c",
+      "bytes": 13902
+    },
+    {
+      "commit": "045b1826186265a06a9b121f2eef0947175ca1c2",
+      "path": "yang-mills/joint-refinement/gaussian-orbit-observation/README.md",
+      "sha256": "546277aeda95295be6e3377c6ff7b4189fb60af5476411fc54be93cf518a5795",
+      "git_blob": "d90f4edef0ccd000257bc57d242097fcffc9e9df",
+      "bytes": 27661
+    },
+    {
+      "commit": "045b1826186265a06a9b121f2eef0947175ca1c2",
+      "path": "yang-mills/papers/spectral-criteria/supplement/S11-free-theory/maxwell.py",
+      "sha256": "795372adec3489329e8f211a200b29b6a4b9c44ad781d28e8a586304a304bb02",
+      "git_blob": "29b5471bb7ab0460f98eee1e11a493f3a20a4bc5",
+      "bytes": 4655
+    }
+  ],
+  "internal_reports": [
+    {
+      "name": "gaussian-current-spectrum-derivation.md",
+      "phase": "derivation",
+      "sha256": "0b68c6d2253a3074b1a53b9e0ee3a2d851117b27dca05ed08189721fb75e57c5",
+      "bytes": 24456
+    },
+    {
+      "name": "gaussian-current-spectrum-controls.md",
+      "phase": "derivation",
+      "sha256": "65709825903262f506376b463cc10c08f512387a7720beab2c6e13fdc6bf3927",
+      "bytes": 13202
+    },
+    {
+      "name": "gaussian-current-clock-sources.md",
+      "phase": "derivation",
+      "sha256": "b3074f21c3c4854e1b38dec0871e2a4ec5f8cf29abc739e26a2105f0bedf7d98",
+      "bytes": 21190
+    },
+    {
+      "name": "gaussian-current-spectrum-integration-review.md",
+      "phase": "integration",
+      "sha256": "0357ab40ba050572458ef21a506ba73f88bdda9fbf2ef535d4ce66b384099042",
+      "bytes": 12179
+    },
+    {
+      "name": "gaussian-current-controls-integration-review.md",
+      "phase": "integration",
+      "sha256": "b6cf22692bc9a6e37e4de5298576170119bdaba27e4c09e2ca4393a6dcd2411d",
+      "bytes": 5201
+    },
+    {
+      "name": "gaussian-current-clock-integration-review.md",
+      "phase": "integration",
+      "sha256": "8a1c37da392e38db997fdcfab10715cd002e2f9515c1aeaf2ee1934178580d82",
+      "bytes": 7080
+    }
+  ],
+  "primary_normalization_sources": [
+    "https://dlmf.nist.gov/18.3#T1",
+    "https://dlmf.nist.gov/18.12.E16",
+    "https://dlmf.nist.gov/18.9.E27",
+    "https://dlmf.nist.gov/18.9.E28",
+    "https://dlmf.nist.gov/18.18.E28",
+    "https://dlmf.nist.gov/18.18.i"
+  ],
+  "post_review_changes": [
+    "Explicit full-scalar domain before restriction of the Hermite multiplier.",
+    "Explicit unprojected scalar transfer on vector components.",
+    "Displayed nonzero range intersection and CF=F in the retained-space iff.",
+    "Separated dimensionless gap of I-S_t from Hamiltonian gap.",
+    "Fixed-positive-physical-lag qualifier for large volume.",
+    "Distinct dimensionless lattice momentum kappa and physical momentum p.",
+    "Corrected checker coverage and distinguished the analytically reviewed mixed-frequency fixture."
+  ],
+  "validation": {
+    "exact_rational_checks": {
+      "failed": 0,
+      "passed": 31,
+      "total": 31
+    },
+    "execution_count": 1,
+    "integration_replay": false,
+    "script_bytes_match_recorded_execution": true,
+    "python_ast_parsed": true,
+    "source_hashes_matched": 4,
+    "internal_reports_archived": 6,
+    "display_math_blocks_balanced": true,
+    "nonprinting_control_characters_in_public_markdown": 0,
+    "monte_carlo": false,
+    "s11_replay": false,
+    "formal_proof_replay": false,
+    "local_links_checked": 17
+  },
+  "scope": [
+    "Finite Gaussian oscillator semigroup and complete simultaneous global SO(3) invariant space.",
+    "S11 is originally one-color noncompact U(1); global triplets and singlet restriction are stipulated additional calibration.",
+    "Full source norm equality does not imply every-source operator equality.",
+    "Conditioned quartic value is in a strict analytic interval, not numerically evaluated.",
+    "No exchange of regularization and refinement suprema.",
+    "No local-SU(2) or interacting-Wilson identification.",
+    "No infinite-volume mass gap or external peer-review claim."
+  ],
+  "public_files": {
+    "README.md": {
+      "sha256": "89ee738e37d9159e5e0789a9c83e7cabcb68a6679e5c280f990467a3d2aedc76",
+      "bytes": 7272
+    },
+    "controls.md": {
+      "sha256": "9a5e8e40e30721581da977babddd63b0ae3f571e1502835c2c21762ed05b3ddc",
+      "bytes": 7192
+    },
+    "controls.py": {
+      "sha256": "c62b42c3617ac2ca92b032c2cf820ce9eb642e5b4710b6fe59982024e2cf6053",
+      "bytes": 4547
+    },
+    "controls.results.json": {
+      "sha256": "5756f742b39b8b21dbc62fb077682eb94417e4fcbbcbdd6d4ce09e713aa428a5",
+      "bytes": 5182
+    },
+    "internal-reviews.json": {
+      "sha256": "6ea258674903b48cbb4213378b1f3d10869f926fd2fc180774a49a663946da6c",
+      "bytes": 88775
+    },
+    "physical-clock.md": {
+      "sha256": "3b47d17a69e17e361794bc00db9520da82058d7b17695666c3997a701111fae0",
+      "bytes": 9120
+    },
+    "review.md": {
+      "sha256": "579aee06249dd5301e66107678dcacd99ddd40364db84738dbd54819288f5319",
+      "bytes": 8746
+    },
+    "spectrum.md": {
+      "sha256": "328c85e4ddc779ffba868fb49dae84b895a4bbd74103c989439c12bc130c88d0",
+      "bytes": 14654
+    }
+  }
+}

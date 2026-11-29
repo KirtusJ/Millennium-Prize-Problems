@@ -1,0 +1,223 @@
+{
+  "schema": "gauge-conditioned-current-review-v1",
+  "author": "Kirtus Justus; prepared with ChatGPT research assistance",
+  "operational_role": "Director B4",
+  "date_local": "2026-11-28",
+  "timezone": "America/Vancouver",
+  "date_utc": "2026-11-29",
+  "parent_commit": "df2a84990cbfdfe8e107c116848dc8a64aa64e84",
+  "disposition": "Finite-cutoff construction and variational implications passed the scoped internal challenges; uniform full-P1 isotropic source estimate remains open.",
+  "public_files": {
+    "gauge-conditioned-current/README.md": {
+      "sha256": "e13da977e74c6a1eff13c078d1abc3a69d9058ca8ebd3d4d97918e1567cd2b3e",
+      "bytes": 10276
+    },
+    "gauge-conditioned-current/construction.md": {
+      "sha256": "0be351e08bfc4b22b79ffbd2bb5604ab95924b630f6a3f770b8de03a6a2427b1",
+      "bytes": 12541
+    },
+    "gauge-conditioned-current/optimization.md": {
+      "sha256": "7d5ed8e266dd5ae6d21d61852d292129f9c76969df665bae54c972eda6ddaa8e",
+      "bytes": 13902
+    },
+    "gauge-conditioned-current/optimized-current-controls.md": {
+      "sha256": "82fe6578cbbf2dc00edf8c7c0b608f1517b7f5d86c06a1c77a85950c0d31d463",
+      "bytes": 17993
+    },
+    "gauge-conditioned-current/optimized_current_controls.py": {
+      "sha256": "300c6938e29c97eb3863f547aac24dddc0645be0737ffc51e70beced10512852",
+      "bytes": 8904
+    },
+    "gauge-conditioned-current/optimized_current_controls.results.json": {
+      "sha256": "1c7f364166246437cdcc05b199e6e31e8d6e7ca333db961c5570b650fe286a29",
+      "bytes": 8183
+    },
+    "gauge-conditioned-current/review.md": {
+      "sha256": "88dd4b339f6ff8468195ab07cec98f0a6b3c5a5cf75662b3f5ad2d790f671d0b",
+      "bytes": 10654
+    },
+    "README.md": {
+      "sha256": "e2c50e04a57f66caa536f9979f353301dd929439ce48399e04fb052771424573",
+      "bytes": 22516
+    },
+    "identities.md": {
+      "sha256": "631706ce9f8863a67c2361b1889feddd30acf4a74b4b2a1d074b128a422daaee",
+      "bytes": 17429
+    },
+    "review.md": {
+      "sha256": "d0155e5e8bba15e11bc07b7e54cbc067c6b48cfba847d4d30530e55f9af8fc78",
+      "bytes": 14804
+    },
+    "sources.md": {
+      "sha256": "dc7ceb1ae15f4e4424f783b5e3a9f63d73dd71d3d35ff06e4b8eae0ba00edef9",
+      "bytes": 13799
+    },
+    "continuation-review/README.md": {
+      "sha256": "fec81a983c97b3adf6f2440e5c9c80cce32097c98cb0cb87844a6350491796d6",
+      "bytes": 9866
+    }
+  },
+  "source_inputs": [
+    {
+      "label": "g4_current",
+      "commit": "c4c8478e5489b827c7e6214de20068e5ef56fd18",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/one-step-current.md",
+      "git_blob": "0875293d21d65f7181019030469faa3dd37acb2d",
+      "sha256": "dcdf6497f3cd634811185c5cd4de0591a01f60a438403a3ab1c239dd3cbbe762",
+      "bytes": 12217
+    },
+    {
+      "label": "g4_score",
+      "commit": "c4c8478e5489b827c7e6214de20068e5ef56fd18",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/temporal-score.md",
+      "git_blob": "7ac11931209323c195df633704f8e33ba0984f3d",
+      "sha256": "5bbfb9a3905ab728f68771bc627b28ce5cdb101acb9d8c3dcce835262e7f9f50",
+      "bytes": 17278
+    },
+    {
+      "label": "a4_interface",
+      "commit": "7ba05d171f6005f27c3c71cff1648addc669b46a",
+      "path": "yang-mills/joint-refinement/poisson-source-interface/INTERFACE.md",
+      "git_blob": "88c9045484df5b6add63720f632645cf8cf78316",
+      "sha256": "d4b8adf8303ed82dba1b282127ee5b2aba84919c5b687fee4c3a9bc8fe968f12",
+      "bytes": 11291
+    },
+    {
+      "label": "a4_cost",
+      "commit": "7ba05d171f6005f27c3c71cff1648addc669b46a",
+      "path": "yang-mills/joint-refinement/poisson-source-interface/CURRENT_COST.md",
+      "git_blob": "2d854d0a5af20b30b04d7b0e38a7d0328c811e79",
+      "sha256": "f44fdc0630ab6a97578b79438ea6e45812bb870eefcb5c7a1bde9cffd56698d5",
+      "bytes": 12549
+    },
+    {
+      "label": "previous_b4_identity",
+      "commit": "df2a84990cbfdfe8e107c116848dc8a64aa64e84",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/identities.md",
+      "git_blob": "432e2e8a2a4288aa1cf387e129ef7a9db0ade511",
+      "sha256": "3481e89d913d81d6e816df923d0db1dba2d3e6d4e50939b389d913a764d07c59",
+      "bytes": 17175
+    },
+    {
+      "label": "previous_b4_derivative",
+      "commit": "df2a84990cbfdfe8e107c116848dc8a64aa64e84",
+      "path": "yang-mills/joint-refinement/temporal-score-covariance/continuation-review/source-derivative-criterion.md",
+      "git_blob": "385e8c4a3b23ec1df80ffb48b1d99d32e4f0d8f4",
+      "sha256": "8e7463a88616fcd803c6714375acf19bb0ef61ea4a33b569301b8feed3fb1c32",
+      "bytes": 7770
+    }
+  ],
+  "internal_reports": [
+    {
+      "scratch_report": "arbitrary-current-review.md",
+      "sha256": "1923f7bae0ee57b8f0e5aa6607e7531978effdd9afe51534891b1c683b5758ef",
+      "bytes": 25153,
+      "provenance": "Same ChatGPT model family and shared runtime; internal review only."
+    },
+    {
+      "scratch_report": "weighted-current-domain-review.md",
+      "sha256": "485a37c78310c63630d145998ee6ad24bd4d45c7f734a964e2af4dc1b4b62172",
+      "bytes": 26128,
+      "provenance": "Same ChatGPT model family and shared runtime; internal review only."
+    },
+    {
+      "scratch_report": "optimized-current-controls.md",
+      "sha256": "2dc19a639b1a27e4c2bbaa0e1fff933efa24351ba3571e4cbcb11cf7acc4de53",
+      "bytes": 18113,
+      "provenance": "Same ChatGPT model family and shared runtime; internal review only."
+    },
+    {
+      "scratch_report": "gauge-current-root-review.md",
+      "sha256": "e2a3bcb692a50b0bbd772a07f9e6a2c5f5af28c7a6ef0f8a92f9700166d052ff",
+      "bytes": 7832,
+      "provenance": "Same ChatGPT model family and shared runtime; internal review only."
+    },
+    {
+      "scratch_report": "gauge-current-variational-root-review.md",
+      "sha256": "9d426758b1f91e76126a40e3ecb8a80906a9d9e760fc7c74e58d43c6c976f277",
+      "bytes": 7311,
+      "provenance": "Same ChatGPT model family and shared runtime; internal review only."
+    }
+  ],
+  "post_review_changes": [
+    {
+      "path": "README.md",
+      "before_sha256": "8d51aaa654e69b36e15721eb1c0310529b97ab5ba1fdcbaebd711756697bfa1c",
+      "after_sha256": "e13da977e74c6a1eff13c078d1abc3a69d9058ca8ebd3d4d97918e1567cd2b3e",
+      "change": "Whitespace only: trailing spaces and final blank lines."
+    },
+    {
+      "path": "construction.md",
+      "before_sha256": "db5e0a0b035d863ad1b66f15bc4b29a7a3f34625a2c5c3b26f8f41f55a5c3af2",
+      "after_sha256": "0be351e08bfc4b22b79ffbd2bb5604ab95924b630f6a3f770b8de03a6a2427b1",
+      "change": "Whitespace only: trailing spaces and final blank lines."
+    },
+    {
+      "path": "optimization.md",
+      "before_sha256": "2ff04167c9cf0b21afb623d6cdfd5da3e585a72a9ee314a7e5cf0eab673ddffb",
+      "after_sha256": "7d5ed8e266dd5ae6d21d61852d292129f9c76969df665bae54c972eda6ddaa8e",
+      "change": "Whitespace only: trailing spaces and final blank lines."
+    },
+    {
+      "path": "review.md",
+      "before_sha256": "0266f40a9618dac8bdf806e38d8af43846be21e5ccfb36ffc9ce7e23b97ab52f",
+      "after_sha256": "88dd4b339f6ff8468195ab07cec98f0a6b3c5a5cf75662b3f5ad2d790f671d0b",
+      "change": "Whitespace only: trailing spaces and final blank lines."
+    },
+    {
+      "path": "README.md",
+      "change": "Replaced 16 single-dollar display delimiters introduced during text insertion with paired double-dollar delimiters, as requested by construction reviewer."
+    },
+    {
+      "path": "optimization.md",
+      "change": "Added zero-projection supremum convention and periodic cubic N>=5/unit-round/isotropic hypotheses to raw floor; reviewer read back b61cb075c7dd1dc30a867e83df60662997838db55e9765be1f5f91d3be06b7d9. Later changed the word identity to bound and normalized whitespace only."
+    }
+  ],
+  "executed_controls": {
+    "runner": "optimized_current_controls.py",
+    "record": "optimized_current_controls.results.json",
+    "checks": 77,
+    "status": "pass",
+    "runs": 1,
+    "arithmetic": "Fraction",
+    "runner_copied_byte_for_byte": true,
+    "result_copied_byte_for_byte": true,
+    "original_final_blank_line_preserved": true,
+    "scope": "Finite exact controls of formulas derived in optimized-current-controls.md. These explicitly non-Wilson mathematical models contain no empirical data. The KKT calculation is solved by exact Gaussian elimination. Fourier normalization, angular integration, functional analysis, compactness and asymptotic statements are analytic arguments, not universally certified by these finite checks."
+  },
+  "static_validation": {
+    "files_before_manifest": 12,
+    "local_links": 104,
+    "python_ast": true,
+    "json_parse": true,
+    "display_delimiters": true,
+    "source_blobs_checked": 6,
+    "trailing_spaces": false,
+    "cr_line_endings": false,
+    "git_whitespace_exception": "The byte-preserved original control runner has one final blank line; standard git diff --check reports only that line. Trailing-space/space-before-tab checks pass with blank-at-eof excluded for this preserved evidence file."
+  },
+  "limits": [
+    "No full isotropic uniform source bound proved.",
+    "No independent coarse-return or continuum construction proved.",
+    "No Wilson Monte Carlo, older quadrature/spectral replay, or Lean replay.",
+    "Current-family minimum is not asserted to equal the unrestricted endpoint-flow minimum.",
+    "Semidefinite regularization values need not have attaining vector fields.",
+    "Fixed-cutoff norm convergence is not a uniform refinement convergence rate.",
+    "Classical primary sources supply context, not external validation of this Wilson construction."
+  ],
+  "primary_sources": [
+    {
+      "url": "https://math.dartmouth.edu/~doyle/docs/walks/walks.pdf",
+      "coverage": "Thomson principle and orthogonal-energy proof, PDF page51"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1701.00985",
+      "version": "v2",
+      "coverage": "Sections2.1 and3.2: ellipticity, flow constraints and reversible capacity principles"
+    },
+    {
+      "url": "https://home.agh.edu.pl/~rudol/Operat/DouglasFactorizationLemma.pdf",
+      "coverage": "Theorem1 and proof, pages413-414"
+    }
+  ]
+}

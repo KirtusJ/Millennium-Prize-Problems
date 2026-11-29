@@ -1,0 +1,152 @@
+{
+  "character_convention": "chi_k=sin(k*theta)/sin(theta), dimension k; orbit coefficient (I_k/I_1)^n, no extra k",
+  "checker_file": "cycle-quadrature.py",
+  "checker_sha256": "387a6b51cc6aa15785f61f758e388bb955746788425604c1870dd85e01cb3533",
+  "cycle_length": 4,
+  "elapsed_seconds": 8.363626,
+  "precision_and_cutoff_replay": {
+    "beta": 512,
+    "character_cutoff": 317,
+    "difference_from_original_finest": "-1.50388288409200695749354345521054309973254783e-83",
+    "dps": 148,
+    "finest_minus_limit": "-0.00634915091536115998659364056193604632972503227",
+    "floating_tail_majorant_sum_k2_qk": "3.26532616583876876163338686245093791940773939e-162",
+    "runs": [
+      {
+        "H_eff_over_beta_squared": "0.145891784062065327757039980644487380025441716",
+        "log_tilted_class_normalizer": "11.0067556738220290511887390789881437594675147",
+        "mean_theta_score_over_beta": "-1.09360664987909035542404157084018587647385262e-115",
+        "min_a_times_sin_theta": "2.01724077699235284341054675918740535612212218e-67",
+        "nodes": 512,
+        "untilted_character_normalization_error": "-9.77579636319873498256633405828357663932608877e-150"
+      }
+    ]
+  },
+  "predicted_asymptotic_limit": "0.152240934977426487743633621206423426355166748",
+  "quadrature": "interior midpoint rule on [0,pi], normalized SU(2) class Haar measure (2/pi) sin(theta)^2 dtheta",
+  "regression_checks": {
+    "all_applicable_passed": true,
+    "mean_score_over_beta_absolute_tolerance": "1e-25",
+    "mean_score_passed": true,
+    "precision_replay_absolute_tolerance": "1e-25",
+    "precision_replay_passed": true,
+    "provenance": "Post-exploration practical regression tolerances; not certified numerical errors",
+    "resolution_absolute_tolerance": "1e-15",
+    "resolution_passed": true,
+    "untilted_normalization_absolute_tolerance": "1e-25",
+    "untilted_normalization_passed": true
+  },
+  "results": [
+    {
+      "beta": 32,
+      "character_cutoff": 54,
+      "dps": 55,
+      "finest_minus_limit": "-0.0469144534463570731821959926133350087655260459",
+      "floating_tail_majorant_sum_k2_qk": "4.62687441130421571037814527765267249667166249e-68",
+      "resolution_difference": "-2.54894705781192364324620863642833888894576729e-57",
+      "runs": [
+        {
+          "H_eff_over_beta_squared": "0.105326481531069414561437628593088417589640702",
+          "log_tilted_class_normalizer": "1.19071065328355223531054217196557076932659666",
+          "mean_theta_score_over_beta": "9.61316246532646991159957940373658329435923760e-58",
+          "min_a_times_sin_theta": "0.0000184267751839734188506878390682050720219040372",
+          "nodes": 256,
+          "untilted_character_normalization_error": "0.0"
+        },
+        {
+          "H_eff_over_beta_squared": "0.105326481531069414561437628593088417589640702",
+          "log_tilted_class_normalizer": "1.19071065328355223531054217196557076932659666",
+          "mean_theta_score_over_beta": "-1.24084654160346525440593189012843397929724767e-59",
+          "min_a_times_sin_theta": "0.00000920800417637020684550336776795148284476846685",
+          "nodes": 512,
+          "untilted_character_normalization_error": "0.0"
+        }
+      ]
+    },
+    {
+      "beta": 128,
+      "character_cutoff": 113,
+      "dps": 67,
+      "finest_minus_limit": "-0.0283533149540261789943871627177493954037465492",
+      "floating_tail_majorant_sum_k2_qk": "3.24109467109482425334855220251408341594925990e-80",
+      "resolution_difference": "-1.50577874162705422188322405615749241352539715e-26",
+      "runs": [
+        {
+          "H_eff_over_beta_squared": "0.123887620023400308749246473546461447221962418",
+          "log_tilted_class_normalizer": "3.17995900587417576143452548549746147402006192",
+          "mean_theta_score_over_beta": "1.58666325843387934699294765460575347579787509e-63",
+          "min_a_times_sin_theta": "2.91853765356655401394177551593906264217143346e-17",
+          "nodes": 256,
+          "untilted_character_normalization_error": "-9.27301537671855346432933815386909878341891195e-69"
+        },
+        {
+          "H_eff_over_beta_squared": "0.123887620023400308749246458488674030951420199",
+          "log_tilted_class_normalizer": "3.17995900587417576143452548549746147402006192",
+          "mean_theta_score_over_beta": "1.80716702920510360521329380031102680129207102e-63",
+          "min_a_times_sin_theta": "1.44364788733515306618237508922827029179894486e-17",
+          "nodes": 512,
+          "untilted_character_normalization_error": "0.0"
+        }
+      ]
+    },
+    {
+      "beta": 512,
+      "character_cutoff": 285,
+      "dps": 118,
+      "finest_minus_limit": "-0.00634915091536115998659364056193604632972503227",
+      "floating_tail_majorant_sum_k2_qk": "6.07839318499965521845973695526566840127345244e-131",
+      "resolution_difference": "-1.27255686347085920275930728894836861783385361e-39",
+      "runs": [
+        {
+          "H_eff_over_beta_squared": "0.145891784062065327757039980644487380026714273",
+          "log_tilted_class_normalizer": "11.0067556738220290511887390789881437594675147",
+          "mean_theta_score_over_beta": "-6.74737502385446482536953060717406039487539629e-86",
+          "min_a_times_sin_theta": "4.77640825043185669032741713341203214590099103e-67",
+          "nodes": 256,
+          "untilted_character_normalization_error": "-8.67460588926247293111238861856142813855729099e-119"
+        },
+        {
+          "H_eff_over_beta_squared": "0.145891784062065327757039980644487380025441716",
+          "log_tilted_class_normalizer": "11.0067556738220290511887390789881437594675147",
+          "mean_theta_score_over_beta": "-1.90421514100110985474865737285711729410259297e-86",
+          "min_a_times_sin_theta": "2.01724077699235284341054675918740535612212218e-67",
+          "nodes": 512,
+          "untilted_character_normalization_error": "2.47845882550356369460353960530326518244494028e-119"
+        }
+      ]
+    },
+    {
+      "beta": 1024,
+      "character_cutoff": 512,
+      "dps": 186,
+      "finest_minus_limit": "-0.00306948328931698421534379852832168046178453983",
+      "floating_tail_majorant_sum_k2_qk": "2.31631234046808236419307719689536281394383000e-212",
+      "resolution_difference": "-6.79293817736503187114222715433940738272148660e-68",
+      "runs": [
+        {
+          "H_eff_over_beta_squared": "0.149171451688109503528289822678101745893382208",
+          "log_tilted_class_normalizer": "21.5823400417701829756360194031570855254362439",
+          "mean_theta_score_over_beta": "-4.44663386660612524003204365007010095378859196e-115",
+          "min_a_times_sin_theta": "4.82401787088794158493504928895408549564473511e-134",
+          "nodes": 256,
+          "untilted_character_normalization_error": "0.0"
+        },
+        {
+          "H_eff_over_beta_squared": "0.149171451688109503528289822678101745893382208",
+          "log_tilted_class_normalizer": "21.5823400417701829756360194031570855254362439",
+          "mean_theta_score_over_beta": "-2.77312947641486475450734728305153123293852975e-115",
+          "min_a_times_sin_theta": "1.33461502255319883718658561134446825821596411e-134",
+          "nodes": 512,
+          "untilted_character_normalization_error": "2.29827867994583522581171992751360791819668289e-187"
+        }
+      ]
+    }
+  ],
+  "scope": "Floating deterministic SU(2) cycle-orbit calibration; no Monte Carlo, no Wilson data, no certified numerical errors",
+  "theta_x": "pi/2",
+  "tilt_coefficient_c": "0.195090322016128267848284868477022240927691618",
+  "versions": {
+    "mpmath": "1.3.0",
+    "python": "3.12.14"
+  }
+}

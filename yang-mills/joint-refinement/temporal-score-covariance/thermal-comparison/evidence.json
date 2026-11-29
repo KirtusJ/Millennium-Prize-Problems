@@ -1,0 +1,125 @@
+{
+  "schema": "thermal-comparison-evidence-v1",
+  "role": "Director B4",
+  "author": "Kirtus Justus with ChatGPT research assistance",
+  "date_local": "2026-11-28",
+  "timezone": "America/Vancouver",
+  "date_utc": "2026-11-29",
+  "parent_commit": "cabac95fbb41364421513374de076a0819df646d",
+  "requests": [
+    7249297165,
+    7249327822
+  ],
+  "g5_correction_preserved": 7249468252,
+  "source_inputs": [
+    {
+      "label": "g4_fixed",
+      "commit": "05168e472cb56713cb8e0617a805705d2c71bc11",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/fixed-cutoff.md",
+      "git_blob": "815e7677d68cb717b6453f8a3ace577674e40d6b",
+      "sha256": "b8b4093f5ff03267c09f7b3e285309630717ff91912739f55ab9d53d07649b5a",
+      "bytes": 9642
+    },
+    {
+      "label": "g4_readme",
+      "commit": "05168e472cb56713cb8e0617a805705d2c71bc11",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/README.md",
+      "git_blob": "ca4fc117cf6ac8c5e0ac5203a058df6c66bafa8c",
+      "sha256": "c2ab354b3c9ca31d8b2734aecca5ed3f3e3edbe18c5f165b0b8d918084a82a88",
+      "bytes": 12708
+    },
+    {
+      "label": "z4_note",
+      "commit": "9321dccab3e0eee6057acd694bdaef3650fec517",
+      "path": "yang-mills/z4/femto/NOTE.md",
+      "git_blob": "1ef2ad03598a2369c5c8accdb2a9d9f0102145c8",
+      "sha256": "f8e6fdb9b48f9b3fa998bdf988fa5b5fc3cda1ac6c0980a6d92c69081e6108af",
+      "bytes": 25028
+    },
+    {
+      "label": "b4_gaussian",
+      "commit": "045b1826186265a06a9b121f2eef0947175ca1c2",
+      "path": "yang-mills/joint-refinement/gaussian-orbit-observation/README.md",
+      "git_blob": "d90f4edef0ccd000257bc57d242097fcffc9e9df",
+      "sha256": "546277aeda95295be6e3377c6ff7b4189fb60af5476411fc54be93cf518a5795",
+      "bytes": 27661
+    },
+    {
+      "label": "b4_thermal",
+      "commit": "045b1826186265a06a9b121f2eef0947175ca1c2",
+      "path": "yang-mills/joint-refinement/gaussian-orbit-observation/thermal-review.md",
+      "git_blob": "33ca70ae95602cccd822329039ac3cee9e7ac576",
+      "sha256": "857c3be83a2a9d8b5b24c0afe36edcd5b9d31a721a55ef157524f7bd619abc6d",
+      "bytes": 8392
+    },
+    {
+      "label": "s11_maxwell",
+      "commit": "045b1826186265a06a9b121f2eef0947175ca1c2",
+      "path": "yang-mills/papers/spectral-criteria/supplement/S11-free-theory/maxwell.py",
+      "git_blob": "29b5471bb7ab0460f98eee1e11a493f3a20a4bc5",
+      "sha256": "795372adec3489329e8f211a200b29b6a4b9c44ad781d28e8a586304a304bb02",
+      "bytes": 4655
+    }
+  ],
+  "internal_reports": [
+    {
+      "name": "g4-pr47-inverse-trace-review.md",
+      "sha256": "c13ded21524f6af713af6b136fa52205de1ccd1c59d973d3298877ead828c01d",
+      "bytes": 8026
+    },
+    {
+      "name": "gaussian-partition-ratio-control.md",
+      "sha256": "7ee55595b1ce308395fc14aa1023b52f5e0b9448c04544b43bdf2a95971087b7",
+      "bytes": 17403
+    },
+    {
+      "name": "gaussian-partition-control-review.md",
+      "sha256": "c60879fd5e115af4492a344dd99e729c9d10a0e060e7d5c53230057887b4ba5d",
+      "bytes": 6546
+    }
+  ],
+  "public_files": {
+    "README.md": {
+      "sha256": "41c3493cc55d9215b470a1747ca3ba8ba30c92ba8fed183c02e3648da78212a3",
+      "bytes": 5188
+    },
+    "g4-inverse-trace-review.md": {
+      "sha256": "e10f2007e0c5f54681273a7e74e12f914ac46650fe23b9c16b24d2214ae3afec",
+      "bytes": 8336
+    },
+    "gaussian-partition-ratio.md": {
+      "sha256": "8de6efd172b35a8954ec90f455f5747d2a8a38c719b189f25fec1698c0f90567",
+      "bytes": 18199
+    }
+  },
+  "disposition": {
+    "g4": "Qualified pass of inverse quadratic form under physical thermal trace, including centering and return seam.",
+    "gaussian": "Analytic formulas checked by preparing agent, supervisor and separate same-family reader.",
+    "uniform_interacting_wilson_estimate": "Not established."
+  },
+  "post_review_changes": [
+    "Public author/provenance headers and GitHub math delimiters.",
+    "Explicit actual-semigroup versus coarse-compression qualification after the singlet-ratio formula.",
+    "Repaired three escaped LaTeX sequences in the Gaussian note: two odd-index labels and one fractional coefficient; no mathematical formula changed."
+  ],
+  "validation": {
+    "source_hashes_matched": 6,
+    "local_links": 3,
+    "display_blocks_balanced": true,
+    "numerical_experiments": false,
+    "certificate_replay": false,
+    "formal_proof_replay": false,
+    "latex_escape_corrections": 3,
+    "nonprinting_control_characters_in_public_markdown": 0
+  },
+  "primary_mehler_source": "https://dlmf.nist.gov/18.18.E28",
+  "limits": [
+    "Same ChatGPT model family and shared runtime; no external peer review or independent empirical replication.",
+    "G4 numerical floors, external RG and UV bridge not audited.",
+    "Z4 note read for requested Gaussian comparison; no new full G.5 or Lean audit.",
+    "Zero modes and global singlet projection are part of the stated free model.",
+    "Trace q-to-q-squared substitution requires the actual semigroup.",
+    "No infinite-volume or interacting mass-gap conclusion."
+  ],
+  "formatting_correction_parent": "ccc65bdfb442f4302b9413d8c8edf9311de77ca9"
+}

@@ -1,0 +1,1313 @@
+{
+  "arithmetic": "Python standard-library Fraction; no floating-point calculations.",
+  "check_labels": [
+    "n=3, fixture=0: rational links have unit norm",
+    "n=3, fixture=0: velocities are purely imaginary",
+    "n=3, fixture=0: fixture links do not all commute",
+    "n=3, fixture=0: transported velocities are imaginary",
+    "n=3, fixture=0: each suffix transport preserves speed",
+    "n=3, fixture=0: cross-term sign is observable",
+    "n=3, fixture=0: direct and transported first derivatives agree",
+    "n=3, fixture=0: direct and transported second derivatives agree",
+    "n=3, fixture=0: jet and transported q^2 second derivatives agree",
+    "n=3, fixture=0: exact curvature bound holds",
+    "n=3, fixture=1: rational links have unit norm",
+    "n=3, fixture=1: velocities are purely imaginary",
+    "n=3, fixture=1: fixture links do not all commute",
+    "n=3, fixture=1: transported velocities are imaginary",
+    "n=3, fixture=1: each suffix transport preserves speed",
+    "n=3, fixture=1: cross-term sign is observable",
+    "n=3, fixture=1: direct and transported first derivatives agree",
+    "n=3, fixture=1: direct and transported second derivatives agree",
+    "n=3, fixture=1: jet and transported q^2 second derivatives agree",
+    "n=3, fixture=1: exact curvature bound holds",
+    "n=4, fixture=0: rational links have unit norm",
+    "n=4, fixture=0: velocities are purely imaginary",
+    "n=4, fixture=0: fixture links do not all commute",
+    "n=4, fixture=0: transported velocities are imaginary",
+    "n=4, fixture=0: each suffix transport preserves speed",
+    "n=4, fixture=0: cross-term sign is observable",
+    "n=4, fixture=0: direct and transported first derivatives agree",
+    "n=4, fixture=0: direct and transported second derivatives agree",
+    "n=4, fixture=0: jet and transported q^2 second derivatives agree",
+    "n=4, fixture=0: exact curvature bound holds",
+    "n=4, fixture=1: rational links have unit norm",
+    "n=4, fixture=1: velocities are purely imaginary",
+    "n=4, fixture=1: fixture links do not all commute",
+    "n=4, fixture=1: transported velocities are imaginary",
+    "n=4, fixture=1: each suffix transport preserves speed",
+    "n=4, fixture=1: cross-term sign is observable",
+    "n=4, fixture=1: direct and transported first derivatives agree",
+    "n=4, fixture=1: direct and transported second derivatives agree",
+    "n=4, fixture=1: jet and transported q^2 second derivatives agree",
+    "n=4, fixture=1: exact curvature bound holds",
+    "n=5, fixture=0: rational links have unit norm",
+    "n=5, fixture=0: velocities are purely imaginary",
+    "n=5, fixture=0: fixture links do not all commute",
+    "n=5, fixture=0: transported velocities are imaginary",
+    "n=5, fixture=0: each suffix transport preserves speed",
+    "n=5, fixture=0: cross-term sign is observable",
+    "n=5, fixture=0: direct and transported first derivatives agree",
+    "n=5, fixture=0: direct and transported second derivatives agree",
+    "n=5, fixture=0: jet and transported q^2 second derivatives agree",
+    "n=5, fixture=0: exact curvature bound holds",
+    "n=5, fixture=1: rational links have unit norm",
+    "n=5, fixture=1: velocities are purely imaginary",
+    "n=5, fixture=1: fixture links do not all commute",
+    "n=5, fixture=1: transported velocities are imaginary",
+    "n=5, fixture=1: each suffix transport preserves speed",
+    "n=5, fixture=1: cross-term sign is observable",
+    "n=5, fixture=1: direct and transported first derivatives agree",
+    "n=5, fixture=1: direct and transported second derivatives agree",
+    "n=5, fixture=1: jet and transported q^2 second derivatives agree",
+    "n=5, fixture=1: exact curvature bound holds",
+    "n=3, negative, speed=1: exact sharp geodesic curvature",
+    "n=3, negative, speed=1: transported formula agrees at sharp fixture",
+    "n=3, positive, speed=1: exact sharp geodesic curvature",
+    "n=3, positive, speed=1: transported formula agrees at sharp fixture",
+    "n=4, negative, speed=1: exact sharp geodesic curvature",
+    "n=4, negative, speed=1: transported formula agrees at sharp fixture",
+    "n=4, positive, speed=1: exact sharp geodesic curvature",
+    "n=4, positive, speed=1: transported formula agrees at sharp fixture",
+    "n=5, negative, speed=1: exact sharp geodesic curvature",
+    "n=5, negative, speed=1: transported formula agrees at sharp fixture",
+    "n=5, positive, speed=1: exact sharp geodesic curvature",
+    "n=5, positive, speed=1: transported formula agrees at sharp fixture",
+    "n=4, negative, speed=1/2: exact sharp geodesic curvature",
+    "n=4, negative, speed=1/2: transported formula agrees at sharp fixture",
+    "n=4, negative, speed=1/2: unit tangent gives absolute spatial Hessian eight",
+    "n=4, positive, speed=1/2: exact sharp geodesic curvature",
+    "n=4, positive, speed=1/2: transported formula agrees at sharp fixture",
+    "n=4, positive, speed=1/2: unit tangent gives absolute spatial Hessian eight",
+    "M at c=1, s=0: rational circle normalization",
+    "M at c=1, s=0: exact M^T M identity",
+    "M at c=1, s=0: singular-value squares at most one",
+    "M at c=1, s=0: block expansion has correct commutator sign",
+    "M at c=0, s=1: rational circle normalization",
+    "M at c=0, s=1: exact M^T M identity",
+    "M at c=0, s=1: singular-value squares at most one",
+    "M at c=0, s=1: block expansion has correct commutator sign",
+    "M at c=3/5, s=4/5: rational circle normalization",
+    "M at c=3/5, s=4/5: exact M^T M identity",
+    "M at c=3/5, s=4/5: singular-value squares at most one",
+    "M at c=3/5, s=4/5: block expansion has correct commutator sign",
+    "M at c=-3/5, s=4/5: rational circle normalization",
+    "M at c=-3/5, s=4/5: exact M^T M identity",
+    "M at c=-3/5, s=4/5: singular-value squares at most one",
+    "M at c=-3/5, s=4/5: block expansion has correct commutator sign",
+    "M at c=5/13, s=-12/13: rational circle normalization",
+    "M at c=5/13, s=-12/13: exact M^T M identity",
+    "M at c=5/13, s=-12/13: singular-value squares at most one",
+    "M at c=5/13, s=-12/13: block expansion has correct commutator sign",
+    "M at c=-8/17, s=15/17: rational circle normalization",
+    "M at c=-8/17, s=15/17: exact M^T M identity",
+    "M at c=-8/17, s=15/17: singular-value squares at most one",
+    "M at c=-8/17, s=15/17: block expansion has correct commutator sign",
+    "M at c=20/29, s=21/29: rational circle normalization",
+    "M at c=20/29, s=21/29: exact M^T M identity",
+    "M at c=20/29, s=21/29: singular-value squares at most one",
+    "M at c=20/29, s=21/29: block expansion has correct commutator sign",
+    "Wick x=0: rational unit argument",
+    "Wick x=0, k=0, m=0: independent moments agree",
+    "Wick x=0, k=0, m=1: independent moments agree",
+    "Wick x=0, k=0, m=2: independent moments agree",
+    "Wick x=0, k=0, m=3: independent moments agree",
+    "Wick x=0, k=1, m=0: independent moments agree",
+    "Wick x=0, k=1, m=1: independent moments agree",
+    "Wick x=0, k=1, m=2: independent moments agree",
+    "Wick x=0, k=1, m=3: independent moments agree",
+    "Wick x=0, k=2, m=0: independent moments agree",
+    "Wick x=0, k=2, m=1: independent moments agree",
+    "Wick x=0, k=2, m=2: independent moments agree",
+    "Wick x=0, k=2, m=3: independent moments agree",
+    "Wick x=0, k=3, m=0: independent moments agree",
+    "Wick x=0, k=3, m=1: independent moments agree",
+    "Wick x=0, k=3, m=2: independent moments agree",
+    "Wick x=0, k=3, m=3: independent moments agree",
+    "Wick x=1: rational unit argument",
+    "Wick x=1, k=0, m=0: independent moments agree",
+    "Wick x=1, k=0, m=1: independent moments agree",
+    "Wick x=1, k=0, m=2: independent moments agree",
+    "Wick x=1, k=0, m=3: independent moments agree",
+    "Wick x=1, k=1, m=0: independent moments agree",
+    "Wick x=1, k=1, m=1: independent moments agree",
+    "Wick x=1, k=1, m=2: independent moments agree",
+    "Wick x=1, k=1, m=3: independent moments agree",
+    "Wick x=1, k=2, m=0: independent moments agree",
+    "Wick x=1, k=2, m=1: independent moments agree",
+    "Wick x=1, k=2, m=2: independent moments agree",
+    "Wick x=1, k=2, m=3: independent moments agree",
+    "Wick x=1, k=3, m=0: independent moments agree",
+    "Wick x=1, k=3, m=1: independent moments agree",
+    "Wick x=1, k=3, m=2: independent moments agree",
+    "Wick x=1, k=3, m=3: independent moments agree",
+    "Wick x=2: rational unit argument",
+    "Wick x=2, k=0, m=0: independent moments agree",
+    "Wick x=2, k=0, m=1: independent moments agree",
+    "Wick x=2, k=0, m=2: independent moments agree",
+    "Wick x=2, k=0, m=3: independent moments agree",
+    "Wick x=2, k=1, m=0: independent moments agree",
+    "Wick x=2, k=1, m=1: independent moments agree",
+    "Wick x=2, k=1, m=2: independent moments agree",
+    "Wick x=2, k=1, m=3: independent moments agree",
+    "Wick x=2, k=2, m=0: independent moments agree",
+    "Wick x=2, k=2, m=1: independent moments agree",
+    "Wick x=2, k=2, m=2: independent moments agree",
+    "Wick x=2, k=2, m=3: independent moments agree",
+    "Wick x=2, k=3, m=0: independent moments agree",
+    "Wick x=2, k=3, m=1: independent moments agree",
+    "Wick x=2, k=3, m=2: independent moments agree",
+    "Wick x=2, k=3, m=3: independent moments agree",
+    "Wick x=3: rational unit argument",
+    "Wick x=3, k=0, m=0: independent moments agree",
+    "Wick x=3, k=0, m=1: independent moments agree",
+    "Wick x=3, k=0, m=2: independent moments agree",
+    "Wick x=3, k=0, m=3: independent moments agree",
+    "Wick x=3, k=1, m=0: independent moments agree",
+    "Wick x=3, k=1, m=1: independent moments agree",
+    "Wick x=3, k=1, m=2: independent moments agree",
+    "Wick x=3, k=1, m=3: independent moments agree",
+    "Wick x=3, k=2, m=0: independent moments agree",
+    "Wick x=3, k=2, m=1: independent moments agree",
+    "Wick x=3, k=2, m=2: independent moments agree",
+    "Wick x=3, k=2, m=3: independent moments agree",
+    "Wick x=3, k=3, m=0: independent moments agree",
+    "Wick x=3, k=3, m=1: independent moments agree",
+    "Wick x=3, k=3, m=2: independent moments agree",
+    "Wick x=3, k=3, m=3: independent moments agree",
+    "Wick x=4: rational unit argument",
+    "Wick x=4, k=0, m=0: independent moments agree",
+    "Wick x=4, k=0, m=1: independent moments agree",
+    "Wick x=4, k=0, m=2: independent moments agree",
+    "Wick x=4, k=0, m=3: independent moments agree",
+    "Wick x=4, k=1, m=0: independent moments agree",
+    "Wick x=4, k=1, m=1: independent moments agree",
+    "Wick x=4, k=1, m=2: independent moments agree",
+    "Wick x=4, k=1, m=3: independent moments agree",
+    "Wick x=4, k=2, m=0: independent moments agree",
+    "Wick x=4, k=2, m=1: independent moments agree",
+    "Wick x=4, k=2, m=2: independent moments agree",
+    "Wick x=4, k=2, m=3: independent moments agree",
+    "Wick x=4, k=3, m=0: independent moments agree",
+    "Wick x=4, k=3, m=1: independent moments agree",
+    "Wick x=4, k=3, m=2: independent moments agree",
+    "Wick x=4, k=3, m=3: independent moments agree",
+    "lower coefficient: exact rational enclosure width and domain",
+    "lower coefficient: exact increasing-cubic endpoint signs",
+    "lower coefficient: derivative factors as 3(t-1)(t-3)",
+    "lower coefficient: exact triple-angle polynomial substitution",
+    "upper coefficient: exact rational enclosure width and domain",
+    "upper coefficient: exact decreasing-quadratic endpoint signs",
+    "upper coefficient: derivative factors as 2(t-2)",
+    "upper coefficient: exact radical polynomial substitution",
+    "coefficient enclosures are strictly ordered",
+    "fallback exponent gap: exact rational expression",
+    "fallback exponent gap: exact positive margin above 1/32"
+  ],
+  "checker_sha256": "a447f5277f87f972a5763886c27d5e1fdeff0155c6bba1a7b8596e9c6a4c49fa",
+  "checks": 202,
+  "exact_enclosures": {
+    "fallback_gap": {
+      "comparison": "1/32",
+      "exact_margin": "223/100352",
+      "rational_lower_bound": "3359/100352",
+      "scope": "Checks the rational expression; the pi and cosine bounds are supplied by the analytic proof."
+    },
+    "lower_coefficient": {
+      "denominator": 1000000000000000000,
+      "endpoint_values": [
+        "-2405791783363546723791972732976945911/1000000000000000000000000000000000000000000000000000000",
+        "1636097282638035370193591319486457/1000000000000000000000000000000000000000000000000000"
+      ],
+      "identification": "For t=2-2cos(2pi/9), p(t)=-(2cos(2pi/3)+1)=0; 0<t<1.",
+      "lower_numerator": 467911113762043929,
+      "monotonicity": "p'(t)=3(t-1)(t-3)>0 for 0<t<1.",
+      "polynomial": "t^3 - 6t^2 + 9t - 3",
+      "target": "4 sin^2(pi/9)",
+      "upper_numerator": 467911113762043930
+    },
+    "upper_coefficient": {
+      "denominator": 1000000000000000000,
+      "endpoint_values": [
+        "560908991588312401/1000000000000000000000000000000000000",
+        "-35429970830591839/15625000000000000000000000000000000"
+      ],
+      "identification": "Substitution t=2-u gives u^2-2; the stated radical lies in (0,1).",
+      "lower_numerator": 585786437626904951,
+      "monotonicity": "p'(t)=2(t-2)<0 for 0<t<1.",
+      "polynomial": "t^2 - 4t + 2",
+      "target": "2 - sqrt(2)",
+      "upper_numerator": 585786437626904952
+    }
+  },
+  "matrix_fixtures": [
+    {
+      "MtM_diagonal": [
+        "1",
+        "1",
+        "1"
+      ],
+      "c": "1",
+      "s": "0"
+    },
+    {
+      "MtM_diagonal": [
+        "0",
+        "0",
+        "1"
+      ],
+      "c": "0",
+      "s": "1"
+    },
+    {
+      "MtM_diagonal": [
+        "9/25",
+        "9/25",
+        "49/625"
+      ],
+      "c": "3/5",
+      "s": "4/5"
+    },
+    {
+      "MtM_diagonal": [
+        "9/25",
+        "9/25",
+        "49/625"
+      ],
+      "c": "-3/5",
+      "s": "4/5"
+    },
+    {
+      "MtM_diagonal": [
+        "25/169",
+        "25/169",
+        "14161/28561"
+      ],
+      "c": "5/13",
+      "s": "-12/13"
+    },
+    {
+      "MtM_diagonal": [
+        "64/289",
+        "64/289",
+        "25921/83521"
+      ],
+      "c": "-8/17",
+      "s": "15/17"
+    },
+    {
+      "MtM_diagonal": [
+        "400/841",
+        "400/841",
+        "1681/707281"
+      ],
+      "c": "20/29",
+      "s": "21/29"
+    }
+  ],
+  "noncommuting_geodesic_fixtures": [
+    {
+      "absolute_bound": "30298/3675",
+      "cross_term": "-393730205824/18162393305875",
+      "holonomy": [
+        "848/3055",
+        "-1934/3055",
+        "-1318/3055",
+        "1771/3055"
+      ],
+      "links": [
+        [
+          "1/5",
+          "2/5",
+          "4/5",
+          "2/5"
+        ],
+        [
+          "-4/13",
+          "6/13",
+          "-6/13",
+          "9/13"
+        ],
+        [
+          "-29/47",
+          "18/47",
+          "12/47",
+          "30/47"
+        ]
+      ],
+      "n": 3,
+      "q_first": "176818/106925",
+      "q_second": "-3256236/3742375",
+      "q_squared_second": "8143804856/1633279375",
+      "right_trivialized_velocities": [
+        [
+          "0",
+          "1/5",
+          "2/7",
+          "1/3"
+        ],
+        [
+          "0",
+          "2/5",
+          "-3/7",
+          "0"
+        ],
+        [
+          "0",
+          "3/5",
+          "4/7",
+          "-1/3"
+        ]
+      ],
+      "speed_squared": "15149/11025",
+      "variant": 0
+    },
+    {
+      "absolute_bound": "96742/3675",
+      "cross_term": "-112374081536/148899515625",
+      "holonomy": [
+        "23/105",
+        "-16/35",
+        "-64/105",
+        "64/105"
+      ],
+      "links": [
+        [
+          "1/15",
+          "4/15",
+          "4/5",
+          "8/15"
+        ],
+        [
+          "-13/45",
+          "16/45",
+          "-8/15",
+          "32/45"
+        ],
+        [
+          "-19/35",
+          "12/35",
+          "12/35",
+          "24/35"
+        ]
+      ],
+      "n": 3,
+      "q_first": "42368/18375",
+      "q_second": "-2445631/643125",
+      "q_squared_second": "1009199906/112546875",
+      "right_trivialized_velocities": [
+        [
+          "0",
+          "2/5",
+          "2/7",
+          "1"
+        ],
+        [
+          "0",
+          "4/5",
+          "-3/7",
+          "2/3"
+        ],
+        [
+          "0",
+          "6/5",
+          "4/7",
+          "1/3"
+        ]
+      ],
+      "speed_squared": "48371/11025",
+      "variant": 1
+    },
+    {
+      "absolute_bound": "17456/735",
+      "cross_term": "-10000033041944632608/24380597414827506125",
+      "holonomy": [
+        "-15777/39715",
+        "17048/39715",
+        "32106/39715",
+        "-2634/39715"
+      ],
+      "links": [
+        [
+          "1/5",
+          "2/5",
+          "4/5",
+          "2/5"
+        ],
+        [
+          "-4/13",
+          "6/13",
+          "-6/13",
+          "9/13"
+        ],
+        [
+          "-29/47",
+          "18/47",
+          "12/47",
+          "30/47"
+        ],
+        [
+          "-10/13",
+          "4/13",
+          "-2/13",
+          "7/13"
+        ]
+      ],
+      "n": 4,
+      "q_first": "-1337356/1390025",
+      "q_second": "3738772/3742375",
+      "q_squared_second": "2043390389528/1932169500625",
+      "right_trivialized_velocities": [
+        [
+          "0",
+          "1/5",
+          "2/7",
+          "1/3"
+        ],
+        [
+          "0",
+          "2/5",
+          "-3/7",
+          "0"
+        ],
+        [
+          "0",
+          "3/5",
+          "4/7",
+          "-1/3"
+        ],
+        [
+          "0",
+          "4/5",
+          "-5/7",
+          "-2/3"
+        ]
+      ],
+      "speed_squared": "2182/735",
+      "variant": 0
+    },
+    {
+      "absolute_bound": "131552/2205",
+      "cross_term": "41202063232/5955980625",
+      "holonomy": [
+        "-11/21",
+        "16/105",
+        "88/105",
+        "0"
+      ],
+      "links": [
+        [
+          "1/15",
+          "4/15",
+          "4/5",
+          "8/15"
+        ],
+        [
+          "-13/45",
+          "16/45",
+          "-8/15",
+          "32/45"
+        ],
+        [
+          "-19/35",
+          "12/35",
+          "12/35",
+          "24/35"
+        ],
+        [
+          "-73/105",
+          "32/105",
+          "-8/35",
+          "64/105"
+        ]
+      ],
+      "n": 4,
+      "q_first": "-104528/77175",
+      "q_second": "-46356952/13505625",
+      "q_squared_second": "43269117392/5955980625",
+      "right_trivialized_velocities": [
+        [
+          "0",
+          "2/5",
+          "2/7",
+          "1"
+        ],
+        [
+          "0",
+          "4/5",
+          "-3/7",
+          "2/3"
+        ],
+        [
+          "0",
+          "6/5",
+          "4/7",
+          "1/3"
+        ],
+        [
+          "0",
+          "8/5",
+          "-5/7",
+          "0"
+        ]
+      ],
+      "speed_squared": "16444/2205",
+      "variant": 1
+    },
+    {
+      "absolute_bound": "8384/147",
+      "cross_term": "-86227683245914025527674096/84587141797886216987850625",
+      "holonomy": [
+        "49353/278005",
+        "-429826/4726085",
+        "-4431642/4726085",
+        "-1344528/4726085"
+      ],
+      "links": [
+        [
+          "1/5",
+          "2/5",
+          "4/5",
+          "2/5"
+        ],
+        [
+          "-4/13",
+          "6/13",
+          "-6/13",
+          "9/13"
+        ],
+        [
+          "-29/47",
+          "18/47",
+          "12/47",
+          "30/47"
+        ],
+        [
+          "-10/13",
+          "4/13",
+          "-2/13",
+          "7/13"
+        ],
+        [
+          "-101/119",
+          "30/119",
+          "12/119",
+          "54/119"
+        ]
+      ],
+      "n": 5,
+      "q_first": "238814474/165412975",
+      "q_second": "-61916539498/17368362375",
+      "q_squared_second": "15886536056043804/5472290459670125",
+      "right_trivialized_velocities": [
+        [
+          "0",
+          "1/5",
+          "2/7",
+          "1/3"
+        ],
+        [
+          "0",
+          "2/5",
+          "-3/7",
+          "0"
+        ],
+        [
+          "0",
+          "3/5",
+          "4/7",
+          "-1/3"
+        ],
+        [
+          "0",
+          "4/5",
+          "-5/7",
+          "-2/3"
+        ],
+        [
+          "0",
+          "1",
+          "6/7",
+          "-1"
+        ]
+      ],
+      "speed_squared": "4192/735",
+      "variant": 0
+    },
+    {
+      "absolute_bound": "18086/147",
+      "cross_term": "5662164678232768/712210693359375",
+      "holonomy": [
+        "89/375",
+        "164/875",
+        "-2164/2625",
+        "-1256/2625"
+      ],
+      "links": [
+        [
+          "1/15",
+          "4/15",
+          "4/5",
+          "8/15"
+        ],
+        [
+          "-13/45",
+          "16/45",
+          "-8/15",
+          "32/45"
+        ],
+        [
+          "-19/35",
+          "12/35",
+          "12/35",
+          "24/35"
+        ],
+        [
+          "-73/105",
+          "32/105",
+          "-8/35",
+          "64/105"
+        ],
+        [
+          "-59/75",
+          "4/15",
+          "4/25",
+          "8/15"
+        ]
+      ],
+      "n": 5,
+      "q_first": "473792/275625",
+      "q_second": "72320218459/5064609375",
+      "q_squared_second": "8032313949634/633076171875",
+      "right_trivialized_velocities": [
+        [
+          "0",
+          "2/5",
+          "2/7",
+          "1"
+        ],
+        [
+          "0",
+          "4/5",
+          "-3/7",
+          "2/3"
+        ],
+        [
+          "0",
+          "6/5",
+          "4/7",
+          "1/3"
+        ],
+        [
+          "0",
+          "8/5",
+          "-5/7",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "6/7",
+          "-1/3"
+        ]
+      ],
+      "speed_squared": "9043/735",
+      "variant": 1
+    }
+  ],
+  "python": "3.12.14",
+  "schema": "prescribed-cycle-exact-controls-v1",
+  "scope": "Finite deterministic exact fixtures, algebraic root enclosures, and sign/normalization controls. The two quaternion routes share basic quaternion multiplication but separately use direct derivative jets versus suffix transport and vector cross products. These checks are not universal theorem certification, formal proof, a vacuum computation, sampling, or evidence of a Wilson mass gap. The analytic manuscript supplies the universal curvature, Perron-cone, conditioning, asymptotic, and trigonometric-identification arguments.",
+  "sharp_geodesic_fixtures": [
+    {
+      "curvature_quotient": "-6",
+      "link_speed": "1",
+      "n": 3,
+      "q_squared_second": "-18",
+      "sign": -1,
+      "speed_squared": "3"
+    },
+    {
+      "curvature_quotient": "6",
+      "link_speed": "1",
+      "n": 3,
+      "q_squared_second": "18",
+      "sign": 1,
+      "speed_squared": "3"
+    },
+    {
+      "curvature_quotient": "-8",
+      "link_speed": "1",
+      "n": 4,
+      "q_squared_second": "-32",
+      "sign": -1,
+      "speed_squared": "4"
+    },
+    {
+      "curvature_quotient": "8",
+      "link_speed": "1",
+      "n": 4,
+      "q_squared_second": "32",
+      "sign": 1,
+      "speed_squared": "4"
+    },
+    {
+      "curvature_quotient": "-10",
+      "link_speed": "1",
+      "n": 5,
+      "q_squared_second": "-50",
+      "sign": -1,
+      "speed_squared": "5"
+    },
+    {
+      "curvature_quotient": "10",
+      "link_speed": "1",
+      "n": 5,
+      "q_squared_second": "50",
+      "sign": 1,
+      "speed_squared": "5"
+    },
+    {
+      "curvature_quotient": "-8",
+      "link_speed": "1/2",
+      "n": 4,
+      "q_squared_second": "-8",
+      "sign": -1,
+      "speed_squared": "1"
+    },
+    {
+      "curvature_quotient": "8",
+      "link_speed": "1/2",
+      "n": 4,
+      "q_squared_second": "8",
+      "sign": 1,
+      "speed_squared": "1"
+    }
+  ],
+  "status": "pass",
+  "wick_vs_coordinate_dirichlet": {
+    "comparisons": [
+      {
+        "fixture": 0,
+        "k": 0,
+        "m": 0,
+        "moment": "1"
+      },
+      {
+        "fixture": 0,
+        "k": 0,
+        "m": 1,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 0,
+        "k": 0,
+        "m": 2,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 0,
+        "k": 0,
+        "m": 3,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 0,
+        "k": 1,
+        "m": 0,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 0,
+        "k": 1,
+        "m": 1,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 0,
+        "k": 1,
+        "m": 2,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 0,
+        "k": 1,
+        "m": 3,
+        "moment": "7/128"
+      },
+      {
+        "fixture": 0,
+        "k": 2,
+        "m": 0,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 0,
+        "k": 2,
+        "m": 1,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 0,
+        "k": 2,
+        "m": 2,
+        "moment": "7/128"
+      },
+      {
+        "fixture": 0,
+        "k": 2,
+        "m": 3,
+        "moment": "21/512"
+      },
+      {
+        "fixture": 0,
+        "k": 3,
+        "m": 0,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 0,
+        "k": 3,
+        "m": 1,
+        "moment": "7/128"
+      },
+      {
+        "fixture": 0,
+        "k": 3,
+        "m": 2,
+        "moment": "21/512"
+      },
+      {
+        "fixture": 0,
+        "k": 3,
+        "m": 3,
+        "moment": "33/1024"
+      },
+      {
+        "fixture": 1,
+        "k": 0,
+        "m": 0,
+        "moment": "1"
+      },
+      {
+        "fixture": 1,
+        "k": 0,
+        "m": 1,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 1,
+        "k": 0,
+        "m": 2,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 1,
+        "k": 0,
+        "m": 3,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 1,
+        "k": 1,
+        "m": 0,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 1,
+        "k": 1,
+        "m": 1,
+        "moment": "1/24"
+      },
+      {
+        "fixture": 1,
+        "k": 1,
+        "m": 2,
+        "moment": "1/64"
+      },
+      {
+        "fixture": 1,
+        "k": 1,
+        "m": 3,
+        "moment": "1/128"
+      },
+      {
+        "fixture": 1,
+        "k": 2,
+        "m": 0,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 1,
+        "k": 2,
+        "m": 1,
+        "moment": "1/64"
+      },
+      {
+        "fixture": 1,
+        "k": 2,
+        "m": 2,
+        "moment": "3/640"
+      },
+      {
+        "fixture": 1,
+        "k": 2,
+        "m": 3,
+        "moment": "1/512"
+      },
+      {
+        "fixture": 1,
+        "k": 3,
+        "m": 0,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 1,
+        "k": 3,
+        "m": 1,
+        "moment": "1/128"
+      },
+      {
+        "fixture": 1,
+        "k": 3,
+        "m": 2,
+        "moment": "1/512"
+      },
+      {
+        "fixture": 1,
+        "k": 3,
+        "m": 3,
+        "moment": "5/7168"
+      },
+      {
+        "fixture": 2,
+        "k": 0,
+        "m": 0,
+        "moment": "1"
+      },
+      {
+        "fixture": 2,
+        "k": 0,
+        "m": 1,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 2,
+        "k": 0,
+        "m": 2,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 2,
+        "k": 0,
+        "m": 3,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 2,
+        "k": 1,
+        "m": 0,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 2,
+        "k": 1,
+        "m": 1,
+        "moment": "43/600"
+      },
+      {
+        "fixture": 2,
+        "k": 1,
+        "m": 2,
+        "moment": "61/1600"
+      },
+      {
+        "fixture": 2,
+        "k": 1,
+        "m": 3,
+        "moment": "79/3200"
+      },
+      {
+        "fixture": 2,
+        "k": 2,
+        "m": 0,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 2,
+        "k": 2,
+        "m": 1,
+        "moment": "61/1600"
+      },
+      {
+        "fixture": 2,
+        "k": 2,
+        "m": 2,
+        "moment": "7923/400000"
+      },
+      {
+        "fixture": 2,
+        "k": 2,
+        "m": 3,
+        "moment": "3973/320000"
+      },
+      {
+        "fixture": 2,
+        "k": 3,
+        "m": 0,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 2,
+        "k": 3,
+        "m": 1,
+        "moment": "79/3200"
+      },
+      {
+        "fixture": 2,
+        "k": 3,
+        "m": 2,
+        "moment": "3973/320000"
+      },
+      {
+        "fixture": 2,
+        "k": 3,
+        "m": 3,
+        "moment": "839039/112000000"
+      },
+      {
+        "fixture": 3,
+        "k": 0,
+        "m": 0,
+        "moment": "1"
+      },
+      {
+        "fixture": 3,
+        "k": 0,
+        "m": 1,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 3,
+        "k": 0,
+        "m": 2,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 3,
+        "k": 0,
+        "m": 3,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 3,
+        "k": 1,
+        "m": 0,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 3,
+        "k": 1,
+        "m": 1,
+        "moment": "18601/336200"
+      },
+      {
+        "fixture": 3,
+        "k": 1,
+        "m": 2,
+        "moment": "69581/2689600"
+      },
+      {
+        "fixture": 3,
+        "k": 1,
+        "m": 3,
+        "moment": "83359/5379200"
+      },
+      {
+        "fixture": 3,
+        "k": 2,
+        "m": 0,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 3,
+        "k": 2,
+        "m": 1,
+        "moment": "69581/2689600"
+      },
+      {
+        "fixture": 3,
+        "k": 2,
+        "m": 2,
+        "moment": "12626213843/1130304400000"
+      },
+      {
+        "fixture": 3,
+        "k": 2,
+        "m": 3,
+        "moment": "5619889893/904243520000"
+      },
+      {
+        "fixture": 3,
+        "k": 3,
+        "m": 0,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 3,
+        "k": 3,
+        "m": 1,
+        "moment": "83359/5379200"
+      },
+      {
+        "fixture": 3,
+        "k": 3,
+        "m": 2,
+        "moment": "5619889893/904243520000"
+      },
+      {
+        "fixture": 3,
+        "k": 3,
+        "m": 3,
+        "moment": "1710665301111279/532011674992000000"
+      },
+      {
+        "fixture": 4,
+        "k": 0,
+        "m": 0,
+        "moment": "1"
+      },
+      {
+        "fixture": 4,
+        "k": 0,
+        "m": 1,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 4,
+        "k": 0,
+        "m": 2,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 4,
+        "k": 0,
+        "m": 3,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 4,
+        "k": 1,
+        "m": 0,
+        "moment": "1/4"
+      },
+      {
+        "fixture": 4,
+        "k": 1,
+        "m": 1,
+        "moment": "8015401/121742408"
+      },
+      {
+        "fixture": 4,
+        "k": 1,
+        "m": 2,
+        "moment": "32874605/973939264"
+      },
+      {
+        "fixture": 4,
+        "k": 1,
+        "m": 3,
+        "moment": "41703007/1947878528"
+      },
+      {
+        "fixture": 4,
+        "k": 2,
+        "m": 0,
+        "moment": "1/8"
+      },
+      {
+        "fixture": 4,
+        "k": 2,
+        "m": 1,
+        "moment": "32874605/973939264"
+      },
+      {
+        "fixture": 4,
+        "k": 2,
+        "m": 2,
+        "moment": "492562428596407/29642427811276928"
+      },
+      {
+        "fixture": 4,
+        "k": 2,
+        "m": 3,
+        "moment": "1193556019726821/118569711245107712"
+      },
+      {
+        "fixture": 4,
+        "k": 3,
+        "m": 0,
+        "moment": "5/64"
+      },
+      {
+        "fixture": 4,
+        "k": 3,
+        "m": 1,
+        "moment": "41703007/1947878528"
+      },
+      {
+        "fixture": 4,
+        "k": 3,
+        "m": 2,
+        "moment": "1193556019726821/118569711245107712"
+      },
+      {
+        "fixture": 4,
+        "k": 3,
+        "m": 3,
+        "moment": "146581803360261773094831/25261183784977159386938368"
+      }
+    ],
+    "fixtures": [
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "3/5",
+        "4/5",
+        "0",
+        "0"
+      ],
+      [
+        "83/205",
+        "144/205",
+        "96/205",
+        "72/205"
+      ],
+      [
+        "-2101/3901",
+        "2700/3901",
+        "-1200/3901",
+        "1440/3901"
+      ]
+    ],
+    "k_range": [
+      0,
+      3
+    ],
+    "m_range": [
+      0,
+      3
+    ],
+    "scope": "Eighty exact finite moment comparisons; not a proof for all k,m."
+  }
+}

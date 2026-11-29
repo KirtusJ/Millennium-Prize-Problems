@@ -1,0 +1,136 @@
+{
+  "analytic_liminf_lower_bound": "0.467911113762043929595214698889166652128335",
+  "bound_scope": "Internally reviewed analytic liminf theorem in README.md; not a finite-beta acceptance condition or independently proved by this script",
+  "checker_sha256": "c61aad563f1fb35118b5c8bdaf2d93474ee75116ffcbdc5a1d0940a16e3e4fce",
+  "elapsed_seconds": 1.809174,
+  "model": {
+    "cycle_length": 4,
+    "frozen_angle": "pi/2",
+    "spatial_half_weight": "W_beta(theta)=exp(beta*cos(theta)^2)",
+    "tail": "W_beta times the computed normalized Perron vacuum",
+    "unit_horizontal_factor": 4
+  },
+  "precision_and_cutoff_replay": {
+    "beta": 128,
+    "difference_from_base_finest": "-2.99266470432435839407062430560211580332881e-61",
+    "dps": 110,
+    "elapsed_seconds": 0.748373,
+    "quadratures": [
+      {
+        "H_eff_over_beta_squared": "0.509410802355778320183710766436850600984380",
+        "continuous_vacuum_norm_error": "-8.73214420314171534356553984777280134894322e-110",
+        "full_score_mean": "exactly zero by enforced reflection; not a numerical test",
+        "half_interval_nodes": 256,
+        "min_F_times_sin_theta": "3.62632127974749384034663047758823039361062e-15",
+        "min_a_times_sin_theta": "1.44364788733515306618237508922827029179894e-17"
+      }
+    ],
+    "spectral": {
+      "character_cutoff": 146,
+      "finite_matrix_relative_Collatz_spread": "2.92058148504772829100808260994992178897220e-86",
+      "finite_matrix_relative_residual": "1.05542371973077801211822683597857726109536e-88",
+      "floating_compression_norm_majorant": "6.19222301697006871378070661202859829607681e-68",
+      "floating_kernel_tail_sum_k2_qk_majorant": "2.14753898838727635298694884205590616685106e-131",
+      "further_residual_norm_majorant": "2.06774952668130599099060031071607990749200e-86",
+      "omitted_band_residual_norm": "1.88627182301388495283603856475898675569982e-77",
+      "perron_iterations": 36,
+      "positive_Galerkin_entries": true,
+      "positive_Perron_coefficients": true,
+      "scaled_transfer_eigenvalue": "0.0133588126529028637872041477557984900123437",
+      "vacuum_basis_dimension": 73,
+      "vacuum_character_sector": "odd k only, exactly reflection-even"
+    }
+  },
+  "provenance": {
+    "assistance": "ChatGPT",
+    "author": "Kirtus Justus",
+    "computed_utc": "2026-11-29T00:38:09.537015+00:00",
+    "manuscript_date": "2026-11-28",
+    "manuscript_timezone": "America/Vancouver"
+  },
+  "results": [
+    {
+      "beta": 64,
+      "dps": 80,
+      "elapsed_seconds": 0.441216,
+      "quadratures": [
+        {
+          "H_eff_over_beta_squared": "0.492687134924854255320551528712600944881889",
+          "continuous_vacuum_norm_error": "1.68675167091688371589577184820320304123359e-80",
+          "full_score_mean": "exactly zero by enforced reflection; not a numerical test",
+          "half_interval_nodes": 128,
+          "min_F_times_sin_theta": "0.000000220025296243754921888698483427911252704503",
+          "min_a_times_sin_theta": "0.00000000299763166682247025207471966855074867531032"
+        },
+        {
+          "H_eff_over_beta_squared": "0.492687134924854255320551528711202239807904",
+          "continuous_vacuum_norm_error": "1.47590771205227325140880036717780266107939e-80",
+          "full_score_mean": "exactly zero by enforced reflection; not a numerical test",
+          "half_interval_nodes": 256,
+          "min_F_times_sin_theta": "0.000000218515780821514860050036425866701805685791",
+          "min_a_times_sin_theta": "0.00000000149495831894577818731178532717533771308473"
+        }
+      ],
+      "resolution_difference": "-1.39870507398498060229467238579481813492342e-30",
+      "spectral": {
+        "character_cutoff": 88,
+        "finite_matrix_relative_Collatz_spread": "2.89946162725572740995141892495725227827005e-56",
+        "finite_matrix_relative_residual": "1.50319429947659692096045498978683253520778e-58",
+        "floating_compression_norm_majorant": "1.41354796351823837668627721389676399966875e-48",
+        "floating_kernel_tail_sum_k2_qk_majorant": "4.02251299246793756266526158985431937504778e-93",
+        "further_residual_norm_majorant": "2.52002478751857251075092063002284042718290e-70",
+        "omitted_band_residual_norm": "8.79294609577168256065110226782400409647302e-56",
+        "perron_iterations": 24,
+        "positive_Galerkin_entries": true,
+        "positive_Perron_coefficients": true,
+        "scaled_transfer_eigenvalue": "0.0135668100062067281364328326907092614330335",
+        "vacuum_basis_dimension": 44,
+        "vacuum_character_sector": "odd k only, exactly reflection-even"
+      }
+    },
+    {
+      "beta": 128,
+      "dps": 80,
+      "elapsed_seconds": 0.613635,
+      "quadratures": [
+        {
+          "H_eff_over_beta_squared": "0.509410802355778323376555289084257825942304",
+          "continuous_vacuum_norm_error": "2.53012750637532557384365777230480456185039e-80",
+          "full_score_mean": "exactly zero by enforced reflection; not a numerical test",
+          "half_interval_nodes": 128,
+          "min_F_times_sin_theta": "3.73140935557344150828782167748689201712004e-15",
+          "min_a_times_sin_theta": "2.91853765356655401394177551593906264217143e-17"
+        },
+        {
+          "H_eff_over_beta_squared": "0.509410802355778320183710766436850600984380",
+          "continuous_vacuum_norm_error": "1.89759562978149418038274332922860342138779e-80",
+          "full_score_mean": "exactly zero by enforced reflection; not a numerical test",
+          "half_interval_nodes": 256,
+          "min_F_times_sin_theta": "3.62632127974749384034663047758823039361062e-15",
+          "min_a_times_sin_theta": "1.44364788733515306618237508922827029179894e-17"
+        }
+      ],
+      "resolution_difference": "-3.19284452264740722495792365626561726225347e-18",
+      "spectral": {
+        "character_cutoff": 122,
+        "finite_matrix_relative_Collatz_spread": "2.22162290048327038330163784466626606903382e-56",
+        "finite_matrix_relative_residual": "1.12575072312632130413389812055521411714295e-58",
+        "floating_compression_norm_majorant": "9.78342427360244963064545902108687646699430e-49",
+        "floating_kernel_tail_sum_k2_qk_majorant": "3.90158142711496928689064962964912275458028e-93",
+        "further_residual_norm_majorant": "4.68442978815518717344866523703657202339739e-65",
+        "omitted_band_residual_norm": "8.17257772145021245026608801300336549946175e-56",
+        "perron_iterations": 24,
+        "positive_Galerkin_entries": true,
+        "positive_Perron_coefficients": true,
+        "scaled_transfer_eigenvalue": "0.0133588126529028637872041477557984900123437",
+        "vacuum_basis_dimension": 61,
+        "vacuum_character_sector": "odd k only, exactly reflection-even"
+      }
+    }
+  ],
+  "scope": "Floating true-Perron Galerkin diagnostics for prescribed W=exp(beta*cos\u00b2theta); no manufactured tail, no Wilson data, no certified errors",
+  "versions": {
+    "mpmath": "1.3.0",
+    "python": "3.12.14"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "angular_factor_mutant": {
+    "mutant_sha256": "0ef46805c7338085912d6e9b5037fb37bbe3abd253c0d68e6276ff3e2fa776ef",
+    "mutation": "Replace only ISOTROPIC_FACTOR = F(1, 3) by ISOTROPIC_FACTOR = F(1, 1).",
+    "original_source_unchanged": true,
+    "rejected_in_both_modes": true,
+    "runs": [
+      {
+        "exit_code": 1,
+        "failure": "RuntimeError: six-axis fixture 0: isotropic second moment (0,0)",
+        "mode": "normal"
+      },
+      {
+        "exit_code": 1,
+        "failure": "RuntimeError: six-axis fixture 0: isotropic second moment (0,0)",
+        "mode": "optimized"
+      }
+    ],
+    "temporary_mutant_removed": true
+  },
+  "arithmetic": "stdlib Fraction; no floating-point calculations",
+  "assert_statement_count": 0,
+  "checker_sha256": "188446703af38d1c177932f6b34fc329906d02c9e20ef90a11f682f51d93acac",
+  "checks": 295,
+  "commands": [
+    "python check.py",
+    "python -O check.py",
+    "python <temporary-angular-factor-mutant>",
+    "python -O <temporary-angular-factor-mutant>"
+  ],
+  "float_literal_count": 0,
+  "normal_and_optimized_identical": true,
+  "positive_runs": [
+    {
+      "exit_code": 0,
+      "mode": "normal",
+      "stdout_sha256": "3fe5d8ebccfa10b6075653bb67554970ffe625492b4aaabdd8669ecfbb3e3684"
+    },
+    {
+      "exit_code": 0,
+      "mode": "optimized",
+      "stdout_sha256": "3fe5d8ebccfa10b6075653bb67554970ffe625492b4aaabdd8669ecfbb3e3684"
+    }
+  ],
+  "python": "3.12.14",
+  "results_sha256": "3fe5d8ebccfa10b6075653bb67554970ffe625492b4aaabdd8669ecfbb3e3684",
+  "schema": "fundamental-cycle-checker-controls-v1",
+  "scope": "Bounded finite-fixture controls and algebraic enclosures, retaining the weaker cubic and adding the G4-sharpened quadratic. The six-axis moment is not a proof of Haar isotropy; no universal geometry, true-vacuum computation, asymptotic theorem, or Wilson mass-gap statement is machine-certified. No earlier checker suite or spectral diagnostic was run.",
+  "status": "pass"
+}

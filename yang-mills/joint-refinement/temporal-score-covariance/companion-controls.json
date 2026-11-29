@@ -1,0 +1,60 @@
+{
+  "commit": "92520136ae4734c89e4ea5a1bfeb030bea1b863a",
+  "continuous": {
+    "all_fixed_predicates_met": true,
+    "differing_top_level_fields": [
+      "started_at_utc",
+      "completed_at_utc",
+      "elapsed_seconds"
+    ],
+    "elapsed_seconds": 9.230552810999143,
+    "original_result_sha256": "874a580d8e28be82f4c6abad02005048f7f8c3c882dd411428e7518116cb919d",
+    "replay_progress_sha256": "9fa28c2c1cb9cf23c9a7f79e60a8a9fa15d9b1296a6af5caa28ac8d1285809e8",
+    "replay_result_sha256": "613c14cef65c03387f5c9177d3e945c4b4877c0a76214c99c61f4ddfcc72230b",
+    "scientific_tree_equal_excluding_timing": true
+  },
+  "execution_scope": "Pinned Q8 and continuous controls only; no Wilson pilot production.",
+  "q8": {
+    "byte_identical_after_predicates_path_normalization": true,
+    "cases": [
+      {
+        "case": "central",
+        "normalizer": "7383/4",
+        "ranks": {
+          "effective": 1,
+          "effective_tangent": 0,
+          "raw": 12,
+          "within": 12
+        }
+      },
+      {
+        "case": "generic",
+        "covariance": "171956/24137569",
+        "effective_variance": "1547604/7410233683",
+        "normalizer": "14739/8",
+        "ranks": {
+          "effective": 2,
+          "effective_tangent": 1,
+          "raw": 12,
+          "within": 12
+        }
+      }
+    ],
+    "checks": 67,
+    "differing_top_level_fields": [
+      "predicates_path"
+    ],
+    "independent_covariance_derivation": "171956/24137569",
+    "mutant_rejections": 1,
+    "normalized_replay_sha256": "e2b661f62766799cd03f35a1b492cafc86a33c7405470bae7c16af61f5168d2a",
+    "original_result_sha256": "e2b661f62766799cd03f35a1b492cafc86a33c7405470bae7c16af61f5168d2a",
+    "replay_result_sha256": "f7f2f72258840a7fbeae4f47e029ab14c2e936b7f7f2c17087c11cfe9b4a18b7",
+    "unexpected_failures": 0
+  },
+  "readme_review_receipt": {
+    "earlier_reviewed_readme_sha256": "834e0a5a78b37712ccb9d38d9c61b9b67b2e0fbeb1a0a3df57b7ff4dc32eb2e4",
+    "head_readme_sha256": "687a827459761b36ad77e30ceaf49cf6024ebc523641bade0bb91d2fd0315f0b",
+    "same_bytes": false
+  },
+  "review_relation": "Same-session same-model-family cross-check, not external peer review."
+}
