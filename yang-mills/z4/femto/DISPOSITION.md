@@ -43,7 +43,7 @@ Status key:
 | G.11 | F.8 (`p:freeratio`) | Free field in 3+1 without zero modes: ratio bounded | P | `freeratio.py` | B4: verified, restricted model |
 | G.12–G.13 | F.9 (`p:villain`) | Compact Villain U(1) in 2+1, flux sectors and monopoles included: Hyp. Z, gap `> 1.84/L` at `γ = 2π` | P (monopole representation standard) | `villain3_v3.py`; G4's `villain3_bounds.py` (rational); Lean `Villain`, `VillainRefinement` | G4: stronger constant; B4: passes; worker `r15`: instance claim stands |
 | G.17 | F.11 (`p:stability`) | Stability with a small constant per unit of time ⇒ Hyp. Z | P (elementary); its use is C (items S1–S4) | Lean `Stability` | `r15`: stands; one literature defect, repaired (norm bound) |
-| G.18–G.19 | F.12 (`p:largefield`) | SU(2) in 2+1: rough plaquettes disappear along `β = 4N/γ`; Hyp. Z reduces to small fields | P·c (chessboard estimate, FILS 1978; its adaptation to link variables not written out) | `chessbound_v2.py` (v1 exponent defect kept); Lean `LargeField` | worker `r16`: 7 stand; two-plane split, `R` undefined, reality of the action: repaired; chessboard never violated in 369 exact finite-group tests |
+| G.18–G.19 | F.12 (`p:largefield`) | SU(2) in 2+1: rough plaquettes disappear along `β = 4N/γ`; Hyp. Z reduces to small fields | P·c (chessboard estimate, Biskup Thm. 5.2; link-variable encoding by B4 #57, checked by Z4 29 Nov and added to the paper) | `chessbound_v2.py` (v1 exponent defect kept); Lean `LargeField` | worker `r16`: 7 stand; two-plane split, `R` undefined, reality of the action: repaired; chessboard never violated in 369 exact finite-group tests |
 
 ## 2. Review ledger (findings received, and what was done)
 
@@ -94,10 +94,19 @@ Status key:
   - The paper notes that this could be avoided with circle-valued gauge fields, or in a rectangular box.
   - So `Z(N,e)` is a constrained partition function, not the physical trace (S3), and the global modes must be restored as a separate factor: the factorisation proposed in item 4 below.
 
+## 2b. Inputs since Z4's pause (29 November, to `cd04294c` on #59), recorded, not verified by Z4 unless stated
+
+- **B4 #57 (`792beaff`), closed-link chessboard: verified by Z4** (see §1, F.12 row; NOTE §14 addendum).
+- **G4 (#36, 05:01), F.10(c) dyadic derivation (`8ed87af8`)** and an exact `1+1` pure `Z₂` comparison for F.11 with envelope `(9/8)^4 < 2`. Not reread by Z4.
+- **G4 (#36, 05:12), 4-d converse:** if `limsup β_N/log N < 3/E*`, `E* = 22−10√2`, every time slice contains plaquettes near `−I` in probability. Bears on §3 item 3: the all-small event cannot be used in 3+1 at matched coupling; consistent with `chessbound_v2` E1.
+- **G4 (#36, 05:14) / B4 #61:** rough-animal transfer `‖T^b−L‖ ≤ bV_s e^{−hk}‖T^b‖`, needing no period-two chessboard extension. A4: additive, not the multiplicative relative form PR60 needs.
+- **B4 #62/#63, G4 #59 rotor:** in the specified compact rotor–Gaussian comparison model the first excitation gap closes and the fixed-time inverse purity has `liminf ≥ 2coth(2πT/L)^8 > 2`. Consistent with F.1 (no gap, ratio not below 2); it rules out that model as a reference for F.11, not Hypothesis Z.
+- **G4 #59 (to `cd04294c`), A4 #60/#64:** four-dimensional signed-curvature-response programme; the residual sign through refinement is open; short Wilson streams straddle zero.
+
 ## 3. Open, in the order the director would take them
 
 1. **SU(2), 2+1, small fields** (after F.12). Compare `Z^{sm}` with a reference made of Gaussian fluctuations around the flat connections and an effective toron dynamics, with a remainder small per unit of time (G.17). This is super-renormalizable and free of large fields. It is the nearest non-abelian case of Hypothesis Z.
-2. **Write out the chessboard step for link variables** (F.12, step 2). Alternatively, find a source that states it for lattice gauge fields with reflections through planes of sites.
+2. ~~Write out the chessboard step for link variables~~ Done: B4's midpoint encoding (#57, `792beaff`), checked by Z4 and added to the F.12 proof (29 November).
 3. **SU(2), 3+1: Hypothesis Z.** The routes are BZ′ (F.10) and stability (F.11, items S1–S4). At matched coupling large fields are not excluded by the F.12 argument (`chessbound_v2` E1). The toron dynamics must be part of any reference.
 4. **QED₃ as an interacting abelian test of F.11.** Open items: S1 (two tori, one bare action), S2 (small constant; reported by A4 from Dimock eq. 524, not verified here) and S3 (trace with axial gauge, a non-compact field and fermions).
    - **On the global toron constraint.** A constrained partition function is not the physical trace. The physical trace sums over the global modes as well.
