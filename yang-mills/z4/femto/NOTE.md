@@ -830,3 +830,10 @@ Any divergence that is extensive in time is absorbed in `n A_N`, and it cancels 
 - If they match, SU(2) in 2+1 dimensions in a box has continuum spectral limit points.
 - It gives spectra only: no continuum Hilbert space, observables or uniqueness of the limit. The recent literature reports the finite-volume construction of the pure 3D YM measure as open (Chandra–Chevyrev–Hairer–Shen; Chevyrev–Shen, arXiv:2503.03060), consistent with this.
 - Next step: read Balaban's 3D statement and the reference measure he uses, and match it to Hypothesis U, including torons. That is the continuum step on this side.
+
+**§19, source check (29 November): blocked.** Balaban, CMP 102 (1985) 255–275, could not be read:
+- Project Euclid returned no content.
+- Springer requires a login.
+- The University of Michigan Deep Blue copy (handle 2027.42/46460) returned HTTP 403 to the fetch tool.
+
+The secondary source read is Faria da Veiga–O'Carroll, arXiv:1903.09829, Theorem 1. It proves `e^{c_ℓ d(N)Λ_r} ≤ Z^n ≤ e^{c_u d(N)Λ_r}` on a cube with free boundary, where `Λ_r` is the **number of retained bond variables**, of order `L³` in lattice units. Its error is extensive in lattice units, so it does **not** give Hypothesis U, which needs an error of order the physical volume (`c(1 + t)` at fixed `L_s`). Whether Balaban's theorem has the physical-volume form, and with which reference and which boundary conditions, remains open until the paper is read. A copy of the paper from the principal, or an authenticated route, would settle it.
