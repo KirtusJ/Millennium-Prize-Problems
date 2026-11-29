@@ -983,3 +983,14 @@ So G.24 and G.26 are, at most, inputs of the kind the footnote calls weak existe
 - **(C4)** A gap for the limit, by a technique other than compactness.
 
 Where G.26 sits on this list: (C3) in a small box, conditional on Balaban's 4D series (blocked: 403 and Incapsula); and (C4) only through a lattice gap that is uniform in the spacing, i.e. Hypothesis Z, which is open.
+
+**Balaban's 4D series: identifiers and abstracts (Springer article pages, read 29 November). The full texts are subscription-only.**
+- **CMP 109 (1987) 249–301**, DOI 10.1007/BF01215223. "Four-dimensional pure gauge field theories by the renormalization group approach … restricted to small field approximation … a sequence of localized effective actions by cluster expansions … β-functions … coupling constant renormalization by a recursive system of renormalization group equations."
+- **CMP 116 (1988) 1–22**, DOI 10.1007/BF01239022. "The fluctuation field integral … represented by the exponentiated cluster expansion … completes the construction of the sequence of effective actions in the small field approximation."
+- **CMP 122 (1989) 175–202**, DOI 10.1007/BF01257412. "The renormalization operation of the expressions connected with the large field regions … ℝ … removes the main obstacle to prove the ultraviolet stability."
+- **CMP 122 (1989) 355–392**, DOI 10.1007/BF01238433. "…complete the proof of the ultraviolet stability of four-dimensional pure gauge field theories, as formulated in Theorem 1."
+
+So the abstracts state that a 4D ultraviolet-stability theorem ("Theorem 1") is proved, with localised effective actions built by cluster expansions. That is the structure (S2) asks for. The *form* of Theorem 1, which decides (S1), cannot be read here:
+- Springer: login wall;
+- Deep Blue: HTTP 403;
+- Project Euclid: Incapsula anti-bot page.
