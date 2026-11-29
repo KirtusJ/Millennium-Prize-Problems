@@ -1,0 +1,132 @@
+--- a/main.tex
++++ b/main.tex
+@@ -1,27 +1,32 @@
+-\documentclass[11pt]{amsart}
++\documentclass[11pt,reqno]{amsart}
+ \input{preamble}
+ \usepackage{tikz}
+ \usetikzlibrary{positioning,arrows.meta}
++\renewcommand{\thetable}{\Roman{table}}
+ \title[Spectral criteria and conditional infrared estimates]{Spectral criteria and conditional infrared estimates\\ for four-dimensional lattice Yang--Mills theory}
+ \author{Kirtus Justus}
++\makeatletter
++\g@addto@macro\@setauthors{\begin{center}\small
++Port Coquitlam, British Columbia, Canada\\
++\textit{Author review: confirm affiliation and correspondence email for Kirtus Justus.}
++\end{center}}
++\makeatother
+ \date{29 November 2026}
+-\thanks{This paper belongs to the research program \emph{From Prephysical Hypotheses to Physical
+-Models}~\cite{Prog}, as part of its study of the Millennium Prize problems. It has not been peer reviewed.}
+ \subjclass[2020]{Primary 81T13; Secondary 81T25, 47A10, 60J05}
+ \keywords{Yang--Mills theory, lattice gauge theory, mass gap, transfer operator, spectral gap}
+ \hypersetup{pdftitle={Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang-Mills theory},pdfauthor={Kirtus Justus},pdfsubject={From Prephysical Hypotheses to Physical Models},pdfkeywords={Yang-Mills theory, lattice gauge theory, mass gap, transfer operator, spectral gap}}
+ \begin{document}
+-\noindent{\small\sffamily From Prephysical Hypotheses to Physical Models\par}
+ \begin{abstract}
+ For a nonnegative self-adjoint Hamiltonian, successive differences of Euclidean correlations
+-characterise the absence of spectrum in $(0,\Delta)$ through a common exponential rate on a
++characterize the absence of spectrum in $(0,\Delta)$ through a common exponential rate on a
+ family of vectors with dense linear span. At fixed spatial volume we prove a refinement
+ inequality for the transfer operator. Its three inputs are the decay of fine fluctuations
+ outside an exceptional set, the return to that set, and a comparison at the same physical
+-time with the preceding lattice. For the four-dimensional $\SU(2)$ Wilson measure we bound
+-the return to coarse plaquettes with holonomy near $-I$. On a box of $N^3$ fine sites, a
+-specified shrinking radius gives an $O(N^{-1})$ return allowance for the union over all
+-coarse plaquettes. The mixing and comparison estimates and the required bound on accumulated losses remain open.
++time with the preceding lattice. For the four-dimensional $\SU(2)$ Wilson measure, a
++one-link estimate bounds return to a single coarse-plaquette gate near $-I$ at every
++nonzero lattice time lag. It passes to the vacuum at fixed spatial lattice. On a box of
++$N^3$ fine sites, the specified shrinking radius gives an $O(N^{-1})$ return allowance
++for the union over all coarse plaquettes. The mixing and comparison estimates and the required bound on accumulated losses remain open.
+ A second criterion uses partition functions at two time periods. For compact $\U(1)$
+ Villain theory in $2+1$ dimensions it gives a gap greater than $2.236/L$ in a spatial
+ box of side $L$, at $e^2L=2\pi$ and every mesh $L/N$ with $N\ge96$, including all flux
+@@ -1602,7 +1607,7 @@
+ \end{longtable}
+ }
+
+-\section{Provenance, use of AI systems, and availability}\label{s:disc}
++\section{Research methods, provenance and declarations}\label{s:disc}
+ \subsection*{Relation to the research program}
+ This paper is part of the research program \emph{From Prephysical Hypotheses to Physical
+ Models}~\cite{Prog} and was written within its study of the Millennium Prize problems. No result of the
+@@ -1612,11 +1617,14 @@
+ units at weak coupling, along infinite-volume limits of periodic states, and results on a reduced model, the
+ theory on a single spatial site.
+
+-\subsection*{Use of artificial-intelligence systems}
+-The author is responsible for the content of this paper. It was prepared with substantial assistance from
+-large language models of two families, and they are not authors.
++\subsection*{Methods: use of artificial intelligence}
++Kirtus Justus is the sole author and is responsible for the manuscript. The project used
++OpenAI GPT models, the Codex environment (OpenAI), and Claude (Anthropic) to develop candidate
++arguments, challenge them in separate sessions, formalize selected statements, and design
++and run numerical tests. Specific contributions follow so that the origin of a claim can
++be distinguished from the evidence for it.
+ \begin{itemize}
+-\item \emph{OpenAI GPT models}, used as reviewers, proposed Theorem~\ref{t:crit} in this form, the
++\item \emph{OpenAI GPT models} (OpenAI), used for mathematical development and internal review, proposed Theorem~\ref{t:crit} in this form, the
+ monotonicity statements of Proposition~\ref{p:haar}, Proposition~\ref{p:pred}, Proposition~\ref{p:dir} and
+ Remark~\ref{r:lag}, with proofs, and the statements credited to them where they appear. They also reviewed successive versions of the paper, and their corrections are incorporated.
+ \item \emph{OpenAI Codex} proposed Theorem~\ref{t:inh} and Theorem~\ref{t:ret} in its vacuum form, with proofs
+@@ -1625,8 +1633,8 @@
+ \item \emph{Claude} (Anthropic) checked those source derivations and Proposition~\ref{p:haar} and found no
+ defect in the steps it checked (three items of the return derivation, which needed data archives that were
+ absent, were not checked). It wrote the proofs as they appear here, including the periodic-time form of
+-Theorem~\ref{t:ret}, Lemma~\ref{l:trace}, Proposition~\ref{p:vac} and Corollary~\ref{c:vac}, made the
+-measurements of Section~\ref{s:evid}, and drafted the text. It also proposed and proved
++Theorem~\ref{t:ret}, Lemma~\ref{l:trace}, Proposition~\ref{p:vac} and Corollary~\ref{c:vac}, ran the sampling programs used for the measurements in Section~\ref{s:evid}, and drafted the text.
++The numerical estimates in that section come from program output and its statistical reduction. It also proposed and proved
+ Propositions~\ref{p:wstep} and~\ref{p:onestep}, Remark~\ref{r:where}, Propositions~\ref{p:freeweight}
+ and~\ref{p:freeblock} and the lower inequality of Remark~\ref{r:weight}, wrote the formal proofs of
+ Appendix~\ref{s:lean}, and designed, ran and reported the computations of Appendix~\ref{app:free}, including
+@@ -1641,6 +1649,16 @@
+ appear.
+ \end{itemize}
+
++\emph{Model versions.} Session metadata for the OpenAI Codex sessions used for the
++Wilson estimates and manuscript consolidation record \texttt{gpt-6-astra} and
++\texttt{gpt-6.2-astra}; the 29 November consolidation sessions in that record used
++\texttt{gpt-6.2-astra}. A \href{https://github.com/KirtusJ/Millennium-Prize-Problems/blob/477e02d97aaadb9a205952c48172173787eb2f30/yang-mills/z4/HANDOFF_Z4.md}{Claude session record}
++reports a switch to Opus 5.5 during work on Appendix~F. These identifiers apply to
++the recorded sessions. The evidence does not identify the model version for each proof,
++all other Codex sessions, or the separate GPT reviews. Some Codex worker runs used
++the host default and recorded no model identifier. OpenAI Codex also assisted in preparing
++this journal edition and its submission materials.
++
+ \subsection*{Status of verification}
+ Appendix~\ref{s:lean} identifies the statements compiled in Lean, their hypotheses and
+ the steps needed to pass from each formal statement to the corresponding result in the text.
+@@ -1649,7 +1667,22 @@
+ prepared with OpenAI Codex assistance. Supplement~S10 records the earlier internal reviews.
+ The paper has received no independent human mathematical peer review.
+
+-\subsection*{Data and code availability}
++\subsection*{Supplementary material}
++The separate supplementary PDF indexes the archived programs, data, Lean sources and
++internal reviews by the claims they support. Appendix~\ref{app:supp} maps the same
++collections to the text. Reference~\cite{Supp} gives the fixed repository revision.
++
++\subsection*{Acknowledgments and funding}
++\textit{Author review: confirm any funding, in-kind support and acknowledgments.}
++
++\subsection*{Author declarations}
++\emph{Conflict of interest.} \textit{Author review: enter the author's disclosure.}
++
++\emph{Author contributions (CRediT).} \textit{For confirmation by Kirtus Justus:
++Conceptualization and Project administration. Specify any additional roles personally
++performed and the checks completed on the central arguments.}
++
++\subsection*{Data availability}
+ The archived version of 25 November 2026 is \href{https://doi.org/10.5281/zenodo.24520818}{Zenodo v1.0.0}.
+ For the present revision, Appendix~\ref{app:supp} lists the public programs, seeds, summaries, Lean
+ sources and review records. Reference~\cite{Supp} links directly to the deposited supplement. Two limits apply: the run of
+@@ -1657,6 +1690,7 @@
+ from seeds and not stored.
+
+ \appendix
++\renewcommand{\theequation}{\thesection\arabic{equation}}
+ \section{The measurements in full}\label{app:meas}
+ This appendix reports the Monte Carlo estimates for $\SU(2)$ that Section~\ref{s:evid} summarises. Nothing in it is used in a proof. Each subsection
+ asks a question, says in a sentence what was found, and then gives the setup, the numbers, the checks that

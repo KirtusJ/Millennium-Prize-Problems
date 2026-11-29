@@ -1,0 +1,42 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Supplementary material for Spectral criteria and conditional infrared estimates},pdfauthor={Kirtus Justus}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\archive}{https://github.com/KirtusJ/Millennium-Prize-Problems/tree/6b112443df4433d1e4f45a205c34c5106bd21ae2/yang-mills/papers/spectral-criteria/supplement}
+\newcommand{\itemlink}[2]{\href{\archive/#1}{#2}}
+\begin{document}
+{\Large\bfseries Supplementary material\par}
+{\large Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang--Mills theory\par}
+Kirtus Justus \hfill 29 November 2026 manuscript
+
+The \href{\archive}{archived research files} include the source code, measurements and formal proofs cited in the article. The links below point to the same revision as the manuscript bibliography. Appendix~D gives the correspondence between files and statements.
+
+\medskip
+{\large\bfseries Wilson estimates and formal proofs\par}
+\itemlink{S8-source-derivations}{S8, source derivations}, contains the refinement and return arguments. \itemlink{S9-related-hypotheses}{S9} records related hypotheses on the center-neutral space.
+\itemlink{S7-lean}{S7, Lean sources}, gives the pinned toolchain and declarations. The bounded-operator spectral criterion and the abstract refinement inequality have formal proofs. The passage to the physical Wilson vacuum is proved in the manuscript. \itemlink{S10-review-records}{S10} contains internal reviews and test programs.
+
+\medskip
+{\large\bfseries Sampling and scope of the data\par}
+\itemlink{S1-sampling-programs}{S1} gives the Rust samplers, commands and seeds.
+\itemlink{S2-local-quotient}{S2} and \itemlink{S3-displaced-backgrounds}{S3} cover local quotients, displaced backgrounds and a second reduction. The per-stream data for the local-quotient table must be regenerated from seeds. Across sampler builds the comparison is statistical.
+\itemlink{S4-time-carry-over}{S4} documents the time carry-over run. Its result file was not retained.
+\itemlink{S5-cross-lattice}{S5} contains the cross-lattice results and the archived coefficient vector.
+\itemlink{S6-coupling-calibration}{S6} contains calibration methods, programs and results. The raw calibration sample archive is outside that collection.
+
+\medskip
+{\large\bfseries Calibration and comparison\par}
+\itemlink{S11-free-theory}{S11} contains the free-theory and two-link tests.
+\itemlink{S12-compact-toy}{S12} contains the compact abelian toy model,
+\itemlink{S13-weight-step}{S13} the finite-dimensional tests of the one-step estimates,
+\itemlink{S14-nonabelian-toy}{S14} the nonabelian ladder, and
+\itemlink{S15-convex-scalar}{S15} the convex scalar-field tests.
+\itemlink{S16-partition-ratio}{S16} gives programs, outputs and the rational enclosure used for the fixed-box Villain bound. The \itemlink{S7-lean}{S7} replay instructions identify the scalar inequalities compiled in Lean and the analytic steps supplied in the article.
+\itemlink{S17-comparisons}{S17} identifies the source revisions used for continuum, thermal and spectral comparisons.
+
+\medskip
+The \href{https://doi.org/10.5281/zenodo.24520818}{25 November preprint} is the preceding version of the paper.
+\end{document}
