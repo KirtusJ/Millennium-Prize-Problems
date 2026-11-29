@@ -1,3 +1,4 @@
+\documentclass[11pt]{amsart}
 \input{preamble}
 \usepackage{tikz}
 \usetikzlibrary{positioning,arrows.meta}
@@ -12,19 +13,20 @@ Models}~\cite{Prog}, as part of its study of the Millennium Prize problems. It h
 \begin{document}
 \noindent{\small\sffamily From Prephysical Hypotheses to Physical Models\par}
 \begin{abstract}
-For a nonnegative Hamiltonian, the decay of successive differences of Euclidean correlations detects
-a spectral gap above zero. The decay rate must be common to a family of vectors with dense linear span.
-For lattice refinement at fixed spatial volume we prove an inequality that separates the loss of gap
-in one step into coarse comparison, decay of fine fluctuations and return to an exceptional set.
-For the four-dimensional $\SU(2)$ Wilson measure we bound the return to specified plaquette events.
-The other two estimates and the budget for iterating them remain open. Along a fixed-box
-refinement, a uniform gap is equivalent to energy control of unresolved fluctuations and decorrelation
-of the retained variables at a fixed physical time, both with constants independent of the mesh. Free-field and convex scalar examples distinguish
-the roles of these conditions. A second sufficient test uses only the partition functions at two
-time periods. For compact $\U(1)$ Villain theory in $2+1$ dimensions it gives an explicit
-refinement-uniform box gap with all flux sectors included. Lean checks the bounded-operator
-spectral criterion and the abstract refinement inequality. A positive lower energy on the physical
-vacuum complement of four-dimensional continuum Yang--Mills theory remains open.
+For a nonnegative self-adjoint Hamiltonian, successive differences of Euclidean correlations
+characterise the absence of spectrum in $(0,\Delta)$ through a common exponential rate on a
+family of vectors with dense linear span. At fixed spatial volume we prove a refinement
+inequality for the transfer operator. Its three inputs are the decay of fine fluctuations
+outside an exceptional set, the return to that set, and a comparison at the same physical
+time with the preceding lattice. For the four-dimensional $\SU(2)$ Wilson measure we bound
+the return to coarse plaquettes with holonomy near $-I$. On a box of $N^3$ fine sites, a
+specified shrinking radius gives an $O(N^{-1})$ return allowance for the union over all
+coarse plaquettes. The mixing and comparison estimates and the required bound on accumulated losses remain open.
+A second criterion uses partition functions at two time periods. For compact $\U(1)$
+Villain theory in $2+1$ dimensions it gives a gap greater than $2.236/L$ in a spatial
+box of side $L$, at $e^2L=2\pi$ and every mesh $L/N$ with $N\ge96$, including all flux
+sectors. Lean checks the bounded-operator spectral criterion and the abstract refinement
+inequality. A positive mass gap for four-dimensional continuum Yang--Mills theory remains open.
 \end{abstract}
 \maketitle
 \setcounter{tocdepth}{1}
@@ -45,10 +47,11 @@ $[\Delta,\infty)$; the mass is the largest such $\Delta$. The lattice terms used
 plaquette, mesh, fixed physical box) are defined in Section~\ref{s:set}, and the principal symbols are
 listed in Table~\ref{tab:sym}.
 
-This paper does not prove a mass gap. It records what we can prove about the two questions, states what is
-open, and reports measurements of the quantities that the open statements concern. The results proved
-here are modest. Their use is to say precisely what a proof along one route would have to supply, and which
-parts of that are already in hand.
+The first question has a spectral answer on a dense family of states. For the second
+we prove a one-step inequality and bound one of its three inputs for the four-dimensional
+$\SU(2)$ Wilson measure. The other inputs and their joint control under refinement are
+stated in Section~\ref{s:arch}. Appendix~\ref{app:ratio} gives a fixed-box example in which
+a uniform gap can be proved from partition functions.
 
 The October 2026 submission~\cite{OAI} gives a candidate continuum theory to which the first
 question can be addressed. Its assessors report a subsequential scaling limit with reconstructed
@@ -150,20 +153,19 @@ Then
 Here $(s)_+=\max\{s,0\}$. The space splits into a coarse part $P$, an exceptional part $B$ and a good part
 $G$, and the three hypotheses are (b), (c) and (a) above, in that order:
 \begin{itemize}
-\item a function loses, within two steps, at least the fraction $\gamma$ of the squared norm of its good
-part;
+\item the two-step loss of any $f$ is at least $\gamma$ times the squared norm of $Gf$;
 \item the exceptional part overlaps with itself after $j$ steps by at most $\kappa$;
-\item the coarse part alone already has deficit $b$ after $m$ steps.
+\item the coarse compression has deficit at least $b$ after $m$ steps.
 \end{itemize}
-The third hypothesis only names the deficit $b$ of the coarse part; that $b$ is close to the deficit of the
-coarse lattice, as~(a) supposes, is a separate statement (Hypothesis~\ref{h:coarse}).
-The conclusion is that the whole space has deficit at least $b-\kappa$, divided by a factor that tends to $1$
+The third hypothesis allows any $b\le1-\|PA^mP\|$. Comparing this compression deficit with the
+preceding lattice requires Hypothesis~\ref{h:coarse}. The whole space has deficit at least
+$(b-\kappa)_+$ divided by a factor that tends to $1$
 when $m\gamma\to\infty$.
 
 In the application $A$ is one step of a transfer semigroup. If $A=e^{-aH}$ with $H\ge0$ and mesh $a$, then
 $A^m=e^{-tH}$ for $t=ma$, the left side of~\eqref{e:inh} is the \emph{deficit} $d=1-e^{-t\inf\sigma(H)}$ at
-physical time $t$, and the denominator is $1+2a/(\gamma t)$. No logarithm of $A$ is needed, and $A$ may have
-a kernel. In detail (terms are defined in Section~\ref{s:set}; symbols are listed in Table~\ref{tab:sym}),
+physical time $t$, and the denominator is $1+2a/(\gamma t)$. The exponential of a self-adjoint $H$ is injective here. The abstract
+inequality also applies to positive contractions with a kernel. In detail (terms are defined in Section~\ref{s:set}; symbols are listed in Table~\ref{tab:sym}),
 $\mathcal K$ is the space of gauge-invariant functions of one time slice of the fine lattice with vacuum
 expectation zero, $A$ is one step of the transfer semigroup in the vacuum representation, $P$ is the
 conditional expectation given the coarse links, and $B$ is the part of $Q$ supported on an exceptional set of
@@ -242,12 +244,11 @@ can range up to $6\beta$ and the cap centre can be chosen independently of its d
 The proof bounds an actual Wilson conditional law by this larger class. For other groups
 Remark~\ref{r:ret}(d) gives a coarser bound.
 \item The refinement step is stated on the centred gauge-invariant functions of a slice. Related hypotheses
-in the working notes (Supplement~S9) are stated on the smaller space that is also neutral under the centre of the group. A
-result on one of these spaces is not a result on the other, and which space matters depends on the domain of
-the continuum theory one compares with.
+in the working notes (Supplement~S9) are stated on the smaller space that is also neutral under the centre of the group. A gap bound on the full centred space also holds on the centre-neutral
+subspace with the same lower bound. A bound confined to that subspace leaves the other sectors open.
 \item The three studies in Table~\ref{tab:meas} are Monte Carlo estimates on lattices of side $5$ to $10$,
-one coupling each, with statistical errors. The exact value of a trial function limits a constant from one
-side; its sampled value has statistical uncertainty. The estimates are statistical evidence about the functions tried; they do
+one coupling each, with statistical errors. A Rayleigh quotient evaluated exactly bounds the corresponding variational infimum from above.
+Estimating it from streams adds sampling uncertainty. The estimates are statistical evidence about the functions tried; they do
 not certify an inequality over all functions or its limit, and none is
 used in a proof.
 \item The examples of Appendix~\ref{app:free} are calibrations. The free theory is not Yang--Mills theory and
@@ -800,8 +801,8 @@ satisfies it, and its differences $d_{v,n}$ decay only like a power of $n$.
 component; a gap there says nothing about the others.
 \item[(d)] \emph{Finitely many vectors.} The criterion is on the diagonal, for single vectors, and
 positivity is what excludes cancellation. A test on finitely many vectors can refute a proposed rate; it
-establishes a gap only if those vectors are known to span a dense subspace or, more generally, to generate
-a dense subspace under bounded functions of $H$.
+establishes a gap if the linear span of $g(H)v$, for tested vectors $v$ and bounded Borel functions $g$, is dense:
+the spectral projection of $(0,\Delta)$ commutes with every $g(H)$.
 \end{enumerate}
 \end{remark}
 
@@ -1040,9 +1041,10 @@ $\kappa$ is the constant that bounds the fine detail by the energy and $\kappa'$
 Theorem~\ref{t:inh} calls $\kappa$. Figure~\ref{f:onestep} shows the plain form.
 
 \emph{What the gap of the proposition is.} It is the gap of the whole lattice transfer operator in the box, uniform in
-the regulator. That is sufficient for a gap of a continuum theory constructed from the same lattices, but it
-may be stronger than needed: states that disappear from the continuum representation can close the lattice gap
-while the limit has one. An abstract example, with one state of energy $1/k$ at cutoff $k$ absent from the
+the regulator. A common spectral exclusion passes to a limiting representation if its vacuum correlations
+are obtained on a dense family as in Section~\ref{s:ext}. A finite mass also requires positive
+spectral weight at finite energy. States that disappear in the limit can close the lattice gap
+while the limiting theory has one. An abstract example, with one state of energy $1/k$ at cutoff $k$ absent from the
 limiting observables, is given in~\cite[\S53.3]{Mih26}. Proposition~\ref{p:onestep} characterises the
 lattice gap, not the continuum one.
 
@@ -1640,15 +1642,17 @@ appear.
 \end{itemize}
 
 \subsection*{Status of verification}
-The machine-checked parts are listed in Appendix~\ref{s:lean}; nothing else is machine-checked. The recorded compiler runs cover the listed statements under their displayed hypotheses.
+Appendix~\ref{s:lean} identifies the statements compiled in Lean, their hypotheses and
+the steps needed to pass from each formal statement to the corresponding result in the text.
 The revised numerical bound in Proposition~\ref{p:villain} has a separate exact-arithmetic check in
 Supplement~S16. The revised comparison of the physical vacuum, the literature and the limits was
 prepared with OpenAI Codex assistance. Supplement~S10 records the earlier internal reviews.
 The paper has received no independent human mathematical peer review.
 
 \subsection*{Data and code availability}
-Programs, seeds, summary files, the formal proofs and the review records are public in the supplementary
-repository~\cite{Supp} and are catalogued in Appendix~\ref{app:supp}. Two limits apply: the run of
+The archived version of 25 November 2026 is \href{https://doi.org/10.5281/zenodo.24520818}{Zenodo v1.0.0}.
+For the present revision, Appendix~\ref{app:supp} lists the public programs, seeds, summaries, Lean
+sources and review records. Reference~\cite{Supp} links directly to the deposited supplement. Two limits apply: the run of
 Appendix~\ref{s:time} left no result file, and the per-stream data of Table~\ref{tab:local} are regenerated
 from seeds and not stored.
 
@@ -2185,9 +2189,11 @@ none in infinite volume.
 are left out). The measure is Gaussian. For jointly Gaussian vectors the conditional expectation is the
 second quantisation of a contraction (this is Gebelein's inequality in several dimensions), so every maximal
 correlation below is the largest canonical correlation
-of linear functionals, which is a finite matrix computation at each spatial momentum. The plaquette field at
-spatial momentum $p$ and time lag $\tau$ has covariance $M(p)e^{-\omega_p\tau}/(2\sinh\omega_p)$, with
-$\cosh\omega_p=1+\tfrac12\sum_i4\sin^2(p_i/2)$ and $M(p)$ the matrix of the lattice curl. A coarse plaquette
+of linear functionals, computed by finite matrices at each spatial momentum. Write $C(p)$ for the lattice
+curl from link potentials to plaquettes. At $p\ne0$ the plaquette covariance at lag $\tau\ge0$ is
+$C(p)C(p)^*e^{-\omega_p\tau}/(2\sinh\omega_p)$ in units of the inverse Gaussian coupling,
+where $\cosh\omega_p=1+\tfrac12\sum_i4\sin^2(p_i/2)$. The curl annihilates longitudinal
+potentials. We remove the constant potential before normalising the transverse coordinates. A coarse plaquette
 is the sum of its four fine plaquettes. The physical time is half the side of the box, so $m=N/2$.
 
 \emph{Result.} Table~\ref{tab:free} gives, for each fine side $N$: the deficit $d_{\mathrm c}$ of the coarser
@@ -2213,12 +2219,11 @@ $N$ & $d_{\mathrm c}$ & $b$ & $b-d_{\mathrm c}$ & $\gamma$ & $K$ \\
 \end{tabular}
 \end{table}
 
-Three things are seen in the table, and each can be proved for all sides.
+The table illustrates the three refinement inputs in this free theory.
 \begin{itemize}
 \item \emph{Hypothesis~\ref{h:mix} holds without any exceptional set.} In every case computed the smallest
-$\gamma$ is at the lowest non-zero coarse momentum, and along that momentum it decreases to the limit
-$0.674941$.
-Proposition~\ref{p:freemix} below proves $\gamma\ge0.195$ for every even side.
+$\gamma$ is at the lowest non-zero coarse momentum, among the momenta tested. The axial limit calculated below is about $0.674941$.
+Proposition~\ref{p:freemix} proves $\gamma_N>0.195$ for every even $N\ge4$.
 \item \emph{Hypothesis~\ref{h:coarse} holds with no loss.} In every row $b\ge d_{\mathrm c}$.
 Proposition~\ref{p:freecoarse} proves this for every side.
 \item \emph{The budget is met and the conclusion is valid but weak.} With $\varepsilon_i=\kappa_i=0$ the
@@ -2263,7 +2268,9 @@ $\mathsf D(p)=\operatorname{diag}(1+e^{ip_j})$, so that $\mathsf D(p)\mathsf d(p
 link is the sum of its two fine links, so the coarse observation is $F=\sum_\eta F_\eta$ with
 $F_\eta=\Pi\,\mathsf D(p_\eta)(2\sinh\omega_{p_\eta})^{-1/2}$ on the vectors orthogonal to $\mathsf d(p_\eta)$,
 where $\Pi$ projects orthogonally to $\mathsf d(2k)$. For $k=0$ the coarse plaquette field has no component
-in this sector and the observation is defined to be zero.
+in this sector. The observation is zero on the seven remaining nonzero aliases.
+Equation~\eqref{e:freeres} is evaluated on the detail space at each momentum where that
+space is nonzero. The rate $\gamma_N$ is the minimum of those sector rates.
 
 \emph{Low momentum.} For $k\ne0$ the entries of $\mathsf D(k)$ have modulus $2\cos(k_j/2)\ge\sqrt2$. For $u_0$
 orthogonal to $\mathsf d(k)$, $\|\Pi\mathsf D(k)u_0\|=\min_\lambda\|\mathsf D(k)(u_0-\lambda\mathsf d(k))\|
@@ -2692,10 +2699,10 @@ $\operatorname{Var}(u)\le(2\lambda_N)^{-1}\int|\nabla_Nu|^2e^{-U}$ (the variance
 of~\cite{BL76} for smooth $U$, and in general by approximation).
 
 \emph{Conclusion.} For $f=u\,\Omega$ in the form domain,
-$\langle f,(H-E_0)f\rangle=\tfrac12\int|\nabla u|^2d\mu$, and $P$ acts on $u$ as the conditional
+the energy form is $q[f]=\|(H-E_0)^{1/2}f\|^2=\tfrac12\int|\nabla u|^2d\mu$, and $P$ acts on $u$ as the conditional
 expectation given $B\phi$. So
 $\|(I-P)f\|^2=\int\operatorname{Var}(u\mid B\phi)\,d\mu\le(2\lambda_N)^{-1}\int|\nabla_Nu|^2d\mu
-\le\lambda_N^{-1}\langle f,(H-E_0)f\rangle$.
+\le\lambda_N^{-1}q[f]$.
 
 \emph{The free case.} Let $V=0$, so that $\mu$ is Gaussian with covariance $(2\omega)^{-1}$, and let
 $n\in N$. The function $g=\langle\omega n,\phi\rangle\Omega$ is orthogonal to the range of $P$, because the
@@ -2703,7 +2710,7 @@ covariance of $\langle\omega n,\phi\rangle$ with $B\phi$ is $B(2\omega)^{-1}\ome
 functions $H-E_0$ acts by $\omega$ on the coefficient vector, so
 $\langle g,(H-E_0)^{-1}g\rangle=\langle\omega n,(2\omega)^{-1}n\rangle=\tfrac12|n|^2$, while
 $\|g\|^2=\tfrac12\langle n,\omega n\rangle$. The best constant is $\|(I-P)(H-E_0)^{-1}(I-P)\|$, which is
-therefore at least $|n|^2/\langle n,\omega n\rangle$ for every $n\in N$.
+therefore at least $|n|^2/\langle n,\omega n\rangle$ for every nonzero $n\in N$. Here and below the inverse at the vacuum energy is taken on $\Omega^\perp$.
 
 \emph{Block sums.} The form of $-\Delta_\Lambda$ is a sum over bonds; dropping the bonds between different
 cubes gives $-\Delta_\Lambda\ge D$, the direct sum of the Neumann Laplacians of the cubes. The square root is
@@ -2723,14 +2730,14 @@ $A=T/\lambda$ and let $P$ be the projection on the closure of the functions $g(B
 $\Omega$. Put $\tilde\omega=(K+\tfrac14a^2K^2)^{1/2}$ and $A_2=\tfrac1a+\tfrac a2K+\tilde\omega$. Then
 \[
 I-A^2\ \ge\ \gamma_0\,(I-P),\qquad
-\frac1{\gamma_0}=1+\sup_{n\in N}\frac{\langle n,(a^2A_2)^{-1}n\rangle}{\langle n,2\tilde\omega n\rangle},
+\frac1{\gamma_0}=1+\sup_{0\ne n\in N}\frac{\langle n,(a^2A_2)^{-1}n\rangle}{\langle n,2\tilde\omega n\rangle},
 \]
 and for $V=0$ no larger constant will do. In particular $\gamma_0\ge2a\lambda_N/(1+2a\lambda_N)$ with
 $\lambda_N$ as in Proposition~\ref{p:convex}, and with $H=-a^{-1}\log A$,
 \[
 I-P\ \le\ \Big(a+\frac1{\lambda_N}\Big)H ,
 \]
-which for block sums over cubes of side $r$ is at most $(a+r/2)H$.
+as quadratic forms on $D(H^{1/2})$. For block sums over cubes of side $r$ the right side is at most $(a+r/2)H$ in fine spatial mesh units.
 \end{proposition}
 \begin{proof}
 \emph{The vacuum.} With $\alpha=\tfrac1a+\tfrac a2K$ the kernel of $T$ for $V=0$ is a constant times
@@ -2758,8 +2765,8 @@ the compression of $\tilde\omega$ to $N$.
 place of $\beta$, the weight $M=(2\tilde\omega_N)^{-1}$ on $N$ and all slices admitted: for $g=Af$ and
 $h(x)=\E[g(Y)\mid X=x]$ the gradient of $h$ is $a^{-1}\Cov(Y,g(Y)\mid X=x)$, so that
 $\operatorname{Var}(h\mid BX)\le z\,\E[\operatorname{Var}(g(Y)\mid X)\mid BX]$ with
-$z=a^{-2}\|M^{1/2}A_2^{-1}M^{1/2}\|$, and~\eqref{e:dir1} gives
-$\langle f,(I-A^2)f\rangle\ge(1+z)^{-1}\|(I-P)f\|^2$. The norm is the supremum in the statement.
+$z=a^{-2}\|M^{1/2}(P_N A_2^{-1}|_N)M^{1/2}\|$, where $P_N$ is Euclidean projection onto $N$. Now~\eqref{e:dir1} gives
+$\langle f,(I-A^2)f\rangle\ge(1+z)^{-1}\|(I-P)f\|^2$. Here $z$ is the supremum in the statement.
 
 \emph{The free case.} Let $V=0$ and $n\in N$. As before $g=\langle\tilde\omega n,\phi\rangle\Omega$ is
 orthogonal to the range of $P$. On linear functions $A$ acts by $R$ on the coefficient vector, and
@@ -2774,8 +2781,9 @@ $\|(I-P)H^{-1}(I-P)\|\le2a(1/\gamma_0-\tfrac12)$.
 
 \emph{What the two propositions say.} For these fields the inequality of Hypothesis~\ref{h:mix} holds at
 every lattice with the rate of the free field, whatever the convex interaction, the volume and the mass;
-with blocks of side two and the time step equal to the mesh,
-$\gamma_0\ge4\sin(\pi/4)/(1+4\sin(\pi/4))>0.73$. Nothing new is learned about the gap: in this class the gap
+in units of the fine spatial mesh, the block estimate gives
+$\gamma_0\ge4a\sin(\pi/(2r))/(1+4a\sin(\pi/(2r)))$. For blocks of side $r=2$ on
+an isotropic refinement the dimensionless step is $a=1$ at each mesh, giving $\gamma_0>0.73$. Nothing new is learned about the gap: in this class the gap
 of $H$ in continuous time is at least the lowest eigenvalue $\nu$ of $\omega$, by Proposition~\ref{p:convex}
 applied without block variables. With a time step $a>0$ the bound is smaller: Proposition~\ref{p:convexstep}
 without block variables gives the lower bound $(2/a)\operatorname{arsinh}(a\nu/2)$, which is less than $\nu$,
@@ -2786,16 +2794,16 @@ What is new is that the constant of the first statement of Proposition~\ref{p:on
 depend on the mass, on the interaction or on the volume, so that for these fields the whole dependence on
 the infrared is in the second statement.
 
-\emph{What the proofs use.} Convexity of $V$ enters through one consequence only: along the fibres of the
-block map the vacuum measure is at least as log-concave as the free one. The second proposition is then
-Proposition~\ref{p:dir} applied with the weight that this provides, and it is the first instance in this
-paper in which the weighted inequality~\eqref{e:wpi} holds with useful constants for a measure that is not
-Gaussian. Its proof uses of $e^{-aV/2}$ only that it is log-concave, so it holds as well with any
-log-concave function in its place whose support has positive volume, for instance the indicator of a
-convex set with non-empty interior, the ground-state transform being taken on that support (the indicator
-of a lower-dimensional set gives the zero operator).
+\emph{What the proofs use.} In continuous time the conditional vacuum measure on each
+block fibre obeys the Gaussian Poincar\'e bound. In discrete time the proof also uses the
+covariance bound $\operatorname{Cov}(Y\mid X=x)\le A_2^{-1}$ for the next slice.
+Global convexity supplies both comparisons. The time-step argument extends to a log-concave
+multiplier in place of $e^{-aV/2}$, provided its support has positive volume and the
+transfer operator has the stated ground state. For the indicator of a convex set with
+nonempty interior one takes the operator and its logarithm on $L^2$ of that set.
 
-\emph{Numerical tests} (Supplement~S15). Convexity along a fibre is sufficient for the estimate above.
+\emph{Numerical tests} (Supplement~S15). A lower bound on the curvature of the conditional
+vacuum potential along a fibre suffices for the continuous-time variance estimate.
 A fine double well can violate it, as the second test illustrates. A nonconvex fibre can also retain it:
 for $\psi=e^{-x^2+0.1\cos(10x)}$ the density $\psi^2$ differs from a Gaussian proportional to
 $e^{-2x^2}$ by a tilt with maximum-to-minimum ratio $e^{0.4}$. Comparing the two variance and Dirichlet
@@ -2821,7 +2829,7 @@ ratio of the best rate to $\gamma_0$ is $1.000000$ for $V=0$ and for $V=(\phi_1+
 and $1.06$ for the others at time step $1$ and between $1.04$ and $1.25$ at time step $\tfrac12$. For the
 double well in the fine direction it is $0.51$ and $0.39$.
 \item \emph{With a time step, three sites} (on a coarser grid, tolerance $5\cdot10^{-3}$). The value for $V=0$
-agrees with $\gamma_0$ at both time steps, and for every convex $V$ the best rate is at least $\gamma_0$: the ratio
+agrees with $\gamma_0$ at both time steps, and for each convex potential tested the best rate is at least $\gamma_0$: the ratio
 lies between $1.000$ and $1.05$ at time step $1$ and between $1.001$ and $1.21$ at time step $\tfrac12$, the
 smallest being for $V=(\phi_1+\phi_2)^4$, a function of the block variable alone. A first run was stopped by
 a time limit before its last three cases; they were computed separately with the same functions, and both logs
@@ -2910,7 +2918,8 @@ multiple of each temporal mesh.
 By Proposition~\ref{p:ratio}, Hypothesis~\ref{h:ratio} implies a gap in the box, uniform in the regulator,
 of at least $t^{-1}\log\big((1+\sqrt{1-R^2})/R\big)$ when $0<R<1$, with $R$ the supremum minus one. If $R=0$, all the transfer
 operators have rank one. Conversely, for a simple vacuum and a gap $\Delta>0$ uniform in the
-mesh, the excited trace obeys $S(t)\le e^{-(t-t_1)\Delta}S(t_1)$ for $t\ge t_1$. Suppose the meshes admit a common period $p>0$ and $\sup_{\rm mesh}S(t_1)<\infty$.
+mesh, the excited trace obeys $S(t)\le e^{-(t-t_1)\Delta}S(t_1)$ for $t\ge t_1$. Suppose the meshes admit a common period $p>0$ and $\sup_{\rm mesh}S(t_1)<\infty$ at some $t_1>0$. Here $S(t_1)=\operatorname{Tr}(e^{-t_1H})-1$ for the vacuum-normalised Hamiltonian.
+When $t_1=ma$ is a lattice period, $S(t_1)=Z_m/\lambda_0^m-1$.
 Take $t=kp\ge t_1$ large enough that $e^{-(t-t_1)\Delta}\sup_{\rm mesh}S(t_1)<\sqrt2-1$.
 Then $R(t)\le 2S(t)+S(t)^2$ gives the hypothesis. The trace bound controls multiplicities as well as the lowest excitation. For example,
 $M$ independent two-level systems with $e^{-t\Delta}=1/3$ have gap $\Delta$ and ratio $(8/5)^M$.
@@ -2943,16 +2952,20 @@ of low states may grow.
 The supremum of the same cross-ratio controls the gap directly, by a classical contraction.
 
 \begin{lemma}[Contraction of oscillation]\label{l:osc}
-Let $(X,Y)$ have the joint law $k(x,y)\,\alpha(dx)\,\beta(dy)$ with $\sigma$-finite $\alpha$, $\beta$ and
-$k>0$, and let
+For real bounded functions write $\operatorname{osc} f=\operatorname{ess\,sup} f-\operatorname{ess\,inf} f$
+under the relevant marginal. Let $(X,Y)$ have the joint law $k(x,y)\,\alpha(dx)\,\beta(dy)$ with $\sigma$-finite $\alpha$, $\beta$ and
+$k>0$ almost everywhere. With the essential supremum taken under
+$\alpha^{\otimes2}\otimes\beta^{\otimes2}$ in the variables $(x,x',y,y')$, let
 \[
-\Delta=\sup_{x,x',y,y'}\log\frac{k(x,y)\,k(x',y')}{k(x,y')\,k(x',y)}<\infty .
+\Delta=\operatorname*{ess\,sup}_{x,x',y,y'}\log\frac{k(x,y)\,k(x',y')}{k(x,y')\,k(x',y)}<\infty .
 \]
-Then for every bounded $f$ the function $(Pf)(x)=\E[f(Y)\mid X=x]$ satisfies
+Then for every real bounded $f$ the function $(Pf)(x)=\E[f(Y)\mid X=x]$ satisfies
 $\operatorname{osc}(Pf)\le\tanh(\Delta/4)\operatorname{osc}(f)$.
 \end{lemma}
 \begin{proof}
-Fix $x,x'$, let $\mu,\mu'$ be the laws of $Y$ given $x$ and $x'$, and $r=d\mu'/d\mu$. Then $r$ takes
+For almost every pair $x,x'$, let $\mu,\mu'$ be the conditional laws of $Y$, and put
+$r=d\mu'/d\mu$. If $r$ is constant, the laws coincide. This includes $\Delta=0$.
+Otherwise take the essential endpoints of its range. Then $r$ takes
 values in an interval $[a,A]$ with $A/a\le e^{\Delta}$, and $\int r\,d\mu=1$ gives $a\le1\le A$. By
 convexity $|r-1|(A-a)\le(A-r)(1-a)+(r-a)(A-1)$, and integrating,
 $\int|r-1|\,d\mu\le2(A-1)(1-a)/(A-a)$. The right side increases with $A$; with $A=as^2$, $s=e^{\Delta/2}$,
@@ -2961,8 +2974,7 @@ total variation distance of $\mu$ and $\mu'$ is at most $(s-1)/(s+1)=\tanh(\Delt
 $|\mu(f)-\mu'(f)|$ is at most that distance times $\operatorname{osc}(f)$.
 \end{proof}
 
-This is the contraction of Birkhoff and Hopf for positive operators in its simplest form; the originals
-were not reread, and the proof is given because the constant is used.
+This form of the Birkhoff--Hopf contraction gives the coefficient used in the next two estimates.
 
 \begin{corollary}[Maximal correlation across a cut]\label{c:cut}
 In the setting of Lemma~\ref{l:osc} the maximal correlation of $X$ and $Y$ is at most $\tanh(\Delta/4)$. If
@@ -2979,36 +2991,39 @@ applied to $P$ and to $P^*$, gives
 $\varrho^2\operatorname{osc}(\phi)=\operatorname{osc}(PP^*\phi)\le\tanh^2(\Delta/4)\operatorname{osc}(\phi)$.
 \end{proof}
 
-Two symmetric spins with coupling $J$ have $\Delta=4J$ and maximal correlation $\tanh J$, so the constant
+Two symmetric Ising spins with weight $e^{Jxy}$ have $\Delta=4|J|$ and maximal correlation $\tanh|J|$, so the constant
 cannot be improved.
 
 \begin{corollary}[Every finite Wilson lattice]\label{c:wilsongap}
 Consider a lattice gauge theory with a compact group on a finite periodic spatial lattice with $n_\ell$
-links, in which each time-like plaquette has the weight $e^{-\beta_t\varepsilon}$ with
-$0\le\varepsilon\le\varepsilon_{\max}$, and the weight of a time slice is any bounded positive function of
-the slice. On the functions orthogonal to the vacuum the normalised transfer operator $A$ satisfies
+links. Assume the two-slice transfer kernel is symmetric, as for the Wilson action with
+inversion-invariant plaquette weight and the spatial weight split equally between the two endpoints.
+Each time-like plaquette has weight $e^{-\beta_t\varepsilon}$ with $\beta_t\in\R$ and
+$0\le\varepsilon\le\varepsilon_{\max}$. The slice weight may be any bounded, strictly positive function. On the functions orthogonal to the vacuum the normalised transfer operator $A$ satisfies
 \[
-\|A\|\le\tanh\big(\tfrac12\beta_t\,\varepsilon_{\max}\,n_\ell\big),\qquad\text{so that}\qquad
--\log\|A\|\ \ge\ 2\,e^{-\beta_t\varepsilon_{\max}n_\ell}.
+\|A\|\le\tanh\big(\tfrac12|\beta_t|\,\varepsilon_{\max}\,n_\ell\big),\qquad\text{so that}\qquad
+-\log\|A\|\ \ge\ 2\,e^{-|\beta_t|\varepsilon_{\max}n_\ell}.
 \]
-For $\SU(2)$ with the weight of this paper on $N^3$ sites, $\|A\|\le\tanh(3\beta N^3)$.
+For $\SU(2)$ with the weight of this paper on $N^3$ sites, $\|A\|\le\tanh(3|\beta|N^3)$.
 \end{corollary}
 \begin{proof}
 The law of two consecutive slices in the vacuum has the density $\Omega(x)\,\mathsf T(x,y)\,\Omega(y)$ up to
 a constant, where $\mathsf T(x,y)$ is a function of $x$ times a function of $y$ times the integral over the
-time-like links of the product of the $n_\ell$ time-like plaquette weights. That integral lies between
-$e^{-\beta_t\varepsilon_{\max}n_\ell}$ and $1$, so $\Delta\le2\beta_t\varepsilon_{\max}n_\ell$. The maximal
+time-like links of the product of the $n_\ell$ time-like plaquette weights. The logarithm of that integral lies between
+$\min(0,-\beta_t\varepsilon_{\max}n_\ell)$ and $\max(0,-\beta_t\varepsilon_{\max}n_\ell)$.
+Its oscillation is at most $|\beta_t|\varepsilon_{\max}n_\ell$, so $\Delta\le2|\beta_t|\varepsilon_{\max}n_\ell$. The maximal
 correlation of consecutive slices is $\|A\|$ on the complement of the vacuum. Finally
-$-\log\tanh z\ge2e^{-2z}$.
+$-\log\tanh z\ge2e^{-2z}$ for $z>0$, with $-\log0=+\infty$ at $z=0$.
 \end{proof}
 
-The corollary needs no positivity of $A$, no restriction on the coupling and nothing of the spatial weight.
-Its bound is exponentially small in the number of links and deteriorates along a refinement (compare the explicit bound of~\cite[\S24]{Mih26} for the Hamiltonian in a box).
+The estimate holds for either sign of $\beta_t$ and for every bounded, strictly positive
+spatial slice weight. It uses the operator norm, which also sees negative eigenvalues.
+The lower bound deteriorates as $|\beta_t|\varepsilon_{\max}n_\ell$ grows (compare the explicit bound of~\cite[\S24]{Mih26} for the Hamiltonian in a box).
 It is stated because the same two steps apply to any chain whose interaction across a cut is bounded, which
 is the case of interest.
 
 \begin{proposition}[A chain with a bounded kernel]\label{p:chain}
-Let $K$ be a self-adjoint integral operator on $L^2(S,q)$, $q$ a probability measure, with a positive kernel
+Let $K$ be a bounded self-adjoint integral operator on $L^2(S,q)$, $q$ a probability measure, with a positive kernel
 for which the number $\Delta$ of Lemma~\ref{l:osc} is finite. Let $\mu_0$ be its largest eigenvalue,
 $a_i=|\mu_i|/\mu_0$ for the others, $S_n=\sum_ia_i^n$ and $\tau=\tanh(\Delta/4)$. Then $a_i\le\tau$,
 $S_2\le(e^{\Delta}-1)(1-e^{-\Delta})$, and $S_n\le\tau^{n-2}S_2$ for $n\ge2$. Consequently, if the partition
@@ -3023,26 +3038,30 @@ s_n=\tau^{n-2}(e^{\Delta}-1)(1-e^{-\Delta}).
 \]
 \end{proposition}
 \begin{proof}
-Let $\phi_0>0$ be the eigenfunction of $\mu_0$ and $\nu=\phi_0^2q$. On $L^2(\nu)$ the operator $K/\mu_0$ has
+Put $u=K1\in L^2(q)$ and $z=\langle1,K1\rangle>0$. Integrating the cross-ratio bound in
+the primed variables gives $zk(x,y)\le e^\Delta u(x)u(y)$ almost everywhere, by symmetry.
+Thus $K$ is Hilbert--Schmidt. Its strictly positive kernel gives a simple leading eigenvalue
+by Jentzsch's theorem. Choose its positive unit eigenfunction $\phi_0$ and set $\nu=\phi_0^2q$. On $L^2(\nu)$ the operator $K/\mu_0$ has
 the kernel $h=k/(\mu_0\phi_0(x)\phi_0(y))$, the density of the stationary law of two consecutive states
 relative to $\nu\otimes\nu$, with the same $\Delta$. Corollary~\ref{c:cut} gives $a_i\le\tau$. The squared
 Hilbert--Schmidt norm of $K/\mu_0$ is $1+S_2=\int\!\!\int h^2$, and $\int\!\!\int h=1$, so $S_2$ is the
 variance of a variable with mean one and values in $[e^{-\Delta},e^{\Delta}]$, which is at most
-$(e^{\Delta}-1)(1-e^{-\Delta})$. The third claim is $a_i^n\le a_1^{n-2}a_i^2$. For the last,
+$(e^{\Delta}-1)(1-e^{-\Delta})$. The third claim is $a_i^n\le \tau^{n-2}a_i^2$, with the factor equal to one at $n=2$. For the last,
 $Z(n)^2/Z(2n)$ is $(1+S_n)^2/(1+S_{2n})\le(1+s_n)^2$ times $(1+\omega_n)^2/(1+\omega_{2n})$.
 \end{proof}
 
-So if the partition function of the box has the form displayed, with $\Delta$ and $\omega$ independent of
-the regulator and $\omega$ small, Hypothesis~\ref{h:ratio} holds at an explicit number of coarse steps, and
-with it a uniform gap in the box. Here $K$ stands for an effective transfer operator at a coarse time step,
-$c$ for the vacuum energy, and $\omega$ for what is not of this form.
+Suppose $\Delta$ is bounded above uniformly in the regulator and $\sup_{\rm mesh}\omega<\sqrt5-2$. Then
+$(1+\omega)^2/(1-\omega)<2$ with a uniform margin. Choose one even $n\ge2$ so that the
+right side of the proposition is less than one uniformly. If a coarse step has a common physical
+duration $a_{\rm c}$, Hypothesis~\ref{h:ratio} holds at $t=na_{\rm c}$ and gives a uniform
+gap in the box. The factor $c$ is a log normalisation per coarse step. A physical vacuum-energy
+shift $E$ gives $c=-a_{\rm c}E$.
 
 \emph{Where the form could come from, and what is not shown.} Take the box so small that the running
 coupling at the scale of the box is small. Then the theory is weakly coupled at every scale between the
-mesh and the box, and the question is ultraviolet. A renormalisation group that integrates the scales below
-the box leaves, in each coarse time step, a fixed finite number of block variables with an effective
-interaction bounded uniformly in the mesh. In the time direction that is a chain of the kind in
-Proposition~\ref{p:chain}. A construction of this type for loop expectations on tori is
+mesh and the box, and the question is ultraviolet. An application of Proposition~\ref{p:chain} would require integrating out shorter scales
+to obtain a fixed number of block variables per coarse time step, with a mesh-uniform bound
+on the interaction and control of any longer-range terms. A construction of this type for loop expectations on tori is
 described in~\cite{PD26}; it states that the local terms of its effective action are the same on two tori
 where they fit into the smaller one, which is the mechanism by which the extensive part of the logarithm of
 the partition function would cancel in the ratio. We have not derived the displayed form from that
@@ -3241,12 +3260,12 @@ each site, and real terms $\Phi_J$ anchored at every site, $J$ running over fini
 containing $0$. Put $W_r=\sum_{\operatorname{diam}J\ge r}\sup|\Phi_J|$ and
 $C=\sum_J\operatorname{diam}(J)\operatorname{osc}\Phi_J$, assume $W_0<\infty$ and $C<\infty$, and assume that
 removing the terms of diameter at least $r$ changes $\log\Xi(M)$ by at most $MW_r$. With $\tau=\tanh(C/2)$ and
-$s_j=\tau^{j-2}(e^{2C}-1)(1-e^{-2C})$: for $n=rm$ with $m\ge2$ and $s_{2m}<1$,
+$s_j=\tau^{j-2}(e^{2C}-1)(1-e^{-2C})$, with $\tau^0=1$ also at $\tau=0$. For $n=rm$ with $m\ge2$ and $s_{2m}<1$,
 \[
 \log\frac{\Xi(n)^2}{\Xi(2n)}\ \le\ 4nW_r+2\log(1+s_m)-\log(1-s_{2m}).
 \]
 \item[(c)] Suppose that along the refinement the partition functions of the box with $n$ coarse time steps
-satisfy $Z(n)=e^{nc}\,\Xi(n)\,(1+\omega_n)$ for every even $n$, with any real $c$, $|\omega_n|\le\omega<\sqrt5-2$,
+use a common physical duration per coarse step and satisfy $Z(n)=e^{nc}\,\Xi(n)\,(1+\omega_n)$ for every even $n$, with any real $c$, $|\omega_n|\le\omega<\sqrt5-2$,
 and chains as in (b) with $C\le\bar C$ and $W_r\le\bar Me^{-\kappa r}$, the constants independent of the
 regulator. Then Hypothesis~\ref{h:ratio} holds at a number of coarse steps independent of the regulator, and
 the box has a gap uniform in the regulator.
@@ -3277,7 +3296,7 @@ transfer operator of the box.
 
 This removes the restriction to one step of memory and the assumption of self-adjointness from
 Proposition~\ref{p:chain}. The same interaction family must serve both periods: a constant per site that
-depended on the period would leave $C$ and $W_r$ unchanged and still change the ratio. If the tail bound holds for
+depended on the period could leave $C$ and every $W_r$ for $r\ge1$ unchanged and still change the ratio. If the tail bound holds for
 every $r\ge1$, it gives $C\le2\bar M/(e^{\kappa}-1)$, so the crossing bound is not a separate requirement (both
 remarks are due to a reviewing system, Section~\ref{s:disc}). What remains open is the form itself: bounds on $C$ and on the tails $W_r$ that are
 uniform in the mesh, one compact spin space with a bounded effective interaction including where the fields are
@@ -3298,7 +3317,8 @@ Proposition~\ref{p:ratio} at an even $n_0$. If for some real $c$ and some $\delt
 then $\log(1+R)\le\log(1+R_0)+4\delta n_0$. If instead $Z=Z_0(1+E)$ with $E\ge0$, and
 $\log(1+E)\le\varepsilon$ at $n_0$, then $\log(1+R)\le\log(1+R_0)+2\varepsilon$. Consequently, if along the
 refinement $R_0\le r_0$ and $(1+r_0)e^{4\delta n_0}<2$ with $r_0$, $\delta$, $n_0$ independent of the regulator,
-Hypothesis~\ref{h:ratio} holds and the box has a gap uniform in the regulator.
+Hypothesis~\ref{h:ratio} holds provided $n_0$ coarse steps represent one common physical
+period on the refinement. The box then has a gap uniform in the regulator.
 \end{proposition}
 \begin{proof}
 $2\log Z(n_0)-\log Z(2n_0)$ equals the same expression for $Z_0$, plus twice the remainder at $n_0$, minus the
@@ -3308,8 +3328,7 @@ one-sided form uses only the upper bound at $n_0$ and $E\ge0$ at $2n_0$. Then Pr
 
 Proposition~\ref{p:villain} is an instance of the one-sided form: there $Z_0$ is the photon and flux factor,
 $1\le Z/Z_0\le1+E$, and $2\log(1+E)$ is at most the monopole term. The proposition asks for no structure
-(no chain, compact spin space, self-adjointness or locality), only for a remainder that is small per unit of
-time relative to a reference that satisfies Hypothesis~\ref{h:ratio}. Fitting $c$ to just the two periods gives no independent control.
+(no chain, compact spin space, self-adjointness or locality), only for a remainder that is small per coarse time step relative to a reference that satisfies Hypothesis~\ref{h:ratio}. Fitting $c$ to just the two periods gives no independent control.
 Indeed, for $d_j=\log(Z(j)/Z_0(j))$, the best maximum error per step equals
 $\inf_c\max_{j=n,2n}|d_j/j-c|=|2d_n-d_{2n}|/(4n)$, half the distance between the two values of $d_j/j$.
 A useful estimate must control the remainder from the action or from a comparison that is known separately.
@@ -3427,7 +3446,8 @@ outputs are kept.
 \bibitem{BL76} H.~J.~Brascamp and E.~H.~Lieb, \emph{On extensions of the Brunn--Minkowski and
 Pr\'ekopa--Leindler theorems, including inequalities for log concave functions, and with an application to
 the diffusion equation}, J. Funct. Anal. \textbf{22} (1976), 366--389. Cited for the weighted inequality on
-$\R^n$, for Pr\'ekopa's theorem and for the log-concavity of ground states; not reread for this paper.
+$\R^n$, for Pr\'ekopa's theorem and for the log-concavity of ground states.
+\href{https://doi.org/10.1016/0022-1236(76)90004-5}{Journal article}.
 \bibitem{Di21} J.~Dimock, \emph{Ultraviolet stability for QED in d=3},
 \href{https://arxiv.org/abs/2009.01156v2}{arXiv:2009.01156v2} (2021), \S\S4.1, 4.3.
 \bibitem{Di22} J.~Dimock, \emph{Stability for QED in d=3: an overview}, arXiv:2204.07201 (2022); full proofs in
@@ -3437,42 +3457,37 @@ the article~\cite{Di21} and the works cited there.
 \href{https://arxiv.org/pdf/math-ph/0610025v2}{arXiv:math-ph/0610025v2} (2009), Thm.~5.8, p.~44, (5.34).
 
 \bibitem{FILS78} J.~Fr\"ohlich, R.~Israel, E.~H.~Lieb and B.~Simon, \emph{Phase transitions and reflection
-positivity. I. General theory and long range lattice models}, Commun.\ Math.\ Phys.\ 62 (1978) 1--34 (cited for the
-chessboard estimate; not reread).
+positivity. I. General theory and long range lattice models}, \href{https://doi.org/10.1007/BF01940327}{Commun.\ Math.\ Phys.\ \textbf{62} (1978), 1--34}.
 \bibitem{GM82} M.~G\"opfert and G.~Mack, \emph{Proof of confinement of static quarks in $3$-dimensional $\U(1)$ lattice
-gauge theory for all values of the coupling constant}, Commun.\ Math.\ Phys.\ 82 (1982) 545--606. See the abstract and introduction for the scaling at fixed Debye mass.
+gauge theory for all values of the coupling constant}, Commun.\ Math.\ Phys.\ \textbf{82} (1982), 545--606. See the abstract and introduction for the scaling at fixed Debye mass.
 \bibitem{GOVW09} N.~Grunewald, F.~Otto, C.~Villani and M.~G.~Westdickenberg, \emph{A two-scale approach to
 logarithmic Sobolev inequalities and the hydrodynamic limit}, Ann. Inst. H. Poincar\'e Probab. Stat.
-\textbf{45} (2009), 302--351. Read: Sections 2.1, 2.2 and 3 (the criterion and its proof).
+\href{https://doi.org/10.1214/07-AIHP200}{\textbf{45} (2009), 302--351}, \S\S2.1, 2.2 and 3.
 \bibitem{JSTV04} M.~Jerrum, J.-B.~Son, P.~Tetali and E.~Vigoda, \emph{Elementary bounds on Poincar\'e and
-log-Sobolev constants for decomposable Markov chains}, Ann. Appl. Probab. \textbf{14} (2004), 1741--1765.
-Cited for the existence of this line of work; only the abstract was read.
+log-Sobolev constants for decomposable Markov chains}, Ann. Appl. Probab. \href{https://doi.org/10.1214/105051604000000639}{\textbf{14} (2004), 1741--1765}.
 \bibitem{JW} A.~Jaffe and E.~Witten, \emph{Quantum Yang--Mills theory}, Clay Mathematics Institute problem
-description, \url{https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf}. Sections 4 and 5 read.
+description, \url{https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf}. \S\S4--5.
 \bibitem{Ka78} T.~Kato, \emph{Trotter's product formula for an arbitrary pair of self-adjoint contraction
 semigroups}, in Topics in Functional Analysis, Adv. Math. Suppl. Stud. \textbf{3}, Academic Press (1978),
-185--195. Cited for the statement; not reread.
+185--195.
 \bibitem{Lel09} T.~Leli\`evre, \emph{A general two-scale criteria for logarithmic Sobolev inequalities},
-J. Funct. Anal. \textbf{256} (2009), 2211--2221. Read: the statement and its set-up.
+J. Funct. Anal. \href{https://doi.org/10.1016/j.jfa.2008.09.019}{\textbf{256} (2009), 2211--2221}.
 \bibitem{Lu77} M.~L\"uscher, \href{https://doi.org/10.1007/BF01614090}{\emph{Construction of a selfadjoint, strictly positive transfer matrix for
-Euclidean lattice gauge theories}}, Comm. Math. Phys. \textbf{54} (1977), 283--292. Referred to for positivity
-of the temporal-gauge transfer operator; not reread by the author.
+Euclidean lattice gauge theories}}, Comm. Math. Phys. \textbf{54} (1977), 283--292.
 \bibitem{Lu83} M.~L\"uscher, \emph{Some analytic results concerning the mass spectrum of Yang--Mills gauge
-theories on a torus}, Nucl.\ Phys.\ B 219 (1983) 233--261 (cited for the dynamics of the flat connections in a
-small box; not reread).
+theories on a torus}, \href{https://doi.org/10.1016/0550-3213(83)90436-4}{Nucl.\ Phys.\ B \textbf{219} (1983), 233--261}.
 \bibitem{Mih26} A.~Mihajlovic, \emph{SU(2) Yang--Mills: spectral bounds, vacuum concentration, and criteria for the
-continuum limit}, arXiv:2611.11534v1 (8 November 2026); read: \S\S1, 24, 35, 46, 51--53.
+continuum limit}, \href{https://arxiv.org/abs/2611.11534v1}{arXiv:2611.11534v1} (2026), \S\S1, 24, 35, 46, 51--53.
 \bibitem{PD26} M.~Peev and A.~S.~Dogra (maintainers), \emph{Wilson loops through the renormalisation group},
-repository \url{https://github.com/MathePhysics/4D_Wilson_Loop_RG}, revision \texttt{7769fdb} (27 November 2026);
-by its own account generated by language models and not yet verified by its maintainers; read: the statements
-of the main theorem and its corollaries, the lemma on the effective action on two tori, and parts of four sections.
+\href{https://github.com/MathePhysics/4D_Wilson_Loop_RG/tree/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a}{revision \texttt{7769fdb}}
+(27 November 2026). The maintainers identify the manuscript as model-generated and pending verification.
 \bibitem{OAI} OpenAI, Lean formalisation of a construction of continuum Yang--Mills theory, submitted
-28 October 2026, repository \texttt{yang-mills-group/OpenAI-YM-20261028} (GitHub). Cited through~\cite{YMG}; of the
-sources only the README, the two declarations named in Section~\ref{s:ext} and the proof of the first were read for the original comparison. The external development was not rebuilt for this edition.
+28 October 2026, \href{https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464}{submission source, revision \texttt{3456e5e}}.
+Section~\ref{s:ext} distinguishes the declarations inspected from the conclusions of the assessment~\cite{YMG}.
 \bibitem{OS78} K.~Osterwalder and E.~Seiler, \emph{Gauge field theories on a lattice}, Ann. Physics
-\textbf{110} (1978), 440--471. Cited for the lattice framework; not reread for this paper.
+\href{https://doi.org/10.1016/0003-4916(78)90039-8}{\textbf{110} (1978), 440--471}.
 \bibitem{PS26} J.~Piazza and H.~Shen, \emph{Log-Sobolev inequality for 2D $\mathrm{SU}(N)$ lattice gauge theory at
-all couplings}, preprint, arXiv:2610.35286 (26 October 2026). Read in full; not peer reviewed as far as we know.
+all couplings}, preprint, \href{https://arxiv.org/abs/2610.35286v1}{arXiv:2610.35286v1} (2026).
 \bibitem{BB26} D.~Bhattacharjee et al., \emph{Lattice Yang--Mills at weak coupling},
 \href{https://doi.org/10.20944/preprints202611.1282.v2}{version 2} (20 November 2026),
 Lemma~14 and Proposition~4. The \href{https://www.preprints.org/manuscript/202611.1282/v3}{26 November version}
@@ -3480,13 +3495,11 @@ is a separate revision.
 \bibitem{Committee} M.~R.~Douglas, D.~J.~Gross, A.~Jaffe, I.~R.~Klebanov and N.~Nekrasov,
 \href{https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf}{Fourth statement of the shepherding committee}, 25 November 2026.
 \bibitem{YMG} Yang--Mills group, \emph{Validation of the OpenAI Yang--Mills construction}, release of
-10 November 2026, \url{https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf}. Read:
-p.~1, Part~I \S\S1--2 (requirements; what the construction provides), the paragraph on the independent
-OS comparison, Theorem~4.1, \S7.4, and the appendix entry on the lattice spacings.
+\href{https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf}{10 November 2026}.
+See Part~I, \S\S1--2, Theorems~4.1 and 7.1, \S7.4 and the appendix on lattice spacings.
 
-\medskip
-\item[] \emph{Self-citations (same author and research program; not peer reviewed).}
 \bibitem{Prog} K.~Justus, \href{https://github.com/KirtusJ/From-Prephysical-Hypotheses-to-Physical-Models}{\emph{From Prephysical Hypotheses to Physical Models}}, research papers and issued edition.
-\bibitem{Supp} K.~Justus, \href{https://github.com/KirtusJ/Millennium-Prize-Problems/pull/76}{manuscript and supplementary material}, edition in PR 76. See Appendix~\ref{app:supp}.
+\bibitem{Supp} K.~Justus, \href{https://github.com/KirtusJ/Millennium-Prize-Problems/tree/6b112443df4433d1e4f45a205c34c5106bd21ae2/yang-mills/papers/spectral-criteria/supplement}{Supplementary data, code and formal proofs},
+revision \texttt{6b112443} (29 November 2026). See Appendix~\ref{app:supp}.
 \end{thebibliography}
 \end{document}

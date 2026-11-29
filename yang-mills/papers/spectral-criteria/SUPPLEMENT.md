@@ -2,8 +2,8 @@
 
 For the paper *Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang–Mills theory* (Kirtus Justus, 29 November 2026), part of the research program [From Prephysical Hypotheses to Physical Models](https://github.com/KirtusJ/From-Prephysical-Hypotheses-to-Physical-Models).
 
-- [Reading copy, 66 pages](Spectral%20criteria%20and%20conditional%20infrared%20estimates%20for%20four-dimensional%20lattice%20Yang-Mills%20theory.pdf) (SHA-256 `35d72ab81f2558173d2b8dc976b7e8a9887198aae5f0c8a59098945b7b65f733`)
-- [Main source](source/main.tex) (SHA-256 `b1f6fd45623c589e4d09dd76d541db176c0412f6e0b54702a323691f240d88e3`), [preamble](source/preamble.tex) (SHA-256 `c0855c095cbb340c272771fa0d1de982320319e06bb5a1a29307de82bf47110e`), and [continuum comparison](source/comparison.tex) (SHA-256 `ec15f1d5a8f89d8361b0629d8c9dd7e0ee3c8d60d0d596d2c6cc29215958fe46`).
+- [Reading copy, 66 pages](Spectral%20criteria%20and%20conditional%20infrared%20estimates%20for%20four-dimensional%20lattice%20Yang-Mills%20theory.pdf) (SHA-256 `40ffe3839b073587091a1f4afba36377148dff4860321ed1887b9522d2bda5df`)
+- [Main source](source/main.tex) (SHA-256 `66099745c79ec87ba9d071aa67325b362070d44f19b1111fba957d54213f6105`), [preamble](source/preamble.tex) (SHA-256 `49ac41e45f125676e9a114ec841e5031860249ae7ec50418e413751625c26963`), and [continuum comparison](source/comparison.tex) (SHA-256 `ec15f1d5a8f89d8361b0629d8c9dd7e0ee3c8d60d0d596d2c6cc29215958fe46`).
 - Built with Tectonic 0.17.0 from `source/` using `tectonic main.tex`. The theorem, equation, figure and table labels retain their numbering from the preceding draft.
 - The four-dimensional continuum Yang–Mills mass gap remains open. The manuscript has not been peer reviewed.
 

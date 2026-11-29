@@ -2,7 +2,7 @@
 
 Kirtus Justus, Theoretical Physicist, Port Coquitlam, British Columbia, Canada. Part of the research program [From Prephysical Hypotheses to Physical Models](https://github.com/KirtusJ/From-Prephysical-Hypotheses-to-Physical-Models).
 
-The spectral criterion tests for an interval above zero that contains no energy, using Euclidean correlations on a dense family of physical states. The refinement theorem reduces one step to three estimates. For the four-dimensional SU(2) Wilson measure the paper proves the return estimate for specified exceptional plaquette events. For the stated shrinking gates on all coarse plaquettes, the return allowance decreases as the inverse spatial side. Its contribution at each step is weighted by the mixing losses from preceding steps. The short-time mixing estimate tests every centred gauge-invariant slice function. It bounds the fine variance outside those same gates by the physical two-step loss. Its rate may decrease with the mesh if the sum of mesh spacing divided by rate is finite. A suitable rate at matched weak coupling remains open. The coarse comparison charges the positive difference between the preceding vacuum deficit and the fine deficit on inherited coarse functions. At the same physical lag, one frozen test on sides 5 and 10 gave fine-to-coarse quotient ratios of 0.941 and 0.936 at two periodic circumferences. These thermal measurements leave the additive vacuum error and its weighted sum open.
+For four-dimensional SU(2) Wilson theory, the paper bounds the probability of return to a coarse plaquette whose holonomy is near minus the identity. With the specified shrinking radius, the return allowance for all coarse plaquettes is $O(1/N)$ on a box with $N^3$ fine sites. Propagating a gap through refinement also requires short-time decay outside those gates and comparison of the inherited vacuum fluctuations at a fixed physical time. Their rates and the total weighted error remain open.
 
 A separate fixed-box test uses the partition functions at two periods. For compact U(1) Villain theory in 2+1 dimensions, at $e^2L=2\pi$ and every $N\ge96$, it certifies a gap greater than $2.236/L$. The limiting lowest excitation is $\pi/L$, approached by six states when counted with multiplicity. Appendix F gives the proof and distinguishes spectral convergence from convergence of field correlations.
 
@@ -12,3 +12,16 @@ Section 9 relates the open four-dimensional problem to the physical states being
 - [Supplementary material: catalogue with locations and digests](SUPPLEMENT.md)
 - [Source (LaTeX)](source/)
 - [Pinned comparison records for this edition](supplement/S17-comparisons/README.md)
+
+The earlier public deposit is [Zenodo v1.0.0, 25 November 2026](https://doi.org/10.5281/zenodo.24520818). The PDF above is the revised manuscript. To build it from the three files in the source directory, run `tectonic main.tex`. Figures and references are included in the LaTeX source.
+
+## Citation for this revision
+
+```bibtex
+@unpublished{justus2026spectral,
+  author = {Justus, Kirtus},
+  title = {Spectral criteria and conditional infrared estimates for four-dimensional lattice {Yang--Mills} theory},
+  year = {2026},
+  note = {Preprint, revised 29 November 2026}
+}
+```
