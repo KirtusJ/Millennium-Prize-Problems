@@ -55,3 +55,26 @@ T1 reduction, on paper:
 - Write the effective U(1) action in the form Göpfert–Mack need: a Villain term plus local corrections bounded by `e^{−c·distance}`.
 
 Then check the literature once more for lattice gauge-Higgs results (Brydges–Fröhlich–Seiler; Osterwalder–Seiler; Fradkin–Shenker) that already supply parts of this.
+
+## T1 on paper: the unitary-gauge reduction (29 November)
+
+**Model.** On `ℤ³` (or a 3-torus):
+- link variables `U_ℓ ∈ SU(2)`, and a unit adjoint Higgs `φ_x ∈ S² ⊂ su(2)`, of fixed length (the London limit of the Higgs potential);
+- action `S = −β Σ_p ½ Re tr U_p − κ Σ_{x,μ} φ_x · Ad(U_{x,μ}) φ_{x+μ}`, which is real and reflection invariant.
+
+**Unitary gauge.** Every unit `φ_x` is `Ad(g_x)σ₃`, so one can gauge `φ ≡ σ₃`. The residual gauge group is the U(1) of rotations about `σ₃`.
+- Write `U = [[a, −b̄], [b, ā]]` with `|a|² + |b|² = 1`, `a = |a|e^{iθ}`.
+- **Hopping term:** `σ₃ · Ad(U)σ₃ = |a|² − |b|² = 1 − 2|b|²`. So the Higgs term is `−κ Σ_ℓ (1 − 2|b_ℓ|²)`: a Gaussian-like mass `e^{−2κ|b_ℓ|²}` for the charged W field `b_ℓ`, independent of the U(1) phase `θ_ℓ`.
+- **Plaquette:** `½ Re tr U_p = Re Π_{ℓ∈p} a_ℓ^{±} + (terms of order |b|²)`. At `b = 0` this is exactly `cos θ_p` with `θ_p = (dθ)_p`, the Wilson action of compact U(1).
+- **Haar measure:** in the coordinates `(|b|, θ, arg b)`, `dU ∝ |b| d|b| dθ d(arg b)` on `|b| ≤ 1`.
+
+**Limit `κ → ∞`.** Then `b → 0`, and the model becomes compact U(1) lattice gauge theory in 3D with the Wilson action at coupling `β`. At finite `κ` the W integrals are, link by link, near-Gaussian with variance `~ 1/(2κ)`. The corrections to the U(1) action are U(1)-gauge-invariant local functions of `θ`, of size `O(β/κ)`, coming from the `|b|²` terms of the plaquettes and their cumulants.
+
+**What T1 needs, and what is to be checked.**
+- (a) A cluster or polymer expansion in the W fields, convergent for `κ ≫ β ≫ 1` (small parameter `β/κ`). Its output is an effective U(1) action `β cos θ_p + Σ_X V_X(θ)` with `|V_X| ≤ (β/κ)^{c|X|}`.
+- (b) A statement of Göpfert–Mack (CMP 82 (1982) 545) or Fröhlich–Spencer type that covers the **Wilson** action and such local perturbations, not only the Villain action. Their published theorem is for the Villain action. A character expansion maps a general periodic plaquette action to a Villain-like dual form with modified local weights. Whether the monopole-gas analysis is stable under this is the point to check.
+- (c) With (a) and (b): a mass gap of order `e^{−cβ}` in lattice units, and an area law, for `κ ≫ β ≫ 1`.
+
+At this stage T1 is a perturbative extension of a known compact-U(1) theorem. The non-abelian monopole core, which is the feature that matters for T3, is **not** yet used: at `κ ≫ β` the monopoles are lattice-scale. T1 is a warm-up that fixes the machinery.
+
+**Next step.** Read Göpfert–Mack (1982) for its exact hypotheses: action class, coupling range, and whether perturbations of the dual Coulomb gas are allowed. A copy will probably be needed (CMP, likely paywalled).
