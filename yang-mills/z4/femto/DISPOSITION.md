@@ -1,0 +1,82 @@
+# Disposition of Path G (working note `NOTE.md`; Appendix F of the paper)
+
+Director Z4, compiled 29 November 2026 (America/Vancouver evening of the 28th). Covers PR #36 up to `271dc869`, plus the commit that adds F.12 and these records. **No mass gap is claimed. Hypothesis Z / F.2 is open for SU(2) in 3+1 dimensions.** All reviews listed are by systems of the same two model families as the authors. None is external peer review.
+
+## 1. Statements and their status
+
+Status key:
+- **P**: proved here.
+- **P·c**: proved, given facts that are cited and not reread.
+- **C**: conditional on an open hypothesis.
+- **O**: open.
+- **W**: withdrawn, kept in the record.
+
+| Note | Paper | Statement | Status | Checks | Reviews |
+|---|---|---|---|---|---|
+| G.1 | F.3 (`l:osc`) | Contraction of oscillation, `tanh(Δ/4)` | P (classical: Birkhoff–Hopf) | `cutlemma.py`; Lean `tv_core`, `abs_chord` | B4 #54: sound |
+| G.2 | F.4 (`c:cut`) | Maximal correlation across a cut | P | `cutlemma.py` (attained) | B4: sound; marginal-averaging sentence repaired (`7a759bbe`) |
+| G.3 | F.5 (`c:wilsongap`) | Explicit gap for every finite Wilson lattice; extensive | P | one-link check | B4: sound |
+| G.4, 1st display | — | Compression bound `‖PÃⁿP‖ ≤ tanh(Δ_n/4)` | P | — | B4: survives |
+| G.4, 2nd display | — | Gap via a self-adjoint slab Hamiltonian | **W** (`7a759bbe`): the slab chain is not reversible (9/128 against 3/128) | — | B4 #54; B4's conditional repair on the slice Hamiltonian adopted as B4's |
+| G.5 | F.1 (`p:ratio`) | Gap from `Z_n²/Z_{2n} < 2` | P (norm hypothesis `λ₀ = ‖T‖`; rank-one case separate) | `zratio_v3.py`; Lean `PartitionRatio` | G4: counterexample `diag(1,−2)`, applied (`e61966d8`); rank-one case (`b87e152f`); B4: verified |
+| §6 reading 1 | "What the ratio measures" | `1 + R` = mean cross-ratio | P **with** `h > 0` a.e. (holds on finite Wilson/Villain lattices) | — | A4: 3×3 counterexample 71/53 vs 72/53, applied (`5ca69361`) |
+| §6 readings 2–3 | same | Fidelity mean `1/(1+R)` | P | — | A4, B4: survive |
+| Hyp. Z | F.2 (`h:ratio`) | Ratio < 2 uniformly in the mesh, fixed box | **O** in 3+1 | — | — |
+| G.6–G.7 | F.6 (`p:chain`) | One-step self-adjoint chain ⇒ Hyp. Z | C (Hyp. BZ) | `chain_v2.py` | B4: verified conditional implication |
+| G.14 | F.10(a) (`p:allrange`) | Positive kernels without symmetry: spectral bounds | P·c (Jentzsch, Weyl, Lidskii) | `chainrange_v2.py`; Lean `ChainRange` | worker `r12b`: stands; B4 #54: passes |
+| G.15 | F.10(b) | Chains with interactions of every range: ratio bound | P | `chainrange_v2.py` | `r12b`: stands; B4 #54: passes |
+| G.16 | F.10(c) | Hyp. BZ′ ⇒ Hyp. Z ⇒ uniform gap | C (Hyp. BZ′) | — | `r12b`: parity defect, repaired; B4: passes, explicit choice of `m`, `r` |
+| G.10 | F.7 (`p:twod`) | Hyp. Z for SU(2) in 1+1, gap `≥ 0.2487 g²L` | P·c (character expansion; Amos's bound) | `twod.py`, `twod_bound_v2.py` | B4 #54: `0.2489 → 0.2487` and tail from `k = 4`, applied (`7a759bbe`); B4's exact certificate `B < 0.28465` |
+| G.11 | F.8 (`p:freeratio`) | Free field in 3+1 without zero modes: ratio bounded | P | `freeratio.py` | B4: verified, restricted model |
+| G.12–G.13 | F.9 (`p:villain`) | Compact Villain U(1) in 2+1, flux sectors and monopoles included: Hyp. Z, gap `> 1.84/L` at `γ = 2π` | P (monopole representation standard) | `villain3_v3.py`; G4's `villain3_bounds.py` (rational); Lean `Villain`, `VillainRefinement` | G4: stronger constant; B4: passes; worker `r15`: instance claim stands |
+| G.17 | F.11 (`p:stability`) | Stability with a small constant per unit of time ⇒ Hyp. Z | P (elementary); its use is C (items S1–S4) | Lean `Stability` | `r15`: stands; one literature defect, repaired (norm bound) |
+| G.18–G.19 | F.12 (`p:largefield`) | SU(2) in 2+1: rough plaquettes disappear along `β = 4N/γ`; Hyp. Z reduces to small fields | P·c (chessboard estimate, FILS 1978; its adaptation to link variables not written out) | `chessbound_v2.py` (v1 exponent defect kept); Lean `LargeField` | worker `r16`: 7 stand; two-plane split, `R` undefined, reality of the action: repaired; chessboard never violated in 369 exact finite-group tests |
+
+## 2. Review ledger (findings received, and what was done)
+
+| From | Finding | Disposition | Where |
+|---|---|---|---|
+| G4 | G.5 fails if the top eigenvalue is not the norm | Accepted; hypothesis `λ₀ = ‖T‖` | `e61966d8` |
+| G4 | Rank-one endpoint `R = 0` | Accepted | `b87e152f` |
+| G4 | Purity / bulk-minorisation relation, one direction only; rare pairs can carry a fixed excess | Accepted; paper paragraph rewritten | `e61966d8` |
+| G4 | Monopole monotonicity wording; stronger Villain constant (shells), rational certificate, PDF rebuild | Accepted and merged | `bc297680` |
+| A4 | Inverse cross-ratio needs a support condition (71/53 vs 72/53) | Accepted; proof that it holds on Wilson/Villain lattices | `5ca69361` |
+| B4 #54 | 1+1 constant and tail index | Accepted | `7a759bbe` |
+| B4 #54 | Ordered slabs not reversible; G.4 second display unsupported | Accepted; withdrawn; B4's repair adopted with attribution | `7a759bbe` |
+| B4 #54 | Marginal averaging in G.2; obsolete PATHS invocation; G.5 rank-one in note | Accepted | `7a759bbe` |
+| B4 #54 | Villain V5 tolerance was widened after a failure; "predicates unchanged" false | Accepted; record corrected | `7a759bbe` |
+| B4 #54 | "Computed exactly" for floating-point sums | Accepted (F.9 and F.10 checks) | `7a759bbe` |
+| B4 #54 | "An RG produces exactly BZ′" overstated | Accepted; reworded | `7a759bbe` |
+| B4 #54 | Same interaction family on both periods; `C ≤ 2M̄/(e^κ − 1)` | Adopted, credited | `7a759bbe` |
+| B4 #54 | Challenger record not verifiable (name collision) | Accepted; deposited as `reviews/r12b-allrange-chal` | `7a759bbe` |
+| B4 #54 | Implemented tolerances understated in docstrings | Accepted; stated in the note (programs not edited after running) | `7a759bbe` |
+| B4 #54 | Appendix C counts Lean files inconsistently (thirteen vs fourteen) | Accepted | applied (seventeen files, 128 declarations, 69 pins) |
+| B4 #54 | Chain homology: use `H₂` | Accepted (the paper said "second integer cohomology") | applied, note §11 and paper F.9 |
+| B4 #54 | Some V1 tolerances of `villain3_v3` are broad (e.g. `(3,3,1)`, `β = 0.6`: difference `−8.7·10⁻⁵` against tolerance `5.4·10⁻²`) | Acknowledged. Deposited results are not changed. The decomposition is proved, and the converged cases agree to `10⁻¹³` | here |
+| B4 (earlier, 7249136661) | Rough-plaquette count is heuristic; weighted-fibre route open | Accepted | PATHS §14, correction |
+| `r12b` | Corollary G.16 needs even `n`; `R_mesh` undefined | Accepted | `7a759bbe` |
+| `r15` | Literature remainder bound is a norm bound | Accepted | `b25bc64d` |
+| `r16` | On the torus a reflection fixes two planes; the half-space split and `S₀` must use both | Accepted | note §14, paper F.12 |
+| `r16` | `R` undefined in §14 (it read the inverted ratio) | Accepted; defined as in G.5 | note §14 |
+| `r16` | Step 1 needs a real, reflection-invariant action | Accepted; stated | note §14, paper F.12 |
+
+## 3. Open, in the order the director would take them
+
+1. **SU(2), 2+1, small fields** (after F.12). Compare `Z^{sm}` with a reference made of Gaussian fluctuations around the flat connections and an effective toron dynamics, with a remainder small per unit of time (G.17). This is super-renormalizable and free of large fields. It is the nearest non-abelian case of Hypothesis Z.
+2. **Write out the chessboard step for link variables** (F.12, step 2). Alternatively, find a source that states it for lattice gauge fields with reflections through planes of sites.
+3. **SU(2), 3+1: Hypothesis Z.** The routes are BZ′ (F.10) and stability (F.11, items S1–S4). At matched coupling large fields are not excluded by the F.12 argument (`chessbound_v2` E1). The toron dynamics must be part of any reference.
+4. **QED₃ as an interacting abelian test of F.11:** items S1 (two tori, one bare action), S2 (small constant), S3 (trace with axial gauge, non-compact field, fermions).
+5. **Infinite volume.** Path G says nothing about it, by construction (§5).
+
+## 4. Known residual weaknesses (not defects found by others)
+
+- **Unreread sources.** Every cited source is used as cited and was not reread: Amos; Jentzsch, Weyl, Lidskii; FILS; Dimock (overview read, proofs not); Lüscher; Göpfert–Mack.
+- **Lean coverage.** The Lean files check only scalar and finite algebra. No spectral, measure-theoretic or lattice-duality step is formalised.
+- **Floating point.** All numerical checks are floating point, except G4's rational certificate for F.9 and B4's for F.7.
+- **Same-family reviewers.** Workers `r12b`, `r15` and `r16` share the author's model family.
+
+## 5. Other parts of PR #36 (status unchanged this period)
+
+- **`convex-gauge/NOTE.md`** (abelian extension of E.8): conditional on interior regularity and volume-uniform curvature. G4's W^{1,1} repair is adopted (`3479c88`).
+- **`audit-2026-10-11/`** (four external works): one own finding (B10) withdrawn.
+- **`PATHS.md` §§13–15**: §14 corrected after B4.

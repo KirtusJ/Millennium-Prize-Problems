@@ -1464,6 +1464,7 @@ Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of o
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:twod} & The hypothesis below in $1+1$ dimensions, from the character expansion and a cited bound for Bessel ratios. \\
 Proposition~\ref{p:freeratio} & The ratio for the free field in $3+1$ dimensions without its zero mode, bounded uniformly in the mesh. \\
+Proposition~\ref{p:largefield} & $\SU(2)$ in $2+1$ dimensions: plaquettes far from the identity disappear along the refinement, so Hypothesis~\ref{h:ratio} reduces to small fields. Uses the chessboard estimate as cited. \\
 Proposition~\ref{p:stability} & Hypothesis~\ref{h:ratio} from a stability bound with a small constant per unit of time relative to a reference satisfying it; Proposition~\ref{p:villain} is an instance. No four-dimensional bound of this kind is available. \\
 Proposition~\ref{p:allrange} & Proposition~\ref{p:chain} without self-adjointness and for effective interactions of every range in time; conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Selected scalar bounds are checked in Lean; Supplement~S16 gives the numerical enclosure. \\
@@ -1904,8 +1905,9 @@ links and whose variances it does not control.
 \end{remark}
 
 \section{Machine-checked parts}\label{s:lean}
-Thirteen Lean~4 files with Mathlib accompany the paper (Supplement~S7; Lean 4.19.0, Mathlib v4.19.0); all compile with no \texttt{sorry} and use
-only the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+Seventeen Lean~4 files with Mathlib accompany the paper (Supplement~S7; Lean 4.19.0, Mathlib v4.19.0).
+They compile with no \texttt{sorry}, and the only axioms they use are
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
 \begin{itemize}
 \item \texttt{Criterion.lean}: Theorem~\ref{t:crit} in the following form. Let $S$ be a bounded self-adjoint
 operator on a complex Hilbert space with spectrum in $[0,1]$ (in the theorem, $S=e^{-\tau H}$), let $0<r<1$,
@@ -1973,6 +1975,8 @@ corollaries, are not formalised.
 including the inverse-hyperbolic-sine and sine chord bounds, the one-coordinate photon dispersion
 bound, the logarithmic and square-shell estimates, and monotonicity of the monopole tail.
 The lattice duality, determinant identity and projection onto physical states remain manuscript arguments.
+\item \texttt{LargeField.lean}: the identity of Proposition~\ref{p:largefield} between the ratio and its
+small-field part, and its two-sided consequence; the probabilistic estimates are not formalised.
 \item \texttt{Stability.lean}: the algebra of Proposition~\ref{p:stability}, in its two-sided and one-sided
 forms; the trace interpretation and the stability bounds themselves are hypotheses.
 \item \texttt{ChainRange.lean}: the algebra of Proposition~\ref{p:allrange}: the variance of a bounded variable
@@ -1997,7 +2001,7 @@ and~\ref{l:trace}, and the analytic part of Corollary~\ref{c:vac} are not formal
 Propositions~\ref{p:wstep} and~\ref{p:onestep}, of which only the last scalar step of the first is
 formalised, the propositions of Appendix~\ref{app:free}, and Corollaries~\ref{c:cut} and~\ref{c:wilsongap} and
 Proposition~\ref{p:chain} of Appendix~\ref{app:ratio}.
-The fourteen files contain $117$ theorems. For $58$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
+The seventeen files contain $128$ theorems. For $69$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
 with the digests of the files (Supplement~S7), so that a later change of a statement or a file can be
 detected; a digest of a statement does not cover the definitions it depends on.
 
@@ -2999,7 +3003,7 @@ With $V=N^2n$, Poisson summation on each plaquette followed by integration over 
  Z=(2\pi)^{3V}(2\pi\beta)^{-3V/2}\sum_{j:\,\partial j=0}e^{-|j|^2/(2\beta)} .
 \]
 Here $j$ is an integer $2$-chain.
-Since the second integer cohomology of the three-torus has no torsion, each such $j$ is uniquely
+Since the integer homology $H_2$ of the three-torus is $\Z^3$, without torsion, each such $j$ is uniquely
 $d^{\mathsf T}\varphi+\sum_\lambda w_\lambda P_\lambda$ with $\varphi$ an integer function of the cubes modulo constants,
 $w\in\Z^3$ and $P_\lambda$ the plaquettes orthogonal to direction $\lambda$ in one plane. Splitting $P_\lambda$ into
 its harmonic part (constant, $1/N_\lambda$ on every plaquette orthogonal to $\lambda$) and an exact part, and
@@ -3142,6 +3146,50 @@ $\SU(2)$ the free theory is not a suitable reference: in a small box the flat co
 own~\cite{Lu83}, and the reference must include an effective Hamiltonian for them. None of this is supplied
 here.
 
+For $\SU(2)$ in $2+1$ dimensions the large fields can be removed from the problem. There the coupling has the
+dimension of a mass, and in a box of side $L$ with $\gamma=g^2L$ fixed the lattice coupling is $\beta=4N/\gamma$
+for $N$ sites per side.
+
+\begin{proposition}[Large fields in $2+1$ dimensions]\label{p:largefield}
+Consider $\SU(2)$ on a periodic lattice in three dimensions with even sides and $V$ sites, with the
+weight $\exp(-\beta\sum_ps_p)$, where $s_p=1-\tfrac12\operatorname{Tr}U_p$. For every plaquette $p$, every $\eta>0$ and every
+$\beta\ge1$,
+\[
+P(s_p\ge\eta)\le e^{-\beta\eta/2}\,e^{24c}\Bigl[\tfrac2\pi\bigl(\tfrac{\rho^3}3-\tfrac{\rho^5}{15}\bigr)\Bigr]^{-3},
+\qquad\rho^2=c/\beta,\ c=3/16 .
+\]
+Along the refinement $\beta=4N/\gamma$ on the tori $N\times N\times n$ and $N\times N\times2n$ with $n=\tau N$, the
+probability $p_n$ that some plaquette has $s_p\ge\eta$ tends to zero faster than any power of $N$, also for
+$\eta=K\gamma\log N/N$ with $K>15/4$. With $Z^{\rm sm}$ the partition function restricted to
+$\{s_p<\eta$ for all $p\}$,
+\[
+\frac{Z(n)^2}{Z(2n)}=\frac{Z^{\rm sm}(n)^2}{Z^{\rm sm}(2n)}\cdot\frac{1-p_{2n}}{(1-p_n)^2}.
+\]
+\end{proposition}
+\begin{proof}
+Reflection through a pair of opposite planes of sites (on the torus a reflection fixes two), with the orientation
+of the links normal to them reversed, is reflection positive for the real, reflection-invariant Wilson action: no
+plaquette crosses either plane, so for $F$ depending on the closed positive half
+$\langle F\,\theta\bar F\rangle=Z^{-1}\int dU_0\,e^{-S_0}\bigl|\int dU_+e^{-S_+}F\bigr|^2\ge0$, with $S_0$ the
+plaquettes in the two planes. With even sides these reflections map the unit cube onto each of the $V$ unit cubes, and
+the chessboard estimate~\cite{FILS78} gives $\langle f\rangle\le\langle\prod_tf^{(t)}\rangle^{1/V}$ for $f\ge0$
+depending on the links of the closed cube. For $f=\mathbf 1\{s_p\ge\eta\}$ with $p$ in a face, the images are the
+$V/2$ plaquettes of the same orientation in alternate planes, each reached from two cubes, so
+$\langle\prod_tf^{(t)}\rangle\le e^{-\beta\eta V/2}/Z$. If every link is within distance $\rho$ of the identity,
+$s_p\le8\rho^2$, and the Haar measure of such a link is at least $\tfrac2\pi(\rho^3/3-\rho^5/15)$, which gives
+$Z\ge v^{3V}e^{-24V\beta\rho^2}$. The union over $3\tau N^3$ and $6\tau N^3$ plaquettes and the identity, which is
+$Z^{\rm sm}=Z(1-p)$, complete the proof.
+\end{proof}
+
+So for $\SU(2)$ in $2+1$ dimensions, Hypothesis~\ref{h:ratio} is a statement about small fields only: a weakly
+coupled, super-renormalizable theory near the flat connections of the torus. By Proposition~\ref{p:stability} it
+would follow from a comparison with a reference made of the Gaussian fluctuations around the flat connections and
+an effective dynamics of the flat connections themselves, with a remainder small per unit of time. That comparison
+is not attempted here. In $3+1$ dimensions at matched coupling $\beta$ grows only like $\log N$, and the same
+argument gives no bound below one. The chessboard estimate is used as cited; its general statements are for spin
+systems, and its adaptation to link variables with reflections through planes of sites rests on the positivity
+displayed in the proof.
+
 \emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
 Corollary~\ref{c:cut} holds in $30{,}120$ finite instances, including the outcome of a search for a
 violation, with the largest excess $3\cdot10^{-16}$. Proposition~\ref{p:ratio} holds on $4{,}000$ random
@@ -3180,6 +3228,9 @@ $\R^n$, for Pr\'ekopa's theorem and for the log-concavity of ground states; not 
 \bibitem{Di22} J.~Dimock, \emph{Stability for QED in d=3: an overview}, arXiv:2204.07201 (2022); full proofs in
 arXiv:2009.01156 and the papers cited there (the overview was read, the proofs were not).
 \bibitem{DLMF} \emph{NIST Digital Library of Mathematical Functions}, \S10.29, \url{https://dlmf.nist.gov/10.29}.
+\bibitem{FILS78} J.~Fr\"ohlich, R.~Israel, E.~H.~Lieb and B.~Simon, \emph{Phase transitions and reflection
+positivity. I. General theory and long range lattice models}, Commun.\ Math.\ Phys.\ 62 (1978) 1--34 (cited for the
+chessboard estimate; not reread).
 \bibitem{GM82} M.~G\"opfert and G.~Mack, \emph{Proof of confinement of static quarks in $3$-dimensional $\U(1)$ lattice
 gauge theory for all values of the coupling constant}, Commun.\ Math.\ Phys.\ 82 (1982) 545--606 (cited for its
 result; not reread).

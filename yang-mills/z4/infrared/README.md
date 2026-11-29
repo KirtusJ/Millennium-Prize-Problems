@@ -265,6 +265,15 @@ Two reviews of the first draft, a same-family referee ([`../../papers/spectral-c
 
 Not yet done from the readability report: its full table of about 35 terms, the symbol collisions it lists (R, p, M, L and G each carry more than one meaning), and its inventory of repeated disclaimers.
 
+## Proposition F.12 added: large fields in 2+1 dimensions (29 November)
+
+- Prop. F.12 (label `p:largefield`): for SU(2) in 2+1 dimensions along `β = 4N/γ`, every plaquette lies near the identity with probability tending to 1. The proof uses reflection positivity through pairs of planes of sites (proved in the text) and the chessboard estimate (FILS 1978, cited). Hypothesis F.2 then reduces exactly to the small-field partition functions.
+- Checks: `chessbound_v2.py` in S16; version 1, with its exponent defect, is kept. Lean: `S7-lean/LargeField.lean`, three statements pinned.
+- Challenger `reviews/r16-chess-chal` (same model family): seven items stand. The two-plane split, the definition of `R` and the reality of the action are repaired. The chessboard inequality was never violated in 369 exact finite-group tests.
+- Appendix C counts corrected to seventeen files, 128 theorems and 69 pins (B4). "Integer homology `H₂`" replaces "cohomology" (B4).
+- Built with Tectonic: 60 pages, no undefined reference, no overfull box. Every label keeps its number; F.12 is new.
+- Working note: `femto/NOTE.md` §14. Disposition of the whole path: `femto/DISPOSITION.md`.
+
 ## Proposition F.11 added: stability with a small constant (29 November)
 
 Proposition F.11 (label `p:stability`): Hypothesis F.2 follows from a stability bound `|log Z − log Z₀ − cn| ≤ δn` on the two tori, relative to a reference satisfying F.2, when `(1 + r₀)e^{4δn₀} < 2`. A one-sided form is included. F.9 is an instance.

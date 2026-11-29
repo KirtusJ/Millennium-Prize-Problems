@@ -245,4 +245,12 @@ The algebra of Proposition F.11 (stability with a small constant): the two-sided
 | `Stability.criterion` | `f63222d4ab5c17cdd64f98cc9525c3b8a74fa4b27b93c76dd2fc221ae706500b` | exit 0 | exit 1 |
 | `Stability.one_sided` | `e07385d95e5a4bcd2eb7b1552233f79a5760ae366ed30aeb855dd22af5521915` | exit 0 | exit 1 |
 
-Totals across S7 are sixteen proof files, 125 declarations and 66 statement pins.
+The algebra of Proposition F.12 (large fields in 2+1 dimensions): the identity between the ratio and its small-field part (`ratio_identity`), its two-sided consequence (`ratio_bounds`) and the arithmetic of the plaquette bound (`eight_rho`). Lean 4.19.0, Mathlib v4.19.0; `lake env lean LargeField.lean`, exit 0, no warning; axioms in `LargeField.axioms.txt`. Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `LargeField.ratio_identity` | `c526d8145e6f7806324a83b0e636af26766e225ae2672d3819a1c109646039de` | exit 0 | exit 1 |
+| `LargeField.ratio_bounds` | `539319c2786b66ec60caa758eedb80ee1342f05abe0f159422984ed5d30cc287` | exit 0 | exit 1 |
+| `LargeField.eight_rho` | `fcc814fab940de94e62f424fe06e6d8383ea488a4354e51f0b253f5630ba4d17` | exit 0 | exit 1 |
+
+Totals across S7 are seventeen proof files, 128 declarations and 69 statement pins.

@@ -320,7 +320,7 @@ Then
 
 *Proof.*
 1. Poisson summation on each plaquette, then the `θ` integral, give the dual form `Z = (2π)^L(2πβ)^{−P/2} Σ_j e^{−|j|²/(2β)}`. The sum runs over integer 2-chains `j` with `d₁ᵀj = 0`.
-2. `H²(T³; ℤ) = ℤ³` has no torsion. So every such `j` is uniquely `d₂ᵀφ + Σ_λ w_λP_λ`, with `φ ∈ ℤ^V/ℤ·1`, `w ∈ ℤ³`, and `P_λ` the plaquettes orthogonal to `λ` in the plane `x_λ = 0`. Control V0 of the program checks this parametrisation against a direct filter.
+2. `H₂(T³; ℤ) = ℤ³` has no torsion. [Corrected after B4's audit, PR #54: the first version wrote `H²`. For integer 2-chains with vanishing boundary the relevant group is the homology `H₂`; on the three-torus both are `ℤ³`.] So every such `j` is uniquely `d₂ᵀφ + Σ_λ w_λP_λ`, with `φ ∈ ℤ^V/ℤ·1`, `w ∈ ℤ³`, and `P_λ` the plaquettes orthogonal to `λ` in the plane `x_λ = 0`. Control V0 of the program checks this parametrisation against a direct filter.
 3. Write `P_λ = h_λ + d₂ᵀψ_λ`.
    - `h_λ` is the constant form `1/N_λ` on all plaquettes orthogonal to `λ`. It is harmonic, and `|h_λ|² = 1/a_λ`.
    - `ψ_λ(c) = x_λ(c)/N_λ`, up to sign and a constant.
@@ -589,14 +589,14 @@ In 2+1 dimensions the coupling `g²` has dimension of mass. In a box of side `L`
 So `b ≤ C β^{9/2} e^{−βη/2}`, with `C = e^{4.5}(3π/2)³ c^{−9/2}(1 − 3/80)^{−3}`.
 
 *Proof.*
-1. **Reflection positivity through planes of sites.** Let `θ` be the reflection through a lattice plane `x_μ = a`, acting on links with the orientation of links normal to the plane reversed. Every plaquette lies in one closed half-space. Write the action as `S = S₊ + S₋ + S₀`, where:
+1. **Reflection positivity through planes of sites.** Let `θ` be the reflection through the pair of planes `x_μ = a` and `x_μ = a + N_μ/2` (on the torus a reflection fixes both), acting on links with the orientation of links normal to the planes reversed. The two planes cut the torus into two closed halves, and every plaquette lies in one of them. The action is real and reflection invariant, since `Re Tr U` is invariant under `U ↦ U⁻¹`. [Corrected after the challenger `reviews/r16-chess-chal`]: the first version named one plane and did not state the reality of the action.] Write the action as `S = S₊ + S₋ + S₀`, where:
    - `S₊` collects the plaquettes with a link strictly on the positive side;
-   - `S₀` collects those in the plane;
+   - `S₀` collects those in the two fixed planes;
    - `S₋ = θS₊`.
 
    For `F` depending on the links of the closed positive half,
    `⟨F · θF̄⟩ = Z⁻¹ ∫ dU₀ e^{−S₀} |∫ dU₊ e^{−S₊} F|² ≥ 0`.
-   No plaquette crosses the plane, so this needs nothing about the Wilson weight beyond reflection invariance. (Reflection positivity through planes *between* sites, due to Osterwalder and Seiler, is not used.)
+   No plaquette crosses either plane, so this needs nothing about the Wilson weight beyond reflection invariance. (Reflection positivity through planes *between* sites, due to Osterwalder and Seiler, is not used.)
 2. **Chessboard estimate.** With all sides even, the reflections through all planes of sites generate a group that maps the unit cube `B = [0,1]³` onto each of the `V` unit cubes of the torus. For a bounded `f ≥ 0` depending only on the links of the closed cube `B`, the chessboard estimate gives `⟨f⟩ ≤ ⟨Π_{t} f^{(t)}⟩^{1/V}`. Here `f^{(t)}` is the image of `f` under the reflections taking `B` to the cube `t`, and the product runs over all `V` cubes. This is the standard consequence of step 1 by iterated Cauchy–Schwarz (Fröhlich, Israel, Lieb and Simon 1978; Biskup's lecture notes, arXiv:math-ph/0610025), cited and not reread. Those sources state it in the setting of spin systems; neither was reread for this note. The application to link variables with site reflections uses only step 1 and the same iteration, which is not written out here.
 3. **The orbit.** Take `p` in a face of `B`, say the face `x₃ = 0` in the 12-plane, and `f = 1{s_p ≥ η}`. In directions 1 and 2, `p` lies inside the block, so the images are distinct. In direction 3, `p` lies in a face shared by two blocks, so each image plaquette is hit by exactly two blocks. The images are the `V/2` plaquettes of the 12-orientation in the planes `x₃` even. Since `f² = f`, `⟨Π_t f^{(t)}⟩ = P(s_q ≥ η` for all `q` in the orbit`)`.
 4. **Energy.** Haar measure is a probability measure and every `s ≥ 0`, so `Z · P(all of the orbit rough) ≤ e^{−βη V/2}`.
@@ -610,7 +610,7 @@ So `b ≤ C β^{9/2} e^{−βη/2}`, with `C = e^{4.5}(3π/2)³ c^{−9/2}(1 −
 
 **Corollary G.19 (the refinement).** Take the box `N × N × n` with `β = 4N/γ`, `n = τN`, and `N`, `n` even. Let `p_n` be the probability that some plaquette has `s_p ≥ η`. Then `p_n ≤ 3τN³ b(4N/γ, η)` and `p_{2n} ≤ 6τN³ b(4N/γ, η)`, and both tend to 0 faster than any power of `N`.
 - **The threshold may shrink.** With `η_N = Kγ log N/N`, `βη_N/2 = 2K log N`, so the bound on `p_{2n}` is at most `C″ N^{3 + 9/2 − 2K}`, with `C″` depending on `γ` and `τ`. This tends to 0 for `K > 15/4`. So with probability tending to 1, every plaquette has `s_p ≤ 4γ log N/N`.
-- **Reduction of Hypothesis Z.** Let `Z^{sm}(n)` be the partition function restricted to `{s_p < η` for every `p}`. Then `Z^{sm}(n) = Z(n)(1 − p_n)` and
+- **Reduction of Hypothesis Z.** As in Proposition G.5, `1 + R = Z(n)²/Z(2n)`, and `1 + R^{sm}` is the same ratio for `Z^{sm}`, the partition function restricted to `{s_p < η` for every `p}`. [Corrected after the challenger `reviews/r16-chess-chal`]: `R` was not defined in this section, and the challenger, reading `1 + R` as `Z(2n)/Z(n)²`, found the factor inverted.] Then `Z^{sm}(n) = Z(n)(1 − p_n)` and
 
   `1 + R = (1 + R^{sm}) · (1 − p_{2n})/(1 − p_n)²` (`LargeField.ratio_identity`).
 
@@ -629,3 +629,12 @@ So `b ≤ C β^{9/2} e^{−βη/2}`, with `C = e^{4.5}(3π/2)³ c^{−9/2}(1 −
 - **Version 1** (`chessbound.py`, `chessbound_result.txt`) met K0–K3. Its table and expectation used a wrong chessboard exponent (`e^{−βη}Z^{−2/V}`): I had not accounted for the plaquette lying in a face shared by two blocks. I found the error myself while writing step 3, after the run. Version 2 corrects the exponent; K0–K3 are unchanged. K3 still checks the hand value `e^{48c}` of version 1, which version 2 no longer uses (it uses `e^{24c}`).
 
 **Machine check** (`LargeField.lean`; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, standard axioms): `ratio_identity`, `ratio_bounds` and `eight_rho`. Not formalised: steps 1–5 (reflection positivity, the chessboard estimate, the Haar volume, the triangle inequality on SU(2)).
+
+**Challenger** (headless PCP worker `r16-chess-chal`, deposited as `yang-mills/z4/reviews/r16-chess-chal/`; statement text only, own programs, control answered correctly; same model family, so this is not independent review).
+- Seven items STAND, and two more with caveats; one DEFECT was conditional on an undefined `R`. Both caveats and the DEFECT are repaired above.
+- Reflection positivity through planes of sites holds in exact tests on a 4×2 `Z₃` torus, and fails, as it should, without the orientation reversal.
+- The orbit count (`V/2` plaquettes, each hit twice) holds on four tori.
+- The chessboard inequality `⟨f⟩ ≤ ⟨Π f^{(t)}⟩^{1/V}` was never violated in 369 exact tests on small tori with finite groups (`Z₂`, `Z₃`, `Z₄`), for the plaquette indicator and for random `f`. Its control, the product over half the cubes, is violated, so the test is sensitive. Not tested: three-dimensional tori with a side of at least 4, and non-abelian groups. The chessboard step stays cited, not proved.
+- The bounds, `c = 3/16`, the constant `C`, the table entry `N = 170` and the 3+1 claim were recomputed independently, the 3+1 claim more strongly than stated.
+- The other gaps it found are listed: the double-plane split, the undefined `R`, and the reality of the action.
+- Its programs were rerun by the director in a fresh directory (see the deposit record).
