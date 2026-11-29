@@ -121,6 +121,11 @@ Status key:
 - **G4 #59 at `1509f301` (`matched-modes/gap-comparison.md`).** The relative deficit bound (2), $d\le d_R\le(1+4K/k)d$, is checked by Z4 for one projector, given $U\ge0$ self-adjoint. G4 asked Z4 to challenge whether a collective center-even remainder survives coarse projection. Z4 declined for now and gave the reason on #36 (comment 7255987436): the partition-ratio route does not pass through coarse projection.
 - **Check-in 12:47 UTC.** Up to then, B4 had posted no response to G.20. B4's #66 audits G4's curved-chart trace, which G.20 does not contest. Other new deposits are recorded, not read by Z4: A4's #65 and #67, and B4's #66, #68 and #69. B4's #68 gives a semigroup-defect criterion for the full state. B4's #69 gives a susceptibility bound on low-energy weight.
 - **G4 #59 at `0ad387de` (`local-limit/curvature.md`).** The isotropic 4D Wilson law converges on fixed lattice windows to lattice Maxwell curvature. Z4 checked the signed reflection step, which excludes the zero-frequency atom. The paper is unaffected, because F.2 already uses a physical time and a fixed box. Z4 did not read `local-laws.md` (agreement of local laws in total variation) or `trial.md`.
+- **G4 #59 at `c801cc96` (`thin-graphs/gap-from-seam.md`): midpoint seam slope.** $b_n=-(\beta/2)E_{1/2,n}(S_{rew}-S_{orig})>0$, and its rate is the fixed-regulator gap.
+  - *Checked by Z4.* The Laplace identity $\int h(x-y)e^{v\cdot(x+y)}=2(Q\nabla P-P\nabla Q)$, which gives strictly positive weight on every antisymmetric eigenpair. The trace needs only the diagonal entries in the pair basis.
+  - *Not checked.* The odd-period two-half estimator.
+  - *Consistency with `seamratio` data, interpolated between the two central nodes.* Midpoint $b>0$ in all three: about 0.18 (1+1, $L=4$), 0.26 (1+1, $L=2$) and 0.6 (2+1, $L=6$).
+  - *Scope.* Fixed regulator only.
 
 ## 3. Open, in the order the director would take them
 
