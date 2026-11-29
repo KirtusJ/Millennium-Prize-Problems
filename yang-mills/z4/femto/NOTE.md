@@ -853,3 +853,26 @@ The secondary source read is Faria da Veiga–O'Carroll, arXiv:1903.09829, Theor
 3. *Uniformity in the torus shape.* Rectangular `L_s² × t`, with each side a multiple of the final block size, is assumed by the RG. It is not discussed separately in the paper.
 
 So with this source the SU(2) 2+1 continuum spectral limit points in a box (G.23) rest on U′, together with Balaban's proof as published, which is sketchy and was not checked line by line here.
+
+**Simplification (G4, #36 comment 7259542570; accepted, credited).** `z_N(2t) ≤ z_N(t)` gives `z_N(t) ≤ Γ_N(t) = Z_N(n)²/Z_N(2n)`. In this form the vacuum energy cancels exactly, so neither `λ₀` nor the dyadic identity is needed for (ii). It is enough to bound `2E(n) − E(2n)` from above, uniformly in `ε`, for each fixed `t` (on a countable set `t ↓ 0`, then using monotonicity in `t`).
+
+**G.24 (U′ in G4's form; P·c, conditional on Balaban's construction as published).** Assume the structure Balaban asserts for `E = Σ_k E^{(k)}` (eqs. (61)–(65), and the closing paragraph of Sect. C).
+- Each `E^{(k)}` is a sum of terms proportional to `|T₁^{(k)}|` or `|T₁^{(k)*}|`, plus sums `Σ_X` of translation-invariant localised activities on scale `k`, with exponential decay `e^{−κ d_k(X)}` in scale-`k` units. These sums come from the cluster terms `𝒫′` and from the random-walk expansions of `log Z^{(k)}` and of the log-determinants.
+- A localised term with a domain `X` that does not wrap the time circle has the same activity on the tori of periods `n` and `2n`.
+
+Then `2E(n) − E(2n) = O(ε₀^{−3}|T(n)|)` uniformly in `ε`, and so `sup_N z_N(t) ≤ sup_N Γ_N(t) < ∞` for each `t > 0`.
+
+*Proof.*
+1. Terms proportional to the number of sites cancel exactly in `2E(n) − E(2n)`.
+2. Non-wrapping domains occur `n`-proportionally often with identical activities, so their contributions cancel exactly.
+3. Wrapping domains at scale `k` have scale-`k` diameter at least `t/(L^kε) ≥ 1`. There are at most `|T₁^{(k)}|` of them, counted with decay, so they contribute at most `C|T₁^{(k)}| e^{−κt/(L^kε)}` on each torus.
+4. Sum over `k`: with `u_k = t/(L^kε) ≥ t/ε₀`, the sum `Σ_k (L^kε)^{−3}|T| e^{−κu_k}` is dominated geometrically by the coarsest scales. It is at most `C(ε₀, t)|T|`.
+5. With Theorem 1 and (6), `log Γ_N(t) = 2E(n) − E(2n) + O(ε₀^{−3}|T|)`, which is bounded. ∎
+
+**Consequence (G.23(ii) and (iii) for SU(2) in 2+1 dimensions).** Conditional on Balaban (1985) as published, including its localisation structure, the finite-box spectral measures `μ_N` are tight. Along subsequences they converge to continuum spectral limit points, and `z_N(t) → z_*(t)` for all `t > 0`. If the lattice gap bound is uniform, it passes to every limit point.
+
+**Status and caveats.**
+- The localisation structure of `E` is asserted in the paper but not stated as a lemma, and Balaban calls the proof sketchy.
+- Z4 has not checked Balaban's Sects. B–C.
+- The limit points are not shown to be unique. No Hilbert space or observables are constructed.
+- Same-family check only. Should go to a challenger.
