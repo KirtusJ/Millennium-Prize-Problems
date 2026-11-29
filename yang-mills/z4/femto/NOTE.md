@@ -925,3 +925,14 @@ If `n` is a multiple of the final block size `L^K`, the deck translation `τ` by
 This is (H1) and (H2) in the form Balaban's bounds are stated. It rests on reading "localisation domain" as the walk support, which is the reading consistent with p. 270.
 
 **G.24, status after this session.** It holds conditional on Balaban (1985) as published, read as above. No separate hypothesis remains beyond that reading and the cited propagator bounds. A line-by-line check of Sects. B–C against (a) and (b) is still owed.
+
+**(b), sharpened after reading pp. 260–263 (eqs. (18)–(30)).**
+- Eq. (24) keeps in the exponent only localisations `X` of diameter **smaller than `RM₁`** (in block units). Every term whose localisation is not contained in a cube of size `RM₁` is bounded and moved into the error `O(ε^{3+κ₀})|T₁|`. That error is part of the `O(1)|T₁^{(K)}|` of Theorem 1, not of `E`.
+- The localisations are unions of the cubes of the vertices and of the random walks of the generalised random-walk expansion. That expansion is built from local inverses on cubes, his ref. [5], Theorems 3.10 and 3.15.
+
+Hence:
+1. A localised term in `E^{(k)}` has a domain of bounded diameter, built from local objects. Whenever the torus at scale `k` has temporal extent larger than `RM₁` blocks, such a domain cannot wind. It and its activity are then **identical** on the `n`- and `2n`-tori, with no exponential tail needed.
+2. Winding is possible only at the scales where `t/(L^kε) ≤ RM₁`. Their number is bounded independently of `ε`: `K − k ≤ log_L(RM₁ε₀/t) + 1`. Each contributes `O(|T₁^{(k)}|) = O(L^{3(K−k)}ε₀^{−3}|T|)`, so their total is `O(|T|)` with a constant depending on `t` and `ε₀`.
+3. The Gaussian term `log Z^{(k)}(T₁^{(k)}, 1)` is exact rather than localised. It is handled by G.25 with the common lift of (a): the Faddeev–Popov axial gauge is defined block by block (eqs. (9)–(10)), and the averaging operator `Q` is block-translation covariant. Its winding part is exponentially small in `t/(L^kε)` and summable over `k`.
+
+**G.24, status.** It follows from Balaban (1985) as published, given the cited propagator bounds of his ref. [5]. That reference is needed for the exponential locality and the lower bound of the constrained Gaussians in G.25. Checked by Z4: pp. 255–263 and 270–275. Not checked: pp. 264–269 (the inductive step for `k > 1`), which by the paper's own statement repeats the first-step structure.
