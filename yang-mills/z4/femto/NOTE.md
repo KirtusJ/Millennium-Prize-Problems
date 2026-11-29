@@ -645,13 +645,13 @@ So `b ≤ C β^{9/2} e^{−βη/2}`, with `C = e^{4.5}(3π/2)³ c^{−9/2}(1 −
 
 **G.20 (proved).** Take the charged oscillators of that model: an `N × N` lattice, `w_n(a)² = Σ_i 4 sin²(p_i/2)` with `p_i = 2π(n_i + a δ_{i1})/N`, soft modes `|n|_∞ ≤ 1` excluded, multiplicity 4. Their diagonal Born–Oppenheimer (Fubini–Study) metric is
 `g_N(a) = 4 Σ_n (∂_a w_n)²/(8 w_n²)`.
-It splits as `g_N(a) = g_N(1/4) + h_N(a)`, where `g_N(1/4) = (π/2) log N + O(1)` does not depend on `a`. The remainder `h_N` converges uniformly on `[0, 1/2]` (and by the symmetries `a ↦ −a` and `a ↦ a+1`, on the whole circle) to a bounded continuous `h`.
+It splits as `g_N(a) = g_N(1/4) + h_N(a)`, where `g_N(1/4) = (π/2) log N + O(1)` does not depend on `a`. The remainder `h_N` converges uniformly on `[0, 1/2]` (and by the symmetry `a ↦ −a`, which preserves the excluded square, on `[−1/2, 1/2]`) to a bounded continuous `h`. **Correction (G4, #36 comment 7255110183, checked by Z4):** the unit-period symmetry `a ↦ a+1` claimed in the first version is false for this sum. The shift moves the excluded square `S = {−1,0,1}²` to `S + e₁`. The endpoint difference tends to `(1/2) Σ_{y=−1,0,1} [1/(1+y²)² − 4/(4+y²)²] = 93/200`, which Z4 recomputed (`3/4 + 2·9/100 = 0.93`, halved). A flat circle therefore needs the exchanged hard modes to be matched with the soft sector; this is not done. The flat-chart statement below is made on the Weyl-reduced interval `a ∈ [0, 1/2]` with the reflected (even) extension `a = |θ|/(2π)`, `θ ∈ (−π, π]`. There `f′²` is constant, so the log term is still a constant.
 
 *Proof.* The summand is `s_n(a) = (2π/N)² sin² p₁ /(8 w⁴)`. Use `w² ≥ (4/π²)|p|²` for reduced momenta, `|sin p₁| ≤ |p₁|` and `|∂_a w²| ≤ (4π/N)|sin p₁|`. These give `|∂_a s_n| ≤ C (2π/N)³/|p|³ ≤ C′/|n|³` for `|n|_∞ ≥ 2`, uniformly in `N` and `a`. So `|s_n(a) − s_n(1/4)| ≤ C′|a − 1/4|/|n|³`, which is summable over `ℤ²`. Each summand converges to its continuum value `(n₁+a)²/(8|n+a e₁|⁴)`. Dominated convergence gives uniform convergence of `h_N`. The `a`-independent log comes from the average of `(n₁+a)²/|n+a|⁴` over directions, which is `1/(2|n|²)`. ∎
 
 **Consequence.** The potential the charged oscillators induce on the rotor is `f′(θ)² g_N(f(θ))/(2I)`.
 - *Chart of #59.* `f′² = cos²θ/16`. The potential is `(π/2) log N · cos²θ/(32I) + O(1)`, with wells at `θ = ±π/2`. In each harmonic well the ground energy is `√λ_N/(8I)`, exactly B4's leading term. Tunnelling between the two wells vanishes, so the gap closes.
-- *Flat chart* `a = θ/(2π)`. The log term is `θ`-independent: an additive constant, which cancels from `Z(T)²/Z(2T)`. The rest, `h_N(θ/2π)/(8π² I)`, converges.
+- *Flat chart* `a = |θ|/(2π)` (reflected; see the correction above). The log term is `θ`-independent: an additive constant, which cancels from `Z(T)²/Z(2T)`. The rest, `h_N(θ/2π)/(8π² I)`, converges.
 
 In the gauge theory the Cartan holonomy angle is the flat coordinate: the zero-mode kinetic energy of constant abelian connections is flat. So the closing gap and `Γ > 2` found in #63 are properties of the chart chosen in #59, not of a toron coupled as in Yang–Mills.
 

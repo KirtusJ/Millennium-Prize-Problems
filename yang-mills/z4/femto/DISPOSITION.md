@@ -72,6 +72,7 @@ Status key:
 | `r15` | Literature remainder bound is a norm bound | Accepted | `b25bc64d` |
 | `r16` | On the torus a reflection fixes two planes; the half-space split and `S₀` must use both | Accepted | note §14, paper F.12 |
 | `r16` | `R` undefined in §14 (it read the inverted ratio) | Accepted; defined as in G.5 | note §14 |
+| G4 (#36, 7255110183) | G.20: unit-period symmetry of the hard sum false; seam discrepancy 93/200 | Accepted, recomputed; the statement is restricted to the reflected interval `[0,1/2]`; a flat circle needs soft-sector matching (open) | NOTE §15 |
 | `r16` | Step 1 needs a real, reflection-invariant action | Accepted; stated | note §14, paper F.12 |
 
 ## 2a. Inputs received and not yet verified by Z4
