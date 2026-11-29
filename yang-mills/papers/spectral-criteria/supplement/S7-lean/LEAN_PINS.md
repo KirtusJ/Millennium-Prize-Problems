@@ -227,4 +227,14 @@ The eight scalar declarations in `VillainRefinement.lean` compiled with Lean 4.1
 | `VillainRefinement.charge_tail` | `f029fa17b0d8d16f3a9212dc214e70f41c844fbb8aa80442322e8d416888fe3c` | exit 0 | exit 1 |
 | `VillainRefinement.monopole_tail` | `5e53367382b23e1f05f66184a92d5105eef7ac3c7b4021903604a29e2e3e0272` | exit 0 | exit 1 |
 
-Totals across S7 are fourteen proof files, 117 declarations and 58 statement pins.
+The algebra of Proposition F.10 (effective interactions of every range): the variance of a bounded variable with mean one in finite form (`var_le`), the tail of the trace (`tail_le`), the ratio of the block chain (`ratio_le`), the truncation step (`trunc_le`) and the last step of the contraction argument (`contraction_step`). Not formalised: Jentzsch's theorem, Weyl's inequality, Lidskii's theorem and the measure theory. Lean 4.19.0, Mathlib v4.19.0; `lake env lean ChainRange.lean`, exit 0, no warning; axioms in `ChainRange.axioms.txt` (`propext`, `Classical.choice`, `Quot.sound`). Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `ChainRange.var_le` | `2b9bc92b2ace520ee451b27329e31fccc496a733530c8824fdbbd24ed4de90c0` | exit 0 | exit 1 |
+| `ChainRange.tail_le` | `97c7bbb1d55b1f13a40a08976861dab125e6a2fceaf4f24bdc75866d155b3b16` | exit 0 | exit 1 |
+| `ChainRange.ratio_le` | `bdcd7a5549dca215d5c5cc505008ebcfd68f502f84e22a29ec4a5a234a069e04` | exit 0 | exit 1 |
+| `ChainRange.trunc_le` | `204c2ffdc4929bd7901f5082ab1a82c02ae808c7d04050c9ca7ef955a775de0b` | exit 0 | exit 1 |
+| `ChainRange.contraction_step` | `2b276638321c8728a1ec7b1e0cf395caf45d30d41d3b0256b05229c5a09a1ce6` | exit 0 | exit 1 |
+
+Totals across S7 are fifteen proof files, 122 declarations and 63 statement pins.

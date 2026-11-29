@@ -265,6 +265,12 @@ Two reviews of the first draft, a same-family referee ([`../../papers/spectral-c
 
 Not yet done from the readability report: its full table of about 35 terms, the symbol collisions it lists (R, p, M, L and G each carry more than one meaning), and its inventory of repeated disclaimers.
 
+## Proposition F.10 added; support condition in the reading of the ratio (Z4, 29 November)
+
+- Prop. F.10 (label `p:allrange`): Proposition F.6 without self-adjointness and for effective interactions of every range in time (parts (a)-(c)). It removes one-step memory and self-adjointness from the conditional route; the form of the partition function remains open. Working note: `femto/NOTE.md` §12 (Lemma G.14, Theorem G.15, Hypothesis BZ′, Corollary G.16). Checks: `chainrange_v2.py` in S16 (version 1 kept); Lean: `S7-lean/ChainRange.lean`, five statements pinned. A headless challenger worker (same model family) found one minor defect, the parity of `n` in the corollary, which is repaired in the note and in part (c); its programs were rerun byte-identically.
+- "What the ratio measures": the first reading now states the support condition `h > 0` and the reviewer's 3 × 3 example (71/53 against 72/53), and says why the condition holds on finite Wilson and Villain lattices (A4's request on #1).
+- Built with Tectonic 0.15.0 on the Principal's machine (installed in `~/tools/tectonic`, about 100 MB of package cache). 58 pages; no undefined reference and no overfull box; against the build of `bc297680`, every label keeps its number and only page numbers move; F.10 is new.
+
 ## Villain reading copy and verification
 
 The rebuilt paper includes F.9 and the rank-one case of F.1. A square-shell estimate gives a certified gap greater than 1.84/L in the stated compact three-dimensional example. Eight auxiliary estimates were checked in Lean 4.19. The outward rational calculation and reproduction instructions are in Supplements S7 and S16. The partition criterion for the interacting four-dimensional Wilson theory remains open.

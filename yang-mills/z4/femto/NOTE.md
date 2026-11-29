@@ -485,7 +485,7 @@ For a symmetric kernel this is Lemma G.6. The constants are the same, and the pr
 
 No self-adjointness, reflection positivity or finite range is required.
 
-**Corollary G.16.** Under Hypothesis BZ′, for `n = r m` with `m ≥ 2` and `s_{2m} < 1`:
+**Corollary G.16.** Write `R_mesh(n) = Z_mesh(box × n u)²/Z_mesh(box × 2n u) − 1`. Under Hypothesis BZ′, for `n = r m` **even** (take `m` even), with `m ≥ 2` and `s_{2m} < 1`:
 
 `log(1 + R_mesh(n)) ≤ 4 r m M̄ e^{−κ r} + 2 log(1 + s_m) − log(1 − s_{2m}) + 2 log(1 + ω) − log(1 − ω)`.
 
@@ -513,3 +513,5 @@ The last two terms are below `log 2` exactly when `ω < √5 − 2`. Take `m` wi
 Version 1 (`chainrange.py`, `chainrange_log_crashed.txt`) printed every predicate MET, then stopped on the same format error as `villain3.py`, before writing its result file. Two of its diagnostic ratios were dominated by instances at the level of rounding.
 
 **Machine check** (`ChainRange.lean`; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): `var_le` (finite Bhatia–Davis), `tail_le`, `ratio_le`, `trunc_le`, `contraction_step`. Not formalised: Jentzsch's theorem, Weyl's inequality, Lidskii's theorem and Lemma G.1 in measure form. These are cited, not reread.
+
+**Challenger** (headless PCP worker `r12-chal`, statement text only, own programs; control answered correctly; same model family as the author, so this reduces exposure and is not independent review). Nine items STAND: G.14(a), including the rotation argument and simplicity; (b), including that the bounds on `h` follow from the two marginal identities; (c) for `m ≤ 20`; and in G.15 the truncation, the crossing count, `Δ ≤ 2C`, the block trace and the final inequality. No counterexample was found in 69,000 matrices; the only equality is the symmetric two-state case, at 40 to 300 digits. One minor DEFECT, now repaired above: BZ′ gives `ω` only for even `n`, so `n = rm` must be even, and `R_mesh` was not defined. Its comparison, adopted: BZ′ covers every bounded positive kernel of finite `Δ` (one shape `{0,1}`, with `C ≤ 2Δ`), but not a kernel with only `Δ < ∞` and unbounded row factors. Neither does Lemma G.14. Its two programs were rerun in a fresh directory by the director and are byte-identical. One failed predicate of its own (a coding error, kept in its folder). Not checked by it: Theorem G.7, the Lean file, a continuous `S`, and an adversarial search on the final inequality.

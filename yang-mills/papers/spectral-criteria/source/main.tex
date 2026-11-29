@@ -1464,6 +1464,7 @@ Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of o
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:twod} & The hypothesis below in $1+1$ dimensions, from the character expansion and a cited bound for Bessel ratios. \\
 Proposition~\ref{p:freeratio} & The ratio for the free field in $3+1$ dimensions without its zero mode, bounded uniformly in the mesh. \\
+Proposition~\ref{p:allrange} & Proposition~\ref{p:chain} without self-adjointness and for effective interactions of every range in time; conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Selected scalar bounds are checked in Lean; Supplement~S16 gives the numerical enclosure. \\
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
@@ -1971,6 +1972,10 @@ corollaries, are not formalised.
 including the inverse-hyperbolic-sine and sine chord bounds, the one-coordinate photon dispersion
 bound, the logarithmic and square-shell estimates, and monotonicity of the monopole tail.
 The lattice duality, determinant identity and projection onto physical states remain manuscript arguments.
+\item \texttt{ChainRange.lean}: the algebra of Proposition~\ref{p:allrange}: the variance of a bounded variable
+with mean one (finite form), the tail of the trace from the bounds on the eigenvalues, the bound on the ratio of
+the block chain, the truncation step, and the last step of the contraction argument. Jentzsch's theorem, Weyl's
+inequality, Lidskii's theorem and the measure theory are not formalised.
 \item \texttt{Inheritance.lean}: Lemma~\ref{l:scal} for real exponents; the scalar conclusion of
 Theorem~\ref{t:inh}; the inequality of Corollary~\ref{c:acc} (not its statement about boundedness of the
 products, nor the limit inferior); and Theorem~\ref{t:inh} in the special case of a real finite-dimensional
@@ -2778,8 +2783,13 @@ is a statement about the dependence of the torus partition function on its time 
 Proposition~\ref{p:onestep} it involves no choice of coarse variables and no estimate of the fine detail.
 
 \emph{What the ratio measures.} Let $h(x,y)$ be the density of the law of two slices a time $t$ apart in
-the vacuum, relative to the product of their laws. Then $1+R$ is the mean of
-$h(X,X)h(Y,Y)/h(X,Y)^2$ over the two slices $X$, $Y$ half a period apart on the torus of period $2t$; and
+the vacuum, relative to the product of their laws. If $h>0$ almost everywhere, then $1+R$ is the mean of
+$h(X,X)h(Y,Y)/h(X,Y)^2$ over the two slices $X$, $Y$ half a period apart on the torus of period $2t$. Without
+that condition the mean runs only over the set where $h>0$ and can be smaller: for the matrix with rows
+$(1,1,0)$, $(1,10,1)$, $(0,1,1)$ and $n=1$ it is $71/53$, while $1+R=72/53$ (an example of a reviewing system,
+Section~\ref{s:disc}). The condition holds on every finite Wilson or Villain lattice: there the kernel of $T^n$
+is an integral, over a compact group, of a product of strictly positive continuous weights, and so is strictly
+positive. In any case
 $1/(1+R)$ is the mean, over independent slices of two tori of period $t$, of
 $h(x,y)^2/(h(x,x)h(y,y))\in[0,1]$. The reciprocal mean uses full support of the slab kernel
 relative to the product of the diagonal weights. This holds on the finite Wilson lattice by integration
@@ -3030,6 +3040,64 @@ rigorous block-spin calculation. The proposition is far weaker physically. Its i
 Hypothesis~\ref{h:ratio} along a refinement in a compact theory with topological sectors in more than one
 space dimension; the certified gap, $1.84/L$ at $\gamma=2\pi$, is below the limiting lowest flux energy $\pi/L$.
 
+The form required by Proposition~\ref{p:chain} is a one-step chain with a self-adjoint transfer operator. A
+renormalisation group for the partition function does not produce that: it produces an effective action that is a
+sum of local terms with tails in time, and nothing makes the resulting coarse transfer self-adjoint. Both
+restrictions can be removed.
+
+\begin{proposition}[Effective interactions of every range]\label{p:allrange}
+\begin{enumerate}
+\item[(a)] Let $K$ be an integral operator on $L^2(S,q)$, $q$ a probability measure, with a kernel satisfying
+$0<c_-\le k\le c_+$, and let $\Delta$ be the number of Lemma~\ref{l:osc}, $\tau=\tanh(\Delta/4)$. No symmetry is
+assumed. Its spectral radius $\mu_0$ is an algebraically simple eigenvalue, every other eigenvalue $\lambda$
+satisfies $|\lambda|\le\tau\mu_0$, the other eigenvalues, with algebraic multiplicity, satisfy
+$\sum_i|\lambda_i/\mu_0|^2\le(e^{\Delta}-1)(1-e^{-\Delta})$, and
+$|\operatorname{Tr}K^m/\mu_0^m-1|\le\tau^{m-2}(e^{\Delta}-1)(1-e^{-\Delta})$ for $m\ge2$.
+\item[(b)] Let $\Xi(M)$ be the partition function of a periodic chain of $M$ sites with spins in $S$, law $q$ at
+each site, and real terms $\Phi_J$ anchored at every site, $J$ running over finite sets of non-negative offsets
+containing $0$. Put $W_r=\sum_{\operatorname{diam}J\ge r}\sup|\Phi_J|$ and
+$C=\sum_J\operatorname{diam}(J)\operatorname{osc}\Phi_J$, assume $W_0<\infty$ and $C<\infty$, and assume that
+removing the terms of diameter at least $r$ changes $\log\Xi(M)$ by at most $MW_r$. With $\tau=\tanh(C/2)$ and
+$s_j=\tau^{j-2}(e^{2C}-1)(1-e^{-2C})$: for $n=rm$ with $m\ge2$ and $s_{2m}<1$,
+\[
+\log\frac{\Xi(n)^2}{\Xi(2n)}\ \le\ 4nW_r+2\log(1+s_m)-\log(1-s_{2m}).
+\]
+\item[(c)] Suppose that along the refinement the partition functions of the box with $n$ coarse time steps
+satisfy $Z(n)=e^{nc}\,\Xi(n)\,(1+\omega_n)$ for every even $n$, with any real $c$, $|\omega_n|\le\omega<\sqrt5-2$,
+and chains as in (b) with $C\le\bar C$ and $W_r\le\bar Me^{-\kappa r}$, the constants independent of the
+regulator. Then Hypothesis~\ref{h:ratio} holds at a number of coarse steps independent of the regulator, and
+the box has a gap uniform in the regulator.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) By Jentzsch's theorem $\mu_0$ has positive right and left eigenfunctions $\phi$, $\psi$, bounded above and
+below; normalise $\int\psi\phi\,dq=1$ and put $\pi=\psi\phi\,q$, $h(x,y)=k(x,y)/(\mu_0\phi(x)\psi(y))$. Both
+marginals of $h$ against $\pi$ equal one, so the argument of Corollary~\ref{c:cut} gives
+$e^{-\Delta}\le h\le e^{\Delta}$, and the operator $P$ with kernel $h$ on $L^2(\pi)$ is similar to $K/\mu_0$
+through multiplication by $\phi$. Lemma~\ref{l:osc} does not use symmetry. If $Pf=\lambda f$ with
+$\lambda=|\lambda|e^{i\theta}\neq0$, then $f$ is bounded and $g_\alpha=\operatorname{Re}(e^{i\alpha}f)$ satisfies
+$Pg_\alpha=|\lambda|g_{\alpha+\theta}$; choosing $\alpha+\theta$ to maximise the oscillation of $g$ gives
+$|\lambda|\le\tau$ unless $f$ is constant. The eigenvalue one has no Jordan chain, since $(P-1)g=1$ integrated
+against $\pi$ gives $0=1$. Weyl's inequality gives $\sum|\lambda_i|^2\le\|P\|_{HS}^2=1+\int\!\!\int(h-1)^2$, and
+the variance of a variable with mean one and values in $[e^{-\Delta},e^{\Delta}]$ is at most
+$(e^{\Delta}-1)(1-e^{-\Delta})$. For $m\ge2$, $P^m$ is trace class and Lidskii's theorem gives
+$\operatorname{Tr}P^m=1+\sum_{i}\lambda_i^m$, whence the last claim.
+(b) Removing the terms of diameter at least $r$ costs at most $nW_r$ and $2nW_r$ in the two logarithms. The
+remaining chain is a one-step chain on blocks of $r$ sites with kernel $e^{-U(x)-V(x,y)}$, $U$ collecting the
+terms inside a block and $V$ those reaching into the next, so that its number $\Delta$ is at most
+$2\operatorname{osc}V\le2C$, a shape $J$ crossing a given cut at exactly $\operatorname{diam}J$ anchors. Apply
+(a) with $m$ and $2m$ blocks.
+(c) Take $m$ even with $s_{2m}$ small and then $r$ large; $4rm\bar Me^{-\kappa r}\to0$, and
+$(1+\omega)^2/(1-\omega)<2$ exactly when $\omega<\sqrt5-2$. Proposition~\ref{p:ratio} applies to the positive
+transfer operator of the box.
+\end{proof}
+
+This removes the restriction to one step of memory and the assumption of self-adjointness from
+Proposition~\ref{p:chain}. What remains open is the form itself: bounds on $C$ and on the tails $W_r$ that are
+uniform in the mesh, one compact spin space with a bounded effective interaction including where the fields are
+large, and a small $\omega$. None of these is derived here. The algebraic steps are machine-checked
+(Appendix~\ref{s:lean}).
+
 \emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
 Corollary~\ref{c:cut} holds in $30{,}120$ finite instances, including the outcome of a search for a
 violation, with the largest excess $3\cdot10^{-16}$. Proposition~\ref{p:ratio} holds on $4{,}000$ random
@@ -3048,7 +3116,11 @@ side $2$ to $48$. For Proposition~\ref{p:villain}, the monopole representation a
 to $10^{-13}$ on small lattices where both are computed exactly, the closed form of the main ratio agrees with
 its definition to $10^{-12}$, the two-sided bound holds on fifteen pairs of small tori, and the bound holds for
 $N$ from $96$ to $2048$ at $\gamma=2\pi$, $\tau=2$; two earlier versions of that program, one with tolerances
-without a basis and one that stopped on an overflow in a table, are kept. The bounds of Proposition~\ref{p:chain} hold
+without a basis and one that stopped on an overflow in a table, are kept. For Proposition~\ref{p:allrange}, the bounds of part (a) hold on $20{,}400$ positive matrices, symmetric and not,
+including the outcome of a search for a violation (the bound on the second eigenvalue is attained), with every
+near-equality recomputed at $40$ digits, and the inequality of part (b) holds on $300$ random chains with
+interactions of range up to five, computed exactly; a first version of that program, which stopped on a
+formatting error after all its predicates were met, is kept. The bounds of Proposition~\ref{p:chain} hold
 in $3{,}000$ random chains. Three of the test programs failed in their first versions for numerical
 reasons (a formula that loses the digits of a small quantity, and two tolerances without a basis), and a
 fourth tested a lower bound for Bessel ratios in the place of the upper one; the failed versions and their
