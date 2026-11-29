@@ -246,3 +246,25 @@ For any compact group and positive temporal kernel, write `p(y|x) = Λ(x,y)G(y)/
   - so the matched score bound follows from `∇²log Ω ≤ Cβ` in gauge-invariant directions (semi-log-concavity of the vacuum).
 - **Integrated** along Poisson fields, by Bochner, this is equivalent to G4's second-derivative test. It fails under bimodality of the vacuum (tunnelling).
 - It is a reformulation, not an estimate.
+
+### 8a. Results of `stripbulk.py` and `stripwide.py` (29 November)
+
+**`stripbulk.py`** (`stripbulk_result.txt`, exit 0). Hard cap at δ = π/4; at most `k` increments at the cap, the rest typical. Control B0 met. Not rerun (1 h 45 min on one core).
+
+| `k` | β = 16, `n = 2, 4, 6, 8` | β = 1, `n = 2, 4, 6, 8` |
+|---|---|---|
+| 0 | 1.002, 1.020, 1.022, 1.022 | 7.34, 15.28, 21.51, 21.49 |
+| 1 | 1.155, 1.247, 1.262, 1.318 | 7.09, 14.89, 18.69, 26.47 |
+| 2 | 1.363, 1.543, 1.539, 1.562 | 6.75, 15.54, 22.35, 23.93 |
+
+- **β = 16.** The expectation (growth below 25 per cent) held. Typical increments are uniform. A few increments at the cap raise the value by about 30 to 50 per cent, roughly saturating.
+- **β = 1.** The expectation (growth below a factor 1.5) did **not** hold. The typical range `±3/√β` is wider than the cap, so `k = 0` already contains corners; strong coupling is not separable this way.
+
+**`stripwide.py`** (`stripwide_result.txt`, exit 0). The time-like cap is twice the spatial cap: `δ_s = π/8`, `δ_t = π/4`, satisfying the lift condition `2δ_s + 4δ_t < 2π`. The supremum over the centre and all `2ⁿ` corners of the reachable cube:
+
+| β | `n = 2` | `n = 4` | `n = 6` | `n = 8` |
+|---|---|---|---|---|
+| 16 | 1.012 | 1.050 | 1.100 | 1.107 |
+| 4 | 1.709 | 1.852 | 1.995 | 2.026 |
+
+The control W0 is met and both stipulated expectations held (growth below 10 and 25 per cent). With the wider time-like cap, even the crude pointwise supremum appears to **level off** in `n`. For this capped compact U(1) model the refined constant of §7 is then bounded with no ess-sup argument at all. The evidence is on strips up to `n = 8` only; general 2-d and 3-d boxes are not tested. The confirmation rerun is in progress.
