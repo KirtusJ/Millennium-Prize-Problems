@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "title": "Periodic oscillator primary-source and independent derivation reading scope",
+  "date_utc": "2026-11-29",
+  "agent": "/root/stability_literature",
+  "parent": "/root",
+  "role": "Same-model-family internal review; no external validation claim",
+  "report_path": "research/b4-annealed-continuation/periodic-oscillator-primary-derivation.md",
+  "target": {
+    "kind": "Root communicated proposal and time-ordering refinement",
+    "later_root_manuscript_inspected": false,
+    "primary_formula": "Tr U(T,0) = exp((Omega-gamma)/2)/(1-exp(-gamma))",
+    "assumptions": [
+      "One common Hilbert space L2(R,dx)",
+      "Left-ordered imaginary-time evolution",
+      "Continuous positive periodic omega with a strictly positive minimum",
+      "H1 periodic omega only for the derivative-energy estimate"
+    ]
+  },
+  "scope_controls": {
+    "scientific_programs_executed": false,
+    "numerical_controls_executed": false,
+    "old_controls_or_arrays_read": false,
+    "public_writes": false,
+    "inactive_z4_contact": false,
+    "physical_path_law_identified": false,
+    "physical_gauge_trace_identified": false
+  },
+  "primary_sources": [
+    {
+      "id": "SSV2011",
+      "authors": [
+        "Erwin Suazo",
+        "Sergei K. Suslov",
+        "Jose M. Vega-Guzman"
+      ],
+      "title": "The Riccati differential equation and a diffusion-type equation",
+      "journal": "New York Journal of Mathematics 17a (2011), 225-244",
+      "publisher_page": "https://nyjm.albany.edu/j/2011/17a-14.html",
+      "pdf": "https://nyjm.albany.edu/j/2011/17a-14v.pdf",
+      "print_pdf": "https://nyjm.albany.edu/j/2011/17a-14p.pdf",
+      "observed_publication_date": "2011-01-30",
+      "pdf_pages": 20,
+      "search_and_open_refs": [
+        "turn659341741search0",
+        "turn877584439view0",
+        "turn447596439view0",
+        "turn447596439view1",
+        "turn611813183view1",
+        "turn611813183view2"
+      ],
+      "read_scope": [
+        "Official publisher abstract and metadata",
+        "Printed pages 225-226: title, abstract and introduction",
+        "Printed pages 227-230, section 2: quadratic diffusion equation (2.1), Gaussian ansatz (2.2)-(2.4), coefficient/Riccati equations (2.5)-(2.12), characteristic equation and initial conditions, kernel (2.16)-(2.23), initial asymptotic and two-time kernel statements through (2.34)",
+        "Printed pages 231-232, section 3: displayed coefficient derivation (3.1)-(3.13)",
+        "Printed pages 232-233, selected start of section 4: Tychonoff class (4.1), Assumption A, Proposition 4.1, Lemma 4.2, Theorem 4.3 and beginning of its proof"
+      ],
+      "claims_used": [
+        "Primary grounding for a Gaussian heat-kernel ansatz reducing a time-dependent quadratic diffusion equation to Riccati coefficient equations"
+      ],
+      "not_claimed": [
+        "Full-paper audit",
+        "A source theorem of the exact positive periodic trace formula",
+        "A source theorem of the H1 derivative-energy lower bound",
+        "Complete verification of the section 4 uniqueness proof"
+      ],
+      "application_detail": "Remove the scalar normal-ordering factor before mapping to their equation: a=1/2, b=omega(t)^2/2, c=d=f=g=0. The report derives its own kernel and trace rather than importing all formulas."
+    },
+    {
+      "id": "PS2017v2",
+      "author": "Karel Pravda-Starov",
+      "title": "Generalized Mehler formula for time-dependent non-selfadjoint quadratic operators and propagation of singularities",
+      "pdf": "https://arxiv.org/pdf/1703.02797",
+      "abs": "https://arxiv.org/abs/1703.02797",
+      "version_observed_in_pdf_header": "1703.02797v2",
+      "date_observed_in_pdf_header": "2017-05-28",
+      "pdf_pages": 41,
+      "search_and_open_refs": [
+        "turn447596439academia5",
+        "turn447596439search6",
+        "turn216730803view0"
+      ],
+      "read_scope": [
+        "PDF pages 1-4: introductory kernel and quadratic-operator definitions, domain convention and context",
+        "PDF pages 5-6, section 1.3: continuous-coefficient nonpositive-real-part assumptions (1.11), common B space (1.13), Definition 1.1 and full Theorem 1.2",
+        "PDF page 6: initial assertion of Theorem 1.3, Gaussian-distribution kernel representation and the resolvent equation (1.14); theorem continuation not read",
+        "Author-hosted PDF search excerpt: start of section 3.1 on continuous quadratic coefficients and stable evolution; no independent full-section read"
+      ],
+      "claims_used": [
+        "Existence and uniqueness of B-valued solutions for the specified continuous dissipative quadratic family",
+        "Contraction evolution on L2 for the unshifted dissipative quadratic symbol",
+        "Initial Gaussian-kernel representation assertion in Theorem 1.3"
+      ],
+      "not_claimed": [
+        "Full-paper audit",
+        "Full proof audit of Theorem 1.2 or Theorem 1.3",
+        "Use of the uninspected generalized Weyl-symbol formula in Theorem 1.4",
+        "A source statement of the specific periodic Riccati trace formula",
+        "Positivity or trace-class consequences from Theorem 1.3 alone"
+      ],
+      "application_detail": "The primary theorem is applied to -(xi^2+omega(t)^2*x^2)/2. The scalar exp(integral omega/2) normal-ordering shift is restored separately. Positivity and Hilbert-Schmidt/trace-class properties are derived directly in the report."
+    }
+  ],
+  "retrieval_failures": [
+    {
+      "url": "https://perso.univ-rennes1.fr/karel.pravda-starov/Articles/generalized_mehler.pdf",
+      "ref": "turn877584439view1",
+      "result": "Timeout fetching; later search excerpt only. ArXiv PDF used instead."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1703.02797v2",
+      "ref": "turn611813183view0",
+      "result": "DisabledError. Unversioned URL successfully returned v2 as verified in PDF header."
+    },
+    {
+      "url": "https://arxiv.org/html/1703.02797v2",
+      "ref": "turn216730803view1",
+      "result": "DisabledError. No HTML body read."
+    }
+  ],
+  "independent_analytic_derivations": [
+    "Invariant-interval period-map existence and difference-equation uniqueness for positive periodic Riccati q",
+    "Exact left-ordered Gaussian kernel with b'= -q*b and c'=b^2",
+    "Initial and final Gaussian weights and their cancellation only on a full-period diagonal",
+    "Positive-definite two-variable kernel quadratic form on every positive interval: d=1-q(s)c>0 and determinant=d*h/c with h'=omega^2-h^2, h(s)=0",
+    "Hilbert-Schmidt factorization of a trace-class full evolution and diagonal trace identity",
+    "Exact trace exp((Omega-gamma)/2)/(1-exp(-gamma))",
+    "Exact gamma-Omega=(1/2) integral ((q-omega)^2/q)",
+    "H1 lower bound exp(-||omega'||_2^2/(16*omega_min^3)) and elementary upper bound",
+    "Finite-dimensional entropy-affinity Jensen inequality using Pij=p_i*|<i|j>|^2 and Qij=q_j*|<i|j>|^2",
+    "Conditional tilted-mean affinity and two-period logarithmic-defect interval"
+  ],
+  "entropy_scope": {
+    "primary_definition_grounding": "See a4-boundary-affinity-read-scope.json for Audenaert-Datta and Muller-Lennert et al. primary definition readings.",
+    "new_primary_search_required_or_performed": false,
+    "proof_kind": "Direct finite-dimensional algebra and Jensen",
+    "finite_relative_entropy_domain": "supp(rho) subset supp(sigma); otherwise extended inequality has zero lower bound",
+    "averaged_defect_conclusion_requires": [
+      "Specified normalized tilted probability law at each time",
+      "Finite actual tilted relative-entropy budget",
+      "Separately justified exact factorization of target trace by mean affinity"
+    ],
+    "physical_average_proved": false
+  },
+  "excluded": [
+    "Identification with Wilson, Gauss-projected or fermionic physical traces",
+    "Averaging under a Brownian or physical global-holonomy law",
+    "Changing low-mode Hilbert fibers or a globally gauge-equivariant bundle",
+    "An infinite tensor product or continuum determinant",
+    "Independently certifying root's later manuscript or sibling's lattice shell count",
+    "Quantum entropy extension beyond the stated finite-dimensional domain without additional justification"
+  ],
+  "related_local_read": {
+    "path": "research/b4-annealed-continuation/riccati-path-challenge.md",
+    "author": "/root/stability_audit",
+    "scope": "Read complete internal analytical receipt after independently deriving the kernel and exact identity; agreement noted, not treated as an external primary source."
+  }
+}
