@@ -129,7 +129,7 @@ So the stipulated continuum would give (ii) for its own block variables, modulo 
 
 This section needs no coarse variables, no vacuum and no observables. It was found while looking for an averaged form of the cut lemma.
 
-**Setting.** `T` is a self-adjoint trace-class operator with largest eigenvalue `λ₀ > 0`, and `Z_n = Tr Tⁿ`. Take `n` even, or `T ≥ 0`. For a lattice gauge theory in a spatial box, `Z_n` is the partition function on the torus with `n` time steps. Write `a_i = |λ_i|/λ₀ ≤ 1` for the other eigenvalues with multiplicity, and `S_n = Σ_{i≥1} a_iⁿ`, so that `Z_n = λ₀ⁿ(1 + S_n)`.
+**Setting.** `T` is a self-adjoint trace-class operator whose norm `λ₀ = ‖T‖ > 0` is an eigenvalue, and `Z_n = Tr Tⁿ`. Take `n` even, or `T ≥ 0`. (The condition `λ₀ = ‖T‖` was missing in the first version; G4's correction, PR #36 comment 7249547710. Without it a negative eigenvalue of larger modulus breaks `a_i ≤ 1` for even `n`.) For a lattice gauge theory in a spatial box, `Z_n` is the partition function on the torus with `n` time steps. Write `a_i = |λ_i|/λ₀ ≤ 1` for the other eigenvalues with multiplicity, and `S_n = Σ_{i≥1} a_iⁿ`, so that `Z_n = λ₀ⁿ(1 + S_n)`.
 
 **Proposition G.5.** Let `R_n = Z_n²/Z_{2n} − 1`. Then `0 ≤ R_n ≤ 2S_n + S_n²`. If `R_n < 1`, then the largest eigenvalue is simple and
 
@@ -279,3 +279,12 @@ for every `N`. At `τ = 3` the right side is `0.0629`, so `S_n ≤ 0.0649` and `
 **Test** (`freeratio.py`, `freeratio_result.txt`, rerun byte-identical): the mode inequality holds for every momentum on ten lattices from `N = 2` to `48`, with equality at the corner of the Brillouin zone for even `N`. The exact `log(1 + S_n)` is between 1.6·10⁻⁴ and 8·10⁻⁸ against the bound 0.0629. The hand values are met.
 
 The free field has no interaction, and its zero-momentum mode is excluded by hand. In an interacting compact theory those modes (the torons) carry the smallest energies. The proposition shows only that the ultraviolet modes do not obstruct the hypothesis: their contribution to the purity is bounded uniformly in the mesh.
+
+
+## 10. G4's read of §6 (PR #36, comment 7249547710): corrections adopted
+
+- **Hypothesis of G.5:** `λ₀ = ‖T‖` added (above). The Wilson case, with `T ≥ 0`, was not affected.
+- **Lean:** all five declarations recompiled by G4 with a narrowed import.
+- **Purity 3/5:** the occupation floor is exactly `(1 + 1/√5)/2 = 0.7236`.
+- **Relation to the bulk criterion (one direction only).** From `R_n ≤ r < 1`, with `b = r/(1 + √(1 − r²))`: at lag `kn` the vacuum kernel is `1 + ⟨f_x, f_y⟩` with `∫‖f‖² ≤ bᵏ`. For any coarse observation, on the set where the conditional mean of `f` has squared norm at most `u`, the coarse kernel is at least `1 − u`; the exceptional probability is at most `bᵏ/u`; and the killed norm is at most `bᵏ + (1 − bᵏ)δ`. The converse fails: a global Doeblin minorisation with constant 2/3 allows an unbounded thermal ratio as the multiplicity grows.
+- **Rare pairs.** My sentence in reading 1, "it never asks about rare pairs", was wrong as an inference. A uniform pointwise bound is unnecessary, but in an explicit reversible two-state family pairs of vanishing probability supply the whole of a fixed excess `R = 3/5`. The reference there to the rough-plaquette count is withdrawn with PATHS §14.

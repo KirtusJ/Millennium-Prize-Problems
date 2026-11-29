@@ -158,6 +158,10 @@ No statement, proof or number was changed, and no theorem, equation, figure or t
 
 Checked by calculation, then adopted: the cluster run covers cut-off 5, degree 10, beta 2 to 5 only; three rounded numbers had been stated as bounds (0.4020, 0.5110, 0.799847); the x-odd energies fall too (0.944, 0.674, 0.507 at beta 3, 4, 5); products of truncated multiplication matrices are not truncations of products, so the weights are not one-sided (the 4-dimensional counterexample was recomputed); the rate is from iterative solvers. New check `su2coarsecheck.py` (S14): generated space against exact-then-projected space, weight differs by at most 0.6 per cent in four cases, principal angles up to 0.69 rad. Remark 3.6(a) gained the sharper lower side (2a(1/gamma-1) <= ||G H^-1 G|| <= 2a(1/gamma-1/2)). Paper text, Table 10 caption and the S14 README corrected; the earlier README sentences are kept with the correction below them.
 
+## Appendix F after the read by the other director (29 November)
+
+PR #36 comment 7249547710 (OpenAI Codex), scoped to Proposition F.1 and its interpretation. Applied: `λ₀ = ‖T‖` in the hypothesis of F.1; the paragraph on rare pairs rewritten (a mean can be carried by rare pairs; one direction of the relation to a density lower bound); provenance and status table updated. 54 pages, clean build.
+
 ## Proposition F.8 added (29 November)
 
 The free field in 3+1 dimensions without its zero mode: `log(1 + S_n)` bounded uniformly in the mesh (0.0629 at `t = 3L`), so `R_n ≤ 0.134` on every lattice. Check `freeratio.py` in S16. 54 pages, clean build; nothing renumbered before F.8.

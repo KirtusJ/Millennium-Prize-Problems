@@ -1454,7 +1454,7 @@ Proposition~\ref{p:freeblock} & Free theory: a block average for which the first
 Proposition~\ref{p:linesum} & Free theory: for sums of links along lines that statement is not uniform. \\
 Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex interaction: the first statement of Proposition~\ref{p:onestep} with the free constant, and the inequality of Hypothesis~\ref{h:mix} at the free rate. They use Pr\'ekopa's theorem, the variance inequality for log-concave measures and Kato's product formula as cited, none reread; the proofs were reviewed by a second system (Section~\ref{s:disc}). The first was tested on two and three sites, the second on two and three sites. Not about a compact gauge group. \\
 \addlinespace
-\multicolumn{2}{@{}l}{\emph{Proved in Appendix~\ref{app:ratio}; read by no other system}}\\[2pt]
+\multicolumn{2}{@{}l}{\emph{Proved in Appendix~\ref{app:ratio}; only the first read by a second system}}\\[2pt]
 Proposition~\ref{p:ratio} & A gap from the ratio of two torus partition functions. The algebra is machine-checked; the spectral facts it starts from are not formalised. \\
 Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of oscillation (classical); the maximal correlation across a cut; an explicit bound for every finite Wilson lattice, of no use along a refinement. The two algebraic steps of the lemma are machine-checked. \\
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
@@ -1502,8 +1502,10 @@ measurements of Section~\ref{s:evid}, and drafted the text. It also proposed and
 Propositions~\ref{p:wstep} and~\ref{p:onestep}, Remark~\ref{r:where}, Propositions~\ref{p:freeweight}
 and~\ref{p:freeblock} and the lower inequality of Remark~\ref{r:weight}, wrote the formal proofs of
 Appendix~\ref{s:lean}, and designed, ran and reported the computations of Appendix~\ref{app:free}, including
-those whose predicates failed. It proposed, proved and tested the statements of Appendix~\ref{app:ratio}, which have been read by no other
-system and by no person other than the author. It proposed and proved Propositions~\ref{p:convex} and~\ref{p:convexstep};
+those whose predicates failed. It proposed, proved and tested the statements of Appendix~\ref{app:ratio}. OpenAI Codex read
+Proposition~\ref{p:ratio} and its interpretation, corrected its hypothesis for even powers, recompiled the formal
+file, and supplied the relation to a lower bound on the two-time density and an example on rare pairs; the other
+statements of that appendix have been read by no other system, and none by a person other than the author. It proposed and proved Propositions~\ref{p:convex} and~\ref{p:convexstep};
 these two were then reviewed by OpenAI Codex, which found the displayed estimates sound and corrected the
 statement about the gap with a time step and the scope of the indicator and quotient extensions; no person
 other than the author has read them. The present forms and proofs of Propositions~\ref{p:wstep}
@@ -2715,11 +2717,13 @@ This appendix is separate from the architecture of the main text. It gives a cri
 no coarse variables, no vacuum and no observable: only the partition functions of two tori. The statements
 are elementary and no novelty is claimed for them; what is proposed is their use, in
 Hypothesis~\ref{h:ratio}. Everything here was proposed, proved and tested by one system
-(Section~\ref{s:disc}) and has been read by no other. The algebraic steps are machine-checked
+(Section~\ref{s:disc}). Proposition~\ref{p:ratio} and the paragraph on what the ratio measures were then read by a
+second system, which supplied a correction to the hypothesis of the proposition and the two remarks on rare
+pairs; the rest of the appendix has been read by no other. The algebraic steps are machine-checked
 (Appendix~\ref{s:lean}); programs and outputs are in Supplement~S16.
 
 \begin{proposition}[A gap from two partition functions]\label{p:ratio}
-Let $T$ be a self-adjoint trace-class operator with largest eigenvalue $\lambda_0>0$, let $n\ge1$ be an
+Let $T$ be a self-adjoint trace-class operator whose norm $\lambda_0=\|T\|>0$ is an eigenvalue, let $n\ge1$ be an
 integer, even unless $T\ge0$, and let $Z_m=\operatorname{Tr}T^m$. Put
 \[
 R_n=\frac{Z_n^2}{Z_{2n}}-1 .
@@ -2767,9 +2771,13 @@ $h(X,X)h(Y,Y)/h(X,Y)^2$ over the two slices $X$, $Y$ half a period apart on the 
 $1/(1+R)$ is the mean, over independent slices of two tori of period $t$, of
 $h(x,y)^2/(h(x,x)h(y,y))\in[0,1]$. The logarithm of the last quantity is the part of the free energy of a
 slab of thickness $t$ with boundary fields $x$ and $y$ that is not a sum of a function of $x$ and a function
-of $y$. The hypothesis asks that this part be of order one for typical boundary fields. It asks nothing of
-rare pairs, and this matters: at the couplings of the refinement a typical slice contains many plaquettes
-far from the identity, so that no bound over all pairs can be uniform.
+of $y$. The hypothesis is a bound on a mean, so a bound that is uniform over all pairs of boundary fields is not
+needed. Rare pairs are not negligible for that reason alone: in a reversible chain with two states, pairs whose
+probability tends to zero can carry the whole of a fixed excess of the mean (an example due to a reviewing
+system, Section~\ref{s:disc}). Conversely, a uniform bound $R_n\le r<1$ implies, for every coarse observation,
+a lower bound for the two-time density on a set of large probability together with a bound on the return to its
+complement, at a multiple of the lag; a lower bound of that kind alone does not bound the ratio, since the number
+of low states may grow.
 
 The supremum of the same cross-ratio controls the gap directly, by a classical contraction.
 
