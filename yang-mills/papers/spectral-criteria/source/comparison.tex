@@ -8,14 +8,17 @@ Supplement~S17 gives the revisions and their hypotheses.
 
 \emph{Which observables survive.} For a thin fundamental spatial loop in the four-dimensional
 $\SU(2)$ Wilson vacuum, the equal-time variance can tend to $1/4$ while its normalized
-autocorrelation at every fixed positive time tends to zero. The estimate applies on the specified
-logarithmic coupling trajectory to loops with a positive physical length of private links, traversed
+autocorrelation at every fixed positive time tends to zero. The estimate applies on the trajectory
+$\beta/\log(1/a)\to11/(3\pi^2)$ in the normalization of Section~\ref{s:set} to loops with a positive physical length of private links, traversed
 once, a positive fraction of which can be chosen pairwise plaquette-disjoint. Positive equal-time
 variance alone thus permits the spectral weight to escape to arbitrarily high energy. For a
 flowed or renormalised loop, the physical normalization and the positive-time overlap still need
-to be controlled. A related exterior issue arises for prescribed boundary waves. Their response
-can be positive for each typical exterior while the ratio formed after integrating the four
-partition functions is close to one. The four integrals reweight those exteriors differently. Finite-spin coercivity estimates for local link updates likewise control specified
+to be controlled. For prescribed boundary waves the Wilson estimate controls the response on typical small
+backgrounds. When the wall is released, each of the four partition functions reweights the exterior
+differently. For example, take an equally weighted table and its transpose, with diagonal $(1,1+\varepsilon)$
+and off-diagonal entries $1/2$ and $3/2$, where $\varepsilon>0$. Each ratio of the diagonal product
+to the off-diagonal product is $4(1+\varepsilon)/3$. Averaging the tables gives ratio
+$1+\varepsilon$ (the second research audit, Supplement~S17). The integrated Wilson response at fixed physical separation remains open. Finite-spin coercivity estimates for local link updates likewise control specified
 functions and exteriors. A uniform inequality for the full vacuum complement requires control of
 the omitted functions under physical time evolution.
 
@@ -24,19 +27,29 @@ The vacuum correlation uses a ground-state matrix element. Version~2 of~\cite{BB
 these for separated clusters. In a finite-transfer refinement of its scalar comparison
 (Supplement~S17), write $R$ for the positive transfer operator normalized to top eigenvalue one, assume a simple
 vacuum, and put $z=\Tr R^M$ at circumference $M$. For a finite list of bounded slab insertions of
-common width $w$ with $M\ge2w+2$ and $R^2$ trace class, let $d_j$ be the conjugated difference
-of thermal and vacuum means. Center each insertion $X_j$ by subtracting its thermal mean times
-$R^w$. Project the centered operators onto their equal-energy blocks, keeping each complete
-eigenspace. If $D$ is their Gram matrix for the positive semidefinite form
-$z^{-1}\Tr(R^{M-2w}U^*V)$, then $dd^*\preceq(z-1)D$. The thermal and vacuum means of this finite list agree in the ordered limits if
-$(z-1)\|D\|\to0$. The required decay for the nonabelian tuning is open.
+common width $w$ with $M\ge2w+2$ and $R^2$ trace class, the thermal and vacuum means are
+$\mu_j=z^{-1}\Tr(X_jR^{M-w})$ and $\nu_j=\langle\Omega,X_j\Omega\rangle$.
+Put $d_j=\overline{\mu_j-\nu_j}$. Project the centered insertions $X_j-\mu_jR^w$ onto their
+equal-energy blocks, keeping each complete eigenspace. If $D$ is their Gram matrix for the positive semidefinite form
+$z^{-1}\Tr(R^{M-2w}U^*V)$, then $dd^*\preceq(z-1)D$. Indeed $R^w-zP_\Omega$ lies in the equal-energy blocks, has squared norm $z-1$ in this
+form, and pairs with each centered insertion to give its thermal mean minus its vacuum mean.
+Cauchy--Schwarz on every linear combination gives the matrix inequality. If
+$(z-1)\|D\|\to0$ in the ordered limits, the mean differences tend to zero for each insertion.
+Convergence of either list of means then gives convergence of the other to the same values. For the spectral test these insertions include the reflected products representing Gram entries.
+Translating a linear insertion within a padded slab leaves its equal-energy blocks unchanged:
+$P_\lambda R^a X R^{b}P_\lambda=\lambda^{a+b}P_\lambda XP_\lambda$ for the spectral
+projection $P_\lambda$. A difference of two translates with the same total padding $a+b$ therefore has zero
+equal-energy block of its own. The reflected product of two such differences can have a nonzero
+block. The contribution of these product blocks to $(z-1)D$ on the nonabelian tuning remains open.
 Higher moments of separated insertions also leave open the slice integrability of normalized
 vacuum fields whose copies overlap.
 
 \emph{Which limit is required.} The cutoff limit at fixed physical size must be followed on a
-common volume subsequence for the correlations that define the states. Passing the Gram inequalities to the continuum requires convergence of their entries at the same
-$\tau$ and a common $r$ through both limits. Thermal approximants must identify the corresponding
-vacuum entries. A bound for
+common volume subsequence for the correlations that define the states. Fix $\tau$ and a common $r$. If the tested entries converge to the vacuum entries, it suffices
+that for each fixed finite list and coefficient vector the lower limit of the corresponding
+quadratic forms is nonnegative in the prescribed order of limits. Thus cutoff errors that vanish
+for each fixed test are allowed. A thermal calculation still has to identify its limiting
+entries with those of the vacuum. A bound for
 the spectral measure of one operator, a bound in a single box, or a partition ratio measured at a
 time increasing with the box size still leaves the full positive-energy spectrum undetermined.
 The target is a common positive energy in physical units for a nontrivial continuum theory of
