@@ -1,0 +1,26 @@
+{
+  "scope": "Exact non-Wilson finite positive-transfer control of the requested PR47 seam identity and normalization",
+  "frozen_before_execution": true,
+  "transfer": [[4,1,1],[1,3,1],[1,1,2]],
+  "observable": ["-1","1/4","3/4"],
+  "period": 8,
+  "half_period": 4,
+  "insertion_steps_inside_half": 1,
+  "single_loop_counterterm_modulus_squared": 25,
+  "events": {"A": [0], "B": [2]},
+  "required_checks": [
+    "symmetric positive definite transfer with strictly positive entries",
+    "normalized joint seam law and correct one-point mean",
+    "joint-seam conditional variance equals the centered reflected correlation at separation two",
+    "entrance-only conditional variance is no larger than the joint-seam variance",
+    "disjoint two-event lower bound remains valid with a nonempty complement",
+    "counterterm normalization divides the centered norm by its squared modulus"
+  ],
+  "negative_controls": [
+    "discard the return factor from the normalized seam law",
+    "use separation one instead of reflected separation two",
+    "omit centering",
+    "divide by counterterm modulus instead of squared modulus"
+  ],
+  "exclusions": "No Wilson Monte Carlo, continuum assertion, RG validation or full-source current estimate"
+}

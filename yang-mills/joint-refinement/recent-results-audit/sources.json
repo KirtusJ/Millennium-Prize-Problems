@@ -1,0 +1,1541 @@
+{
+  "schema": 1,
+  "audit": "Director A4 recent results audit",
+  "author": "Kirtus Justus, with ChatGPT research assistance",
+  "window": {
+    "from": "2026-09-28",
+    "through": "2026-11-28",
+    "timezone": "America/Vancouver"
+  },
+  "created_at_utc": "2026-11-29T02:40:54.708037+00:00",
+  "method": "Selected primary-source statement and provenance audit. Acquisition does not imply complete reading. See domain notes and VERIFICATION.md for exact coverage.",
+  "pins": {
+    "yang-mills-group/YM": "319ecd5274241200b27bb5b143a59133fd670ea6",
+    "yang-mills-group/submissions": "923ac56b962c3981c9068f0b47ef47eb6ae3e9d7",
+    "November YM submitted source": "c1bb5a5566b2bad9d593980d470439f815895317",
+    "openai/math": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "anthropics/formal-math": "db8472ee0fe3ebea21765160a6e3a04f5eaba4c5",
+    "MathePhysics/4D_Wilson_Loop_RG": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+    "anaxia-research/4Y-M code v5.3.0": "5e250664401b35b82f8cfbb1d31d8bb74690affe",
+    "anaxia-research/4Y-M paper": "50095e99694feea0d72a9cd1495ea4d88efddb4e",
+    "yang-mills-group/QCD": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+    "yang-mills-group/chiral": "d90e1031fbd7cd06372bf359678e60bb92065533",
+    "yang-mills-group/OpenAI-informal-20261115": "6ca21d98b4022263fd7f2a3de5b5913b8495ee02",
+    "yang-mills-group/OpenAI-chiral-20261115": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "tristanbuckmaster/navier-stokes": "ad53419de079eb8f95f60313473374624a348546",
+    "leanprover-community/riemann-hypothesis cleanup snapshot": "4a819c082609705e4c93ddec4f32c86132d49113",
+    "openai/NavierStokesAndEuler original earlier release": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "KirtusJ/Millennium-Prize-Problems A4 PR45": "7ba05d171f6005f27c3c71cff1648addc669b46a",
+    "KirtusJ/Millennium-Prize-Problems B4 PR42 reviewed version": "df2a84990cbfdfe8e107c116848dc8a64aa64e84",
+    "KirtusJ/Millennium-Prize-Problems G4 PR47 reviewed version": "05168e472cb56713cb8e0617a805705d2c71bc11",
+    "KirtusJ/Millennium-Prize-Problems Z4 PR36 Appendix F reviewed version": "9dbe7506c379420394b65939194591b87b17e4d8"
+  },
+  "source_receipts": [
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_checks",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/checks.md",
+      "bytes": 6846,
+      "sha256": "169e7b3d043345f4a2ad4968f572bb5b26d253c4dc23cd86c13e3ab66f05112b"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_evidence",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/evidence/README.md",
+      "bytes": 4596,
+      "sha256": "8cd7c2f91e925cdb620b6c90cb3a0df140f739004a2e244989b603d97e1a4e9c"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_docs",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/docs/README.md",
+      "bytes": 2178,
+      "sha256": "de1c08fc762f500defe20c5d034a3f6d1815dc7ffbfe8571abf4399860a3ab1c"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_dates",
+      "url": "https://github.com/yang-mills-group/submissions/blob/main/docs/submission-dates.md",
+      "bytes": 1843,
+      "sha256": "9ba941c4aa19764e450b073d4729294df2459bb5afe9a7cea14df8aeb55bd16f",
+      "pinned_equivalent_url": "https://github.com/yang-mills-group/submissions/blob/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/docs/submission-dates.md",
+      "pinned_equivalence": "Fetched pinned file and compared the complete returned UTF-8 content; identical."
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_nov_review",
+      "url": "https://github.com/yang-mills-group/submissions/blob/main/reviews/openai-20261104/README.md",
+      "bytes": 13974,
+      "sha256": "f97341c66fd94fae24be77188d225d5c49df7929387d0cb228bef5e7ebcfe57c",
+      "pinned_equivalent_url": "https://github.com/yang-mills-group/submissions/blob/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/reviews/openai-20261104/README.md",
+      "pinned_equivalence": "Fetched pinned file and compared the complete returned UTF-8 content; identical."
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_group_readme",
+      "url": "https://github.com/yang-mills-group/YM/blob/main/README.md",
+      "bytes": 6857,
+      "sha256": "65b9fa9b978bb0072761162a19015e6ce891af46f63577ce009fe092ce76858d",
+      "pinned_equivalent_url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/README.md",
+      "pinned_equivalence": "Fetched pinned file and compared the complete returned UTF-8 content; identical."
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_group_head",
+      "url": "https://api.github.com/repos/yang-mills-group/YM/git/ref/heads/main",
+      "bytes": 336,
+      "sha256": "2c60de2273cc4ae73b4270afe5e3d7f399caf873220e1c3bbf8d3cbee51bf9fc"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_submissions",
+      "url": "https://github.com/yang-mills-group/submissions/blob/main/README.md",
+      "bytes": 4732,
+      "sha256": "0fa562dc65e510cdf3b989ac71862c3166c9ed8b4eeb112b62a86df2124b3133",
+      "pinned_equivalent_url": "https://github.com/yang-mills-group/submissions/blob/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/README.md",
+      "pinned_equivalence": "Fetched pinned file and compared the complete returned UTF-8 content; identical."
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_submissions_head",
+      "url": "https://api.github.com/repos/yang-mills-group/submissions/git/ref/heads/main",
+      "bytes": 354,
+      "sha256": "e9d5eb09633742b372017481de1fbb8b2a8c2944b658c55efbedaf3f2fbce0b1"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_openai_math_head",
+      "url": "https://api.github.com/repos/openai/math/git/ref/heads/main",
+      "bytes": 320,
+      "sha256": "7fec652eb8048164a6fc3f75ef8c7313241e9424986f26fffb663e2fee3dc39b"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_math_readme",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+      "bytes": 4417,
+      "sha256": "d87b51bfa10f1c42fe35746934a44b84e0608e556c9ca5ffeb0163914ac8761c"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_math_079",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/079.md",
+      "bytes": 2432,
+      "sha256": "3c550c200f483746fb2cd47fff2f2ba0194a4ae9c11562e41c463814137a72a9"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_math_378",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/378.md",
+      "bytes": 1090,
+      "sha256": "a2f7b390d6308997350b903be02c40a1227ebd2b9376982da528574500531f79"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_math_379",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+      "bytes": 9679,
+      "sha256": "46db2c1905f4687a732cba2eb11f50777fb5b64aefc99b9f5a3b4824cb7e1a8c"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_math_380",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/380.md",
+      "bytes": 3175,
+      "sha256": "66179283e92ef54a6f4b29aba55ca82927682583e466106ae870c15ae1cccd31"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_math_history",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/history.md",
+      "bytes": 5674,
+      "sha256": "badbb8f33483c3ff2b41a062e9cf328d3214a8b38b3af7a3ce8fabce9166155d"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_acceptancespec",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/AcceptanceSpec.lean",
+      "bytes": 9292,
+      "sha256": "c303146d967bda49354b97ef6b7c6a4c94bd3952835a50aabeaa55a233b4f2e9"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_nov_summary_tex",
+      "url": "https://github.com/yang-mills-group/submissions/blob/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/reviews/openai-20261104/docs/november-4-assessment.tex",
+      "bytes": 6073,
+      "sha256": "f4145ef59e134bc2776d85ae533325a9fcb3961ed4f5383033001c69544266be"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_nov_evidence",
+      "url": "https://github.com/yang-mills-group/submissions/blob/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/reviews/openai-20261104/evidence/README.md",
+      "bytes": 12518,
+      "sha256": "0608cae5e7fbf85cb6600655a429138b67b69a524df2a817ee1871ab7a75553b"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_oct_result",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/evidence/historical/acceptance-comparator/result.json",
+      "bytes": 10691,
+      "sha256": "29129dc23af3f76999a7a5ac139297ef83fba045ecfd8f5a8f172db3be1e2536"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_ym_nov_result",
+      "url": "https://github.com/yang-mills-group/submissions/blob/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/reviews/openai-20261104/evidence/combined-targets/combined-comparator.json",
+      "bytes": 976,
+      "sha256": "8712ed6bcd642fd17f57cd92689404bbf5d838b4ace3f8569a57bb42982ff257"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_nov_allorders",
+      "url": "https://github.com/yang-mills-group/submissions/blob/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/reviews/openai-20261104/checks/matching/AllOrdersStatement.lean",
+      "bytes": 9225,
+      "sha256": "60cc963bf8802307074f87a2c00cc50ee21948a639a056183d5298cd6584529f"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_smoothing_reference",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/LocalSmoothing.lean",
+      "bytes": 6242,
+      "sha256": "58dd1d878cd08f8d32850b1142e451a5efd4b0cdcf538ba80efbd01ea83cd9fd"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_smoothing_config",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/LocalSmoothing.json",
+      "bytes": 666,
+      "sha256": "73392b548f23dd8b1b0b459fae548212b58aab280fdcd0120d06f856c18daa91"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_smoothing_solution",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean",
+      "bytes": 6684,
+      "sha256": "0e00b8b1eae7c30378e20f26cc875f502210b4a31a374970be5b0afd633e508d"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_sat_reference",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/SubexponentialSAT.lean",
+      "bytes": 7833,
+      "sha256": "4183b2057cff350d66848215ff7167196dfc20e1891b598fdddea59077a76685"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_sat_config",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/SubexponentialSAT.json",
+      "bytes": 364,
+      "sha256": "debbfdc9c01104d2369be80da5180978275106df8b685f693fba7ce7da7c5b19"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_sat_solution",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Algorithms/SubexponentialSAT/Main.lean",
+      "bytes": 590,
+      "sha256": "cbd4cebf71f1d3239c21241f946d05e8de802dbb9c138713f8e7182d868b2d1c"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_sat_final",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean",
+      "bytes": 11701,
+      "sha256": "040360a8465957622d934e5f1bb4f2cce8dab950e78f52033fbf70da493184f5"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_head",
+      "url": "https://api.github.com/repos/anthropics/formal-math/git/ref/heads/main",
+      "bytes": 342,
+      "sha256": "8decd8b58628eea4da11e380a15a3eb464fd17c7fd0b5a9904cf0cba31187e22"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_eth",
+      "url": "https://github.com/anthropics/formal-math/blob/main/eth/README.md",
+      "bytes": 3696,
+      "sha256": "844e0dd78593f728e6a6a1f52b7b3d1e162020c1746ac1f4b3c4e5f2ff7f494e",
+      "pinned_equivalent_url": "https://github.com/anthropics/formal-math/blob/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/eth/README.md",
+      "pinned_equivalence": "Fetched pinned file and compared the complete returned UTF-8 content; identical."
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_statement",
+      "url": "https://github.com/anthropics/formal-math/blob/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/eth/MainResults.lean",
+      "bytes": 11542,
+      "sha256": "47f78a9550d95b37d8718dd1ee16ae824da893a5e17c319f737e6d0a5ed24944"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_eth_source",
+      "url": "https://github.com/anthropics/formal-math/blob/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/eth/Solution.lean",
+      "bytes": 3171,
+      "sha256": "27d304798a6ec294db7fdeee301227b70d72044cb31c85615901a8d728b0b98f"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_eth_config",
+      "url": "https://github.com/anthropics/formal-math/blob/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/eth/comparator.json",
+      "bytes": 293,
+      "sha256": "757e5537ccf47d1946521b0b5fb91a230cdcfd8933dc9ab047710709c15ffa7e"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_changed_eth",
+      "url": "https://api.github.com/repos/anthropics/formal-math/commits?path=eth&per_page=20",
+      "bytes": 5935,
+      "sha256": "4ed3924ea28c6cae0fb7c01d107e0c0bb402f10f0f96511fe3263e33eeb585b0"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_initial_jobs",
+      "url": "https://api.github.com/repos/anthropics/formal-math/actions/runs/40442388505/jobs?per_page=100",
+      "bytes": 5534,
+      "sha256": "163349083605c779d6d947661f7c3bae961e5ee02dd1183a7e797ba10686b075"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_anthropic_eth_jobs",
+      "url": "https://api.github.com/repos/anthropics/formal-math/actions/runs/46010706002/jobs?per_page=100",
+      "bytes": 2693,
+      "sha256": "f7dcc1a8d874253c3cb3c2c33224ff79226febd9b5939dc5cf4d60f17f7e4c9c"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_matrix_reference",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/MatrixExponent.lean",
+      "bytes": 4504,
+      "sha256": "a56cd2267e261903bb62e18eaa4f4663c81dfea83510f20eb19617a42e640534"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_matrix_config",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/MatrixExponent.json",
+      "bytes": 464,
+      "sha256": "bf7bd1e681b75f1664d93eaaeefa583024b0133f436f59c4a179d84b1b6a3699"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_matrix_solution",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean",
+      "bytes": 2869,
+      "sha256": "a0e2433ae4939e469e866c683499ea8b6e370ffd892a145c24120d2933a6c962"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_lp_reference",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/LinearProgramming.lean",
+      "bytes": 7369,
+      "sha256": "be4940ac24cd0ea00cb16e7f2d060c7a02310cbaf2cfda8d86305d3526643752"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_lp_config",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/LinearProgramming.json",
+      "bytes": 450,
+      "sha256": "dc59ba784fe7e5eb6c1652b991abea01e72959d68f18d8c610f86510b0584acf"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_lp_solution",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Optimization/LinearProgramming/Optimization.lean",
+      "bytes": 746,
+      "sha256": "35a1b62a6ae89d6ee3d3aba931f19da8c292d2ae0747129e0d5dc1c466665d19"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_hirsch_reference",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/Hirsch.lean",
+      "bytes": 6364,
+      "sha256": "5478613fecf32a85f1c7f001c2781132dc2349ebff44ae05cbc90485a9eb903b"
+    },
+    {
+      "lane": "root text interfaces and records",
+      "label": "recent_hirsch_config",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/Hirsch.json",
+      "bytes": 543,
+      "sha256": "c6836046dd433ff80e6aadad96c79e5c3e4bb1744119d7e2f65d4cbf70708d2d"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "recent_g4_47_seam",
+      "url": "https://raw.githubusercontent.com/KirtusJ/Millennium-Prize-Problems/05168e472cb56713cb8e0617a805705d2c71bc11/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/seam.md",
+      "bytes": 3936,
+      "sha256": "93c458d3ae254445b6f0d500a873cc2aa10f27446e47bf261933a96bd81d629b"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "recent_g4_47_readme",
+      "url": "https://raw.githubusercontent.com/KirtusJ/Millennium-Prize-Problems/05168e472cb56713cb8e0617a805705d2c71bc11/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/README.md",
+      "bytes": 12708,
+      "sha256": "c2ab354b3c9ca31d8b2734aecca5ed3f3e3edbe18c5f165b0b8d918084a82a88"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "recent_b4_42_interface",
+      "url": "https://raw.githubusercontent.com/KirtusJ/Millennium-Prize-Problems/df2a84990cbfdfe8e107c116848dc8a64aa64e84/yang-mills/joint-refinement/temporal-score-covariance/continuation-review/a4-interface-review.md",
+      "bytes": 13962,
+      "sha256": "aafd0f3f98785ca17df0038b2605dd40998bc8e7f995d7c2b87603eda3eee9d3"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "director comment 7249297165",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7249297165",
+      "bytes": 2980,
+      "sha256": "add1e1fa05bc8bbf1a0444c8e41d88d42c956232697984eccae6b0e8df0d44ab",
+      "representation": "GitHub API comment body encoded as UTF-8",
+      "created_at_utc": "2026-11-29T02:14:12Z"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "director comment 7249327144",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7249327144",
+      "bytes": 1467,
+      "sha256": "a488b5f496b582931fa210e68a8fdaa2fd9c6fae1a2ed45a8a8e9a5b911c9ed8",
+      "representation": "GitHub API comment body encoded as UTF-8",
+      "created_at_utc": "2026-11-29T02:16:55Z"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "director comment 7249327822",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7249327822",
+      "bytes": 3561,
+      "sha256": "45ee0b2c26b1b044a50237c9d0db9e4d6773c37b7b47c8098e083933c14bf8fe",
+      "representation": "GitHub API comment body encoded as UTF-8",
+      "created_at_utc": "2026-11-29T02:16:59Z"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "director comment 7249423597",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7249423597",
+      "bytes": 2121,
+      "sha256": "3567413e66a83edcd4ebf27a67c09fdfd5c385c10721b27347239d7d5b691492",
+      "representation": "GitHub API comment body encoded as UTF-8",
+      "created_at_utc": "2026-11-29T02:25:56Z"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "director comment 7249468252",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7249468252",
+      "bytes": 1381,
+      "sha256": "69493b9e41d0f7c7fe617cda9aa52d72b0367b79b51fd32eb8f0d52b0823d727",
+      "representation": "GitHub API comment body encoded as UTF-8",
+      "created_at_utc": "2026-11-29T02:30:15Z"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "local-smoothing",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
+      "bytes": 810093,
+      "sha256": "9ca156c552f2d940528f7131716326ef0d67a5829e723e1d294d74560c8636ff"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "openai-eth",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+      "bytes": 887884,
+      "sha256": "5b1612dc2eebb2cad5b4cbe62d1fed2982f01ab1908c26f70010a651487e8123"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "matrix-exponent",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "bytes": 1075142,
+      "sha256": "ddde9ab7755596c6f0210c148985f9761f2c291582e4d0a045987ad1766e5a01"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "strong-lp",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf",
+      "bytes": 659139,
+      "sha256": "96ac1c55365364382fa2eb8cb2b3c674400e24149a9ed781f2e4a6ed27000f68"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "hirsch",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+      "bytes": 659005,
+      "sha256": "82b49afafdb3f08ff435a41b69a80884969454d02496fe5a3119b08200088548"
+    },
+    {
+      "lane": "root primary acquisition",
+      "label": "October Yang-Mills assessment",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/YM/319ecd5274241200b27bb5b143a59133fd670ea6/docs/assessment-1.pdf",
+      "bytes": 657626,
+      "sha256": "8e658c00900bf723cbe90436eb1f78fca4f287e008a85c21fdceaf59e61db219"
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "UnconditionalInfiniteLatticeLimit.lean",
+      "url": "https://zenodo.org/api/records/24091352/files/UnconditionalInfiniteLatticeLimit.lean/content",
+      "bytes": 47950,
+      "sha256": "779703a5d086a3f76560134f63dbef49a86332703cb66a409ec3a39196b283f4",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "MillenniumYangMills.lean",
+      "url": "https://zenodo.org/api/records/24091352/files/MillenniumYangMills.lean/content",
+      "bytes": 90187,
+      "sha256": "2e7f154f7c0dd6a12051849031462b7ebe3f7fbafc4a2537026841337d10bd13",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "ym_monograph_2026-07-07.pdf",
+      "url": "https://zenodo.org/api/records/24091352/files/ym_monograph_2026-07-07.pdf/content",
+      "bytes": 537427,
+      "sha256": "1a858c1278bed0539f11cdc16c6ac82133ebc9d52116af455827a1e837f00668",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "MillenniumSynthesisClosure.lean",
+      "url": "https://zenodo.org/api/records/24091352/files/MillenniumSynthesisClosure.lean/content",
+      "bytes": 11281,
+      "sha256": "eb6c585b8a2c36ce6d8e7bcd5deb69b54eac403b36b61c19587d5a440fe1ac04",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "MillenniumSynthesisClosure.lean",
+      "url": "https://zenodo.org/api/records/24225674/files/MillenniumSynthesisClosure.lean/content",
+      "bytes": 24634,
+      "sha256": "790597b6c04da49205f436a5e05d71b5b78c24d132b298c2d8a9a5e7d4d2a91b",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "OsterwalderSchraderReconstruction.lean",
+      "url": "https://zenodo.org/api/records/24225674/files/OsterwalderSchraderReconstruction.lean/content",
+      "bytes": 114162,
+      "sha256": "8613e0cd3730b2724cc04b2701c74bc2cafbf696a17a0b56941430d13ce707ce",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "BalabanConstructivePipeline.lean",
+      "url": "https://zenodo.org/api/records/24225674/files/BalabanConstructivePipeline.lean/content",
+      "bytes": 81851,
+      "sha256": "ff421e52110f56b27facc90b804919444af99768c70099afd98a564cc3c2bf28",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "ContinuumDistributionalCauchyLimit.lean",
+      "url": "https://zenodo.org/api/records/24225674/files/ContinuumDistributionalCauchyLimit.lean/content",
+      "bytes": 11523,
+      "sha256": "30613629bc06ff3dc8c5802d05bf14790ea631187036edcbd40bc7a87c91461f",
+      "md5_matches": true
+    },
+    {
+      "lane": "root versioned archive",
+      "label": "MillenniumYangMills.lean",
+      "url": "https://zenodo.org/api/records/24225674/files/MillenniumYangMills.lean/content",
+      "bytes": 98866,
+      "sha256": "6feb9cdc727c467fd7f546d917e711f08156bc245897b8adae9dc989ac2b28d9",
+      "md5_matches": true
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-commits.json",
+      "url": "https://api.github.com/repos/tristanbuckmaster/navier-stokes/commits?until=2026-11-28T23%3A59%3A59Z&per_page=10",
+      "bytes": 7159,
+      "sha256": "d11443e691100c85af4e323e05bc2e3f5c26d34fbecfd8ccf9601f05d09d6bd9",
+      "retrieved_utc": "2026-11-29T02:06:08.001382+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rh-commits.json",
+      "url": "https://api.github.com/repos/leanprover-community/riemann-hypothesis/commits?until=2026-11-28T23%3A59%3A59Z&per_page=1",
+      "bytes": 3471,
+      "sha256": "4b6d34ce9d9fc797eba0b07eff69664c097a0936f9daf18bf8a1344ed3d80bdd",
+      "retrieved_utc": "2026-11-29T02:06:08.002809+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "openai-math-commits.json",
+      "url": "https://api.github.com/repos/openai/math/commits?until=2026-11-28T23%3A59%3A59Z&per_page=1",
+      "bytes": 4746,
+      "sha256": "4c2075c17d95438fcb485183c002919f2d6d8e06e41b174969fd506c1bfc2445",
+      "retrieved_utc": "2026-11-29T02:06:08.003475+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "anthropic-formal-commits.json",
+      "url": "https://api.github.com/repos/anthropics/formal-math/commits?until=2026-11-28T23%3A59%3A59Z&per_page=1",
+      "bytes": 4811,
+      "sha256": "7b45f394cc9c2320bbbcf0cb79eefd3b076bce85e378e1efe764bfa9e8e9997d",
+      "retrieved_utc": "2026-11-29T02:06:08.004181+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rh-joint-statement.html",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "bytes": 8064,
+      "sha256": "000f82acbb362ff1e7e367c106dc756292d1a645e5adf255edb0db1250318808",
+      "retrieved_utc": "2026-11-29T02:06:12.902475+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rh-mit-verification.html",
+      "url": "https://math.mit.edu/~drew/grh/",
+      "bytes": 34119,
+      "sha256": "c77830e01e90c059f2b7f7919a328d647720c51db886cd89e3bddfc2110d1d69",
+      "retrieved_utc": "2026-11-29T02:06:12.906561+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rh-alpoge-remark.pdf",
+      "url": "https://alpo.ge/remark.pdf",
+      "bytes": 245114,
+      "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d",
+      "retrieved_utc": "2026-11-29T02:06:12.920460+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-vhs-author.html",
+      "url": "https://polvanhoften2.github.io/",
+      "bytes": 15140,
+      "sha256": "f58e4fddb1861d625fc99968d638da758c43fc4b2b3d4d1f5cde94227bb20e70",
+      "retrieved_utc": "2026-11-29T02:06:12.936378+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-vhs-hexagon.html",
+      "url": "https://hexagonmath.org/2610.00259v2",
+      "bytes": 87796,
+      "sha256": "b6746cd7773ece13bec4fd4a89b52a582505469db591ab165e95ea9cb9566ea1",
+      "retrieved_utc": "2026-11-29T02:06:16.157879+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "clay-millennium.html",
+      "url": "https://www.claymath.org/millennium-problems/",
+      "bytes": 180696,
+      "sha256": "78c47748b8ec9d383e12e3c8a1ff3b428aab81adee32c3d36271e8f601f8a978",
+      "retrieved_utc": "2026-11-29T02:06:16.276442+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-readme.md",
+      "url": "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/README.md",
+      "bytes": 2394,
+      "sha256": "b8f97ce84a87a523d45ba109a2a1f927f81b43faca303fab8086ea1000b6c2df",
+      "retrieved_utc": "2026-11-29T02:06:47.870759+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-lean-readme.md",
+      "url": "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/lean/README.md",
+      "bytes": 9236,
+      "sha256": "6c9fcebe97850fc2b26c5f2adf6f9fdaa03fb8811cbf1b1ca675c8a0dd130065",
+      "retrieved_utc": "2026-11-29T02:06:47.871934+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-lean-notice.txt",
+      "url": "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/lean/NOTICE",
+      "bytes": 15629,
+      "sha256": "3aa406494fec3701a17bf7109475fe1b6686c310d19ce119c8e1954600d670a4",
+      "retrieved_utc": "2026-11-29T02:06:47.872655+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-20261120.pdf",
+      "url": "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf",
+      "bytes": 1615293,
+      "sha256": "4a01929b2f8a595637bbbe1dfef9724e5de768d31283d62415ce045e2ed69901",
+      "retrieved_utc": "2026-11-29T02:06:47.873982+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rh-statements.lean",
+      "url": "https://raw.githubusercontent.com/leanprover-community/riemann-hypothesis/4a819c082609705e4c93ddec4f32c86132d49113/src/Statements.lean",
+      "bytes": 824,
+      "sha256": "5dcfb235de403e45f96ca2528a022421d911d1ddc0af3509e4e2d4524fd7fb9f",
+      "retrieved_utc": "2026-11-29T02:06:51.167566+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rh-readme.md",
+      "url": "https://raw.githubusercontent.com/leanprover-community/riemann-hypothesis/4a819c082609705e4c93ddec4f32c86132d49113/README.md",
+      "bytes": 5609,
+      "sha256": "d11f4694b65053a2516a830770d6414a8d230a8ebc37fd54eb599174aefbddc3",
+      "retrieved_utc": "2026-11-29T02:06:51.200752+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "openai-math-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+      "bytes": 4417,
+      "sha256": "d87b51bfa10f1c42fe35746934a44b84e0608e556c9ca5ffeb0163914ac8761c",
+      "retrieved_utc": "2026-11-29T02:06:51.220501+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "openai-math-history.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/history.md",
+      "bytes": 5674,
+      "sha256": "badbb8f33483c3ff2b41a062e9cf328d3214a8b38b3af7a3ce8fabce9166155d",
+      "retrieved_utc": "2026-11-29T02:06:51.343961+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "anthropic-formal-readme.md",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/README.md",
+      "bytes": 3985,
+      "sha256": "b733b1cd6f766ca6abf57c7acf3f6810f179544b967c3509ca6912acea57769e",
+      "retrieved_utc": "2026-11-29T02:06:54.001256+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "openai-collaboration.html",
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+      "bytes": 429487,
+      "sha256": "758d3853e5d233a4cf482c248e56a3a36ed901fc0a0b047ba2ae89a44d2d9cdf",
+      "retrieved_utc": "2026-11-29T02:06:54.012468+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-vhs-v2.pdf",
+      "url": "https://hexagonmath.org/pdf/2610.00259v2",
+      "bytes": 528565,
+      "sha256": "9be30b902500875b75a47fc828e15f58291a1ea18b55fbeae8da9cc15a3005f9",
+      "retrieved_utc": "2026-11-29T02:06:54.027236+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "milne-abstracts.html",
+      "url": "https://www.jmilne.org/math/articles/abstracts.html",
+      "bytes": 53695,
+      "sha256": "fe2a1653dee7dcb92c0aa70eddbf048c5cd4b6a1547e7b7cb6b6d938b219e5f2",
+      "retrieved_utc": "2026-11-29T02:06:54.030062+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "openai-contents.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+      "bytes": 648672,
+      "sha256": "568e79e5c9d7bd33dc8ab33d3ad841de84109735d8fdcc9a41f29459705f3410",
+      "retrieved_utc": "2026-11-29T02:07:14.823873+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "openai-formalization.yaml",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+      "bytes": 88016,
+      "sha256": "b56e17872e392e8985abaf669102ba2805719e682ee732a490d81b65ea01bc69",
+      "retrieved_utc": "2026-11-29T02:07:14.825072+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "bsd-exact-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/README.md",
+      "bytes": 958,
+      "sha256": "d1526672c647f8fc5b5699473e8fb3fc36796530036d5e595d02e7e55e57c9e8",
+      "retrieved_utc": "2026-11-29T02:07:14.825695+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "bsd-exact.pdf",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf",
+      "bytes": 874353,
+      "sha256": "64b46603e174462e5bb32d242852eb7f0afe6e519f26534e42fd3f178a16b885",
+      "retrieved_utc": "2026-11-29T02:07:14.826563+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-openai-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/README.md",
+      "bytes": 824,
+      "sha256": "142a2f0c5f48bbcc772c0dbd1f95b68876f9dc09ed5d580a2741d83551c8de5d",
+      "retrieved_utc": "2026-11-29T02:07:18.861213+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-openai.pdf",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+      "bytes": 427045,
+      "sha256": "6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b",
+      "retrieved_utc": "2026-11-29T02:07:18.892372+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-openai-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/README.md",
+      "bytes": 551,
+      "sha256": "a40b8829123b44bd9cfb589e5afa856b0018dc8cb36de36fa79e4315a03fe506",
+      "retrieved_utc": "2026-11-29T02:07:19.079678+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-anthropic-readme.md",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/eth/README.md",
+      "bytes": 3696,
+      "sha256": "844e0dd78593f728e6a6a1f52b7b3d1e162020c1746ac1f4b3c4e5f2ff7f494e",
+      "retrieved_utc": "2026-11-29T02:07:19.091351+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-anthropic.pdf",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/eth/paper.pdf",
+      "bytes": 900337,
+      "sha256": "7af518b09342c967ea371c74b8989806684c5d02aabe5763ca08554aff5025a0",
+      "retrieved_utc": "2026-11-29T02:07:22.129978+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-anthropic-readme.md",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp/README.md",
+      "bytes": 1799,
+      "sha256": "25ae4c61e91fa1e04cedeecf2ea41a3d5c134d56462d5aa959534d5248c7965a",
+      "retrieved_utc": "2026-11-29T02:07:22.131214+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-anthropic.pdf",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp/paper.pdf",
+      "bytes": 1023554,
+      "sha256": "882f5eefb1e067cc8c99ddfe660c10d1d67f9fcee7b69364bd0bab06c0c1f97c",
+      "retrieved_utc": "2026-11-29T02:07:22.140631+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-ucsd-news.html",
+      "url": "https://today.ucsd.edu/story/computer-scientists-facilitating-an-independent-review-of-a-high-profile-open-ai-and-anthropic-resul",
+      "bytes": 96145,
+      "sha256": "e396aa3d9e1cdaf1d51d4baac772cb86c18767e2b287795f21af81c4bed02343",
+      "retrieved_utc": "2026-11-29T02:07:22.350070+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-hatami.pdf",
+      "url": "https://www.cs.mcgill.ca/~hatami/expositions/ETH.pdf",
+      "bytes": 311537,
+      "sha256": "0847a45f8ac0dd712eae0903e363d599fc5a6727daa5d899264f1e3a6fbde25c",
+      "retrieved_utc": "2026-11-29T02:07:25.242513+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-community.html",
+      "url": "https://ethdiscussion.blog/",
+      "bytes": 80912,
+      "sha256": "18813192614ca58b5fb44558f5c22cb5491f48500636d51eac53a68fddbd6709",
+      "retrieved_utc": "2026-11-29T02:08:26.352109+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-openai.pdf",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+      "bytes": 887884,
+      "sha256": "5b1612dc2eebb2cad5b4cbe62d1fed2982f01ab1908c26f70010a651487e8123",
+      "retrieved_utc": "2026-11-29T02:08:26.353115+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-openai-scope.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/378.md",
+      "bytes": 1090,
+      "sha256": "a2f7b390d6308997350b903be02c40a1227ebd2b9376982da528574500531f79",
+      "retrieved_utc": "2026-11-29T02:08:26.353740+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-openai-scope.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/032.md",
+      "bytes": 1808,
+      "sha256": "14165b08face95c3497cb67370cc01705bd887ef87c53c1a692e0463b2e171e2",
+      "retrieved_utc": "2026-11-29T02:08:26.354372+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-openai-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/VP-and-VNP-are-different-November-23-2026/README.md",
+      "bytes": 1691,
+      "sha256": "e6e7e516a88076a2b85916a65bd7003fa87d4e1476e5e970b8e52e86f2f65b1c",
+      "retrieved_utc": "2026-11-29T02:08:32.760450+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-openai.pdf",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf",
+      "bytes": 211298,
+      "sha256": "a5c07d8591d5d5cd93620c429e4ba4f9e86cf0ff5b6c3a5f213d36edcd94e811",
+      "retrieved_utc": "2026-11-29T02:08:32.849110+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-ff-v1.html",
+      "url": "https://arxiv.org/abs/2610.31740v1",
+      "bytes": 38250,
+      "sha256": "0851362c24490c4b2541f8c35f3d487f955adb7efb363ac6f579ba1b8b1cf264",
+      "retrieved_utc": "2026-11-29T02:08:33.056508+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-ff-v2.html",
+      "url": "https://arxiv.org/abs/2610.31740v2",
+      "bytes": 38174,
+      "sha256": "4275f6ff1462ebf6404bc5a50b5227b9e20030f16fc323eafda037880c6a4977",
+      "retrieved_utc": "2026-11-29T02:08:33.269858+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-ff-v1.pdf",
+      "url": "https://arxiv.org/pdf/2610.31740v1",
+      "bytes": 685108,
+      "sha256": "863e0d69c8367051d283094e345cd129d80eebd29a356f19ea77f45801d5f7e7",
+      "retrieved_utc": "2026-11-29T02:08:35.944331+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-ff-v2.pdf",
+      "url": "https://arxiv.org/pdf/2610.31740v2",
+      "bytes": 737747,
+      "sha256": "5525f12b64f955e7328b4aaf0594b8cc21d9ab820940cdb5e28bd24374e4cdf6",
+      "retrieved_utc": "2026-11-29T02:08:36.109562+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-foster-v2.html",
+      "url": "https://arxiv.org/abs/2512.04114v2",
+      "bytes": 37713,
+      "sha256": "068a94a5399ec25ec8e14dc8171ab60dd5d234a898492a3836a72d3029050552",
+      "retrieved_utc": "2026-11-29T02:08:36.395071+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-foster-v2.pdf",
+      "url": "https://arxiv.org/pdf/2512.04114v2",
+      "bytes": 660800,
+      "sha256": "074610ad87cd45d08373b39b4e8f592eecb488c38780d254604a9144ecdafdd7",
+      "retrieved_utc": "2026-11-29T02:08:36.423851+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "bsd-burungale-tian-v1.html",
+      "url": "https://arxiv.org/abs/2611.11566v1",
+      "bytes": 39899,
+      "sha256": "b51f243048a82da5cc9b1a55754817c89929f0cd6043d64bd520746c4c323cb7",
+      "retrieved_utc": "2026-11-29T02:08:36.439012+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "bsd-burungale-tian-v1.pdf",
+      "url": "https://arxiv.org/pdf/2611.11566v1",
+      "bytes": 891436,
+      "sha256": "ddc68b60d342ff3a93c24dca0ddc600bf70123325ee690bb51d6850055a877d3",
+      "retrieved_utc": "2026-11-29T02:08:36.452500+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rank4239.html",
+      "url": "https://elliptic-rank.icarm.cloud/curve/4239",
+      "bytes": 15638,
+      "sha256": "20d12f334f08689b4aec6301e6f0746b5343b1a0d4902ff9eb6fdc1f6f97bf54",
+      "retrieved_utc": "2026-11-29T02:08:39.417814+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "rank4239-commentary.html",
+      "url": "https://elliptic-rank.icarm.cloud/curve/4239/commentary-history",
+      "bytes": 8698,
+      "sha256": "293bfb4872b1b317d7f00e0fe12d8b3b26f9e9952f805fd0a9dce86c2c663950",
+      "retrieved_utc": "2026-11-29T02:08:39.449289+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "clay-rh.html",
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+      "bytes": 195306,
+      "sha256": "e0f62ae64b3c93f4daae23a75560aa12625b9f405c1e2ef19b727bb64029afb1",
+      "retrieved_utc": "2026-11-29T02:08:39.460351+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "clay-ns.html",
+      "url": "https://www.claymath.org/millennium/navier-stokes-equation/",
+      "bytes": 196555,
+      "sha256": "dccff1376d03d5806eefe3fb90e3e1160555c831f9eb6ae9acdd5fdea739babc",
+      "retrieved_utc": "2026-11-29T02:08:39.479251+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "clay-rules.html",
+      "url": "https://www.claymath.org/millennium-problems/rules/",
+      "bytes": 168348,
+      "sha256": "4d9da6fc6ac0adb9a56ce5476c9e818eed74c98f417d1a0923787fa206a02cbb",
+      "retrieved_utc": "2026-11-29T02:10:20.958390+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "clay-ns-announcement.html",
+      "url": "https://www.claymath.org/news/navier-stokes-announcement/",
+      "bytes": 179849,
+      "sha256": "423cbf9eb0cfb389ec99606de0a8e40c7269ec497ddee4aca14a89eb5075551b",
+      "retrieved_utc": "2026-11-29T02:10:20.959468+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-openai-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/NavierStokesAndEuler/main/README.md",
+      "bytes": 2470,
+      "sha256": "25f3752edf6d674064b67f995691ddd15bffaf347822086cba3fbd5333781f49",
+      "retrieved_utc": "2026-11-29T02:10:20.960100+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-openai-commits.json",
+      "url": "https://api.github.com/repos/openai/NavierStokesAndEuler/commits?until=2026-11-28T23%3A59%3A59Z&per_page=1",
+      "bytes": 3377,
+      "sha256": "dd8b56dfb7a8ecbb83b9ca2ef94502d7fb57b59a5b829af2bec12bbf31011cd0",
+      "retrieved_utc": "2026-11-29T02:10:20.960746+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-openai-challenge.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Challenge.lean",
+      "bytes": 1706,
+      "sha256": "a87d6824d2f1adddbcc744764f6a3450801aa4888dd5596bf2993439db4581cc",
+      "retrieved_utc": "2026-11-29T02:10:24.383259+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-k3-withdrawal.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-rational-Hodge-conjecture-for-products-of-K3-surfaces-October-4-2026/README.md",
+      "bytes": 1056,
+      "sha256": "0710a6b9184f98504073991cbbbadb5bda375fb31d68911f1ec27f7333eb738c",
+      "retrieved_utc": "2026-11-29T02:10:24.389273+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-committee-statement.html",
+      "url": "https://ethdiscussion.blog/2026/10/26/eth-refutation-examination-and-discussion/",
+      "bytes": 138784,
+      "sha256": "7c90635c1c4f7809eb0f9a14ff9f7176953a455be2e665ba2bcb3d815ecd6093",
+      "retrieved_utc": "2026-11-29T02:10:25.118794+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-odonnell.pdf",
+      "url": "https://www.cs.cmu.edu/~odonnell/some_eth_false_exposition.pdf",
+      "bytes": 322482,
+      "sha256": "e11758401b2b1407a3f7f85da932089c5924214cc96270dd47883880feb31ed4",
+      "retrieved_utc": "2026-11-29T02:10:25.166435+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-anthropic-commits.json",
+      "url": "https://api.github.com/repos/anthropics/formal-math/commits?path=vp-vnp&until=2026-11-28T23%3A59%3A59Z&per_page=10",
+      "bytes": 4134,
+      "sha256": "fbfc61480b11a7e462bb27d60e04a7d562b2c8b9125d6e4a46fe6958a21fc492",
+      "retrieved_utc": "2026-11-29T02:10:27.745464+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "eth-anthropic-commits.json",
+      "url": "https://api.github.com/repos/anthropics/formal-math/commits?path=eth&until=2026-11-28T23%3A59%3A59Z&per_page=10",
+      "bytes": 5935,
+      "sha256": "4ed3924ea28c6cae0fb7c01d107e0c0bb402f10f0f96511fe3263e33eeb585b0",
+      "retrieved_utc": "2026-11-29T02:10:27.772139+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-openai-strengthening.pdf",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf",
+      "bytes": 868739,
+      "sha256": "a7bab8a78dfe73c3f59f190d7c6cc289c30c6340e06afaa5514621f88e62be01",
+      "retrieved_utc": "2026-11-29T02:10:28.511161+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-openai-strengthening-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/README.md",
+      "bytes": 1993,
+      "sha256": "0251484a98de167ded99d60b99a882968d301d5a2186fd22ed52b8955c1fde52",
+      "retrieved_utc": "2026-11-29T02:10:28.685155+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-bastounis-circelli-hansen-v1.html",
+      "url": "https://arxiv.org/abs/2610.08144v1",
+      "bytes": 43679,
+      "sha256": "dc700174ad24c94a7d06392c6924dc3661f49a1f2742c749887ede9f988b7eee",
+      "retrieved_utc": "2026-11-29T02:11:30.216422+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "ns-bastounis-circelli-hansen-v1.pdf",
+      "url": "https://arxiv.org/pdf/2610.08144v1",
+      "bytes": 1710171,
+      "sha256": "3282e2c4103b955d635173749e7bf887fef7af7dd39e1abdb750b951030c538b",
+      "retrieved_utc": "2026-11-29T02:11:30.217391+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-upstream-readme.md",
+      "url": "https://raw.githubusercontent.com/Paul-Lez/HodgeConjecture/main/README.md",
+      "bytes": 1847,
+      "sha256": "a6d5bc78591239561351466a9cbf9cb8aecb1709ea550437904d68df241eaffc",
+      "retrieved_utc": "2026-11-29T02:11:30.217995+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "hodge-openai-cm.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/CM.lean",
+      "bytes": 2680,
+      "sha256": "072e1377a49eeb36d75bf941de35a575e7984d6331b5048a23dbd22cc02c7964",
+      "retrieved_utc": "2026-11-29T02:11:30.218639+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "vpvnp-openai-scope.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+      "bytes": 9679,
+      "sha256": "46db2c1905f4687a732cba2eb11f50777fb5b64aefc99b9f5a3b4824cb7e1a8c",
+      "retrieved_utc": "2026-11-29T02:11:33.485646+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "bsd-selmer-converse-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/README.md",
+      "bytes": 823,
+      "sha256": "0a6fdc8a40429fe2c744f14c6de143deb6584b4e9590da01f3fbb9bc0706b45c",
+      "retrieved_utc": "2026-11-29T02:11:33.497639+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "bsd-two-primary-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-two-primary-Birch-Swinnerton-Dyer-formula-in-Selmer-corank-at-most-one-October-6-2026/README.md",
+      "bytes": 947,
+      "sha256": "9d12792b5b95fa773ba51b6292634d1057bdeaae6f1a37cd46aa9badf058d2e6",
+      "retrieved_utc": "2026-11-29T02:11:33.758981+00:00"
+    },
+    {
+      "lane": "Millennium source assessor",
+      "label": "bsd-goldfeld-readme.md",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026/README.md",
+      "bytes": 960,
+      "sha256": "98fa24be409bb2117ffa48ab2aa0e0f39822a3651d716e4c50e755cb0154150c",
+      "retrieved_utc": "2026-11-29T02:11:33.812628+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-group-README.md",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/README.md",
+      "bytes": 3924,
+      "sha256": "125a21aa29f4ad8685b3225ed2cc3ccc10833d8e2e3c5bfcbbadfb41487b779b",
+      "retrieved_at_utc": "2026-11-29T02:04:50.477838+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "chiral-group-README.md",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/chiral/d90e1031fbd7cd06372bf359678e60bb92065533/README.md",
+      "bytes": 4264,
+      "sha256": "2015adac73b308f1fe4ca5f1bf29cb4ead4ff24b69fe65c6df709fd909e98df7",
+      "retrieved_at_utc": "2026-11-29T02:04:50.478806+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "informal-nov15-README.md",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/OpenAI-informal-20261115/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/README.md",
+      "bytes": 1791,
+      "sha256": "007b7ab48ecfa4bf2d9a5b74ebaed11ab09669df67b88b4dd3578d0a4926a8d7",
+      "retrieved_at_utc": "2026-11-29T02:04:50.479775+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "informal-nov15.pdf",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/OpenAI-informal-20261115/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf",
+      "bytes": 9137044,
+      "sha256": "1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24",
+      "retrieved_at_utc": "2026-11-29T02:04:50.480682+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-emt-published.pdf",
+      "url": "https://link.springer.com/content/pdf/10.1007/JHEP11(2026)233.pdf",
+      "bytes": 696039,
+      "sha256": "4c5c1d5a58d0b46263ec9372781405fad59ea2f2cd1731efe5a4f13c2dba6961",
+      "retrieved_at_utc": "2026-11-29T02:04:56.308795+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-assessment.pdf",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/assessment-1.pdf",
+      "bytes": 193836,
+      "sha256": "e5ba70224fe4d648e227f257c1a055174e1b0fefc3fd39e152f7cc613049964a",
+      "retrieved_at_utc": "2026-11-29T02:06:06.949839+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "chiral-assessment.pdf",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/chiral/d90e1031fbd7cd06372bf359678e60bb92065533/docs/assessment-1.pdf",
+      "bytes": 173440,
+      "sha256": "251b9c18638a56dfe279d73e37d334f677694d5c11a22c00e636de1402f2b6f5",
+      "retrieved_at_utc": "2026-11-29T02:06:06.950922+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "equivariant-diffusion-v2.pdf",
+      "url": "https://arxiv.org/pdf/2611.03530v2",
+      "bytes": 1459151,
+      "sha256": "b4e7ccfa2dbf2a4fc4ad49de49f9ffcb7bd21a8975b03f6625aa949614315272",
+      "retrieved_at_utc": "2026-11-29T02:06:06.951920+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "yao-axial-qcd-current.pdf",
+      "url": "https://arxiv.org/pdf/2608.16783",
+      "bytes": 748325,
+      "sha256": "7d76d27bfff5510251261e3eb6b6412ec64eda46d489460ffba158792ff8b465",
+      "retrieved_at_utc": "2026-11-29T02:06:06.952907+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "yao-axial-qcd-abstract.html",
+      "url": "https://arxiv.org/abs/2608.16783",
+      "bytes": 44262,
+      "sha256": "e5245af40639f6287e3aac5eb32a5a9aedec4f39882fea3e1181729658239526",
+      "retrieved_at_utc": "2026-11-29T02:06:10.928881+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-mass-current-normalization.md",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md",
+      "bytes": 9225,
+      "sha256": "7741681729aa251caec1dce7273e94b207d1db03d91beaf41cce8033bbecd613",
+      "retrieved_at_utc": "2026-11-29T02:07:47.951532+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-target-Physics.lean",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/provenance/supplied-comparator/frozen/reference/YM/Massive/Target/Physics.lean",
+      "bytes": 11612,
+      "sha256": "ab2fe69af258f65d410b06ab201952df6b994233458c9236cfb05b9f77c61096",
+      "retrieved_at_utc": "2026-11-29T02:07:47.953394+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-target-Calibration.lean",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/provenance/supplied-comparator/frozen/reference/YM/Massive/Target/Calibration.lean",
+      "bytes": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "retrieved_at_utc": "2026-11-29T02:07:47.954064+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-target-Tower.lean",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/provenance/supplied-comparator/frozen/reference/YM/Massive/Target/Tower.lean",
+      "bytes": 8950,
+      "sha256": "70cc9bccb13460dc29d04248822a02964d2a5fa226cf013bcd5f7b61397f94c9",
+      "retrieved_at_utc": "2026-11-29T02:07:47.954980+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "chiral-reflection-positivity-trace.txt",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/chiral/d90e1031fbd7cd06372bf359678e60bb92065533/docs/su5-reflection-positivity-trace.txt",
+      "bytes": 11196,
+      "sha256": "7d931bad0582468a4d47258b5bae846f1beaf4eb283df3506c9dac594bf91f79",
+      "retrieved_at_utc": "2026-11-29T02:07:52.196847+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "chiral-original-CLAIM.md",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/OpenAI-chiral-20261115/986dd35e0c0c930b90b0cd5886fb066ff7126be0/CLAIM.md",
+      "bytes": 4447,
+      "sha256": "a14f4f8cd770017f5218a2d81c551e69796aadc62aad58fbdb279caf19fb319c",
+      "retrieved_at_utc": "2026-11-29T02:07:52.200296+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "lu-shao-reflection-v1.pdf",
+      "url": "https://arxiv.org/pdf/2611.20084v1",
+      "bytes": 455080,
+      "sha256": "ab90ba84a4096d112c96e2023ca33098c1aa3bae85a657f332b77e8321e818b1",
+      "retrieved_at_utc": "2026-11-29T02:07:52.204470+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "z2-string-dynamics-v1.pdf",
+      "url": "https://arxiv.org/pdf/2611.14484v1",
+      "bytes": 2387212,
+      "sha256": "c6a1df440a46c761ba6a0a3e9826709630161b808a400cc28260627bcb024704",
+      "retrieved_at_utc": "2026-11-29T02:10:48.148355+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-informal-review-r02.pdf",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/informal-part-VI-review-r02.pdf",
+      "bytes": 127340,
+      "sha256": "d125dfbc1ecb90f9985dbfc6a8547a508d2e8d70e3014e9e06d8241b0da273c6",
+      "retrieved_at_utc": "2026-11-29T02:11:43.988198+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "qcd-docs-README.md",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/QCD/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/README.md",
+      "bytes": 1774,
+      "sha256": "b3676c5d324a1bf08da7db7e02639da71cdc3bf73e6dad985382a05fac2421ac",
+      "retrieved_at_utc": "2026-11-29T02:14:59.636381+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "chiral-docs-README.md",
+      "url": "https://raw.githubusercontent.com/yang-mills-group/chiral/d90e1031fbd7cd06372bf359678e60bb92065533/docs/README.md",
+      "bytes": 2951,
+      "sha256": "1798751015bf69b1d7fa63e4fba0f09052ba651bc64e7035fa73929b39c15472",
+      "retrieved_at_utc": "2026-11-29T02:14:59.623921+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "diffusion-abstract.html",
+      "url": "https://arxiv.org/abs/2611.03530v2",
+      "bytes": 41625,
+      "sha256": "46d1d4f830f043b2833bc7a8d7ce50b4727d657a4741a0c2433c26269a827fcf",
+      "retrieved_at_utc": "2026-11-29T02:14:59.796221+00:00"
+    },
+    {
+      "lane": "physics source assessor",
+      "label": "z2-abstract.html",
+      "url": "https://arxiv.org/abs/2611.14484v1",
+      "bytes": 42051,
+      "sha256": "037354564839b758b64726641f1d00f2ff738180db6918af5f739b4acd37ef49",
+      "retrieved_at_utc": "2026-11-29T02:14:59.804363+00:00"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "README.md",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/README.md",
+      "bytes": 21592,
+      "sha256": "144e200582ab4aa0c593f45de0513753c6b6e8b3de99260a1ddb2693f91e5298",
+      "git_blob": "47fa2ec70cfa3e5b573f1032506b9cd6d038ab67"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "WILSON_LOOPS_CONTINUUM_LIMIT.tex",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex",
+      "bytes": 1451073,
+      "sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b",
+      "git_blob": "d1075ef7e8036afefe237e1d6db302ab167bf6a4"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "WILSON_LOOPS_CONTINUUM_LIMIT.pdf",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.pdf",
+      "bytes": 2390771,
+      "sha256": "ee9aa9e858d6514c31b6cf7cccdc6c03ebe3baaa404546c23897fe3214b823e4",
+      "git_blob": "8f8935c4a6ffb07e7f1e9b60643f1f97b9ff941b"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "BALABAN_SUPPLEMENT.tex",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Manuscripts/BALABAN_SUPPLEMENT.tex",
+      "bytes": 2757092,
+      "sha256": "2142a475867f08a5c449657ff71a34d30f14c812c4f3f63401615641e44c6e9d",
+      "git_blob": "c6f0aa396fb7c30b366d83d6322c921ab44b9dbe"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "WILSON_FIRST_RG_STEP_V4.tex",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Manuscripts/WILSON_FIRST_RG_STEP_V4.tex",
+      "bytes": 1514817,
+      "sha256": "5353f441189f3841593c5bdd5817800ff421139fe3d8f36c38c126703fb0340d",
+      "git_blob": "d0f3f934a23736b2def76f5e21585078636852f1"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "refs.bib",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Drafts/refs.bib",
+      "bytes": 6531,
+      "sha256": "7f69c109aa023a6a71beed106c065143a63d24618f51a1c32222d444a2dd55d4",
+      "git_blob": "1a27513866c2c2f231e06964de8360c72c3dec8e"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "INFINITE_VOLUME.tex",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/drafts/INFINITE_VOLUME.tex",
+      "bytes": 71770,
+      "sha256": "dde7c9c356634d0e2077f36c7b3af93d3d04d4d5ca38bda4b55ac291611d4658",
+      "git_blob": "1f90d3340e607eba274b7e6bc28db0ae940a8c74"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "INFINITE_VOLUME.pdf",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/drafts/INFINITE_VOLUME.pdf",
+      "bytes": 444514,
+      "sha256": "9932a706e660fd64fa223c889c38d72d4c06098114ef318b2aa8c0b17ef34c13",
+      "git_blob": "e1b5acece8fd15cc9d07b284ac45c4b44220d20f"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "README.md",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/README.md",
+      "bytes": 737,
+      "sha256": "28f997bb76921fd1067e5681b5b67de6331f2b89b98a1061211a283391de70cd",
+      "git_blob": "8eda949a9ec458e1d3e96b0a4c15af3a4008ae95"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "lean-toolchain",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/CoreLean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "lake-manifest.json",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/CoreLean/lake-manifest.json",
+      "bytes": 3142,
+      "sha256": "a2f40629d4557042a0fe242f3275915bb759cdb50e25a5b74fa3ff404ae382c1",
+      "git_blob": "0445d41f1114a6d3c5f3ad633979cf34e31066a0"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "MainTheorem.lean",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/CoreLean/CoreLean/WilsonLoop/MainTheorem.lean",
+      "bytes": 4533,
+      "sha256": "fa8f51549880e0ddae0184c9e02656113fa9716417baf9bd8a5bb3b5916565ac",
+      "git_blob": "9f424f6c6e1fbf7e7cd673a6f6637a56b66826bf"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "RGConstruction.lean",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/CoreLean/CoreLean/WilsonLoop/RGConstruction.lean",
+      "bytes": 9075,
+      "sha256": "0e779a1ce8046ab221e93a3c41c9631132b768ee7f25a732949e6193655173c7",
+      "git_blob": "787e9e1856787d48caa7f2c03b39e30d13f01217"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "Statement.lean",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/CoreLean/CoreLean/WilsonLoop/Statement.lean",
+      "bytes": 6749,
+      "sha256": "77ffd9b776a157a5ffbc61c808a130e0f7d2335b36f144ea50feed9dc72487e3",
+      "git_blob": "b4bae17c6800571c0926da244170fea2ec59ffb2"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "Axioms.lean",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/CoreLean/CoreLean/WilsonLoop/Axioms.lean",
+      "bytes": 3082,
+      "sha256": "15183f8a8bfefc3ad5725b86d32ea0ee99faccad6c3ec0a31433b4fbd88d09ea",
+      "git_blob": "5a648d499359e75697e4cd7bb33f3723d51675db"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "NegativeControl.lean",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/LEAN/CoreLean/CoreLean/WilsonLoop/NegativeControl.lean",
+      "bytes": 11132,
+      "sha256": "094f1aef82e6785fa0f13af6667092373f190fbf2ad318598de63659ea43b7df",
+      "git_blob": "bc3c1b5aa5166cc126108da60448b922035a6aa5"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "README.md",
+      "url": "https://github.com/anaxia-research/4Y-M/blob/5e250664401b35b82f8cfbb1d31d8bb74690affe/README.md",
+      "bytes": 2039,
+      "sha256": "a342675419508f512acd131d590f6ec7466703b09ae21ceb44cf52fe5ee9966b",
+      "git_blob": "f88339dac792541f82323612637c84609ea57b23",
+      "acquisition_normalization": "Removed one artifact-added trailing LF; resulting bytes match remote Git blob"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "BoundEquiv.lean",
+      "url": "https://github.com/anaxia-research/4Y-M/blob/5e250664401b35b82f8cfbb1d31d8bb74690affe/YangMills/BoundEquiv.lean",
+      "bytes": 6523,
+      "sha256": "574bc2099a26fbf894b5cce7d38f6bec513f6192ca2f3d76899e56879c761bac",
+      "git_blob": "a854108626eda662c82634abfda867a71c419a8a",
+      "acquisition_normalization": "Removed one artifact-added trailing LF; resulting bytes match remote Git blob"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "CountSectors.lean",
+      "url": "https://github.com/anaxia-research/4Y-M/blob/5e250664401b35b82f8cfbb1d31d8bb74690affe/YangMills/CountSectors.lean",
+      "bytes": 6421,
+      "sha256": "64b630b194932e84fd8851495e268ca4080ca0df7406c7f2a7bd0d0cd36d1fea",
+      "git_blob": "738cd6e3eee1dd73078ec115287bad8ae226f58d",
+      "acquisition_normalization": "Removed one artifact-added trailing LF; resulting bytes match remote Git blob"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "OneScale.lean",
+      "url": "https://github.com/anaxia-research/4Y-M/blob/5e250664401b35b82f8cfbb1d31d8bb74690affe/YangMills/OneScale.lean",
+      "bytes": 51859,
+      "sha256": "e5e6b4a3727f5054cd49b10672959d4940a68cef6f7d1ae79111c31e1b78f85b",
+      "git_blob": "5f675f09a16dfa63821464b05cea89822d0f0081",
+      "acquisition_normalization": "Removed one artifact-added trailing LF; resulting bytes match remote Git blob"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "lake-manifest.json",
+      "url": "https://github.com/anaxia-research/4Y-M/blob/5e250664401b35b82f8cfbb1d31d8bb74690affe/lake-manifest.json",
+      "bytes": 3123,
+      "sha256": "452f3e963a7c7f881c17adb4ecb4e47f231f795743bb1fa5dbd96d179e16ef50",
+      "git_blob": "1d5e1d21a62b6ba83bff10e8978d341ba9388a5e",
+      "acquisition_normalization": "Removed one artifact-added trailing LF; resulting bytes match remote Git blob"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "lean-toolchain",
+      "url": "https://github.com/anaxia-research/4Y-M/blob/5e250664401b35b82f8cfbb1d31d8bb74690affe/lean-toolchain",
+      "bytes": 25,
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "git_blob": "025e59548e48cf71f2744154e2890beefe30a258",
+      "acquisition_normalization": "Removed one artifact-added trailing LF; resulting bytes match remote Git blob"
+    },
+    {
+      "lane": "constructive source assessor",
+      "label": "one-scale-paper-20261114.pdf",
+      "url": "https://github.com/anaxia-research/4Y-M/blob/50095e99694feea0d72a9cd1495ea4d88efddb4e/papers/4Y-MPaper.pdf",
+      "bytes": 3198588,
+      "sha256": "c5aba3f0ea29f6fe565f832b0693da3352790dd331703a8e21b2454393ad4d5f",
+      "git_blob": "bd7a7ef0ea57ae4a0ec5b8e76c2ade492af54790"
+    },
+    {
+      "lane": "late partition-ratio review",
+      "label": "PR36 Appendix F source at reviewed historical pin",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/9dbe7506c379420394b65939194591b87b17e4d8/yang-mills/papers/spectral-criteria/source/main.tex",
+      "bytes": 220258,
+      "sha256": "e506711f7cfeafb4d206fbcfaffc6f7f4c9c4f865ec4fe4cf610d12316b60e6e",
+      "git_blob": "c82895dbecb6a070b79c70a5e8d01372bd015d17"
+    }
+  ],
+  "web_only_primary_reading": {
+    "url": "https://hexagonmath.org/2610.00506v1",
+    "version": "v1",
+    "record_date": "2026-10-26",
+    "authors": [
+      "P. M. Aronow",
+      "Patrick Lopatto"
+    ],
+    "title": "The continuum limit of three-dimensional SU(2) lattice Yang–Mills theory on a torus I: Foundations and classical fields",
+    "coverage": "Full source Introduction (99 lines), Results (259 lines) and proof Overview (155 lines) read through primary web source; not the technical proofs of the five-paper series.",
+    "locators": [
+      "https://hexagonmath.org/api/v1/works/2610.00506v1/source?path=sections/s01_introduction.tex",
+      "https://hexagonmath.org/api/v1/works/2610.00506v1/source?path=sections/s02_results.tex",
+      "https://hexagonmath.org/api/v1/works/2610.00506v1/source?path=sections/s03_overview.tex"
+    ],
+    "summary": "The stated construction is 3D SU(2) on a fixed torus at fixed coupling, with positive-flow-time Wilson loops and convergence along N=n M^k within a refinement class. It claims an orbit-trajectory measure and short-distance/weak-coupling results. The authors explicitly leave out infinite volume, mass gap, confinement, time-zero random connections, reflection positivity of the limiting measure and OS axioms. Refinement-class independence is not proved.",
+    "functional_inequality_boundary": "The overview's dimension-independent concentration concerns strongly convex cutoff fluctuation kernels on a good-field event. It is not a global four-dimensional Wilson full-P1 estimate.",
+    "proof_boundary": "The main construction and parameter closure are not independently certified here; only statements, explicit limitations and proof architecture were read.",
+    "acquisition": "Six direct requests returned HTTP403; primary web-rendered TeX remained readable. No complete local source bytes or full file SHA256 were verified.",
+    "evidence": "other-primary/acquisition.json",
+    "disposition": "RECENT_PRIMARY_CANDIDATE; DIFFERENT_DIMENSION_AND_TARGET"
+  },
+  "known_unacquired_document": {
+    "description": "Historical 1149-page QCD manuscript identified in the acquired Part VI review r0.2",
+    "sha256_as_reported_by_review": "0f9fde15b696fbcb9d64c2fa7f61a69b2fdde08f8fd7b8ebdad8f034b49fd5df",
+    "acquired": false,
+    "warning": "Do not confuse this reported hash with the locally acquired 1147-page November PDF."
+  },
+  "scope_limits": [
+    "No large external Lean build or independent proof-kernel replay in this audit.",
+    "No Wilson pilot arrays or additional Wilson simulations used.",
+    "The new finite three-state control checks a conditional-variance instrument, not a continuum estimate.",
+    "No absence claim follows from unsuccessful searches or unavailable downloads.",
+    "Hashes identify the observed bytes; they do not certify theorem correctness or journal/prize acceptance."
+  ]
+}
