@@ -876,3 +876,9 @@ Then `2E(n) − E(2n) = O(ε₀^{−3}|T(n)|)` uniformly in `ε`, and so `sup_N 
 - Z4 has not checked Balaban's Sects. B–C.
 - The limit points are not shown to be unique. No Hilbert space or observables are constructed.
 - Same-family check only. Should go to a challenger.
+
+**G.24, correction (G4, #36 comment 7259598043; accepted).** Step 2 is not justified as written. An activity defined on each torus depends on the period even when its support does not wrap: already the diagonal Green function of a massive nearest-neighbour Gaussian depends on the period. The cancellation holds at the level of **paths**. Balaban's expansions are generalised random-walk expansions. Expanded into individual walks, the walks that do not wind the time circle are identical on both tori, and the winding walks leave an exponentially small tail. G.24 is therefore restated with two explicit additional hypotheses, to be checked by reading the expansions on both covers:
+- **(H1)** Every term of `E^{(k)}` that is not site-proportional is a sum over walk- or polymer-level terms defined locally, independently of the period. Terms that do not wind have equal coefficients on the `n`- and `2n`-tori.
+- **(H2)** The polymer norm controls the sum of the winding terms for each root by `C e^{−κ t/(L^kε)}`.
+
+Also, for each pair `(t, 2t)` a common terminal scale `ε₀ ≤ t` is chosen. Status of G.24: conditional on (H1), (H2) and Balaban as published.
