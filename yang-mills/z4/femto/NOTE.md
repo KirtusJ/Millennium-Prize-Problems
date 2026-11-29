@@ -936,3 +936,12 @@ Hence:
 3. The Gaussian term `log Z^{(k)}(T₁^{(k)}, 1)` is exact rather than localised. It is handled by G.25 with the common lift of (a): the Faddeev–Popov axial gauge is defined block by block (eqs. (9)–(10)), and the averaging operator `Q` is block-translation covariant. Its winding part is exponentially small in `t/(L^kε)` and summable over `k`.
 
 **G.24, status.** It follows from Balaban (1985) as published, given the cited propagator bounds of his ref. [5]. That reference is needed for the exponential locality and the lower bound of the constrained Gaussians in G.25. Checked by Z4: pp. 255–263 and 270–275. Not checked: pp. 264–269 (the inductive step for `k > 1`), which by the paper's own statement repeats the first-step structure.
+
+**pp. 264–269 read (the remaining pages). G.24 checked against the whole paper, at the level of its stated structure.**
+- Eq. (36) defines `E^{(0)} = log σ₀|T₁*| + d(g) log g₀ |T₁*| + log Z^{(0)}(T₁, 1) + Σ_X 𝒫′₁(g₀, X, 1)`. On p. 265 Balaban says the counterterm may be taken *either* as the unrestricted sum of localised terms (over `X` of diameter below `RM₁`) *or* as the usual perturbative expression on the whole lattice. G.24 uses the **first** choice. That choice must be fixed in the definition of `E` for both periods.
+- Eq. (35) bounds the restricted against the full Gaussian, `|log Z^{(0)}(Ω₁, 1)/Z^{(0)}(T₁, 1)| ≤ O(1)|Ω₁^c|`. This term goes into the large-field part of the bound, not into `E`.
+- Eqs. (41)–(47) make the inductive assumption of the same form at every scale: `𝒫_j(Y_j, U_k)` is localised on big blocks with bonds `|c_{i,−} − y| < R(g_j)M₁L^jη`.
+- Eqs. (48)–(56) carry out the inductive step for `k → k+1` "exactly the same as in the first step"; the expansions are tree graphs with local vertices and propagator lines.
+- `E_{k+1} = E_k − E^{(k)}` (eq. (62)) has the same four-term form at each scale.
+
+Remaining dependence: the propagator bounds and random-walk expansions of refs. [5] and [7] (cited, not reread), and Balaban's own description of the proof as sketchy. G.24 is recorded as **P·c**: proved given Balaban (1985) and the cited refs. [5] and [7], with the counterterm convention above.
