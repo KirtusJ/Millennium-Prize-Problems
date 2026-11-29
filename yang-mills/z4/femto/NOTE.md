@@ -910,3 +910,18 @@ Status of G.24: conditional on Balaban as published together with (H1), (H2) and
 - `Σ_X 𝒫′_{k+1}(g_k, X, 1)`, which is localised.
 
 So (H3) reduces to the Gaussian term. The constrained Gaussian, with block averages fixed by `δ(QA)` and axial gauge inside the blocks, has no constant fluctuation mode. Its log-determinant should then be site-proportional plus local plus winding terms. That is covered by G.25 once (a), the common lift, holds. The final integral on the unit lattice `∫ρ_K`, which contains the torons, is bounded two-sidedly by `e^{±O(1)|T₁^{(K)}|}` in Theorem 1. So, on this reading, no per-scale `O(1)` term outside these is visible in (62). Not checked against Sect. C line by line.
+
+**(a), the common lift: argument.** Balaban's constructions are defined block by block, by one translation-covariant rule:
+- the averaging operator `Q`;
+- the axial gauge `δ_{Ax(y)}` along the contours `Γ_{y,x}` inside each block `B(y)`, eqs. (9)–(10);
+- the vacuum background `U = 1`.
+
+If `n` is a multiple of the final block size `L^K`, the deck translation `τ` by `n` fine steps is a translation of every block lattice. Then the constraint subspace `{QA = 0, axial gauge}` and the scale-`k` quadratic form on the `2n`-torus commute with `τ`; they are the lift of those on the `n`-torus. G.25 then applies at each scale. The decay constant `κ` and the lower bound `m` come from Balaban's propagator bounds on the constrained subspace (random-walk expansions with exponential decay, his ref. [5]), which are cited, not reread.
+
+**(b), the vacuum terms.** On p. 270 Balaban estimates terms by their **localisation domains `X`**, which are the supports of the random walks in the expansion. The terms with domain `X` are bounded together by `O(g_k^m)e^{−κ d(X)}`-type factors. With domains taken as walk supports:
+- domains that do not wind are identical on both covers;
+- domains that wind have scale-`k` diameter at least `u_k`, so they cost `e^{−κu_k}`.
+
+This is (H1) and (H2) in the form Balaban's bounds are stated. It rests on reading "localisation domain" as the walk support, which is the reading consistent with p. 270.
+
+**G.24, status after this session.** It holds conditional on Balaban (1985) as published, read as above. No separate hypothesis remains beyond that reading and the cited propagator bounds. A line-by-line check of Sects. B–C against (a) and (b) is still owed.
