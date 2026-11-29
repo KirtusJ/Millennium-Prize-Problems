@@ -126,6 +126,7 @@ Status key:
   - *Not checked.* The odd-period two-half estimator.
   - *Consistency with `seamratio` data, interpolated between the two central nodes.* Midpoint $b>0$ in all three: about 0.18 (1+1, $L=4$), 0.26 (1+1, $L=2$) and 0.6 (2+1, $L=6$).
   - *Scope.* Fixed regulator only.
+- **G4 #59 at `2e631d31` (`seam-periods/ring.md`).** On the 1+1 ring, `(β/L)` times the midpoint slope stays between mesh-independent multiples of `exp(−Δ n a)` for `n a ≥ t₀`, uniformly in the mesh; the continuum long-time coefficient is 3. G4 also deposits the 24 node predictions, a 4D thermal test and a strong-coupling calibration. Not reread by Z4.
 
 ## 3. Open, in the order the director would take them
 
