@@ -185,3 +185,17 @@ Proposition 5.7 now has a sharper statement and a direct proof (from a reviewer)
 | `WeightStep.direct` | `bfdd4410038991996c009867fe26cabdf6c21649094c230981ef72704d75eb11` | exit 0 | exit 1 |
 
 Totals: eleven files, 97 theorems, 38 pinned.
+
+## PartitionRatio.lean (29 November 2026)
+
+The algebra of the appendix "A criterion from partition functions alone": the two inequalities in the proof of the lemma on the contraction of oscillation (`tv_core`, `abs_chord`), and the proposition on two partition functions from its three spectral inputs (`ratio_two`, `ratio_two_solved`, `ratio_k`). File SHA-256 `1606ec9d4aec84f961a683907952adfc361ef71ed0a7dab4cca6d6327bfaf4cc`. Lean 4.19.0, Mathlib v4.19.0: exit 0, no `sorry`, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `PartitionRatio.tv_core` | `4554f17502f006bde3800e8e866a92d1c86713589897d847e18afad6a8bc8aae` | exit 0 | exit 1 |
+| `PartitionRatio.abs_chord` | `90a7e07b5fd98d4b4ed736b9e69ad0cd327d67e0bbd56426e862307d425b4ef0` | exit 0 | exit 1 |
+| `PartitionRatio.ratio_two` | `56cebb35a5a540568bbf3cbfa52813f3685a25a2fb3cd508512ce63856f0c4a7` | exit 0 | exit 1 |
+| `PartitionRatio.ratio_two_solved` | `9582e20647db43a2500e637d5b7993cff4fd42fc3bf1f04a04e56a168008907e` | exit 0 | exit 1 |
+| `PartitionRatio.ratio_k` | `2ab24932185864d47aeff3a4d4b311d8bfaa0e4ee704ee398d82c52b18b1cd41` | exit 0 | exit 1 |
+
+Totals: twelve files, 102 theorems, 43 pinned.

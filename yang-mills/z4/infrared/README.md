@@ -158,6 +158,19 @@ No statement, proof or number was changed, and no theorem, equation, figure or t
 
 Checked by calculation, then adopted: the cluster run covers cut-off 5, degree 10, beta 2 to 5 only; three rounded numbers had been stated as bounds (0.4020, 0.5110, 0.799847); the x-odd energies fall too (0.944, 0.674, 0.507 at beta 3, 4, 5); products of truncated multiplication matrices are not truncations of products, so the weights are not one-sided (the 4-dimensional counterexample was recomputed); the rate is from iterative solvers. New check `su2coarsecheck.py` (S14): generated space against exact-then-projected space, weight differs by at most 0.6 per cent in four cases, principal angles up to 0.69 rad. Remark 3.6(a) gained the sharper lower side (2a(1/gamma-1) <= ||G H^-1 G|| <= 2a(1/gamma-1/2)). Paper text, Table 10 caption and the S14 README corrected; the earlier README sentences are kept with the correction below them.
 
+## Appendix F added: a criterion from partition functions alone (29 November)
+
+New Appendix F (unreviewed; proposed, proved and tested by one system): Proposition F.1 (a gap from `Z_n²/Z_{2n} < 2`), Hypothesis F.2 (open), Lemma F.3 and Corollaries F.4, F.5 (contraction of oscillation; maximal correlation across a cut; an explicit bound for every finite Wilson lattice), and Proposition F.6 (a chain with a bounded kernel; conditional). Also:
+- one sentence at the end of Appendix E on the rotor: `(log Ω)''(π) = β(4β − 2E₀)`;
+- a sentence in the outline of the introduction;
+- rows in the status table and the catalogue;
+- the provenance paragraph;
+- a twelfth Lean file, `PartitionRatio.lean` (5 pinned statements);
+- Supplement S16;
+- a reference to the Wilson-loop renormalisation-group repository, with what was read.
+
+Working note: `z4/femto/NOTE.md`. Date 29 November 2026. 53 pages; no undefined reference, no overfull box; nothing before Appendix F was renumbered.
+
 ## A caveat from the audit of external works (29 November)
 
 After Proposition 5.9 a paragraph now says that its gap is that of the whole lattice transfer in the box, uniform in the regulator. That is sufficient for a continuum gap but may be stronger than needed, since states absent from the continuum representation can close the lattice gap. Cited: Mihajlovic, arXiv:2611.11534, §53.3 (read: §§1, 24, 35, 46, 51–53; audit in `z4/audit-2026-10-11/C-mihajlovic.md`). 50 pages, clean build.

@@ -3,7 +3,7 @@
 \usetikzlibrary{positioning,arrows.meta}
 \title[Spectral criteria and conditional infrared estimates]{Spectral criteria and conditional infrared estimates\\ for four-dimensional lattice Yang--Mills theory}
 \author{Kirtus Justus}
-\date{28 November 2026}
+\date{29 November 2026}
 \thanks{This paper belongs to the research program \emph{From Prephysical Hypotheses to Physical
 Models}~\cite{Prog}, as part of its study of the Millennium Prize problems. It has not been peer reviewed.}
 \subjclass[2020]{Primary 81T13; Secondary 81T25, 47A10, 60J05}
@@ -263,7 +263,8 @@ Sections~\ref{s:crit} to~\ref{s:ret}. Section~\ref{s:evid} summarises the measur
 relates the paper to the external construction, and Section~\ref{s:rem} lists what remains. The appendices
 hold the measurements in full, the one-link covariance bound, the machine-checked parts, the catalogue of
 supplementary material, and the calibrations: the free theory, two small interacting gauge models and a
-scalar field with a convex interaction. A reader who wants only the mathematics can read Sections~\ref{s:set}
+scalar field with a convex interaction. A last appendix, separate from the rest, gives a criterion for a gap
+in a box in terms of two torus partition functions (Appendix~\ref{app:ratio}). A reader who wants only the mathematics can read Sections~\ref{s:set}
 to~\ref{s:ret}; a reader who wants only the state of the question can read this introduction,
 Section~\ref{s:arch} and Section~\ref{s:rem}.
 
@@ -1453,7 +1454,13 @@ Proposition~\ref{p:freeblock} & Free theory: a block average for which the first
 Proposition~\ref{p:linesum} & Free theory: for sums of links along lines that statement is not uniform. \\
 Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex interaction: the first statement of Proposition~\ref{p:onestep} with the free constant, and the inequality of Hypothesis~\ref{h:mix} at the free rate. They use Pr\'ekopa's theorem, the variance inequality for log-concave measures and Kato's product formula as cited, none reread; the proofs were reviewed by a second system (Section~\ref{s:disc}). The first was tested on two and three sites, the second on two and three sites. Not about a compact gauge group. \\
 \addlinespace
+\multicolumn{2}{@{}l}{\emph{Proved in Appendix~\ref{app:ratio}; read by no other system}}\\[2pt]
+Proposition~\ref{p:ratio} & A gap from the ratio of two torus partition functions. The algebra is machine-checked; the spectral facts it starts from are not formalised. \\
+Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of oscillation (classical); the maximal correlation across a cut; an explicit bound for every finite Wilson lattice, of no use along a refinement. The two algebraic steps of the lemma are machine-checked. \\
+Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
+\addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
+Hypothesis~\ref{h:ratio} & Not established in four dimensions. Verified along a refinement only in $1+1$ dimensions, where the theory is solvable (Appendix~\ref{app:ratio}). \\
 Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
 Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
@@ -1493,7 +1500,8 @@ measurements of Section~\ref{s:evid}, and drafted the text. It also proposed and
 Propositions~\ref{p:wstep} and~\ref{p:onestep}, Remark~\ref{r:where}, Propositions~\ref{p:freeweight}
 and~\ref{p:freeblock} and the lower inequality of Remark~\ref{r:weight}, wrote the formal proofs of
 Appendix~\ref{s:lean}, and designed, ran and reported the computations of Appendix~\ref{app:free}, including
-those whose predicates failed. It proposed and proved Propositions~\ref{p:convex} and~\ref{p:convexstep};
+those whose predicates failed. It proposed, proved and tested the statements of Appendix~\ref{app:ratio}, which have been read by no other
+system and by no person other than the author. It proposed and proved Propositions~\ref{p:convex} and~\ref{p:convexstep};
 these two were then reviewed by OpenAI Codex, which found the displayed estimates sound and corrected the
 statement about the gap with a time step and the scope of the indicator and quotient extensions; no person
 other than the author has read them. The present forms and proofs of Propositions~\ref{p:wstep}
@@ -1885,7 +1893,7 @@ links and whose variances it does not control.
 \end{remark}
 
 \section{Machine-checked parts}\label{s:lean}
-Eleven Lean~4 files with Mathlib accompany the paper (Supplement~S7; Lean 4.19.0, Mathlib v4.19.0); all compile with no \texttt{sorry} and use
+Twelve Lean~4 files with Mathlib accompany the paper (Supplement~S7; Lean 4.19.0, Mathlib v4.19.0); all compile with no \texttt{sorry} and use
 only the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
 \begin{itemize}
 \item \texttt{Criterion.lean}: Theorem~\ref{t:crit} in the following form. Let $S$ be a bounded self-adjoint
@@ -1944,6 +1952,11 @@ $(1+r)\operatorname{Re}\langle Sv,v\rangle-\operatorname{Re}\langle S^2v,v\rangl
 $v\in D_0$. The proof uses the continuous functional calculus of Mathlib. The passage from the Hamiltonian
 $H$ to $S=e^{-\tau H}$ is not formalised. (\texttt{OneSeparation.lean} is an earlier finite-dimensional
 version with eigenvalues.)
+\item \texttt{PartitionRatio.lean}: the algebra of Proposition~\ref{p:ratio} and of Lemma~\ref{l:osc}. From
+$0\le S'\le S$, $S'\le S^2$ and $(1+R)(1+S')=(1+S)^2$ with $R<1$: $S<1$ and $2S\le R(1+S^2)$; from these and
+$0<R<1$: $S(1+\sqrt{1-R^2})\le R$; the analogue for a power $k\ge2$; and the two inequalities used in the proof
+of the lemma. That $S$ and $S'$ are the sums over the spectrum, and the measure theory of the lemma and its
+corollaries, are not formalised.
 \item \texttt{Inheritance.lean}: Lemma~\ref{l:scal} for real exponents; the scalar conclusion of
 Theorem~\ref{t:inh}; the inequality of Corollary~\ref{c:acc} (not its statement about boundedness of the
 products, nor the limit inferior); and Theorem~\ref{t:inh} in the special case of a real finite-dimensional
@@ -1960,8 +1973,9 @@ formalised.
 Theorem~\ref{t:ret}, Proposition~\ref{p:vac}, Lemmas~\ref{l:cap}
 and~\ref{l:trace}, and the analytic part of Corollary~\ref{c:vac} are not formalised. Nor are the spectral-subspace arguments that prove
 Propositions~\ref{p:wstep} and~\ref{p:onestep}, of which only the last scalar step of the first is
-formalised, and the propositions of Appendix~\ref{app:free}.
-The eleven files contain $97$ theorems. For $38$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
+formalised, the propositions of Appendix~\ref{app:free}, and Corollaries~\ref{c:cut} and~\ref{c:wilsongap} and
+Proposition~\ref{p:chain} of Appendix~\ref{app:ratio}.
+The twelve files contain $102$ theorems. For $43$ of them, those cited above and their main lemmas, a digest of the statement text is recorded
 with the digests of the files (Supplement~S7), so that a later change of a statement or a file can be
 detected; a digest of a statement does not cover the definitions it depends on.
 
@@ -1992,6 +2006,7 @@ S12 & Programs and outputs for the compact $\mathrm U(1)$ example, with the expe
 S13 & Random finite-dimensional tests of Propositions~\ref{p:wstep} and~\ref{p:onestep} & Section~\ref{s:inh} \\
 S14 & Programs and outputs for the non-abelian example, with finite subgroups of $\SU(2)$ and with $\SU(2)$ in a spin-network basis, with the expectations written before the runs & Appendix~\ref{app:free} \\
 S15 & Programs and outputs for the scalar field with a convex interaction (Propositions~\ref{p:convex} and~\ref{p:convexstep}), with the predicates that failed and the log of a run that was interrupted & Appendix~\ref{app:free} \\
+S16 & Programs and outputs for the criterion from partition functions (Appendix~\ref{app:ratio}) and for the curvature of the ground state of a compact rotor, with the versions whose predicates failed & Appendices~\ref{app:free}, \ref{app:ratio} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -2685,9 +2700,203 @@ them), the block variables of interest are not linear, and the statement is want
 functions. What the propositions suggest for that case is the form a proof of the first statement could
 take: a lower bound, uniform in the fine mesh, for the convexity of minus the logarithm of the vacuum
 density along the fibres of the block map and transversally to the gauge orbits, to which the Ricci
-curvature of the group contributes with the favourable sign. We do not know such a bound. Statements of this
+curvature of the group contributes with the favourable sign. We do not know such a bound, and it cannot hold at
+every configuration: for a single compact rotor with $H=-(2\beta)^{-1}\partial_\theta^2+\beta(1-\cos\theta)$ the
+ground state satisfies $(\log\Omega)''(\pi)=\beta(4\beta-2E_0)$ exactly, by the Riccati form of its equation and
+symmetry, so that at the antipode $-\log\Omega$ is concave with curvature of order $\beta^2$ (Supplement~S16). A
+bound of this kind could hold only away from large fields. Statements of this
 kind for the effective actions of block variables at weak coupling are what renormalisation-group analyses
 of the small-field region aim at; the vacuum density is a different object.
+
+\section{A criterion from partition functions alone}\label{app:ratio}
+This appendix is separate from the architecture of the main text. It gives a criterion for a gap that uses
+no coarse variables, no vacuum and no observable: only the partition functions of two tori. The statements
+are elementary and no novelty is claimed for them; what is proposed is their use, in
+Hypothesis~\ref{h:ratio}. Everything here was proposed, proved and tested by one system
+(Section~\ref{s:disc}) and has been read by no other. The algebraic steps are machine-checked
+(Appendix~\ref{s:lean}); programs and outputs are in Supplement~S16.
+
+\begin{proposition}[A gap from two partition functions]\label{p:ratio}
+Let $T$ be a self-adjoint trace-class operator with largest eigenvalue $\lambda_0>0$, let $n\ge1$ be an
+integer, even unless $T\ge0$, and let $Z_m=\operatorname{Tr}T^m$. Put
+\[
+R_n=\frac{Z_n^2}{Z_{2n}}-1 .
+\]
+Then $R_n\ge0$. If $R_n<1$, then $\lambda_0$ is a simple eigenvalue and every other eigenvalue $\lambda$
+satisfies
+\[
+\Big(\frac{|\lambda|}{\lambda_0}\Big)^{n}\ \le\ \frac{R_n}{1+\sqrt{1-R_n^2}} ,
+\qquad\text{so that}\qquad
+-\log\frac{|\lambda|}{\lambda_0}\ \ge\ \frac1n\log\frac{1+\sqrt{1-R_n^2}}{R_n}.
+\]
+\end{proposition}
+\begin{proof}
+Let $a_i=|\lambda_i|/\lambda_0\le1$ run over the eigenvalues other than one copy of $\lambda_0$, with
+multiplicity, and $S_m=\sum_ia_i^m$, so that $Z_m=\lambda_0^m(1+S_m)$ for the values of $m$ in question and
+$1+R_n=(1+S_n)^2/(1+S_{2n})$. Since $0\le a_i\le1$ we have $S_{2n}\le S_n$, and since the terms are
+non-negative $S_{2n}\le S_n^2$. The second gives $R_n\ge0$. If $S_n\ge1$ the first gives
+$1+R_n\ge1+S_n\ge2$; so $R_n<1$ forces $S_n<1$, which excludes a second eigenvalue of modulus $\lambda_0$.
+The second bound then gives $2S_n\le R_n(1+S_n^2)$, which for $S_n<1$ is $S_n\le R_n/(1+\sqrt{1-R_n^2})$,
+and $a_i^n\le S_n$.
+\end{proof}
+
+The bound is attained by an operator with two eigenvalues. In the other direction
+$R_n\le2S_n+S_n^2$, so $R_n$ is small exactly when $S_n$ is. For the transfer operator of a lattice gauge
+theory in a spatial box, $Z_n$ is the partition function of the torus with $n$ time steps (the trace over the
+gauge-invariant functions is the integral over the periodic lattice), and $1+S_n$ is the thermal partition
+function of the box at inverse temperature $n$, in units of the lowest energy. The vacuum energy, which
+diverges with the regulator, cancels in $R_n$ exactly.
+
+\begin{hypothesis}[The time period of the torus; open]\label{h:ratio}
+For the Wilson theory in a fixed spatial box, along the refinement, there is a physical time $t$ such that
+the partition functions of the tori with time periods $t$ and $2t$ satisfy
+$\sup Z(t)^2/Z(2t)<2$, the supremum being over the lattices of the refinement.
+\end{hypothesis}
+
+By Proposition~\ref{p:ratio}, Hypothesis~\ref{h:ratio} implies a gap in the box, uniform in the regulator,
+of at least $t^{-1}\log\big((1+\sqrt{1-R^2})/R\big)$ with $R$ the supremum minus one. Conversely a uniform
+gap implies the hypothesis for large $t$ if $S$ is bounded uniformly at one time. So a uniform gap in a box
+is a statement about the dependence of the torus partition function on its time period. Unlike
+Proposition~\ref{p:onestep} it involves no choice of coarse variables and no estimate of the fine detail.
+
+\emph{What the ratio measures.} Let $h(x,y)$ be the density of the law of two slices a time $t$ apart in
+the vacuum, relative to the product of their laws. Then $1+R$ is the mean of
+$h(X,X)h(Y,Y)/h(X,Y)^2$ over the two slices $X$, $Y$ half a period apart on the torus of period $2t$; and
+$1/(1+R)$ is the mean, over independent slices of two tori of period $t$, of
+$h(x,y)^2/(h(x,x)h(y,y))\in[0,1]$. The logarithm of the last quantity is the part of the free energy of a
+slab of thickness $t$ with boundary fields $x$ and $y$ that is not a sum of a function of $x$ and a function
+of $y$. The hypothesis asks that this part be of order one for typical boundary fields. It asks nothing of
+rare pairs, and this matters: at the couplings of the refinement a typical slice contains many plaquettes
+far from the identity, so that no bound over all pairs can be uniform.
+
+The supremum of the same cross-ratio controls the gap directly, by a classical contraction.
+
+\begin{lemma}[Contraction of oscillation]\label{l:osc}
+Let $(X,Y)$ have the joint law $k(x,y)\,\alpha(dx)\,\beta(dy)$ with $\sigma$-finite $\alpha$, $\beta$ and
+$k>0$, and let
+\[
+\Delta=\sup_{x,x',y,y'}\log\frac{k(x,y)\,k(x',y')}{k(x,y')\,k(x',y)}<\infty .
+\]
+Then for every bounded $f$ the function $(Pf)(x)=\E[f(Y)\mid X=x]$ satisfies
+$\operatorname{osc}(Pf)\le\tanh(\Delta/4)\operatorname{osc}(f)$.
+\end{lemma}
+\begin{proof}
+Fix $x,x'$, let $\mu,\mu'$ be the laws of $Y$ given $x$ and $x'$, and $r=d\mu'/d\mu$. Then $r$ takes
+values in an interval $[a,A]$ with $A/a\le e^{\Delta}$, and $\int r\,d\mu=1$ gives $a\le1\le A$. By
+convexity $|r-1|(A-a)\le(A-r)(1-a)+(r-a)(A-1)$, and integrating,
+$\int|r-1|\,d\mu\le2(A-1)(1-a)/(A-a)$. The right side increases with $A$; with $A=as^2$, $s=e^{\Delta/2}$,
+it is $2(as^2-1)(1-a)/(a(s^2-1))\le2(s-1)/(s+1)$, the difference being a multiple of $(as-1)^2$. So the
+total variation distance of $\mu$ and $\mu'$ is at most $(s-1)/(s+1)=\tanh(\Delta/4)$, and
+$|\mu(f)-\mu'(f)|$ is at most that distance times $\operatorname{osc}(f)$.
+\end{proof}
+
+This is the contraction of Birkhoff and Hopf for positive operators in its simplest form; the originals
+were not reread, and the proof is given because the constant is used.
+
+\begin{corollary}[Maximal correlation across a cut]\label{c:cut}
+In the setting of Lemma~\ref{l:osc} the maximal correlation of $X$ and $Y$ is at most $\tanh(\Delta/4)$. If
+$k=e^{-W}$ with $\sup W-\inf W\le w$, it is at most $\tanh(w/2)$.
+\end{corollary}
+\begin{proof}
+$\Delta$ is unchanged if $k$ is multiplied by a function of $x$ and a function of $y$, so let $k=h$ be the
+density with respect to the product of the marginals. Averaging
+$h(x,y)h(x',y')\le e^{\Delta}h(x,y')h(x',y)$ over $x'$ and $y'$ gives $h\le e^{\Delta}$, and likewise
+$h\ge e^{-\Delta}$. So $P$ is a Hilbert--Schmidt operator between the two $L^2$ spaces and $PP^*$ is compact
+with a bounded kernel. Its largest eigenvalue on the functions of mean zero is the square $\varrho^2$ of the
+maximal correlation. If $\varrho>0$ an eigenfunction $\phi$ is bounded and not constant, and the lemma,
+applied to $P$ and to $P^*$, gives
+$\varrho^2\operatorname{osc}(\phi)=\operatorname{osc}(PP^*\phi)\le\tanh^2(\Delta/4)\operatorname{osc}(\phi)$.
+\end{proof}
+
+Two symmetric spins with coupling $J$ have $\Delta=4J$ and maximal correlation $\tanh J$, so the constant
+cannot be improved.
+
+\begin{corollary}[Every finite Wilson lattice]\label{c:wilsongap}
+Consider a lattice gauge theory with a compact group on a finite periodic spatial lattice with $n_\ell$
+links, in which each time-like plaquette has the weight $e^{-\beta_t\varepsilon}$ with
+$0\le\varepsilon\le\varepsilon_{\max}$, and the weight of a time slice is any bounded positive function of
+the slice. On the functions orthogonal to the vacuum the normalised transfer operator $A$ satisfies
+\[
+\|A\|\le\tanh\big(\tfrac12\beta_t\,\varepsilon_{\max}\,n_\ell\big),\qquad\text{so that}\qquad
+-\log\|A\|\ \ge\ 2\,e^{-\beta_t\varepsilon_{\max}n_\ell}.
+\]
+For $\SU(2)$ with the weight of this paper on $N^3$ sites, $\|A\|\le\tanh(3\beta N^3)$.
+\end{corollary}
+\begin{proof}
+The law of two consecutive slices in the vacuum has the density $\Omega(x)\,\mathsf T(x,y)\,\Omega(y)$ up to
+a constant, where $\mathsf T(x,y)$ is a function of $x$ times a function of $y$ times the integral over the
+time-like links of the product of the $n_\ell$ time-like plaquette weights. That integral lies between
+$e^{-\beta_t\varepsilon_{\max}n_\ell}$ and $1$, so $\Delta\le2\beta_t\varepsilon_{\max}n_\ell$. The maximal
+correlation of consecutive slices is $\|A\|$ on the complement of the vacuum. Finally
+$-\log\tanh z\ge2e^{-2z}$.
+\end{proof}
+
+The corollary needs no positivity of $A$, no restriction on the coupling and nothing of the spatial weight.
+Its bound is exponentially small in the number of links and is of no use along a refinement, like every
+bound for a fixed lattice (compare the explicit bound of~\cite[\S24]{Mih26} for the Hamiltonian in a box).
+It is stated because the same two steps apply to any chain whose interaction across a cut is bounded, which
+is the case of interest.
+
+\begin{proposition}[A chain with a bounded kernel]\label{p:chain}
+Let $K$ be a self-adjoint integral operator on $L^2(S,q)$, $q$ a probability measure, with a positive kernel
+for which the number $\Delta$ of Lemma~\ref{l:osc} is finite. Let $\mu_0$ be its largest eigenvalue,
+$a_i=|\mu_i|/\mu_0$ for the others, $S_n=\sum_ia_i^n$ and $\tau=\tanh(\Delta/4)$. Then $a_i\le\tau$,
+$S_2\le(e^{\Delta}-1)(1-e^{-\Delta})$, and $S_n\le\tau^{n-2}S_2$ for $n\ge2$. Consequently, if the partition
+functions $Z(n)$ of a sequence of tori satisfy, for an even $n$ and for $2n$,
+\[
+Z(m)=e^{mc}\,\operatorname{Tr}(K^m)\,(1+\omega_m),\qquad|\omega_m|\le\omega<1,
+\]
+with any real $c$, then
+\[
+\frac{Z(n)^2}{Z(2n)}-1\ \le\ (1+s_n)^2\,\frac{(1+\omega)^2}{1-\omega}-1,\qquad
+s_n=\tau^{n-2}(e^{\Delta}-1)(1-e^{-\Delta}).
+\]
+\end{proposition}
+\begin{proof}
+Let $\phi_0>0$ be the eigenfunction of $\mu_0$ and $\nu=\phi_0^2q$. On $L^2(\nu)$ the operator $K/\mu_0$ has
+the kernel $h=k/(\mu_0\phi_0(x)\phi_0(y))$, the density of the stationary law of two consecutive states
+relative to $\nu\otimes\nu$, with the same $\Delta$. Corollary~\ref{c:cut} gives $a_i\le\tau$. The squared
+Hilbert--Schmidt norm of $K/\mu_0$ is $1+S_2=\int\!\!\int h^2$, and $\int\!\!\int h=1$, so $S_2$ is the
+variance of a variable with mean one and values in $[e^{-\Delta},e^{\Delta}]$, which is at most
+$(e^{\Delta}-1)(1-e^{-\Delta})$. The third claim is $a_i^n\le a_1^{n-2}a_i^2$. For the last,
+$Z(n)^2/Z(2n)$ is $(1+S_n)^2/(1+S_{2n})\le(1+s_n)^2$ times $(1+\omega_n)^2/(1+\omega_{2n})$.
+\end{proof}
+
+So if the partition function of the box has the form displayed, with $\Delta$ and $\omega$ independent of
+the regulator and $\omega$ small, Hypothesis~\ref{h:ratio} holds at an explicit number of coarse steps, and
+with it a uniform gap in the box. Here $K$ stands for an effective transfer operator at a coarse time step,
+$c$ for the vacuum energy, and $\omega$ for what is not of this form.
+
+\emph{Where the form could come from, and what is not shown.} Take the box so small that the running
+coupling at the scale of the box is small. Then the theory is weakly coupled at every scale between the
+mesh and the box, and the question is ultraviolet. A renormalisation group that integrates the scales below
+the box leaves, in each coarse time step, a fixed finite number of block variables with an effective
+interaction bounded uniformly in the mesh. In the time direction that is a chain of the kind in
+Proposition~\ref{p:chain}. A construction of this type for loop expectations on tori is
+described in~\cite{PD26}; it states that the local terms of its effective action are the same on two tori
+where they fit into the smaller one, which is the mechanism by which the extensive part of the logarithm of
+the partition function would cancel in the ratio. We have not derived the displayed form from that
+construction or from any other. In particular, its tori have equal periods in the four directions, an
+effective interaction with tails in time is not a chain with memory of one step, and a finite $\Delta$
+needs lower as well as upper bounds on the effective density where the coarse field is large. The
+proposition moves the open problem; it does not solve it. Even granted, the argument concerns a small box
+and says nothing about the limit of infinite volume.
+
+\emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
+Corollary~\ref{c:cut} holds in $30{,}120$ finite instances, including the outcome of a search for a
+violation, with the largest excess $3\cdot10^{-16}$. Proposition~\ref{p:ratio} holds on $4{,}000$ random
+spectra. For the model of Table~\ref{tab:su2} at spin cut-off $2$ it returns, from two traces, lower bounds
+$0.8769$, $0.1506$, $0.0263$ for the gaps $1.0090$, $0.2434$, $0.0420$ at $\beta=1,2,3$ at the first $n$
+with $R_n<1$, and $1.0026$, $0.2425$, $0.04195$ at twice that $n$. For the Wilson theory with group
+$\SU(2)$ in $1+1$ dimensions on a torus, where $Z=\sum_j(I_{2j+1}(\beta)/I_1(\beta))^{N_sN_t}$ and the
+refinement is $\beta=4/(g^2a^2)$, the ratio at $t=4/(g^2L)$ converges to its continuum value: $R=0.4459$ at
+two sites and $0.468949$ at $4096$ sites, the continuum value being $0.468949$, and the gap certified from
+the two partition functions is $0.3476\,g^2L$ at every mesh from sixteen sites on, the true value being
+$\tfrac38g^2L$. That case is exactly solvable and its gap is not in question; it shows only that the
+criterion is uniform along a refinement when the spectrum is. The bounds of Proposition~\ref{p:chain} hold
+in $3{,}000$ random chains. Three of the test programs failed in their first versions for numerical
+reasons (a formula that loses the digits of a small quantity, and two tolerances without a basis); the
+failed versions and their outputs are kept.
 
 \begin{thebibliography}{99}\raggedright
 \bibitem{BL76} H.~J.~Brascamp and E.~H.~Lieb, \emph{On extensions of the Brunn--Minkowski and
@@ -2713,6 +2922,10 @@ Euclidean lattice gauge theories}, Comm. Math. Phys. \textbf{54} (1977), 283--29
 of the temporal-gauge transfer operator; not reread by the author.
 \bibitem{Mih26} A.~Mihajlovic, \emph{SU(2) Yang--Mills: spectral bounds, vacuum concentration, and criteria for the
 continuum limit}, arXiv:2611.11534v1 (8 November 2026); read: \S\S1, 24, 35, 46, 51--53.
+\bibitem{PD26} M.~Peev and A.~S.~Dogra (maintainers), \emph{Wilson loops through the renormalisation group},
+repository \url{https://github.com/MathePhysics/4D_Wilson_Loop_RG}, revision \texttt{7769fdb} (27 November 2026);
+by its own account generated by language models and not yet verified by its maintainers; read: the statements
+of the main theorem and its corollaries, the lemma on the effective action on two tori, and parts of four sections.
 \bibitem{OAI} OpenAI, Lean formalisation of a construction of continuum Yang--Mills theory, submitted
 28 October 2026, repository \texttt{yang-mills-group/OpenAI-YM-20261028} (GitHub). Cited through~\cite{YMG}; of the
 sources only the README, the two declarations named in Section~\ref{s:ext} and the proof of the first were read, and nothing was built.
