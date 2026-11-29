@@ -1000,3 +1000,11 @@ So the abstracts state that a 4D ultraviolet-stability theorem ("Theorem 1") is 
 - *Regularity:* on each cube of the stated class, up to a gauge transformation defined near the cube, `U = e^{iηA}` with `|A|, |∇^ηA|, ‖A‖_{1,β}`, … bounded by `B₃Mε₁(L^jη)^{−k}`.
 
 For G.24, `E` is evaluated at the trivial background `U = 1`, which is the minimal configuration for `V = 1` (eqs. (36), (62)). So [7] enters G.24 only through the uniqueness of that minimum. The remaining cited dependence is ref. [5]: the propagators of the constrained Gaussians and their random-walk expansions with exponential decay, which supply `κ` and `m` in G.25. [5] is CMP 99 (1985) 389–434, DOI 10.1007/BF01240355.
+
+**Numerical check of the G.25 hypothesis on Balaban's first-step constrained Gaussian, abelianised, at the identity background** (`constrgauss.py`; predicates fixed before the run; rerun in a fresh directory byte-identical).
+- *Setup.* 3D torus `4 × 4 × T`, blocks of side 2. Constraints: straight-path averages `Q` and the axial tree in each block. Form `|dA|²`.
+- *K0 (control).* The unconstrained kernel has dimension `V + 2` (pure gauge plus harmonic), as expected. PASS.
+- *K1.* The form on the constraint space is positive definite, with the **same** smallest eigenvalue `m = 0.22453` for every `T = 2, …, 16`. PASS. There is no zero mode: the constraints remove the toron directions at this scale.
+- *K2.* `|G(T)| = |2 log Z_T − log Z_{2T}|` is `1.55, 0.377, 0.0536, 0.00925` for `T = 2, 4, 6, 8`, strictly decreasing. PASS. The fitted rate is `0.87` per lattice step. The sign alternates, consistent with the odd-winding form of G.25.
+
+This supports, at one scale and in the abelian case, the lower bound and exponential locality that G.24 cites from ref. [5]. It is not a proof for SU(2) or for all scales.
