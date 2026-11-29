@@ -267,7 +267,7 @@ For any compact group and positive temporal kernel, write `p(y|x) = Λ(x,y)G(y)/
 | 16 | 1.012 | 1.050 | 1.100 | 1.107 |
 | 4 | 1.709 | 1.852 | 1.995 | 2.026 |
 
-The control W0 is met and both stipulated expectations held (growth below 10 and 25 per cent). With the wider time-like cap, even the crude pointwise supremum appears to **level off** in `n`. For this capped compact U(1) model the refined constant of §7 is then bounded with no ess-sup argument at all. The evidence is on strips up to `n = 8` only; general 2-d and 3-d boxes are not tested. The confirmation rerun is in progress.
+The control W0 is met and both stipulated expectations held (growth below 10 and 25 per cent). With the wider time-like cap, even the crude pointwise supremum appears to **level off** in `n`. For this capped compact U(1) model the refined constant of §7 is then bounded with no ess-sup argument at all. The evidence is on strips up to `n = 8` only; general 2-d and 3-d boxes are not tested. A rerun in a fresh directory is byte-identical.
 
 ### 8b. Why the strip results do not carry to 2-d and 3-d boxes (29 November; hand argument)
 
