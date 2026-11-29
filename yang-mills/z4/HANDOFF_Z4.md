@@ -22,7 +22,7 @@ Written for the next session of this director. Read this, then `infrared/README.
   - 4Y-M: the ascent (B*) ⇒ gap is checked as written, including Lemmas 7.31(ii), 7.44(ii) and Prop. 7.45(ii). Their "(Z)" is not ours. Their (B*) is a window bound; this side's Γ < 2 cannot feed it (negative result recorded).
   - OpenAI: the formal statement covers symmetric tori only.
   - Göpfert–Mack: read in full for structure and intent (`ROUTE_A.md`).
-- *Numerics:* `seamratio` Monte Carlo in 2+1 (NOTE §17). Binned errors are underestimated by about a factor of 2. `Γ ≈ 1.6 ± 0.2` at `t = L` and `≈ 1` at `t = 2L`.
+- *Numerics:* `seamratio` Monte Carlo in 2+1 (NOTE §17). At `L=4, t=L` the four log-ratio readings in the T1 addendum within §18 have sample SD 0.117, about twice a typical binned error. Some share a seed, and the quadrature and burn-in settings differ. The runs suggest `Γ ≈ 1.6` there and give values near one at `t=2L`. An uncertainty multiplier across runs, sizes or periods remains uncalibrated.
 
 **Direction.**
 - `SCIENCE_LESSONS.md`. *Test 1 (abelian filter, from Tomboulis / Ito–Seiler):* every mechanism must fail for U(1) in 4D and O(2) in 2D. *Test 2:* test every method first on the 2D O(3) model.

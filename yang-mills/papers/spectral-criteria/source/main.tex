@@ -443,6 +443,18 @@ for real $b_i$ and nonnegative errors $\varepsilon_i$. Hypothesis~\ref{h:budget}
 weighted sum of the errors.
 \end{hypothesis}
 
+The greatest admissible compression deficit is $b_i^*=1-\|P_iA_i^{m_i}P_i\|$.
+Thus the least nonnegative comparison error at step $i$ is
+\[
+\varepsilon_i^*=(d_{i-1}-b_i^*)_+
+ =\bigl(\|P_iA_i^{m_i}P_i\|-\|A_{i-1}^{m_{i-1}}\|\bigr)_+,
+ \qquad x_+=\max(x,0).
+\]
+These two norms use the respective vacuum laws at the same physical time.
+A certified upper bound on $d_{i-1}$ and lower bound on $b_i^*$ would give an upper
+bound on the charge $M_{i-1}\varepsilon_i^*$ defined below. Appendix~\ref{s:cross}
+explains which of these quantities the matched measurements probe.
+
 \begin{hypothesis}[Weighted budget; open]\label{h:budget}
 Let $\gamma_i$ be as in Hypothesis~\ref{h:mix} and $\varepsilon_i$ as in Hypothesis~\ref{h:coarse}. Put
 $K_i=1+2/(m_i\gamma_i)=1+2a_i/(\gamma_it)$, $M_0=1$ and $M_i=K_1\cdots K_i$, and let $\kappa_i\ge0$ be such
@@ -1366,10 +1378,9 @@ A bound on the best prediction; the vacuum; other coarse fields. \\
 \addlinespace
 Does a function of the coarse links decay in time on the fine lattice as on the coarse one?
 (Appendix~\ref{s:cross}; concerns Hypothesis~\ref{h:coarse}) &
-Of $25$ tests fixed in advance, one has a ratio of normalised decay below one by the criterion fixed in
-advance: $0.941(5)$, and $0.936(3)$ on independent longer ensembles. &
-The hypothesis, which compares smallest deficits and not one test. One pair of lattices; the coupling match
-is inherited. \\
+One of $25$ frozen tests passed the two-period screen at lag $\ell/5$. Its fine-to-coarse quotient
+ratio was $0.941(5)$ at period $2\ell$ and $0.936(3)$ at $4\ell$. &
+The additive error between vacuum deficits. Each entry measures one thermal observable on the same mesh pair. \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1381,7 +1392,7 @@ yet five of the 48 finer-mesh readings were negative. Each finer normalized esti
 An identification with a continuum counterterm and a positive limiting response remain open
 (Supplement~S17).\par\smallskip
 In the three studies of Table~\ref{tab:meas}, some thermalisation checks failed, one reduction program had an error that was found and repaired, the
-result files of the second measurement were not kept, and one disagreement between two programs is
+result files of the carry-over measurement in Appendix~\ref{s:time} were not kept, and one disagreement between two programs is
 unexplained. Each is named in Appendix~\ref{app:meas} at the number it bears on.
 
 \section{The external construction and what compatibility would require}\label{s:ext}
@@ -1512,7 +1523,8 @@ Figure~\ref{f:arch} into a proof of a mass gap by this route one would need, at 
 \item Hypothesis~\ref{h:mix} on the same gate sequence used in Hypothesis~\ref{h:budget}.
 The conditional prediction and local-update comparisons are sufficient routes. The required
 physical inequality averages the off-gate conditional variance in the vacuum.
-\item Hypothesis~\ref{h:coarse}.
+\item Hypothesis~\ref{h:coarse}. Each matched pair needs an upper bound on its additive vacuum
+comparison loss whose weighted sum leaves room for the returns in Hypothesis~\ref{h:budget}.
 \item Estimates uniform in the physical volume.
 \item The identification of the limiting semigroup with the Hamiltonian of a continuum theory satisfying the
 axioms. The construction~\cite{OAI} is a candidate that we have not connected to these lattices.
@@ -1578,7 +1590,7 @@ Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the 
 Hypothesis~\ref{h:ratio} & Open for four-dimensional Wilson theory. Refinement bounds here cover the solvable $1+1$ Wilson theory, free photons without the zero mode and compact $\U(1)$ Villain theory in $2+1$ dimensions. \\
 Hypothesis~\ref{h:mix} & A full-complement bound holds at strong coupling (S8). On the matched weak-coupling sequence a rate with $\sum_i a_i/\gamma_i<\infty$ for the specified gates remains open. The next-slice test used an excluded background. \\
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
-Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
+Hypothesis~\ref{h:coarse} & Open. The side-$5$ and side-$10$ thermal trials give no upper bound on the additive vacuum loss for this pair or its rate under refinement (Appendix~\ref{s:cross}). \\
 Hypothesis~\ref{h:budget} & The all-plaquette return allowance is bounded in Remark~\ref{r:ret}(a). The mixing weights, the coarse errors and a strict total below $d_0$ remain open. \\
 Volume uniformity and continuum identification & A common four-dimensional vacuum estimate in the ordered limits is open (Section~\ref{s:rem}). \\
 Positive spectrum at finite energy & Conditional stress-trace witness in the selected component and the mixture of the external construction (Section~\ref{s:ext}). Its spectral infimum may be zero. \\
@@ -1704,7 +1716,7 @@ as for the first span &
 new streams ($16$ per lattice, $2000$ measurements each) &
 tests fixed on the selection streams; reported values on the $8+8$ held-out streams \\
 \addlinespace
-Longer ensembles (Appendix~\ref{s:cross}) &
+Period $4\ell$ (Appendix~\ref{s:cross}) &
 ensembles of twice the time extent &
 $16+16$ streams; $1000$ measurements per stream on side $10$ &
 no selection; they share no stream with the selection \\
@@ -1883,74 +1895,73 @@ Section~\ref{s:arch}; this measurement neither supports nor contradicts either.
 \emph{Question.} Does a function of the coarse links decay in time on the fine lattice as it does on the
 coarse one?
 
-\emph{What we found.} The unnormalised comparison of energies fails for the selected test, because its variance differs
-between the two lattices. With normalisation, a test of the second study has a quotient ratio below
-one, on held-out streams and again on longer ensembles; the other tests fixed there do not, at the stated
-margin. A discrepancy between programs is unexplained. None of this measures
-Hypothesis~\ref{h:coarse}.
-
-\emph{Setup.} Lattices, couplings and streams are in Table~\ref{tab:runs}. The tests are functions of the
-coarse links of side $10$, and the same functions of the links of side $5$. For a test $f$ let
+\emph{The matched pair.} Let $\ell=Na_N$ be the spatial side. The Schr\"odinger-functional target
+$g_{\rm SF}^2(\ell)=2.38$ gives $\beta_5=3.196581051$ and $\beta_{10}=3.493705679$ by interpolation
+in the inverse renormalised coupling (Supplement~S6, using Tables~2--3 of
+\href{https://arxiv.org/abs/2003.13734}{Francesconi, Panero and Preti}). Separate scale checks gave
+$2.397(28)$ and $2.343(39)$ respectively. In both studies the lag was $t=\ell/5=a_5=2a_{10}$.
+The test function took the same $5^3$ array of links as input on either lattice. On side $10$ each
+input was the straight product of two fine links starting on the even sublattice. For each periodic
+ensemble let $C_f$ be the connected two-time correlation, centred in that ensemble, and put
 \[
-\mathsf R(f)=1-C_f(\mathrm{lag})/C_f(0),\qquad \mathcal E_N(f)=C_f(0)-C_f(\mathrm{lag}),
+\mathsf R_N(f)=1-C_f(t)/C_f(0),\qquad \mathcal E_N(f)=C_f(0)\mathsf R_N(f).
 \]
-with $C_f$ its connected two-time correlation. So $1-\mathsf R$ is the correlation retained over the lag, and
-$\mathcal E_N(f)$, taken on the lattice of side $N$, is its two-time energy.
+Here $C_f(0)$ is the variance on the lattice on which the test is evaluated.
 
-\emph{{\upshape(i)} Unnormalised energies.} In a first span of $16$ slice-averaged functions, the test
-selected to minimise the ratio of energies has, on the held-out streams,
-$\mathcal E_{10}=0.00407(5)\,\mathcal E_5$. This is the ratio of its stationary variances, $0.0034$, times the
-ratio of its quotients, $1.21$: the function has a much smaller variance on the finer lattice and decays
-slightly faster there. An inequality $\mathcal E_{10}(f)\ge c\,\mathcal E_5(f)$ with $c$ of order one
-therefore fails, in these estimates, for this function on this pair as a matter of normalisation, and a comparison of deficits
-must account for the change of variance. In this span no test had a quotient ratio below one.
+\emph{{\upshape(i)} Unnormalised energies.} In the first span of $16$ slice-averaged functions,
+the test selected for its small energy ratio gave $\mathcal E_{10}/\mathcal E_5=0.00407(5)$
+on held-out streams at period $2\ell$. Its variance ratio was $0.0034$ and its normalised
+quotient ratio was $1.21$. A different test gave the smallest normalised point estimate,
+$0.999(8)$, and gave $1.002(4)$ at $4\ell$. No test in this span cleared the below-one
+screen at both periods.
 
-\emph{{\upshape(ii)} Normalised quotients.} The second study used a span of $54$ functions ($48$ linearly
-independent among the slice-averaged ones on the selection streams) and five classes of test. Of the $25$
-tests fixed on the selection streams, three have point estimates of the ratio below one on the held-out
-streams ($0.941$, $0.9988$ and $0.9991$). Only one meets the criterion fixed in advance, ratio plus two
-standard errors below one: the test selected to minimise $\mathsf R_{10}/\mathsf R_5$ among slice-averaged
-functions. For the other $24$ that sum is above one. The same fixed test was then evaluated on the longer ensembles.
-Table~\ref{tab:cross} gives both evaluations.
+\emph{{\upshape(ii)} Normalised quotients.} The second study used $54$ functions ($48$ linearly
+independent among the slice averages on the selection streams) and five classes of tests.
+It fixed $25$ candidate tests using eight streams per mesh at period $2\ell$. Only the
+centre-neutral, zero-spatial-momentum test selected to minimise the quotient ratio among the
+slice averages passed the two-period rule below. Table~\ref{tab:cross} uses that same
+coefficient vector on the eight held-out streams per mesh and on all $16$ fresh streams per
+mesh at $4\ell$. The lag stayed fixed when the time circumference doubled.
 
 \begin{table}[htbp]
-\caption{The test selected to minimise $\mathsf R_{10}/\mathsf R_5$, evaluated with its coefficients fixed.
-Estimates with jackknife errors over the streams of Table~\ref{tab:runs}; not bounds. $^{*}$Computed from
-unrounded values ($0.93574+2\times0.00271$).}\label{tab:cross}
+\caption{Frozen test on the common coarse links at lag $\ell/5$.
+Errors in parentheses are standard errors in the last digits. For $q=\mathsf R_{10}/\mathsf R_5$,
+the screen uses $q+2s_q$ before rounding.}\label{tab:cross}
 \centering\small
 \begin{tabular}{@{}lcccc@{}}
 \toprule
-Evaluation of the one fixed test & $\mathsf R_5$ & $\mathsf R_{10}$ & ratio & ratio plus two standard errors \\
+Time period & $\mathsf R_5$ & $\mathsf R_{10}$ & $q$ & $q+2s_q$ \\
 \midrule
-held-out streams of the second study & $0.990(3)$ & $0.932(4)$ & $0.941(5)$ & $0.951$ \\
-longer ensembles & $0.996(1)$ & $0.932(2)$ & $0.936(3)$ & $0.941$\rlap{$^{*}$} \\
+$2\ell$ & $0.99027(297)$ & $0.93177(396)$ & $0.94092(490)$ & $0.95071$ \\
+$4\ell$ & $0.99571(114)$ & $0.93173(248)$ & $0.93574(271)$ & $0.94117$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-So, in these estimates, this test retains about $7$ per cent of its correlation over the lag on the finer lattice and between
-$0.4$ and $1$ per cent on the coarser. The rule fixed in advance reads off the last column on both pairs: for
-this test, on this pair, at these couplings, the estimates do not support
-$\mathsf R_{10}\ge\alpha\,\mathsf R_5$ with $\alpha>0.951$.
-
-\emph{Caveat on that figure.} It is two jackknife standard errors over few streams, not a confidence limit at
-a stated level, and it inherits the coupling match.
+Replaying the archived coefficient vector on $48$ of the $64$ deposited stream summaries
+reproduced both rows without refitting. In the archived scan the smallest, across the $25$ tests, of the larger of the two screening values was $0.95071$.
+For this test the corresponding differences $\mathsf R_5-\mathsf R_{10}$ were $0.05850$
+and $0.06398$. The standard errors come from deleting one stream at a time on each mesh
+and combining the independent relative errors in quadrature for the ratio.
+This screen has no stated simultaneous coverage for the $25$ tests. Coupling interpolation
+and the difference between finite-period and vacuum expectations have separate uncertainties.
 
 \emph{A check that failed: an unexplained discrepancy.} For a different statistic on the same finer lattice (the largest lag correlation among functions of the
 squared winding of a line, binned in four bins),
-an earlier and shorter run by another program of the project gives $0.0041(7)$ where these ensembles give
-$0.0016(1)$, $3.4$ combined standard errors apart. The cause is not determined.
+an earlier and shorter run by another program of the project gives $0.00408(72)$ where the side-$10$,
+$2\ell$ ensemble gives $0.00158(14)$, about $3.4$ combined standard errors apart. The cause is not determined.
 
-\emph{What this does not show.}
-\begin{itemize}
-\item Hypothesis~\ref{h:coarse} compares the smallest deficits on the two lattices, not the values of one
-test, and $\varepsilon_i$ is an allowed loss in that comparison. One test cannot measure it, and this result
-does not decide the hypothesis either way.
-\item The lattices have periodic time of finite extent and are not the vacuum; one pair of sides, one
-renormalised coupling and one lag were used.
-\item The first span contained no such test, so the outcome depends on the span, and a larger span could
-change it again.
-\end{itemize}
+\emph{Consequence for the budget.} The vacuum transfer is positive and self-adjoint, as is
+its coarse compression (Section~\ref{s:set}). The Rayleigh principle therefore identifies $b_i^*$ with the infimum of the
+normalised deficit over nonconstant inherited coarse functions under the fine law.
+The preceding deficit $d_{i-1}$ is the corresponding infimum on the coarse lattice
+under its own vacuum law. Each quotient uses its own variance. Even exact vacuum
+values of one trial would bound both infima from above, and the functions approaching
+the two infima may differ. Thus the two measured trial differences supply neither an
+upper nor a positive lower bound on $(d_{i-1}-b_i^*)_+$. Changing the periodic circumference
+checks repeatability across two thermal laws. It supplies no bound on the error of passage
+to the vacuum. No term $M_{i-1}\varepsilon_i$ or rate for the sequence of such terms
+has been certified by these measurements.
 
 \section{The one-link covariance}\label{s:haar}
 This appendix is not used by the refinement inequality. It answers a smaller question that the auxiliary
@@ -3339,7 +3350,7 @@ plaquette crosses either plane, so for $F$ depending on the closed positive half
 $\langle F\,\theta\bar F\rangle=Z^{-1}\int dU_0\,e^{-S_0}\bigl|\int dU_+e^{-S_+}F\bigr|^2\ge0$, with $S_0$ the
 plaquettes in the two planes. With even sides these reflections map the unit cube onto each of the $V$ unit cubes, and
 the chessboard estimate~\cite{FILS78,Bis06} gives $\langle f\rangle\le\langle\prod_tf^{(t)}\rangle^{1/V}$ for $f\ge0$
-depending on the links of the closed cube. To apply the site statement~\cite[Thm.~5.2]{Bis06}, place the link
+depending on the links of the closed cube. To apply the site statement~\cite[Thm.~5.8, (5.34)]{Bis06}, place the link
 $(x,\mu)$ at the site $2x+e_\mu$ of the doubled torus, carrying $W=U_{x,\mu}^{(-1)^{x_\mu}}$ (well defined for even
 sides), with the identity at the other sites. A reflection reverses a normal link and moves its lower endpoint by
 one, which changes the sign $(-1)^{x_\mu}$; the two inversions cancel, so each reflection acts on the $W$ as a pure
@@ -3423,7 +3434,7 @@ $\R^n$, for Pr\'ekopa's theorem and for the log-concavity of ground states; not 
 the article~\cite{Di21} and the works cited there.
 \bibitem{DLMF} \emph{NIST Digital Library of Mathematical Functions}, \S10.29, \url{https://dlmf.nist.gov/10.29}.
 \bibitem{Bis06} M.~Biskup, \emph{Reflection positivity and phase transitions in lattice spin models},
-arXiv:math-ph/0610025 (2006), Thm.~5.2.
+\href{https://arxiv.org/pdf/math-ph/0610025v2}{arXiv:math-ph/0610025v2} (2009), Thm.~5.8, p.~44, (5.34).
 
 \bibitem{FILS78} J.~Fr\"ohlich, R.~Israel, E.~H.~Lieb and B.~Simon, \emph{Phase transitions and reflection
 positivity. I. General theory and long range lattice models}, Commun.\ Math.\ Phys.\ 62 (1978) 1--34 (cited for the

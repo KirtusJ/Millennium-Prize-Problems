@@ -2,7 +2,7 @@
 
 ### Independent calibration
 
-Fix $\ell$ by $g_{\mathrm{SF}}^2(\ell)=2.38$ in pure SU(2). Use the isotropic Wilson regulator, $\beta=4/g_0^2$, at each cutoff. Francesconi, Panero, Preti and Smecca measured the Schrödinger-functional coupling on an $N^3\times N$ interval with periodic space, Dirichlet spatial links in time and $c_t=1$. At $\eta=\pi/4$, $g_{\rm SF}^2=-24N^2\sin[\pi/(2N^2)]/\langle\partial_\eta S\rangle$. I used their direct/reverse averages at $\ell$ in Tables 2–3, taking $\beta$ linear in $1/u$ between the two neighboring measurements. No spectral observable enters the tuning. Their Table 4 reproduces earlier work. [Francesconi et al., Eqs. 10–14 and Tables 2–4](https://arxiv.org/pdf/2003.13734#page=12) · [Tabulated data and interpolation](calibration.py)
+Fix $\ell$ by $g_{\mathrm{SF}}^2(\ell)=2.38$ in pure SU(2). Use the isotropic Wilson regulator, $\beta=4/g_0^2$, at each cutoff. Francesconi, Panero and Preti measured the Schrödinger-functional coupling on an $N^3\times N$ interval with periodic space, Dirichlet spatial links in time and $c_t=1$. At $\eta=\pi/4$, $g_{\rm SF}^2=-24N^2\sin[\pi/(2N^2)]/\langle\partial_\eta S\rangle$. I used their direct/reverse averages at $\ell$ in Tables 2–3, taking $\beta$ linear in $1/u$ between the two neighboring measurements. No spectral observable enters the tuning. Their Table 4 reproduces earlier work. [Francesconi et al., Eqs. 10–14 and Tables 2–4](https://arxiv.org/pdf/2003.13734#page=12) · [Tabulated data and interpolation](calibration.py)
 
 | $N$ | Bare $\beta$ used | Linear in $u$ | Leave the closest anchor out, linear in $1/u$ |
 | ---: | ---: | ---: | ---: |
