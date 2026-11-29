@@ -1023,3 +1023,9 @@ This supports, at one scale and in the abelian case, the lower bound and exponen
 - **B1: PASS.** Over a `33³` grid of block momenta, the smallest eigenvalue of the constrained symbol is `0.224658`. A refined search near the minimiser, at `θ ≈ (π, π, 0)`, gives **`0.224528`**, the value found on every finite torus.
 
 So the constrained form has a **uniform lower bound `m = 0.2245` on the infinite lattice** (abelian, first step, identity background). Its symbol is a trigonometric polynomial, so `m > 0` gives exponential decay of the constrained propagator by the standard analytic-continuation (Combes–Thomas) argument. At the identity background every RG step has this same block structure in rescaled units, and SU(2) is three abelian copies. So the Gaussian input of G.24/G.25 for `E` is established here numerically, without ref. [5], up to two points: making the grid minimum rigorous (interval arithmetic, not done), and Balaban's exact averaging operator (here the straight-path abelian version).
+
+**Certification attempt (`constrbloch_rig.py`). R0 PASS, R1 FAIL (kept).**
+- *Method.* Penalised symbol `M + 20 P*P`, exact `3³` Fourier reconstruction (error `4·10⁻¹⁴`), Weyl–Lipschitz bound over a `64³` grid.
+- *What it found.* The grid minimum of the penalised symbol is `0.1633`, a valid lower bound only at grid points, but the Lipschitz slack is `Lip · h√3/2 = 26.3 × 0.085 = 2.24`. The certified bound is `−2.07`, so **no certificate**.
+- *What would work.* A uniform grid would need `h < 0.007`, about `900³` points. An adaptive refinement concentrated near the minimiser `θ ≈ (π, π, 0)`, or a second-order bound, would be required.
+- *Status.* The infinite-lattice lower bound stays **numerical** (B1), not certified.
