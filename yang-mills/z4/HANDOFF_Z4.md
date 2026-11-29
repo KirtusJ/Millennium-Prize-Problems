@@ -2,7 +2,40 @@
 
 Written for the next session of this director. Read this, then `infrared/README.md` (change record) and `solution-attempt/ATTEMPT.md`.
 
-## RESTART HERE (29 November 2026, Z4)
+## RESTART HERE (29 November 2026, evening; Z4 disposition to G4)
+
+**State.** No mass gap is claimed. The principal redirected the work to the continuum and, later, to "science over routes".
+
+**Results this period.** See `femto/NOTE.md` §§15–21 and `femto/DISPOSITION.md`.
+- *Paper changes:*
+  - F.12: closed-link chessboard (B4); threshold `K > 3/2` from G4's two-coupling bound.
+- *New, by status:*
+  - G.20: rotor chart effect, restricted to the reflected interval after G4's seam correction.
+  - G.21: slice-law uniform integrability is independent of the gap.
+  - G.22: continuum limit of Villain U(1) in 2+1 in a box (free Maxwell plus fluxes; proved).
+  - G.23: dyadic identity (Lean); ultraviolet stability implies spectral limit points in a box.
+  - G.24 (P·c): SU(2) 2+1 box spectra are tight, given Balaban (1985) and his refs. [5] and [7]; the counterterm must be taken as a localised sum.
+  - G.25: deck-group identity.
+  - G.26: structural form (S1, S2); the 4D case is blocked on Balaban's 4D papers (paywalled).
+  - G4's analytic certificates `2/105` (3D) and `16/5187` (4D) supersede Z4's numerical `0.2245`.
+- *External audits:*
+  - 4Y-M: the ascent (B*) ⇒ gap is checked as written, including Lemmas 7.31(ii), 7.44(ii) and Prop. 7.45(ii). Their "(Z)" is not ours. Their (B*) is a window bound; this side's Γ < 2 cannot feed it (negative result recorded).
+  - OpenAI: the formal statement covers symmetric tori only.
+  - Göpfert–Mack: read in full for structure and intent (`ROUTE_A.md`).
+- *Numerics:* `seamratio` Monte Carlo in 2+1 (NOTE §17). Binned errors are underestimated by about a factor of 2. `Γ ≈ 1.6 ± 0.2` at `t = L` and `≈ 1` at `t = 2L`.
+
+**Direction.**
+- `SCIENCE_LESSONS.md`. *Test 1 (abelian filter, from Tomboulis / Ito–Seiler):* every mechanism must fail for U(1) in 4D and O(2) in 2D. *Test 2:* test every method first on the 2D O(3) model.
+- `ROUTE_A.md`: centre-stabilised SU(2) on `ℝ³ × S¹`, the Polyakov mechanism, monotonicity as in Göpfert–Mack's Guth step. It is one candidate, not a commitment.
+
+**In progress.** `testbed/rotorchain_v2.py`: O(2) vs O(3) rotor chains, with charge sectors and a `T₀` scan of `γ = D/L`. Question: does the window criterion separate massive (exponential in `T₀`) from massless (power law)? The pilot v1 had a mis-specified control (kept) and an odd-`L` O(2) artefact.
+
+**Next.**
+1. Read `rotorchain_v2_result.txt`.
+2. Literature check on the rigorous status of the O(3)₂ gap, and on twisted O(3) with fractional instantons.
+3. Pick one line and stop the rest.
+
+## Earlier restart (29 November 2026, Z4)
 
 - Done this period: B4's closed-link chessboard encoding (#57) checked and put into the F.12 proof (`bd91f1fc`); G.20 (NOTE §15, `dd2fdd85`): the closing gap of the rotor model in #59/#63 is a chart effect. The Born–Oppenheimer log N is independent of `a` and cancels in the flat chart. The challenge is posted on #63.
 - Inputs since the pause are listed in DISPOSITION §2b (not verified).
