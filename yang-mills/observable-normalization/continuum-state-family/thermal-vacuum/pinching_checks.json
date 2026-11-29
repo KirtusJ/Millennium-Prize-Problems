@@ -1,0 +1,1467 @@
+{
+  "method": "Fresh deterministic SymPy 1.14.0 exact rational/Gaussian-rational finite matrices",
+  "scope": "Arithmetic controls only; infinite-dimensional theorem supplied separately by analytical proof",
+  "source_pdf_sha256": "c0923925e8cf776a8676fe0293915375335f9adab1a10ae54ca4da8f5e2db410",
+  "source_pdf_pages_zero_based": [
+    28,
+    29,
+    30
+  ],
+  "matrix_cases": [
+    {
+      "name": "sharp_complex_orientation",
+      "eigenvalues": [
+        "1",
+        "1/2"
+      ],
+      "w": "0",
+      "M": "2",
+      "z": "5/4",
+      "epsilon": "1/4",
+      "inputs": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "I"
+          ]
+        ]
+      ],
+      "mu": [
+        "1/5",
+        "I/5"
+      ],
+      "nu": [
+        "0",
+        "0"
+      ],
+      "C": [
+        [
+          "4/25",
+          "4*I/25"
+        ],
+        [
+          "-4*I/25",
+          "4/25"
+        ]
+      ],
+      "D": [
+        [
+          "4/25",
+          "4*I/25"
+        ],
+        [
+          "-4*I/25",
+          "4/25"
+        ]
+      ],
+      "delta": [
+        "1/5",
+        "I/5"
+      ],
+      "checks": {
+        "D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "4/25"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "4/25"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "C_minus_D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "epsilon_D_minus_dd_star": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        }
+      },
+      "deliberate_wrong_orientation": {
+        "quadratic_value": "-4/25",
+        "expected_outcome": "negative; wrong vector rejected"
+      }
+    },
+    {
+      "name": "degenerate_excited_and_zero_width_one",
+      "eigenvalues": [
+        "1",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "w": "1",
+      "M": "4",
+      "z": "9/8",
+      "epsilon": "1/8",
+      "inputs": [
+        [
+          [
+            "-1/2",
+            "-I/2",
+            "1/4 - 4*I/5",
+            "2/5 - I"
+          ],
+          [
+            "1/3 + I/4",
+            "3/4 - I/5",
+            "1 - I/2",
+            "7/6 - 5*I/7"
+          ],
+          [
+            "3/4 + 2*I/5",
+            "6/5",
+            "3/2 - 2*I/7",
+            "12/7 - I/2"
+          ],
+          [
+            "1 + I/2",
+            "3/2 + I/7",
+            "13/7 - I/8",
+            "17/8 - I/3"
+          ]
+        ],
+        [
+          [
+            "I",
+            "-1/2",
+            "1/3",
+            "-1/4"
+          ],
+          [
+            "-1/2",
+            "I",
+            "-1/4",
+            "1/5"
+          ],
+          [
+            "1/3",
+            "-1/4",
+            "I",
+            "-1/6"
+          ],
+          [
+            "-1/4",
+            "1/5",
+            "-1/6",
+            "I"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2 + I",
+            "0"
+          ],
+          [
+            "0",
+            "1 - 2*I",
+            "0",
+            "0"
+          ],
+          [
+            "3 + I",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "mu": [
+        "-7/36 - 17*I/315",
+        "10*I/9",
+        "0"
+      ],
+      "nu": [
+        "-1/2",
+        "I",
+        "0"
+      ],
+      "C": [
+        [
+          "189143/39200",
+          "-856/2835 + 7717*I/22680",
+          "167/45 - 8*I/15"
+        ],
+        [
+          "-856/2835 - 7717*I/22680",
+          "4847/8100",
+          "-5/6 - I/6"
+        ],
+        [
+          "167/45 + 8*I/15",
+          "-5/6 + I/6",
+          "100/9"
+        ]
+      ],
+      "D": [
+        [
+          "454469/317520",
+          "-193/1134 + 79*I/324",
+          "3/5 - 4*I/45"
+        ],
+        [
+          "-193/1134 - 79*I/324",
+          "41/324",
+          "-1/6 + I/18"
+        ],
+        [
+          "3/5 + 4*I/45",
+          "-1/6 - I/18",
+          "20/9"
+        ]
+      ],
+      "delta": [
+        "11/36 - 17*I/315",
+        "I/9",
+        "0"
+      ],
+      "checks": {
+        "D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "454469/317520"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "41/324"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "20/9"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "50461/544320"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "2009509/714420"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "365/1458"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "7302577/51438240"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "C_minus_D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "10775893/3175200"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "637/1350"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "80/9"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "3374992283/2143260000"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "7247893/357210"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "4496/1215"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "576757513/68890500"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "epsilon_D_minus_dd_star": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "116617/1411200"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "1/288"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "5/18"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "16853/406425600"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "87413/5080320"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "5/10368"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "1241/325140480"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        }
+      }
+    },
+    {
+      "name": "degenerate_excited_and_zero_width_zero",
+      "eigenvalues": [
+        "1",
+        "2/3",
+        "2/3",
+        "1/4",
+        "0"
+      ],
+      "w": "0",
+      "M": "2",
+      "z": "281/144",
+      "epsilon": "137/144",
+      "inputs": [
+        [
+          [
+            "-1/2",
+            "-I/2",
+            "1/4 - 4*I/5",
+            "2/5 - I",
+            "1/2 - 8*I/7"
+          ],
+          [
+            "1/3 + I/4",
+            "3/4 - I/5",
+            "1 - I/2",
+            "7/6 - 5*I/7",
+            "9/7 - 7*I/8"
+          ],
+          [
+            "3/4 + 2*I/5",
+            "6/5",
+            "3/2 - 2*I/7",
+            "12/7 - I/2",
+            "15/8 - 2*I/3"
+          ],
+          [
+            "1 + I/2",
+            "3/2 + I/7",
+            "13/7 - I/8",
+            "17/8 - I/3",
+            "7/3 - I/2"
+          ],
+          [
+            "7/6 + 4*I/7",
+            "12/7 + I/4",
+            "17/8",
+            "22/9 - I/5",
+            "27/10 - 4*I/11"
+          ]
+        ],
+        [
+          [
+            "I",
+            "-1/2",
+            "1/3",
+            "-1/4",
+            "1/5"
+          ],
+          [
+            "-1/2",
+            "I",
+            "-1/4",
+            "1/5",
+            "-1/6"
+          ],
+          [
+            "1/3",
+            "-1/4",
+            "I",
+            "-1/6",
+            "1/7"
+          ],
+          [
+            "-1/4",
+            "1/5",
+            "-1/6",
+            "I",
+            "-1/8"
+          ],
+          [
+            "1/5",
+            "-1/6",
+            "1/7",
+            "-1/8",
+            "I"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2 + I",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1 - 2*I",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "3 + I",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "mu": [
+        "729/2248 - 1193*I/9835",
+        "I",
+        "0"
+      ],
+      "nu": [
+        "-1/2",
+        "I",
+        "0"
+      ],
+      "C": [
+        [
+          "24476394503/3482180100",
+          "-10019/118020 - 361*I/11240",
+          "26568/9835 - 3656*I/9835"
+        ],
+        [
+          "-10019/118020 + 361*I/11240",
+          "25073711/66091200",
+          "192/1405 + 224*I/1405"
+        ],
+        [
+          "26568/9835 + 3656*I/9835",
+          "192/1405 - 224*I/1405",
+          "2080/281"
+        ]
+      ],
+      "D": [
+        [
+          "79447071/55272700",
+          "-176/1405 - 8*I/281",
+          "864/1405 - 128*I/1405"
+        ],
+        [
+          "-176/1405 + 8*I/281",
+          "8/281",
+          "-48/281 + 16*I/281"
+        ],
+        [
+          "864/1405 + 128*I/1405",
+          "-48/281 - 16*I/281",
+          "640/281"
+        ]
+      ],
+      "delta": [
+        "1853/2248 - 1193*I/9835",
+        "0",
+        "0"
+      ],
+      "checks": {
+        "D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "79447071/55272700"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "8/281"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "640/281"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "3792686/155316287"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "448437856/155316287"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "2560/78961"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "5834649472/218219383235"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "C_minus_D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "6929263/1239210"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "23192111/66091200"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "1440/281"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "160569640179323/81900875952000"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "93720688/3869089"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "65512077/38690890"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "127152536991587/15982045932300"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "epsilon_D_minus_dd_star": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "1112527/1652280"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "137/5058"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "5480/2529"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "413772469/125358483600"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "1738113109/1566981045"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "187690/6395841"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "42071257801/15851580251220"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        }
+      }
+    },
+    {
+      "name": "fractional_width_and_zero",
+      "eigenvalues": [
+        "1",
+        "1/4",
+        "1/4",
+        "0"
+      ],
+      "w": "1/2",
+      "M": "3",
+      "z": "33/32",
+      "epsilon": "1/32",
+      "inputs": [
+        [
+          [
+            "-1/2",
+            "-I/2",
+            "1/4 - 4*I/5",
+            "2/5 - I"
+          ],
+          [
+            "1/3 + I/4",
+            "3/4 - I/5",
+            "1 - I/2",
+            "7/6 - 5*I/7"
+          ],
+          [
+            "3/4 + 2*I/5",
+            "6/5",
+            "3/2 - 2*I/7",
+            "12/7 - I/2"
+          ],
+          [
+            "1 + I/2",
+            "3/2 + I/7",
+            "13/7 - I/8",
+            "17/8 - I/3"
+          ]
+        ],
+        [
+          [
+            "I",
+            "-1/2",
+            "1/3",
+            "-1/4"
+          ],
+          [
+            "-1/2",
+            "I",
+            "-1/4",
+            "1/5"
+          ],
+          [
+            "1/3",
+            "-1/4",
+            "I",
+            "-1/6"
+          ],
+          [
+            "-1/4",
+            "1/5",
+            "-1/6",
+            "I"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2 + I",
+            "0"
+          ],
+          [
+            "0",
+            "1 - 2*I",
+            "0",
+            "0"
+          ],
+          [
+            "3 + I",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "mu": [
+        "-5/12 - 17*I/1155",
+        "34*I/33",
+        "0"
+      ],
+      "nu": [
+        "-1/2",
+        "I",
+        "0"
+      ],
+      "C": [
+        [
+          "52979867/18295200",
+          "-7804/38115 + 5111*I/27720",
+          "587/165 - 28*I/55"
+        ],
+        [
+          "-7804/38115 - 5111*I/27720",
+          "51589/108900",
+          "-17/22 - 5*I/22"
+        ],
+        [
+          "587/165 + 28*I/55",
+          "-17/22 + 5*I/22",
+          "340/33"
+        ]
+      ],
+      "D": [
+        [
+          "8739529/21344400",
+          "-3629/76230 + 29*I/396",
+          "9/55 - 4*I/165"
+        ],
+        [
+          "-3629/76230 - 29*I/396",
+          "161/4356",
+          "-1/22 + I/66"
+        ],
+        [
+          "9/55 + 4*I/165",
+          "-1/22 - I/66",
+          "20/33"
+        ]
+      ],
+      "delta": [
+        "1/12 - 17*I/1155",
+        "I/33",
+        "0"
+      ],
+      "checks": {
+        "D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "8739529/21344400"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "161/4356"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "20/33"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "2349229/313051200"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "7775797/35218260"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "1445/71874"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "29176801/9297620640"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "C_minus_D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "5789489/2328480"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "1081/2475"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "320/33"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "12089865763/11525976000"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "5934178/480249"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "59584/16335"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "5439724663/1188616275"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "epsilon_D_minus_dd_star": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "116617/20697600"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "1/4224"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "5/264"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "16853/87426662400"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "87413/1092833280"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "5/2230272"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "1241/1025806172160"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        }
+      }
+    },
+    {
+      "name": "rank_one_zero_thermal_excess",
+      "eigenvalues": [
+        "1",
+        "0",
+        "0"
+      ],
+      "w": "0",
+      "M": "2",
+      "z": "1",
+      "epsilon": "0",
+      "inputs": [
+        [
+          [
+            "-1/2",
+            "-I/2",
+            "1/4 - 4*I/5"
+          ],
+          [
+            "1/3 + I/4",
+            "3/4 - I/5",
+            "1 - I/2"
+          ],
+          [
+            "3/4 + 2*I/5",
+            "6/5",
+            "3/2 - 2*I/7"
+          ]
+        ],
+        [
+          [
+            "I",
+            "-1/2",
+            "1/3"
+          ],
+          [
+            "-1/2",
+            "I",
+            "-1/4"
+          ],
+          [
+            "1/3",
+            "-1/4",
+            "I"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2 + I"
+          ],
+          [
+            "3 + I",
+            "1 - 2*I",
+            "0"
+          ]
+        ]
+      ],
+      "mu": [
+        "-1/2",
+        "I",
+        "0"
+      ],
+      "nu": [
+        "-1/2",
+        "I",
+        "0"
+      ],
+      "C": [
+        [
+          "1613/1800",
+          "1/12 - I/120",
+          "53/20 - 9*I/20"
+        ],
+        [
+          "1/12 + I/120",
+          "13/36",
+          "1 + I/3"
+        ],
+        [
+          "53/20 + 9*I/20",
+          "1 - I/3",
+          "10"
+        ]
+      ],
+      "D": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "delta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "checks": {
+        "D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "C_minus_D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "1613/1800"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "13/36"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "10"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "41029/129600"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "125/72"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "5/2"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "epsilon_D_minus_dd_star": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                1
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                2
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                1
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                2
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                1,
+                2
+              ],
+              "determinant": "0"
+            },
+            {
+              "indices": [
+                0,
+                1,
+                2
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        }
+      }
+    },
+    {
+      "name": "time_difference_nonzero_covariance",
+      "eigenvalues": [
+        "1",
+        "1/2"
+      ],
+      "w": "1",
+      "M": "4",
+      "z": "17/16",
+      "epsilon": "1/16",
+      "inputs": [
+        [
+          [
+            "0",
+            "-1/2"
+          ],
+          [
+            "1/2",
+            "0"
+          ]
+        ]
+      ],
+      "mu": [
+        "0"
+      ],
+      "nu": [
+        "0"
+      ],
+      "C": [
+        [
+          "5/17"
+        ]
+      ],
+      "D": [
+        [
+          "0"
+        ]
+      ],
+      "delta": [
+        "0"
+      ],
+      "checks": {
+        "D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "C_minus_D": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "5/17"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        },
+        "epsilon_D_minus_dd_star": {
+          "principal_minors": [
+            {
+              "indices": [
+                0
+              ],
+              "determinant": "0"
+            }
+          ],
+          "all_nonnegative_exactly": true
+        }
+      }
+    }
+  ],
+  "translation_controls": [
+    {
+      "W": "1",
+      "w0": "0",
+      "t": "0",
+      "pinching_identity": true
+    },
+    {
+      "W": "1",
+      "w0": "0",
+      "t": "1/2",
+      "pinching_identity": true
+    },
+    {
+      "W": "1",
+      "w0": "0",
+      "t": "1",
+      "pinching_identity": true
+    },
+    {
+      "W": "0",
+      "w0": "0",
+      "t": "0",
+      "pinching_identity": true
+    }
+  ],
+  "all_declared_checks_passed": true,
+  "wrong_orientation_deliberately_rejected": true,
+  "scientific_simulation_run": false
+}

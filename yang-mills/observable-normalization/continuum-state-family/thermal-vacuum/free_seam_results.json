@@ -1,0 +1,268 @@
+{
+  "model": "Canonical nonzero-mode free Maxwell oscillator trace, d=2; spatial harmonic/flux/holonomy sectors excluded.",
+  "source_prior_control": "anaxia-research/4Y-M@5e50d670bbd52b17a8496489ed9d4cf594a6293e/YangMills/FreePressure.lean",
+  "python": "3.12.14",
+  "script_sha256": "d5c1711d2dfa891cd84db5ccf3a2a55fd30dcf5c33ea9d924af471a32c33f443",
+  "six_mode_psi_lower_float64": 24.468153541055585,
+  "six_mode_p_upper_float64": 2.363828338017134e-11,
+  "uniform_lattice_energy_ratio_lower": 0.4840512950857103,
+  "continuum_aspect_table": [
+    {
+      "R": 1,
+      "mu": 0,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 16,
+      "psi_float64": 0.0522416908697435,
+      "analytic_tail_bound_float64": 1.1360786796818485e-42,
+      "log10_p_float64": -0.3125222771050804,
+      "p_float64": 0.48694254684134797
+    },
+    {
+      "R": 2,
+      "mu": 0,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 16,
+      "psi_float64": 1.9432631988738036,
+      "analytic_tail_bound_float64": 1.8640429255878752e-19,
+      "log10_p_float64": -0.9020842921306624,
+      "p_float64": 0.12528979766189094
+    },
+    {
+      "R": 4,
+      "mu": 0,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 28,
+      "psi_float64": 23.61381782902841,
+      "analytic_tail_bound_float64": 1.7094407058684076e-15,
+      "log10_p_float64": -10.255350779839787,
+      "p_float64": 5.554554344443527e-11
+    },
+    {
+      "R": 8,
+      "mu": 0,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 56,
+      "psi_float64": 206.46022979945462,
+      "analytic_tail_bound_float64": 2.1325418638695657e-14,
+      "log10_p_float64": -89.66453853438045,
+      "p_float64": 2.16501777159459e-90
+    },
+    {
+      "R": 12,
+      "mu": 0,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 84,
+      "psi_float64": 705.7092559057063,
+      "analytic_tail_bound_float64": 8.262870655059932e-14,
+      "log10_p_float64": -306.48563566789807,
+      "p_float64": 3.2686192350776105e-307
+    },
+    {
+      "R": 24,
+      "mu": 0,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 168,
+      "psi_float64": 5678.603579693625,
+      "analytic_tail_bound_float64": 7.549847356075091e-13,
+      "log10_p_float64": -2466.1861995769937,
+      "p_float64": null
+    }
+  ],
+  "lattice_cutoff_table": [
+    {
+      "R": 24,
+      "Nt": 1,
+      "Ns": 24,
+      "retained_spatial_modes": 13823,
+      "psi_float64": 8240.622197530876,
+      "log10_p_float64": -3578.8567478371083,
+      "X_T_float64": 4506.055116454622,
+      "X_2T_same_spatial_box_float64": 771.4880353783674,
+      "trace_identity_absolute_error_float64": 0.0
+    },
+    {
+      "R": 24,
+      "Nt": 2,
+      "Ns": 48,
+      "retained_spatial_modes": 110591,
+      "psi_float64": 11873.803389599227,
+      "log10_p_float64": -5156.727291307071,
+      "X_T_float64": 6196.1593760117175,
+      "X_2T_same_spatial_box_float64": 518.5153624242088,
+      "trace_identity_absolute_error_float64": 0.0
+    },
+    {
+      "R": 24,
+      "Nt": 4,
+      "Ns": 96,
+      "retained_spatial_modes": 884735,
+      "psi_float64": 7944.439593054779,
+      "log10_p_float64": -3450.2262770774055,
+      "X_T_float64": 4172.3909957982405,
+      "X_2T_same_spatial_box_float64": 400.34239854170283,
+      "trace_identity_absolute_error_float64": 9.094947017729282e-13
+    },
+    {
+      "R": 24,
+      "Nt": 8,
+      "Ns": 192,
+      "retained_spatial_modes": 7077887,
+      "psi_float64": 6072.976882435907,
+      "log10_p_float64": -2637.4603487679274,
+      "X_T_float64": 3227.0105089783647,
+      "X_2T_same_spatial_box_float64": 381.0441355208228,
+      "trace_identity_absolute_error_float64": 9.094947017729282e-13
+    },
+    {
+      "R": 24,
+      "Nt": 16,
+      "Ns": 384,
+      "retained_spatial_modes": 56623103,
+      "psi_float64": 5768.513120617013,
+      "log10_p_float64": -2505.2334170704758,
+      "X_T_float64": 3072.625209230655,
+      "X_2T_same_spatial_box_float64": 376.73729784429736,
+      "trace_identity_absolute_error_float64": 0.0
+    },
+    {
+      "R": 24,
+      "Nt": 32,
+      "Ns": 768,
+      "retained_spatial_modes": 452984831,
+      "psi_float64": 5700.655747578352,
+      "log10_p_float64": -2475.7633344033347,
+      "X_T_float64": 3038.1707088210833,
+      "X_2T_same_spatial_box_float64": 375.6856700638143,
+      "trace_identity_absolute_error_float64": 0.0
+    }
+  ],
+  "gapped_comparison": [
+    {
+      "R": 24,
+      "mu": 0,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 5678.603579693625,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -2466.1861995769937,
+      "p_float64": null
+    },
+    {
+      "R": 24,
+      "mu": 1,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 4569.937579541726,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -1984.6986734372745,
+      "p_float64": null
+    },
+    {
+      "R": 24,
+      "mu": 4,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 779.8932251553696,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -338.70332415870735,
+      "p_float64": null
+    },
+    {
+      "R": 24,
+      "mu": 8,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 33.22250055728931,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -14.428348667058456,
+      "p_float64": 3.72950619548146e-15
+    },
+    {
+      "R": 24,
+      "mu": 12,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 1.0417810359844157,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -0.5836816089344441,
+      "p_float64": 0.26080648803944156
+    },
+    {
+      "R": 24,
+      "mu": 13,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 0.42737031469082803,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -0.4036729648446193,
+      "p_float64": 0.39475445065388187
+    },
+    {
+      "R": 24,
+      "mu": 14,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 0.17403262788419493,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -0.3404628338077602,
+      "p_float64": 0.45660132370457995
+    },
+    {
+      "R": 24,
+      "mu": 16,
+      "polarizations_or_species": 2,
+      "zero_mode_included": false,
+      "cube_M": 160,
+      "psi_float64": 0.028328776084084517,
+      "analytic_tail_bound_float64": 5.5751740587420844e-12,
+      "log10_p_float64": -0.3072250760002364,
+      "p_float64": 0.4929182795742377
+    }
+  ],
+  "gapped_crossings": [
+    {
+      "target_p": 0.4,
+      "psi_cap": 0.4054651081081642,
+      "mu_crossing_float64": 13.058781708009064,
+      "meaning": "Two massive oscillator species, nonzero spatial modes only; not a Proca or interacting gauge calculation."
+    },
+    {
+      "target_p": 0.36466165413533835,
+      "psi_cap": 0.5551877364196907,
+      "mu_crossing_float64": 12.707255894300488,
+      "meaning": "Two massive oscillator species, nonzero spatial modes only; not a Proca or interacting gauge calculation."
+    }
+  ],
+  "continuum_R24_enclosure": {
+    "R": 24,
+    "cube_M": 160,
+    "polarizations": 2,
+    "precision": 50,
+    "pi_lower": "3.1415926535897932384626433832795028841971693993751",
+    "pi_upper": "3.1415926535897932384626433832795028841971693993752",
+    "finite_sum_lower": "5678.6035796936227578146981647951327047611945013425",
+    "finite_sum_upper": "5678.6035796936227578146981647951327047611945206090",
+    "infinite_tail_upper": "5.5751740587420575170589662788839192589590173905823E-12",
+    "psi_lower": "5678.6035796936227578146981647951327047611945013425",
+    "psi_upper": "5678.6035796936283329887569068526497637274734045283",
+    "interval_width": "5.5751740587420575170589662789031858E-12",
+    "p_lower": "6.5132901157895008413000321800834689666360435613489E-2467",
+    "p_upper": "6.513290115825813567390744082138113022395018527585E-2467",
+    "method": "Directed Decimal arithmetic; adjacent bounds for correctly rounded exp/ln/sqrt; rational alternating-series Machin pi; max-norm-shell tail."
+  },
+  "elapsed_seconds": 6.835124969482422,
+  "directed_integer_power_revision_seconds": 2.943716526031494
+}

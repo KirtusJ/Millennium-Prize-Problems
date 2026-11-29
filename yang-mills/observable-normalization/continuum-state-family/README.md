@@ -212,3 +212,11 @@ External source: `yang-mills-group/YM@319ecd5274241200b27bb5b143a59133fd670ea6`.
 
 [g4-all]: https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a44024d8044d1af56eadbf244456971d89a43cd2/yang-mills/g4/program-review/all-phase-spectrum.md
 [g4-thermal]: https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a44024d8044d1af56eadbf244456971d89a43cd2/yang-mills/g4/program-review/thermal-transitions.md
+
+## Thermal/vacuum comparison followup
+
+The [matched thermal/vacuum Gram note](thermal-vacuum/README.md) now carries the finite smooth family through the scalar comparison already present in the November 20 preprint. An energy-block refinement gives an observable-specific sufficient condition for vacuum agreement, and a separated Euclidean covariance supplies an operational upper bound. The all-word source matching includes a whole-pair translation before the second reflection, preserving noncoincident higher tests.
+
+A [fixed-smearing massless scalar control](thermal-vacuum/FREE_SCALAR.md) has fourth-power thermal/vacuum agreement and eighth-power pinched and midpoint covariance decay even though its global normalized trace remains above one. This is a free-field calculation; the required interacting Wilson estimate remains open. A separate [replica-seam calibration](thermal-vacuum/FREE_SEAM.md) and [pressure-route version audit](thermal-vacuum/VERSION_AUDIT.md) retain the actual model, source version and strong-coupling boundaries.
+
+The followup credits the preprint's existing separated-cluster bridge and local/global distinction, G4's matching, and the source repository's existing free-pressure obstruction. It does not upgrade this state construction to a mass-gap proof.

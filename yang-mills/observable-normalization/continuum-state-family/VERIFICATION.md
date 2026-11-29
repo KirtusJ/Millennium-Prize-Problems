@@ -52,3 +52,11 @@ No fresh Lean build, Comparator run, imported proof audit or independent reconst
 The hosted Qwen hierarchy was checked operationally, but it supplied no verified mathematical contribution to this note. Its advisory output is not part of the proof evidence.
 
 The external assessment's scope is kept separate from this review: it reports an October Wightman construction, without infrared uniqueness or a mass gap. This contribution identifies a domain and matched observables within that construction and derives their stated spectral properties. It is not a new existence theorem or a solution of the Yang–Mills mass-gap problem.
+
+## Thermal/vacuum followup verification
+
+The [followup note](thermal-vacuum/README.md) derives the whole-energy-block matrix comparison and its separated Euclidean upper bound, then matches the actual raw-label catalog. Its [additional source manifest](thermal-vacuum/sources.json) records 17 exact Git source blobs, the inspected v2 PDF and issue handoff, and the narrower scope of v3 landing-page inspection. These source identities supplement the earlier 49-file audit; overlapping files are not additional unique sources.
+
+Six exact complex-matrix controls and four translation controls passed, including a deliberately rejected conjugation error, kernel and degeneracy cases, and zero thermal excess. The scalar control was independently rederived, including its fixed-padded variance and midpoint coefficient; a finite Fock calculation separately checks coefficients. The seam calculation includes an outward-rounded continuum interval and analytic infinite tail. Two finite-box pressure certificates were recomputed in exact rational arithmetic within their declared coupling range.
+
+The analytical derivations and source review were performed by ChatGPT collaborators. No Qwen output is used as mathematical evidence. No fresh external Lean build, interacting Wilson simulation, weak-coupling refinement estimate, growing-separation covariance estimate, or mass-gap proof was produced.
