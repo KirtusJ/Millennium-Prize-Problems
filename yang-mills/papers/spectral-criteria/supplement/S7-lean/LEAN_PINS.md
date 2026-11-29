@@ -237,4 +237,12 @@ The algebra of Proposition F.10 (effective interactions of every range): the var
 | `ChainRange.trunc_le` | `204c2ffdc4929bd7901f5082ab1a82c02ae808c7d04050c9ca7ef955a775de0b` | exit 0 | exit 1 |
 | `ChainRange.contraction_step` | `2b276638321c8728a1ec7b1e0cf395caf45d30d41d3b0256b05229c5a09a1ce6` | exit 0 | exit 1 |
 
-Totals across S7 are fifteen proof files, 122 declarations and 63 statement pins.
+The algebra of Proposition F.11 (stability with a small constant): the two-sided form (`ratio_shift`), the criterion below 2 (`criterion`) and the one-sided form (`one_sided`). Lean 4.19.0, Mathlib v4.19.0; `lake env lean Stability.lean`, exit 0, no warning; axioms in `Stability.axioms.txt` (`propext`, `Classical.choice`, `Quot.sound`). Pins computed with `statement_digest.py`; a wrong pin gives exit 1 for each.
+
+| Theorem | SHA-256 of the statement (pinned) | With pin | Wrong pin |
+|---|---|---|---|
+| `Stability.ratio_shift` | `1bce5aff0f27f98d29925d3fbbace06a2d503a6b1752ca368ad439b02d5a1f28` | exit 0 | exit 1 |
+| `Stability.criterion` | `f63222d4ab5c17cdd64f98cc9525c3b8a74fa4b27b93c76dd2fc221ae706500b` | exit 0 | exit 1 |
+| `Stability.one_sided` | `e07385d95e5a4bcd2eb7b1552233f79a5760ae366ed30aeb855dd22af5521915` | exit 0 | exit 1 |
+
+Totals across S7 are sixteen proof files, 125 declarations and 66 statement pins.

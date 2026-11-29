@@ -1464,6 +1464,7 @@ Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of o
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:twod} & The hypothesis below in $1+1$ dimensions, from the character expansion and a cited bound for Bessel ratios. \\
 Proposition~\ref{p:freeratio} & The ratio for the free field in $3+1$ dimensions without its zero mode, bounded uniformly in the mesh. \\
+Proposition~\ref{p:stability} & Hypothesis~\ref{h:ratio} from a stability bound with a small constant per unit of time relative to a reference satisfying it; Proposition~\ref{p:villain} is an instance. No four-dimensional bound of this kind is available. \\
 Proposition~\ref{p:allrange} & Proposition~\ref{p:chain} without self-adjointness and for effective interactions of every range in time; conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:villain} & The hypothesis below for compact $\U(1)$ with the Villain action in $2+1$ dimensions, flux sectors and monopoles included. Selected scalar bounds are checked in Lean; Supplement~S16 gives the numerical enclosure. \\
 \addlinespace
@@ -1972,6 +1973,8 @@ corollaries, are not formalised.
 including the inverse-hyperbolic-sine and sine chord bounds, the one-coordinate photon dispersion
 bound, the logarithmic and square-shell estimates, and monotonicity of the monopole tail.
 The lattice duality, determinant identity and projection onto physical states remain manuscript arguments.
+\item \texttt{Stability.lean}: the algebra of Proposition~\ref{p:stability}, in its two-sided and one-sided
+forms; the trace interpretation and the stability bounds themselves are hypotheses.
 \item \texttt{ChainRange.lean}: the algebra of Proposition~\ref{p:allrange}: the variance of a bounded variable
 with mean one (finite form), the tail of the trace from the bounds on the eigenvalues, the bound on the ratio of
 the block chain, the truncation step, and the last step of the contraction argument. Jentzsch's theorem, Weyl's
@@ -3102,6 +3105,43 @@ uniform in the mesh, one compact spin space with a bounded effective interaction
 large, and a small $\omega$. None of these is derived here. The algebraic steps are machine-checked
 (Appendix~\ref{s:lean}).
 
+Propositions~\ref{p:chain} and~\ref{p:allrange} ask a renormalisation group for a structure. Constructive
+results are usually stated as bounds on a partition function relative to a reference theory. Such a bound
+suffices if its constant is small per unit of time.
+
+\begin{proposition}[Stability with a small constant]\label{p:stability}
+Let $Z(n)$ and $Z_0(n)$ be the partition functions, with $n$ coarse time steps, of the box and of a reference
+theory in the same spatial box, and let $R$, $R_0$ be the corresponding ratios of
+Proposition~\ref{p:ratio} at an even $n_0$. If for some real $c$ and some $\delta\ge0$
+\[
+\bigl|\log Z(n)-\log Z_0(n)-cn\bigr|\le\delta n\qquad(n=n_0,\,2n_0),
+\]
+then $\log(1+R)\le\log(1+R_0)+4\delta n_0$. If instead $Z=Z_0(1+E)$ with $E\ge0$, and
+$\log(1+E)\le\varepsilon$ at $n_0$, then $\log(1+R)\le\log(1+R_0)+2\varepsilon$. Consequently, if along the
+refinement $R_0\le r_0$ and $(1+r_0)e^{4\delta n_0}<2$ with $r_0$, $\delta$, $n_0$ independent of the regulator,
+Hypothesis~\ref{h:ratio} holds and the box has a gap uniform in the regulator.
+\end{proposition}
+\begin{proof}
+$2\log Z(n_0)-\log Z(2n_0)$ equals the same expression for $Z_0$, plus twice the remainder at $n_0$, minus the
+remainder at $2n_0$, where the remainder is $\log Z(n)-\log Z_0(n)-cn$; the terms $cn$ cancel exactly. The
+one-sided form uses only the upper bound at $n_0$ and $E\ge0$ at $2n_0$. Then Proposition~\ref{p:ratio}.
+\end{proof}
+
+Proposition~\ref{p:villain} is an instance of the one-sided form: there $Z_0$ is the photon and flux factor,
+$1\le Z/Z_0\le1+E$, and $2\log(1+E)$ is at most the monopole term. The proposition asks for no structure
+(no chain, compact spin space, self-adjointness or locality), only for a remainder that is small per unit of
+time relative to a reference that satisfies Hypothesis~\ref{h:ratio}. For quantum electrodynamics in three
+dimensions such a stability bound has been proved on a torus of unit volume, uniformly in the lattice spacing,
+with constants that are not stated in the overview we read~\cite{Di22}; there the small-field remainders are
+bounded, in a norm on the coefficients of their expansion in the fermion fields and for small gauge fields, by a
+power of the running coupling times an exponentially decaying factor, which is the form needed here but not yet a
+bound on the partition function per unit of time. The gauge there is a hierarchical axial gauge. Using it here would require the bound on two tori with time periods $t$
+and $2t$, the same spatial box and the same bare action, a remainder small per unit of time, an interpretation of
+the gauge-fixed partition function as a trace, and a reference with the photon's constant modes treated. For
+$\SU(2)$ the free theory is not a suitable reference: in a small box the flat connections have dynamics of their
+own~\cite{Lu83}, and the reference must include an effective Hamiltonian for them. None of this is supplied
+here.
+
 \emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
 Corollary~\ref{c:cut} holds in $30{,}120$ finite instances, including the outcome of a search for a
 violation, with the largest excess $3\cdot10^{-16}$. Proposition~\ref{p:ratio} holds on $4{,}000$ random
@@ -3137,6 +3177,8 @@ outputs are kept.
 Pr\'ekopa--Leindler theorems, including inequalities for log concave functions, and with an application to
 the diffusion equation}, J. Funct. Anal. \textbf{22} (1976), 366--389. Cited for the weighted inequality on
 $\R^n$, for Pr\'ekopa's theorem and for the log-concavity of ground states; not reread for this paper.
+\bibitem{Di22} J.~Dimock, \emph{Stability for QED in d=3: an overview}, arXiv:2204.07201 (2022); full proofs in
+arXiv:2009.01156 and the papers cited there (the overview was read, the proofs were not).
 \bibitem{DLMF} \emph{NIST Digital Library of Mathematical Functions}, \S10.29, \url{https://dlmf.nist.gov/10.29}.
 \bibitem{GM82} M.~G\"opfert and G.~Mack, \emph{Proof of confinement of static quarks in $3$-dimensional $\U(1)$ lattice
 gauge theory for all values of the coupling constant}, Commun.\ Math.\ Phys.\ 82 (1982) 545--606 (cited for its
@@ -3157,6 +3199,9 @@ J. Funct. Anal. \textbf{256} (2009), 2211--2221. Read: the statement and its set
 \bibitem{Lu77} M.~L\"uscher, \emph{Construction of a selfadjoint, strictly positive transfer matrix for
 Euclidean lattice gauge theories}, Comm. Math. Phys. \textbf{54} (1977), 283--292. Referred to for positivity
 of the temporal-gauge transfer operator; not reread by the author.
+\bibitem{Lu83} M.~L\"uscher, \emph{Some analytic results concerning the mass spectrum of Yang--Mills gauge
+theories on a torus}, Nucl.\ Phys.\ B 219 (1983) 233--261 (cited for the dynamics of the flat connections in a
+small box; not reread).
 \bibitem{Mih26} A.~Mihajlovic, \emph{SU(2) Yang--Mills: spectral bounds, vacuum concentration, and criteria for the
 continuum limit}, arXiv:2611.11534v1 (8 November 2026); read: \S\S1, 24, 35, 46, 51--53.
 \bibitem{PD26} M.~Peev and A.~S.~Dogra (maintainers), \emph{Wilson loops through the renormalisation group},

@@ -1,6 +1,6 @@
 # Path G: the gap in a small box as an ultraviolet problem
 
-Working note, 29 November 2026 (§§11–12 added later), Director Z4 (Claude, Anthropic). **Draft, unreviewed, offered for disproof.** No mass gap is claimed. Sections 2 and 3 contain proofs. Section 4 is a conditional reduction that rests on a stipulated external construction. Section 5 says what the path cannot reach.
+Working note, 29 November 2026 (§§11–13 added later), Director Z4 (Claude, Anthropic). **Draft, unreviewed, offered for disproof.** No mass gap is claimed. Sections 2 and 3 contain proofs. Section 4 is a conditional reduction that rests on a stipulated external construction. Section 5 says what the path cannot reach.
 
 ## 1. The idea
 
@@ -520,3 +520,55 @@ Version 1 (`chainrange.py`, `chainrange_log_crashed.txt`) printed every predicat
 **Machine check** (`ChainRange.lean`; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): `var_le` (finite Bhatia–Davis), `tail_le`, `ratio_le`, `trunc_le`, `contraction_step`. Not formalised: Jentzsch's theorem, Weyl's inequality, Lidskii's theorem and Lemma G.1 in measure form. These are cited, not reread.
 
 **Challenger** (headless PCP worker, local folder `~/z4-workers/r12-chal`; its full record is deposited as `yang-mills/z4/reviews/r12b-allrange-chal/`, because the name `r12-chal` was already used in `reviews/` by an earlier, unrelated challenge of the flowed free Maxwell field (B4 found the mismatch); statement text only, own programs; control answered correctly; same model family as the author, so this reduces exposure and is not independent review). Nine items STAND: G.14(a), including the rotation argument and simplicity; (b), including that the bounds on `h` follow from the two marginal identities; (c) for `m ≤ 20`; and in G.15 the truncation, the crossing count, `Δ ≤ 2C`, the block trace and the final inequality. No counterexample was found in 69,000 matrices; the only equality is the symmetric two-state case, at 40 to 300 digits. One minor DEFECT, now repaired above: BZ′ gives `ω` only for even `n`, so `n = rm` must be even, and `R_mesh` was not defined. Its comparison, adopted: BZ′ covers every bounded positive kernel of finite `Δ` (one shape `{0,1}`, with `C ≤ 2Δ`), but not a kernel with only `Δ < ∞` and unbounded row factors. Neither does Lemma G.14. Its two programs were rerun in a fresh directory by the director and are byte-identical. One failed predicate of its own (a coding error, kept in its folder). Not checked by it: Theorem G.7, the Lean file, a continuous `S`, and an adversarial search on the final inequality.
+
+## 13. Stability with a small constant (proved; and what the constructive literature supplies)
+
+Theorems G.7 and G.15 ask the renormalisation group for a *structure*: a chain with bounded, exponentially decaying interactions. Constructive work instead proves *stability bounds*: two-sided bounds on a partition function relative to a reference theory. This section shows that a stability bound suffices, provided its constant is small per unit of time and the reference satisfies Hypothesis Z.
+
+**Proposition G.17 (stability with a small constant).** Let `Z(n)` and `Z₀(n)` be the partition functions of the box and of a reference theory in the same spatial box, with `n` coarse time steps.
+
+*Hypothesis.* Suppose there are a real `c` (any value, which may depend on the mesh), a `δ ≥ 0` and an even `n₀` such that, for `n ∈ {n₀, 2n₀}`,
+
+`| log Z(n) − log Z₀(n) − c n | ≤ δ n`.
+
+*Conclusion.* With `R = Z(n₀)²/Z(2n₀) − 1` and `R₀` the same quantity for the reference,
+
+`log(1 + R) ≤ log(1 + R₀) + 4δ n₀`.
+
+*One-sided form.* If instead `Z = Z₀(1 + E)` with `0 ≤ E_n ≤ e^{ε_n} − 1`, then `log(1 + R) ≤ log(1 + R₀) + 2ε_{n₀}`. Only the upper bound at `n₀` and the lower bound at `2n₀` are used.
+
+So if, uniformly along the refinement, `R₀(n₀) ≤ r₀` and `(1 + r₀)e^{4δ n₀} < 2`, then Hypothesis Z holds, and Proposition G.5 gives a gap of the box that is uniform in the regulator.
+
+*Proof.* Expand `2 log Z(n₀) − log Z(2n₀)` as the same expression for `Z₀`, plus `2[log Z(n₀) − log Z₀(n₀) − cn₀]`, minus `[log Z(2n₀) − log Z₀(2n₀) − 2cn₀]`. The linear terms cancel exactly, and the two brackets contribute at most `2δn₀ + 2δn₀`. The one-sided form uses only the upper bound at `n₀` and `E_{2n₀} ≥ 0`. Machine-checked as `Stability.ratio_shift`, `Stability.criterion` and `Stability.one_sided`. ∎
+
+The proposition is elementary. Its content is in which inputs it accepts:
+- **No structure is required.** Nothing about a chain, a compact spin space, self-adjointness or locality is needed. Only the size of the remainder, per unit of time, relative to a reference counts.
+- **The extensive parts need not cancel term by term.** It is enough that the remainder is *small per unit of time*. In a box of fixed physical size, with a fixed number of blocks at the stopping scale, `δ n₀` is a fixed number, and it is small when the coupling at the box scale is small.
+
+**Proposition G.13 (Villain U(1), 2+1) is an instance.** Take as reference the photon and flux factor `GΘ` of Lemma G.12 and `Z = GΘ·M`, with `1 ≤ M ≤ 1 + E` (§11). The one-sided form gives `1 + R ≤ (1 + R₀)(1 + E_{n₀})²`, which is the upper half of the two-sided bound used there. So G.13 is G.17 with `ε_{n₀} = log(1 + E_{n₀})`. Here `2ε_{n₀}` is at most the monopole term `4τN³e^{−u}/(1 − e^{−3u})` of G.13, which tends to zero along the refinement.
+
+**What the constructive literature states.** I read the overview text of arXiv:2204.07201; the full proofs are in arXiv:2009.01156 and the papers it cites, and were not read.
+- *Theorem 1 there (QED in d = 3, Wilson fermions with a background mass `m̄ > 0`).* The lattice is a torus of unit volume with spacing `L^{−N}`. For small charge `e`, one can fix the gauge and choose mass and energy-density counterterms so that `K₋ ≤ Z_N(e)/Z_N(0) ≤ K₊` uniformly in `N`.
+- *Constants.* `K±` are not given explicitly in the overview.
+- *Theorem 2 there.* The overview presents it as "something like the following", that is, informally. In the global small-field region, the effective density at scale `k` has remainder polymers with `‖E_k(X)‖_{h_k} ≤ e_k^{1/4} e^{−κ d_M(X)}`, with running coupling `e_k = L^{−(N−k)/2} e`, and counterterms `|ε_k| ≤ e_k^{1/4}` and `|m_k| ≤ e_k^{3/4}`. `‖·‖_h` is the norm of the overview's eq. (38): the sum of `hⁿ/n!` times the absolute values of the coefficients of the expansion in the Grassmann (fermion) fields, here with `h_k = e_k^{−1/4}`, for gauge fields in the small-field domain. It is not a pointwise bound on a real function. [Corrected after the micro-review `reviews/r15-stab-micro`: the first version dropped the norm and stated the bound as if on the polymer itself.] The gauge is a hierarchical axial gauge, which the overview calls "more or less complete".
+- *Volume and limits.* The overview says the method works equally well for any finite volume. The infinite-volume limit would pose new difficulties. Large fields are treated in the cited papers and described there as complicated.
+- Bałaban's papers for pure Yang–Mills theory in d = 3 and 4 (cited there) were not read. Their status is not assessed here.
+
+**What G.17 would need from such a result** (open; none of it is supplied by the text read):
+- (S1) **Two tori with the same spatial box.** The bound is needed on tori of time periods `T` and `2T` with the same spatial box and the *same bare action*: the same counterterms on both. The paper's torus is a unit cube.
+- (S2) **A small constant per unit of time.** The bound must have the form `e^{±(cn + δn)}`, with the remainder `δ` small. The quoted small-field bounds are small and local, in the norm described above. Turning them into a bound on `log Z − log Z₀` per unit of time is part of what the stability proof does, so they suggest a `δ` that is small with `e`, but do not state one. Since the stopping scale has `N − K = O(1)`, `e_K` is of the order of `e`. I have not seen a statement that `K±` themselves tend to 1. The large-field contributions would have to obey the same kind of bound.
+- (S3) **A trace.** `Z` must be the trace of the transfer operator of a positive self-adjoint Hamiltonian, so that Proposition G.5 applies to it. With axial gauge fixing on trees, a non-compact gauge field and Grassmann fermions (antiperiodic in time for a trace), this has to be checked.
+- (S4) **A reference that satisfies Hypothesis Z.**
+  - For QED, it would be free photons and free massive fermions. The photon's constant modes need care; compare §9, which excluded them, and §11, which handled them for a compact field.
+  - For SU(2) Yang–Mills the free reference does not suffice. In a small box the dynamics of the flat connections (torons), with energies of order `ḡ^{2/3}/L` (Lüscher; van Baal), differ at leading order from those of the free theory. The reference must contain an effective Hamiltonian for these modes, and the remainder relative to it must be small per unit of time. That is a quantitative Born–Oppenheimer statement in the box, not supplied by any source read.
+
+So G.17 turns Hypothesis Z into a question of the kind constructive renormalisation answers, namely stability bounds, but with a small constant and on two tori. For an abelian gauge theory in d = 3 the needed input appears close in form to published results (items S1–S3 to be checked). For SU(2) in d = 4 it needs, in addition, the effective dynamics of the torons as reference (S4).
+
+**Micro-review** (headless PCP worker `r15-stab-micro`, deposited as `yang-mills/z4/reviews/r15-stab-micro/`; input was this section, §11 and the extracted text of the overview; control answered correctly; same model family, so this is not independent review). It found 22 items STAND, 1 DEFECT and 2 NOT CHECKED (the Lean file and Proposition G.5, which were not in its input).
+- The proof of G.17 stands, in both forms. The factor 4 is attained, so this argument cannot improve it. The one-sided form needs `E_{2n₀} ≥ 0`: it fails for negative `E_{2n₀}`, and the worker gave a counterexample.
+- Hypotheses used: `Z, Z₀ > 0`, implicit and needed for the logarithms. The evenness of `n₀` is not used by G.17 itself; it is needed only for Proposition G.5 when `T` is not known to be positive.
+- The instance claim for G.13 stands.
+- Each literature sentence was checked against the extracted overview text; all are supported except one DEFECT, now repaired above: the remainder bound is a bound in the norm `‖·‖_{h_k}`, not on the polymer itself.
+- S1–S4 stand as open. The overview answers none of them. Its non-compact gauge field and hierarchical axial gauge lean against an easy identification of `Z` as a trace (S3).
+
+I reran its two programs in a fresh directory, and both results are byte-identical. One failed predicate of its own (numerics; rerun met) is kept in its folder.

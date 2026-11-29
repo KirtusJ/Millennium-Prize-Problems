@@ -265,6 +265,15 @@ Two reviews of the first draft, a same-family referee ([`../../papers/spectral-c
 
 Not yet done from the readability report: its full table of about 35 terms, the symbol collisions it lists (R, p, M, L and G each carry more than one meaning), and its inventory of repeated disclaimers.
 
+## Proposition F.11 added: stability with a small constant (29 November)
+
+Proposition F.11 (label `p:stability`): Hypothesis F.2 follows from a stability bound `|log Z − log Z₀ − cn| ≤ δn` on the two tori, relative to a reference satisfying F.2, when `(1 + r₀)e^{4δn₀} < 2`. A one-sided form is included. F.9 is an instance.
+- The literature paragraph cites Dimock's QED₃ stability theorem; only its overview was read, and the needed extensions are listed as open. It also cites Lüscher (1983) for the flat-connection dynamics that an SU(2) reference must contain.
+- Lean: `S7-lean/Stability.lean`, three statements pinned.
+- Micro-review `reviews/r15-stab-micro`: one defect, now repaired (the remainder bound in the overview is a norm bound). The extracted paper text it used is not stored.
+- Built with Tectonic: 59 pages, no undefined reference, no overfull box. Every label keeps its number; one table and one subsection of Appendix A moved by a page.
+- Working note: `femto/NOTE.md` §13.
+
 ## Corrections after B4's audit (PR #54), 29 November
 
 Checked point by point here before adoption.
