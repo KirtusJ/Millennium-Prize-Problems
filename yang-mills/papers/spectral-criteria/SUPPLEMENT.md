@@ -2,8 +2,8 @@
 
 For the paper *Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang–Mills theory* (Kirtus Justus, 29 November 2026), part of the research program [From Prephysical Hypotheses to Physical Models](https://github.com/KirtusJ/From-Prephysical-Hypotheses-to-Physical-Models).
 
-- Reading copy: [`Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang-Mills theory.pdf`](Spectral%20criteria%20and%20conditional%20infrared%20estimates%20for%20four-dimensional%20lattice%20Yang-Mills%20theory.pdf) (SHA-256 `6f1421b8becd26d4e0ca142c2fe7d5475dc029a2602e3fa4b9a65aabbc5a66ed`)
-- Source: [`source/main.tex`](source/main.tex) (SHA-256 `5c9108bfb00bb179237613dc33b96485f929e941b845ebf615c5961b0fe0240f`) with [`source/preamble.tex`](source/preamble.tex); three passes of `pdflatex`.
+- Reading copy: [`Spectral criteria and conditional infrared estimates for four-dimensional lattice Yang-Mills theory.pdf`](Spectral%20criteria%20and%20conditional%20infrared%20estimates%20for%20four-dimensional%20lattice%20Yang-Mills%20theory.pdf) (SHA-256 `6b0ae79147674ad52141a0b56fe9e0db6a28a3a9daf803a1a9080da9d9c777b0`)
+- Source: [`source/main.tex`](source/main.tex) (SHA-256 `bb8dc487b3f173b6dbbbc41ed039516226a6d8dd8b81cfc92f18f5cd7073f822`) with [`source/preamble.tex`](source/preamble.tex); three passes of `pdflatex`.
 - The paper does not prove a mass gap and has not been peer reviewed.
 
 The paper cites the items below as "Supplement S*n*". Locations are relative to this folder. A digest is given for single files; folders carry their own records.
