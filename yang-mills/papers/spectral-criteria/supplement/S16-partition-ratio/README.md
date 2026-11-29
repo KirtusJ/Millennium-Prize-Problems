@@ -11,6 +11,8 @@ The docstrings refer to a working note by section and to its numbering. In the p
 | `zratio_v2.py`, `zratio_v2_result.txt` | second version; Z1 and the diagnosis predicate FAILED (the diagnosis was incomplete) |
 | `zratio_v3.py`, `zratio_v3_result.txt` | third version, conclusion tested in polynomial form; all met. Command: `python3 zratio_v3.py OUT ../S14-nonabelian-toy` |
 | `twod.py`, `twod_result.txt` | SU(2) Wilson theory in 1+1 dimensions along a refinement; all met. Command: `python3 twod.py OUT` (needs `mpmath` for a control) |
+| `twod_bound.py`, `twod_bound_result.txt` | first version of the check of the bound in 1+1 dimensions; A0 FAILED (a lower bound for Bessel ratios had been recalled as the upper one) |
+| `twod_bound_v2.py`, `twod_bound_v2_result.txt` | second version: both bounds for the Bessel ratios, the hand values and the comparison with the exact sums; all met. Command: `python3 twod_bound_v2.py OUT` |
 | `chain.py`, `chain_result.txt` | first version of the test of the chain bounds; K1 FAILED (an absolute tolerance without a basis) |
 | `chain_v2.py`, `chain_v2_result.txt` | second version; all met. Command: `python3 chain_v2.py OUT` |
 | `rotor_slc.py`, `rotor_slc_result.txt` | curvature of the logarithm of the ground state of a compact rotor, computed directly; the expectation formally failed because the ground state underflows at the antipode |

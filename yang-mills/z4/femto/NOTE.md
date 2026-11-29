@@ -240,3 +240,28 @@ uniformly in the mesh. (Apply Proposition G.5 to the fine transfer operator with
 - So the theorem moves the open problem. It does not solve it. What it changes: the missing statement is about partition functions on tori, with no observables, no vacuum and no fine-detail estimate.
 
 **Test** (`chain_v2.py`, `chain_v2_result.txt`, rerun byte-identical): the three bounds of Lemma G.6 and the bound on `R_n` hold in 3,000 random finite chains. The largest ratios of left side to right side are 0.99996 for `a_1 ≤ τ` and 1.000000 for `S_n ≤ τ^{n−2}S_2`. `chain.py` (kept, K1 FAILED) used an absolute tolerance without a basis: its failures were rank-one instances with both sides zero.
+
+## 8. Hypothesis Z holds in 1+1 dimensions (proved, given two cited facts)
+
+**Proposition G.10.** Consider SU(2) Wilson lattice gauge theory on a periodic `N_s × N_t` lattice with the weight `exp(β Σ_p ½ Re Tr U_p)`. If `β ≥ 16` and `N_s N_t ≥ β`, then
+
+`Z(N_s, N_t)² / Z(N_s, 2N_t) − 1 ≤ 2B + B² < 0.651`, with `B = 0.2847`.
+
+With `β = 4/(g²a²)` the condition `N_s N_t ≥ β` is `g² L T ≥ 4`. So Hypothesis Z holds at `T = 4/(g²L)` for every mesh with `β ≥ 16`, and Proposition G.5 gives a gap of at least `0.2489 g²L` uniformly (the continuum value is `0.375 g²L`).
+
+*Proof.* Two cited facts, neither reread:
+- the character expansion `Z = Σ_j c_j^{N_s N_t}`, with `c_j = I_{2j+1}(β)/I_1(β)` and `j = 0, ½, 1, …` (the transfer eigenvalues are `c_j^{N_s} > 0`);
+- Amos's upper bound `I_{ν+1}(x)/I_ν(x) ≤ x/(ν + ½ + √(x² + (ν + ½)²))` for `ν ≥ 0`, `x > 0`.
+
+The bound gives `I_{ν+1}/I_ν ≤ x/(x + ν + ½)`, so `log c_j ≤ −Σ_{ν=1}^{2j} (ν + ½)/(x + ν + ½)` with `x = β`. For `n = N_s N_t ≥ x`: `c_jⁿ ≤ exp(−E_{2j}(x))`, where `E_k(x) = Σ_{ν=1}^{k} (ν + ½)x/(x + ν + ½)` increases with `x`. So for `x ≥ 16`:
+
+`S_n ≤ Σ_{k≥1} e^{−E_k(16)} = 0.25374 + 0.02920 + 0.00165 + … ≤ 0.2847`,
+
+the increments of `E_k` being at least 3.5 from `k = 3` on. Then `R ≤ 2S + S²`. ∎
+
+**Test** (`twod_bound_v2.py`, `twod_bound_v2_result.txt`, rerun byte-identical).
+- Amos's two-sided bounds hold at 120,400 grid points (`ν ≤ 300`, `x` from 10⁻² to 10⁸) and strictly at 30 points in 40-digit arithmetic.
+- The hand values are met. The exact `S` is below the bound at `β = 16, 64, 10³, 10⁵, 10⁸`.
+- `twod_bound.py` (kept, A0 FAILED): I had recalled Amos's **lower** bound as the upper one. The rest of the argument did not depend on which, because it uses only `x/(x + ν + ½)`.
+
+This is the only case in which Hypothesis Z is established along a refinement. The theory is exactly solvable there and its gap is not in question.

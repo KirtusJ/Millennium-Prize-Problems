@@ -158,6 +158,10 @@ No statement, proof or number was changed, and no theorem, equation, figure or t
 
 Checked by calculation, then adopted: the cluster run covers cut-off 5, degree 10, beta 2 to 5 only; three rounded numbers had been stated as bounds (0.4020, 0.5110, 0.799847); the x-odd energies fall too (0.944, 0.674, 0.507 at beta 3, 4, 5); products of truncated multiplication matrices are not truncations of products, so the weights are not one-sided (the 4-dimensional counterexample was recomputed); the rate is from iterative solvers. New check `su2coarsecheck.py` (S14): generated space against exact-then-projected space, weight differs by at most 0.6 per cent in four cases, principal angles up to 0.69 rad. Remark 3.6(a) gained the sharper lower side (2a(1/gamma-1) <= ||G H^-1 G|| <= 2a(1/gamma-1/2)). Paper text, Table 10 caption and the S14 README corrected; the earlier README sentences are kept with the correction below them.
 
+## Proposition F.7 added (29 November)
+
+Hypothesis F.2 in 1+1 dimensions for SU(2): `Z(N_s,N_t)²/Z(N_s,2N_t) − 1 < 0.651` for `β ≥ 16`, `N_sN_t ≥ β`, from the character expansion and Amos's bound for Bessel ratios (both cited, not reread). Checks in S16 (`twod_bound_v2.py`; the first version tested the wrong side of Amos's bounds and is kept). Status table, checks paragraph and bibliography updated. 54 pages, clean build; nothing renumbered before F.7.
+
 ## Appendix F added: a criterion from partition functions alone (29 November)
 
 New Appendix F (unreviewed; proposed, proved and tested by one system): Proposition F.1 (a gap from `Z_n²/Z_{2n} < 2`), Hypothesis F.2 (open), Lemma F.3 and Corollaries F.4, F.5 (contraction of oscillation; maximal correlation across a cut; an explicit bound for every finite Wilson lattice), and Proposition F.6 (a chain with a bounded kernel; conditional). Also:

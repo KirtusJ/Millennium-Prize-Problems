@@ -1458,9 +1458,10 @@ Propositions~\ref{p:convex}, \ref{p:convexstep} & Scalar field with a convex int
 Proposition~\ref{p:ratio} & A gap from the ratio of two torus partition functions. The algebra is machine-checked; the spectral facts it starts from are not formalised. \\
 Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of oscillation (classical); the maximal correlation across a cut; an explicit bound for every finite Wilson lattice, of no use along a refinement. The two algebraic steps of the lemma are machine-checked. \\
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
+Proposition~\ref{p:twod} & The hypothesis below in $1+1$ dimensions, from the character expansion and a cited bound for Bessel ratios. \\
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
-Hypothesis~\ref{h:ratio} & Not established in four dimensions. Verified along a refinement only in $1+1$ dimensions, where the theory is solvable (Appendix~\ref{app:ratio}). \\
+Hypothesis~\ref{h:ratio} & Not established in four dimensions. Proved along a refinement only in $1+1$ dimensions, where the theory is solvable (Proposition~\ref{p:twod}). \\
 Hypothesis~\ref{h:mix} & Not measured (Appendix~\ref{s:time} tests one combination's carry-over in time and gives no bound). \\
 Auxiliary local mixing & Estimates for trial functions on two frozen backgrounds, one lattice, one coupling (Table~\ref{tab:local}). \\
 Hypothesis~\ref{h:coarse} & Not measured; one trial function compared on one pair of lattices (Appendix~\ref{s:cross}). \\
@@ -2882,6 +2883,37 @@ needs lower as well as upper bounds on the effective density where the coarse fi
 proposition moves the open problem; it does not solve it. Even granted, the argument concerns a small box
 and says nothing about the limit of infinite volume.
 
+\begin{proposition}[Hypothesis~\ref{h:ratio} in $1+1$ dimensions]\label{p:twod}
+Consider the Wilson theory with group $\SU(2)$ on a periodic lattice of $N_s\times N_t$ sites in $1+1$
+dimensions, with the weight $\exp(\beta\sum_p\tfrac12\operatorname{Re}\Tr U_p)$. If $\beta\ge16$ and
+$N_sN_t\ge\beta$, then
+\[
+\frac{Z(N_s,N_t)^2}{Z(N_s,2N_t)}-1\ \le\ 2B+B^2<0.651,\qquad B=0.2847 .
+\]
+With $\beta=4/(g^2a^2)$ the second condition is $g^2Lt\ge4$ for a circle of length $L$ and a time $t$. So
+Hypothesis~\ref{h:ratio} holds at $t=4/(g^2L)$ on every lattice with $\beta\ge16$, and
+Proposition~\ref{p:ratio} gives a gap of at least $0.2489\,g^2L$ uniformly; the continuum value is
+$\tfrac38g^2L$.
+\end{proposition}
+\begin{proof}
+Two facts are used as cited and were not reread: the character expansion
+$Z=\sum_jc_j^{N_sN_t}$ with $c_j=I_{2j+1}(\beta)/I_1(\beta)$, $j=0,\tfrac12,1,\dots$, in which the
+eigenvalues of the transfer operator are the positive numbers $c_j^{N_s}$; and the bound
+$I_{\nu+1}(x)/I_\nu(x)\le x/(\nu+\tfrac12+\sqrt{x^2+(\nu+\tfrac12)^2})$ for $\nu\ge0$,
+$x>0$~\cite{Am74}. The bound gives $I_{\nu+1}/I_\nu\le x/(x+\nu+\tfrac12)$, hence
+$\log c_j\le-\sum_{\nu=1}^{2j}(\nu+\tfrac12)/(x+\nu+\tfrac12)$ with $x=\beta$, and for $n=N_sN_t\ge x$
+\[
+c_j^{\,n}\le e^{-E_{2j}(x)},\qquad E_k(x)=\sum_{\nu=1}^{k}\frac{(\nu+\tfrac12)\,x}{x+\nu+\tfrac12},
+\]
+which increases with $x$. For $x\ge16$ therefore
+$S_n\le\sum_{k\ge1}e^{-E_k(16)}=0.25374+0.02920+0.00165+\dots\le0.2847$, the increments of $E_k(16)$ being
+at least $3.5$ from $k=3$ on, and $R_n\le2S_n+S_n^2$.
+\end{proof}
+
+This is the only case in which the hypothesis is established along a refinement. The theory is exactly
+solvable there and its gap is not in question; the proposition shows that the criterion can be verified
+uniformly when the spectrum is under control, and nothing more.
+
 \emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
 Corollary~\ref{c:cut} holds in $30{,}120$ finite instances, including the outcome of a search for a
 violation, with the largest excess $3\cdot10^{-16}$. Proposition~\ref{p:ratio} holds on $4{,}000$ random
@@ -2893,12 +2925,17 @@ refinement is $\beta=4/(g^2a^2)$, the ratio at $t=4/(g^2L)$ converges to its con
 two sites and $0.468949$ at $4096$ sites, the continuum value being $0.468949$, and the gap certified from
 the two partition functions is $0.3476\,g^2L$ at every mesh from sixteen sites on, the true value being
 $\tfrac38g^2L$. That case is exactly solvable and its gap is not in question; it shows only that the
-criterion is uniform along a refinement when the spectrum is. The bounds of Proposition~\ref{p:chain} hold
+criterion is uniform along a refinement when the spectrum is. The two-sided bounds of~\cite{Am74} used in
+Proposition~\ref{p:twod} hold at $120{,}400$ points of a grid and at $30$ points in $40$-digit arithmetic, and the
+exact sums lie below the bound of that proposition for $\beta$ from $16$ to $10^8$. The bounds of Proposition~\ref{p:chain} hold
 in $3{,}000$ random chains. Three of the test programs failed in their first versions for numerical
-reasons (a formula that loses the digits of a small quantity, and two tolerances without a basis); the
-failed versions and their outputs are kept.
+reasons (a formula that loses the digits of a small quantity, and two tolerances without a basis), and a
+fourth tested a lower bound for Bessel ratios in the place of the upper one; the failed versions and their
+outputs are kept.
 
 \begin{thebibliography}{99}\raggedright
+\bibitem{Am74} D.~E.~Amos, \emph{Computation of modified Bessel functions and their ratios}, Math.\ Comp.\ 28 (1974)
+239--251 (cited for its bounds on ratios; not reread).
 \bibitem{BL76} H.~J.~Brascamp and E.~H.~Lieb, \emph{On extensions of the Brunn--Minkowski and
 Pr\'ekopa--Leindler theorems, including inequalities for log concave functions, and with an application to
 the diffusion equation}, J. Funct. Anal. \textbf{22} (1976), 366--389. Cited for the weighted inequality on
