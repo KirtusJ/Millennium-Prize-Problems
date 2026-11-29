@@ -1,5 +1,7 @@
 # A finite physical energy band survives the external phase average
 
+**Later source check.** The [full future-word comparison](all-phase-spectrum.md) verifies the density and averaging inputs left conditional for other sources in this note. A [finite-torus calculation](thermal-transitions.md) identifies the thermal transitions contributing to the band.
+
 There is a stronger bridge from the assessed selected phase to the Wilson continuum limit than the value of one positive correlation. The external check already proves that the reflected two-point function of the **same centered trace label** is nonnegative, continuous in the component index, and averages to the mixed two-point function at every positive separation. Its phase measure has full support. Its final theorem concerns a positive correlation-derived scale. The following argument uses the continuum physical transfer to carry an actual excitation band through this averaging. [Pinned Lean statements, lines 35–114](https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/TwoPointPhysicalObservable.lean#L35) · [Selected-phase calculation](selected-phase.md)
 
 Fix a sufficiently small **physical** $r>0$. Write $C_i(s)$ for the external check's reflected two-point function at separation $s$ in phase $i$, using the same trace label centered in the selected phase. The field need not have mean zero in every other phase. For each $i$ there is a finite positive measure $\mu_{i,r}$ on $[0,1]$ with moments
