@@ -1029,3 +1029,24 @@ So the constrained form has a **uniform lower bound `m = 0.2245` on the infinite
 - *What it found.* The grid minimum of the penalised symbol is `0.1633`, a valid lower bound only at grid points, but the Lipschitz slack is `Lip · h√3/2 = 26.3 × 0.085 = 2.24`. The certified bound is `−2.07`, so **no certificate**.
 - *What would work.* A uniform grid would need `h < 0.007`, about `900³` points. An adaptive refinement concentrated near the minimiser `θ ≈ (π, π, 0)`, or a second-order bound, would be required.
 - *Status.* The infinite-lattice lower bound stays **numerical** (B1), not certified.
+
+## 21. External continuum inputs received 29 November (supplied by the principal; not stored)
+
+**(a) "Validation of the OpenAI Yang–Mills construction", Yang–Mills group, 10 November 2026 release companion.** It assesses the Lean submission OpenAI-YM-20261028, which this side audited at the statement level (`audit-2026-10-11/A-openai.md`). Read: pp. 1–2 and 5–7.
+- *Thm 4.1, fixed-volume UV limit.* For every closed matrix group with a simple Lie algebra there are spacings `a_N → 0`, sides `L_p` and couplings with `β_{N,p}/log(a_N^{−1}) → 11C_g/(24π²)`. Along the **whole** chosen spacing sequence, smeared correlations of renormalised local gauge-invariant observables **converge** (the sequence is Cauchy in `N`) on the symmetric 4-torus of side `L_p`, with `C^∞` kernels away from coincident points.
+- *Thm 5.1, infinite volume.* The infinite-volume limit exists only **subsequentially**, by compactness. A phase decomposition follows, with OS reconstruction for each component, giving Wightman QFTs.
+- *The assessors' own statement:* no mass gap is claimed, and uniqueness in volume is not proved.
+
+So, if the construction is sound, it supplies (C1) and (C3) **at fixed volume, with a genuine (not subsequential) limit along a chosen sequence**, and (C2) only subsequentially in volume. Z4 has not checked the proofs. The statement-level audit of the formal statement is in `A-openai.md`.
+
+**(b) "4Y-M", v5.3.0 (Bhattacharjee et al.; Zenodo 10.5281/zenodo.23444338), a Lean and Julia repository.** Read: `README.md`, `LimitRatio.lean` and the header of `OneScale.lean`.
+- *Claims proved:* a lattice gap at strong coupling. *Theorem F:* "a Wightman limit on tori and one bound on partition functions at one scale give the continuum mass gap and a unique vacuum".
+- *Claims open:* the one-scale bound at weak coupling, and the Wightman limit itself.
+- `OneScale.lean` states that "the paper reduces **hypothesis (Z)** to an entropy bound at one physical scale and a Casimir condition on the halving of the spatial torus". This is the name of this paper's Hypothesis F.2; the relation (citation or independent use) is not checked.
+- `LimitRatio.lean` (`limit_ratio_le`): if the lattice gaps scale as `m_i a_i` with `m_i → m`, the limiting renormalised two-point functions obey `L(t₂) ≤ e^{−m(t₂−t₁)}L(t₁)`.
+- To audit next: Theorem F against F.1–F.2, and the claimed reduction of Hypothesis Z.
+
+**Interface with this note.**
+- (i) The OpenAI fixed-volume limit uses **symmetric** tori `L⁴`. Hypothesis Z uses `L³ × t` and `L³ × 2t`. Whether the construction covers asymmetric tori, and partition-function ratios (normalisations) rather than normalised correlations, has to be checked.
+- (ii) In a fixed box, OS reconstruction with reflection positivity in time gives a continuum transfer operator. Its spectrum is what G.23–G.26 address by compactness. With (a), those limit points would be identified with the spectrum of the constructed box theory, provided (i) holds.
+- (iii) The remaining gap obligation, (C4), is then a bound uniform in the volume: Hypothesis Z, or 4Y-M's one-scale bound.
