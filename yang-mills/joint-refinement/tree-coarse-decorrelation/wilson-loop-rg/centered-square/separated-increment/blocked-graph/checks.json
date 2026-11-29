@@ -1,5 +1,6 @@
 {
   "base": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+  "staged_followup_base": "8ed87af8c7c44095f1437cc2001b1db9f266790d",
   "scope": "Interacting finite-volume identities, a conditional graph exclusion and a reference coefficient. Positive uniform four-dimensional Wilson overlap remains open.",
   "method": {
     "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
@@ -7,8 +8,19 @@
     "files": 58,
     "matches_required": true
   },
-  "execution": "Eight hosted PCP parent/child model challenges on the adopted enterprise method, plus two separate program/Lean compiler hierarchies. Internal same-family review, post-exit readback, hosted compatibility implementation. No independent external referee.",
+  "execution": "Nine hosted PCP parent/child model challenges on the adopted enterprise method, plus two separate program/Lean compiler hierarchies. Internal same-family review, post-exit readback, hosted compatibility implementation. No independent external referee.",
   "workers": {
+    "g4graphchain": {
+      "brief": "A4 PR56 allows each word's one-word conditional density to be within eps_i<1 of Haar given the complement of its private links, with all other words and a shared exterior E measurable there. G4 PR52 previously trimmed endpoints for joint independence. Here keep all private links, allow plaquettes between words. By tower, given the same prefix w_<i and E=z (or z'), each conditional density f_i^z or f_i^z' remains in [1-eps_i,1+eps_i] w.r.t. Haar. Each pair conditional chi-square <=4eps_i²/(1-eps_i). Factorize p_z over its CONDITIONAL sequential kernels, integrate p_z²/p_z' from the last coordinate backward; 1+chi²(p_z||p_z') <= product_i(1+4eps_i²/(1-eps_i)). Mix over z' by Jensen for the actual graph marginal. Thus get maximal-correlation contraction for all graph tests under staged private-word conditions without joint independence, including all r links on the straight coarse graph. For a_K=u L^-K, beta<=c+ K+c0, r=L^ceil(log_L(C K²)), N proportional to L^K on fixed torus. eps<=const K^1.5 exp[-(C/(4c+))K+O(1)], #edges <=const K^-6 L^(3K), so the squared budget <=const K^-3 exp[(3log L-C/(2c+))K]; vanishes even at C=6c+ log L. Audit null sets of common prefixes, estimate, and whether graph response/signal conclusions may exceed scope.",
+      "reply": "The conditional-kernel argument survives. Use normalized Haar measure and assume the prefix and exterior are measurable in each word’s private-link complement. For almost every exterior value, the tower bounds make each prefix law equivalent to product Haar. Thus for almost every pair \\(z,z'\\), both kernels satisfy the bounds on a common full-measure set of prefixes. Backward integration gives the stated bound in the direction \\(p_z\\|p_{z'}\\|\\). Jensen gives the same budget for the joint law against the product of its marginals, bounding **squared** maximal correlation.\n\nThe first open hypothesis is that PR56’s uniform one-word bound covers the **untrimmed** words in the presence of interword plaquettes. PR52’s trimmed construction cannot establish that premise. Gauge projection preserves the bound for a fixed graph-only map. An exterior-dependent gauge fixing requires a separate check.\n\nFor \\(c_+>0\\), the displayed estimates give \\(O(K^{-3})\\) at equality, provided the coarse edge count scales as \\((N/r)^3\\). Take \\(K\\to\\infty\\) at fixed physical volume. The result controls normalized \\(L^2\\) graph–exterior correlations. Relative signals and derivatives with respect to a source require additional estimates.\n\n**Control:** Check the conditional Haar bound for one untrimmed word in the smallest adjacent-word configuration containing an interword plaquette, holding its complement fixed.",
+      "G4_disposition": "Accepted backward integration and common-prefix equivalence. A4's one-word estimate applies conditional on its full private-link complement because distinct collinear links never enter the same plaquette. Interword plaquettes do not spoil the one-word conditional factorization. The geometry control includes shared plaquettes between untrimmed words, the dependent binary control checks both divergence directions, and the fixed-volume K^-3 prefactor retains the endpoint constant.",
+      "candidate_sha256": "2efa3e3e4f6c3d0f865358e633756cb76c79795bc2f720487dba2adfe0a63ff1",
+      "response_sha256": "bf49042b5783b5ce9a90fe38c521f8fb27bcac1ca178a4c5b5b0f3d4eff01f57",
+      "parent_head": "a3dddebb2b41c41317ceeb54a6543ff3917cadf852928888e02221a032c5c102",
+      "child_head": "adeb8c3261031fe2195fc42d3c2be28178f34125bae3f45d015ca0cf1f4d690e",
+      "parent_receipt_sha256": "cc9f5fd5777f506dae87fe669568dfc823ab0ae4dac4b7816a86cbca2d7dd57e",
+      "child_receipt_sha256": "77108505c944a02b11e6d3708021737c5a1528b8e14c2b417f9088e41e48e64f"
+    },
     "g4rawgraph": {
       "brief": "Challenge the actual finite isotropic 4D SU2 Wilson proof. On the entrance spatial torus aligned coarse edges of integer length r>=4 divide N, all 3(N/r)^3 straight edge products observed. Retain interior r-2 links per edge, dropping the first and last. No Wilson plaquette meets any two selected links even over distinct oriented edges of this grid. Condition on every other fine link: selected links are mutually independent. The conditional density on each observed edge is within eta=c(1+6beta)^{3/2} rho^{r-4} pointwise of Haar by two endpoint L2 convolutions and rho=4beta/(1+4beta); edge densities factor. Conditional chi-square of product <=exp(E eta²)-1. For any bounded graph probe B with |B|<=1, exterior conditional mean differs from its product-Haar integral by <=sqrt(exp(E eta²)-1). Put two intermediate time seams at R/2,R/2+T/2, target Q_R-Q_2R beyond them. Its normalized conditional mean has variance Jbase/|kappa|²<=H(R) when T>=5R; F is in opposite half. Graph mixed responses bounded by sqrt(H(R)(exp(E eta²)-1)). In particular B=E[F_s|graph] bounded for bounded flow F_s. Use E Var(F_s|graph) and the exact residual; check geometry, sigma fields, constants, placement, ordered limits and whether a stronger centered bound follows. No tools.",
       "reply": "The link geometry survives. Opposite selected sides of a plaquette would require parallel coarse lines one lattice spacing apart. Adjacent selected sides would require a coarse vertex, where the links were dropped. Conditioning on all unselected links therefore gives independence. Endpoint translations preserve Haar. Gauge projection can only decrease χ².\n\nThe first unproved step is \\(J_{\\rm base}/|\\kappa|^2\\le H(R)\\) for the conditional target on the sigma field of both seams, with the correct gauge projection and \\(\\kappa\\ne0\\). The placement gives clearance \\(T/2-3R/2\\ge R\\) beyond \\(2R\\), subject to lattice rounding. Clearance alone supplies no variance estimate.\n\nIf that estimate holds, put \\(D=(1+\\eta^2)^{3(N/r)^3}-1\\). Centering the probe under product Haar strengthens the graph covariance bound to \\(\\sqrt{H(R)D\\,\\operatorname{Var}_{\\rm Haar}(B)}\\). For \\(B=\\mathbb E[F_s\\mid G]\\), the exact residual is the covariance with \\(F_s-B\\). If \\(F_s\\) is measurable on the source side, its bound is \\(\\sqrt{H(R)\\mathbb E\\operatorname{Var}(F_s\\mid G)}\\). Flow across seams requires a separate estimate.\n\nA discriminating control is to compute the gauge-projected two-seam variance on a finite torus with the stated normalization. At fixed positive \\(\\beta\\), the mixing bound requires \\(3(N/r)^3\\eta^2\\to0\\); taking \\(N\\to\\infty\\) first at fixed \\(r\\) loses it.",
@@ -162,6 +174,12 @@
       "blob": "4e372932d227a016c21d19f1bd16132898a61941",
       "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2"
     },
+    "A4_staged_words": {
+      "commit": "b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a",
+      "path": "yang-mills/joint-refinement/spatial-flow-continuation/STRAIGHT_GRAPH.md",
+      "blob": "9397c42fafd8dcbf34ecbcd30acba3d4a6dfd9bd",
+      "sha256": "69c143798919c7e0567839fcc199b509be1aa19b36c4fc0cd6525158dd762c53"
+    },
     "A4_periods": {
       "commit": "27d13ba1d56652f374c46e77f2c158c846e71abb",
       "path": "yang-mills/joint-refinement/bounded-boundary-response/THERMAL_INCREMENT.md",
@@ -240,28 +258,32 @@
         "r": 4,
         "edges": 24,
         "integrated_links": 48,
-        "max_per_spatial_plaquette": 1
+        "max_per_spatial_plaquette": 1,
+        "untrimmed_faces_meeting_distinct_words": 96
       },
       {
         "n": 12,
         "r": 4,
         "edges": 81,
         "integrated_links": 162,
-        "max_per_spatial_plaquette": 1
+        "max_per_spatial_plaquette": 1,
+        "untrimmed_faces_meeting_distinct_words": 324
       },
       {
         "n": 15,
         "r": 5,
         "edges": 81,
         "integrated_links": 243,
-        "max_per_spatial_plaquette": 1
+        "max_per_spatial_plaquette": 1,
+        "untrimmed_faces_meeting_distinct_words": 324
       },
       {
         "n": 18,
         "r": 6,
         "edges": 81,
         "integrated_links": 324,
-        "max_per_spatial_plaquette": 1
+        "max_per_spatial_plaquette": 1,
+        "untrimmed_faces_meeting_distinct_words": 324
       }
     ],
     "density": {
@@ -306,6 +328,16 @@
       "reduced_trace": "82/81",
       "ratio_at_threshold": "81/65",
       "two_sided_envelope": "6561/4096"
+    },
+    "sequential": {
+      "words": 64,
+      "conditional_second_means": [
+        "-1/10",
+        "1/5"
+      ],
+      "forward_chi": "4177070622449/3772522512000",
+      "reverse_chi": "12312376371451/15027990912000",
+      "ceiling": "31031/15625"
     }
   },
   "gaussian_outward": {
@@ -359,7 +391,7 @@
     "bridge-window.md": "7a8bfd168d6f005b658ea565aaa3bd52aab37e3d6f84af8b8064591d5401639d",
     "bridge_controls.py": "06ce0ed7f7f737fd74014eefaee4368062fc5942822fd6afb36579b316edcc6d",
     "BridgeWindow.lean": "82f956d3c0d81cf6c801cc94798319f195caf3cb43a71effc825c12dfea5b2c5",
-    "controls.py": "395980e2a1cdb96e77347ee557fc857288f9f5dd2cbfeae496f13baaed894e1f",
+    "controls.py": "1799d5647415ab39929b877d0daf1f6b03da8545631669c44c25ce1174f13ca6",
     "FlowedResponse.lean": "5bcdce61ea7176b852e958e4e7d202d4b0391b078c08b6577894871b75459a00",
     "gaussian_bounds.py": "7aee7a52b5b99714c959fb08e85998c6ff4784d845ff6d82c1fc37dc5a339f4d",
     "graph.md": "4aef6c57f256bc8c1d20304f0015661aad5b9e36755ae7348d2d31d74aa4bcd4",
@@ -367,9 +399,10 @@
     "measurements.json": "125a157f00831faa856474808f8f426836aa09ea129551ab25392f301f834fe3",
     "mutations.json": "97a88bfa9a0a5660eff1ce701861d4072278199a363ddc22e42149f1ee3bfea3",
     "partition-interface.md": "9c64fe715fba94defb024c8c91c645e19ed14b56880dad88d5efd632a7cee5fb",
-    "README.md": "a7ebc62a767c44cf7de3353937e92af1a6780948d5b292172d418aff34a1be21",
+    "README.md": "a6da8d788e180d95e3f54a04b68dc8e272bc6b5d83082f0609a1e3232651d09f",
     "replay_fields.py": "8f87d7c2bc8bbcae30e789c380eb9c0d7b875b0195d458639663fe8cd7c13330",
     "signed-test.md": "9a918cc3c46c3cddc74ffafd677eba4db16ae8129fc616352fd45a61c252b3ba",
+    "staged-words.md": "572280c22a5b37b85c34873ed91907ef49c31422ecfd7fb359e120045f36803e",
     "window_fields.py": "e88e1ea19bf171bd6bbf6c694b0e6825898d951679725402641acdacb710bf8b"
   }
 }

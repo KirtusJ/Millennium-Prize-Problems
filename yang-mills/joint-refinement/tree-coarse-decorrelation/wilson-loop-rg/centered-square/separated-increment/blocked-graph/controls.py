@@ -25,7 +25,7 @@ def graph_geometry(n, r):
                 graph[link] = name
                 if 1 <= j < r-1:
                     selected[link] = name
-    hits = 0
+    hits = cross_word_faces = 0
     for xyz in product(range(n), repeat=3):
         for axis in range(3):
             for other in range(axis+1,3):
@@ -34,11 +34,15 @@ def graph_geometry(n, r):
                 y[other] = (y[other]+1)%n
                 plaquette = ((xyz,axis),(tuple(x),other),(tuple(y),axis),(xyz,other))
                 hits = max(hits,sum(link in selected for link in plaquette))
+                names=[graph[link] for link in plaquette if link in graph]
+                assert len(names)==len(set(names))  # At most one link from each untrimmed word.
+                cross_word_faces += len(names)>1
     # Each temporal plaquette contains only one spatial link in the entrance slice.
     edges = 3*(n//r)**3
-    assert hits==1 and len(selected)==edges*(r-2)
+    assert hits==1 and len(selected)==edges*(r-2) and cross_word_faces>0
     assert ((0,0,1),0) not in graph
-    return dict(n=n,r=r,edges=edges,integrated_links=len(selected),max_per_spatial_plaquette=hits)
+    return dict(n=n,r=r,edges=edges,integrated_links=len(selected),max_per_spatial_plaquette=hits,
+                untrimmed_faces_meeting_distinct_words=cross_word_faces)
 
 
 def density_check():
@@ -96,6 +100,37 @@ def site_flow():
     gauge=max(float(np.max(np.abs(first[k]-second[k]))) for k in first)
     assert gauge<2e-12
     return dict(alpha=float(alpha),RK_step_values=values,blocked_flow_gauge_error=gauge)
+
+
+def sequential_density():
+    # Later bits use the previous bit. Conditional graph words are genuinely dependent.
+    eta=Q(1,5)
+    outcomes=list(product((-1,1),repeat=6))
+    def weights(sign):
+        values=[]
+        for word in outcomes:
+            prob=Q(1)
+            last=1
+            for bit in word:
+                amplitude=eta if last==1 else -eta/2
+                prob *= (1+sign*amplitude*bit)/2
+                last=bit
+            values.append(prob)
+        return values
+    pos,neg=weights(1),weights(-1)
+    assert sum(pos)==sum(neg)==1
+    marginal=[(3*a+b)/4 for a,b in zip(pos,neg)]
+    def chi(a,b):
+        return sum((u-v)**2/v for u,v in zip(a,b))
+    budget=(1+4*eta**2/(1-eta))**6-1
+    assert 0<max(chi(pos,neg),chi(neg,pos))<budget
+    assert chi(pos,marginal)<=chi(pos,neg)/4 and chi(neg,marginal)<=3*chi(neg,pos)/4
+    # The second conditional mean changes with the first bit at fixed exterior.
+    rows={v: [(x,w) for x,w in zip(outcomes,pos) if x[0]==v] for v in (-1,1)}
+    means=[sum(x[1]*w for x,w in rows[v])/sum(w for x,w in rows[v]) for v in (-1,1)]
+    assert means==[-eta/2,eta]
+    return dict(words=len(outcomes),conditional_second_means=[str(v) for v in means],
+                forward_chi=str(chi(pos,neg)),reverse_chi=str(chi(neg,pos)),ceiling=str(budget))
 
 
 def cancellation():
@@ -183,4 +218,4 @@ if __name__=="__main__":
         raise RuntimeError("Run with assertions enabled.")
     print(json.dumps(dict(graph=[graph_geometry(n,r) for n,r in ((8,4),(12,4),(15,5),(18,6))],
                           density=density_check(),flow=site_flow(),transfer=cancellation(),
-                          dyadic=dyadic(),flux_torus=flux_torus()),indent=2))
+                          dyadic=dyadic(),flux_torus=flux_torus(),sequential=sequential_density()),indent=2))
