@@ -971,3 +971,15 @@ Then for every `t ∈ ε₀ℕ`, `sup_ε Γ_ε(t) < ∞`. Hence the box spectral
   - *What this would and would not give.* It would be the first continuum statement on this side for four-dimensional Yang–Mills. It is about the spectrum in a box only: no uniqueness, no observables, no infinite volume.
 
 **Block (29 November).** The four-dimensional papers cannot be read from this container. The Deep Blue bitstream URL pattern, which worked for G4, returns **HTTP 403** to `curl` from here; Springer requires a login. Needed: CMP 109, 249–301 (1987); CMP 116, 1–22 (1988); CMP 122, 175–202 and 355–392 (1989). The next step is to check (S1) and (S2) in them, in particular the form of the vacuum counterterm and whether the bounds are uniform in the time extent of the torus.
+
+**Scope against the official problem statement (Jaffe–Witten, Clay problem description, read 29 November).**
+- p. 3 reports that Balaban's 3D work is on a periodic lattice, with estimates uniform in the lattice spacing, and that the 4D extension is ref. [3], CMP 109 (1987). That reference covers the small-field approximation and coupling renormalisation; the large-field papers follow it.
+- Footnote 2: *"We specifically exclude weak-existence (compactness) as the solution to the existence part of the Millennium problem, unless one also uses other techniques to establish properties of the limit (such as the existence of a mass gap and the axioms)."*
+
+So G.24 and G.26 are, at most, inputs of the kind the footnote calls weak existence, and only for the spectrum in a box. **The needed continuum** therefore has the following parts, none of which this note supplies:
+- **(C1)** Euclidean correlation functions of gauge-invariant observables, not only the spectrum.
+- **(C2)** The Osterwalder–Schrader axioms. Euclidean invariance needs the infinite-volume limit.
+- **(C3)** Four dimensions.
+- **(C4)** A gap for the limit, by a technique other than compactness.
+
+Where G.26 sits on this list: (C3) in a small box, conditional on Balaban's 4D series (blocked: 403 and Incapsula); and (C4) only through a lattice gap that is uniform in the spacing, i.e. Hypothesis Z, which is open.
