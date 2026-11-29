@@ -1,0 +1,83 @@
+{
+  "schema": "b4-dimock-holonomy-fermion-reading-scope-v1",
+  "prepared_utc_date": "2026-11-29",
+  "reviewer": "/root/stability_literature",
+  "task": "Bounded source-first audit requested by root in response to G4 issue1 comment7251410768: Dimock fermion weight, boundary conditions and mass, flat holonomy dependence, and positive physical trace boundary.",
+  "execution_boundary": "No scientific programs, numerical controls, simulations, repository mutations or public writes. Only primary-source retrieval and local artifact preparation. Inactive Z4 not contacted.",
+  "source_byte_boundary": "Web-rendered HTML and PDF extraction, not source-byte hash verification. No complete proof audited.",
+  "primary_sources": [
+    {
+      "id": "dimock-stability-2021",
+      "title": "Ultraviolet stability for QED in d=3",
+      "author": "J. Dimock",
+      "version": "arXiv:2009.01156v2, displayed date 2021-07-27",
+      "url": "https://arxiv.org/html/2009.01156v2",
+      "read_scope": [
+        "Introduction equations 1-3: model, initial density, scaled mass and coupling, counterterms and partition function",
+        "Section 2.3 equation 41 and Theorem 2 equation 42",
+        "Section 4.1 final integration paragraphs and equations 409-413; prior selected reading of 414-417 reused",
+        "Section 4.2.1 Lemma 22 equations 467-470 and explicit nonzero bare-mass assumption",
+        "Section 4.2.3 equations 501-514, Lemma 26 statement and proof: effective fermion weight, free normalization, analytic-domain argument",
+        "Section 4.2.4 equations 515-519: constrained gauge measure and scalar comparison",
+        "Section 4.3 equations 524-525 and the volume-extension remark",
+        "Bibliography entries 30 and 31 locating predecessor papers"
+      ],
+      "keyword_checks": [
+        {"pattern": "periodic", "result": "No match in tool find output; predecessor explicitly supplies the definitions."},
+        {"pattern": "reflection", "result": "No match in tool find output."},
+        {"pattern": "Hilbert", "result": "No match in tool find output."},
+        {"pattern": "Hamiltonian", "result": "No match in tool find output."},
+        {"pattern": "Wilson", "result": "Located final toron/Wilson-line suppression discussion."},
+        {"pattern": "boundary conditions", "result": "Located RG parameter endpoint conditions, not a temporal fermion spin-structure choice."}
+      ],
+      "not_read": "Full 78-page RG proof and all dependencies; no full reflection-positivity or transfer-matrix proof audit.",
+      "cautions": [
+        "Equation 525 retains modulus bars.",
+        "Lemma 26 is used inside a toron-constrained final integration; it was not treated as a theorem uniform over unrestricted harmonic connections.",
+        "The source's displayed mass scaling in Lemma 22 differs from the earlier scaling formula; this bounded report uses only its explicit positive/nonzero mass requirement and dependence of constants on inverse mass, without resolving the scaling discrepancy.",
+        "Keyword absence is not a proof of absence from the full literature. Report says no positive physical trace identification was supplied by the selected passages."
+      ],
+      "web_refs": ["turn311097851view0", "turn369439664view2", "turn369439664view7", "turn619329311view0", "turn619329311view1", "turn682703800view0", "turn682703800view1", "turn682703800view2", "turn406636285view2", "turn295645514view3", "turn443577627view6", "turn443577627view7", "turn443577627view8"]
+    },
+    {
+      "id": "dimock-regularity-definitions",
+      "title": "Ultraviolet regularity for QED in d=3",
+      "author": "J. Dimock",
+      "version": "arXiv:1512.04373v3, header 2017-08-02; retrieved PDF title page separately displays 2018-09-23; journal reference J.Math.Phys.59,012301 (2018)",
+      "urls": ["https://arxiv.org/html/1512.04373v3", "https://arxiv.org/pdf/1512.04373"],
+      "read_scope": [
+        "Section 1.2 equations 1-12: four spinor components, periodic and antiperiodic alternatives, real bond connection, covariant differences, Wilson operator, mass range and counterterms",
+        "Section 1.3 equations 15-22: gauge transformation, charge conjugation, Hermitian gamma matrices and determinant reality; adjoining real/nonzero partition remark",
+        "Section 1.4 equations 23-28: scaled model",
+        "Section 2.5 selected equations 79-84: propagator and Gaussian determinant normalization",
+        "Section 2.7(c) equations 125-127: periodic and all-direction antiperiodic image sums",
+        "Appendix A.5 equations 663-667: normalized Gaussian Grassmann moments and norm estimate",
+        "Search-located Section 5.1 opening equations 365-368 and selected Section 6.2.7 opening; not used for a determinant-sign theorem"
+      ],
+      "not_read": "Full 89-page proof, complete determinant expansion, complete symmetry-preservation argument for counterterm flow, or reconstruction of a physical transfer operator.",
+      "cautions": [
+        "The defining paper explicitly provides both periodic and antiperiodic options. Report does not silently select ordinary thermal antiperiodicity for the stability theorem.",
+        "Four-component nonnegativity is presented as a separate algebraic deduction, not attributed to equation 22, which states reality.",
+        "The source's Clifford normalization is left symbolic in the block-pairing argument and flat-background matrix symbol; no unverified numerical gamma normalization is imported."
+      ],
+      "web_refs": ["turn406636285view0", "turn406636285view1", "turn443577627view0", "turn443577627view1", "turn918388793view4", "turn918388793view5", "turn295645514view0", "turn295645514view1", "turn295645514view2"]
+    }
+  ],
+  "discovery_scope": {
+    "strong_engine_query": "Dimock QED3 ultraviolet renormalization 2015 2018 bounded field approximation lattice periodic fermions Wilson Dirac",
+    "used_for_discovery_only": ["turn682703800search0", "turn682703800search1", "turn682703800academia6", "turn682703800academia7", "turn682703800search2", "turn682703800search3", "turn682703800search4"],
+    "primary_followup": "Only the cited Dimock original papers supplied theorem/model evidence; secondary indexing pages were not relied upon."
+  },
+  "prior_reading_reused": [
+    "research/b4-stability-continuation/stability-primary-literature.md",
+    "research/b4-stability-continuation/stability-primary-literature-sources.json"
+  ],
+  "direct_derivations": [
+    "Finite Berezin Gaussian integration of the initial bilinear action yields the actual determinant, with field-independent convention factors tracked separately.",
+    "Four-component spin decomposition gives diag(W+K,W-K), with W Hermitian and K skew-adjoint for real gauge fields and real mass, so the determinant is |det(W+K)|^2. Strict positivity follows when the full effective mass is positive. No physical transfer positivity inferred.",
+    "Finite torus Fourier substitution gives charged momenta [2 pi(n_mu+beta_mu)+theta_mu]/ell_mu and the Wilson Dirac matrix symbol.",
+    "A finite flat-background determinant is zero at periodic trivial holonomy and zero effective mass, but nonzero at nontrivial holonomy; continuity gives a positive small-mass counterexample to holonomy invisibility. This is not an extension of the source's mass assumption.",
+    "Cyclic finite Grassmann matrix with closure eta has det(I-r S_eta)=1-eta r^M, distinguishing ordinary one-level fermion trace from parity-weighted trace. This illustrative model is not a reconstruction of the Wilson theory."
+  ],
+  "claim_boundary": "No unrestricted global-holonomy comparison, positive physical transfer operator, common two-period counterterm theorem, exact global fermionic factorization, or Yang-Mills mass-gap claim established."
+}

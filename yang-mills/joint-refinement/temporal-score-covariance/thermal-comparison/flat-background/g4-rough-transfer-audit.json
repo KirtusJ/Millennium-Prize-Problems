@@ -1,0 +1,187 @@
+{
+  "schema": "b4-g4-pr59-replicated-transfer-audit-v1",
+  "created_utc": "2026-11-29T06:10:47.171743+00:00",
+  "reviewer": "Director B4 child /root/graph_residual_audit",
+  "review_type": "Same-family internal source-first analytic challenge; no external proof certification.",
+  "exact_pin": "d340d0abd5039fe8f530a9790af9ba2938b46d73",
+  "superseded_source_not_used": "Parent identified the earlier 3208d3 draft as superseded; that earlier draft was not opened or compared in this audit.",
+  "verdict": "PASS within the stated scope. No mathematical defect found in the replicated relative top-operator-norm estimate.",
+  "source_records": [
+    {
+      "commit": "d340d0abd5039fe8f530a9790af9ba2938b46d73",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/transfer.md",
+      "git_blob_sha1": "49bab679ded136ad4cc06e4a4a080c01bf4f0b60",
+      "sha256": "9b6b4b29ee8aff8cca9556d7444114ec4dce6c3a8f8d41472f3c647a26855d5e",
+      "bytes": 8753,
+      "lines": 50,
+      "github_fetch_matches_git_blob_bytes": true,
+      "sections": [
+        {
+          "line": 1,
+          "heading": "# A positive transfer with a shrinking spatial constraint"
+        },
+        {
+          "line": 5,
+          "heading": "## A replicated bound on the full operator norm"
+        },
+        {
+          "line": 30,
+          "heading": "## Consequence at fixed physical time"
+        },
+        {
+          "line": 44,
+          "heading": "## Partition functions and renormalized observations"
+        }
+      ],
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/d340d0abd5039fe8f530a9790af9ba2938b46d73/yang-mills/g4/full-attempt/rough-plaquette-clusters/transfer.md",
+      "read_scope": "Full text read. Analytic proof audit limited to physical endpoint gauge invariance, positive Wilson transfer, replicated norm, separate top normalization, noncommuting powers, and immediate conditional spectral consequences, lines 1-43. Partition/observable and thermal-density paragraphs read for scope, not certified as a separate theorem.",
+      "audited_lines": [
+        [
+          1,
+          43
+        ]
+      ]
+    },
+    {
+      "commit": "d340d0abd5039fe8f530a9790af9ba2938b46d73",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/clusters.md",
+      "git_blob_sha1": "587eec22ae3d9582c9f0d1cea5f371c45adb79ef",
+      "sha256": "610d19bf5f22ba056bebd201dec0b4d5fc8399e38906084a5ae2a8c0fd9bd4b5",
+      "bytes": 10503,
+      "lines": 54,
+      "github_fetch_matches_git_blob_bytes": true,
+      "sections": [
+        {
+          "line": 1,
+          "heading": "# Rough cells in the periodic Wilson law"
+        },
+        {
+          "line": 5,
+          "heading": "## Joint bound, including shared faces"
+        },
+        {
+          "line": 25,
+          "heading": "## Component size"
+        },
+        {
+          "line": 35,
+          "heading": "## The largest plaquette on each spatial slice"
+        }
+      ],
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/d340d0abd5039fe8f530a9790af9ba2938b46d73/yang-mills/g4/full-attempt/rough-plaquette-clusters/clusters.md",
+      "read_scope": "Full text read. Analytic proof audit limited to torus domain, joint closed-cell dissemination, shared-plaquette incidence four, uniform partition denominator, component count, and the asymptotic cutoff conditions, lines 1-34. Largest-plaquette lower-bound section and cited controls are not audited in this lane.",
+      "audited_lines": [
+        [
+          1,
+          34
+        ]
+      ]
+    }
+  ],
+  "assumptions_retained": {
+    "spatial_domain": "Periodic rectangular spatial lattice; each side even and at least four.",
+    "coupling_and_threshold": "For the displayed SU(2) Q: beta>=1 and eta>0; h=-log(6400 Q)>0 for the exponential notation.",
+    "slabs": "Integer b>=1 and k>=1; time is open within each slab. A cell belongs to its time base index rb,...,(r+1)b-1 and includes all boundary faces.",
+    "replication": "Take every sufficiently large integer j so the temporal period 2jb is even and at least four.",
+    "limit_order": "j tends to infinity at fixed spatial lattice, beta, b and k before any refinement or volume statement.",
+    "normalization": "The 4e_b comparison additionally assumes e_b<1, ensuring the restricted norm is nonzero.",
+    "Hilbert_space": "Probability-Haar slice-link L2 with the same gauge-invariant physical subspace for A,L,D and B."
+  },
+  "analytic_checks": [
+    {
+      "claim": "Closed-cell joint chessboard bound",
+      "disposition": "PASS",
+      "reason": "Schatten Holder for each even coordinate replicates full slab patterns; adjoints are physical reflected slabs. Shared boundary variables are integrated once. All-face bad indicators disseminate to the all-bad pattern."
+    },
+    {
+      "claim": "Incidence-four energy cost and uniform Q",
+      "disposition": "PASS",
+      "reason": "Each plaquette belongs to four distinct four-cells. All-bad implies at least V/4 rough plaquettes. The Haar-ball partition lower bound gives the stated e^6 beta^6 constant independent of temporal period."
+    },
+    {
+      "claim": "Distinct cells across replicated excluded slabs",
+      "disposition": "PASS",
+      "reason": "Half-open lists of time base indices partition the four-cells. Faces can be shared without a cell being selected twice; this holds also across the last/first periodic seam."
+    },
+    {
+      "claim": "Exact replicated trace identity",
+      "disposition": "PASS",
+      "reason": "Interior integrations factor given shared endpoint links; alternating reflected D kernels encode each excluded slab. Two half spatial weights reconstruct the original action once per shared slice."
+    },
+    {
+      "claim": "Joint event bound without seam independence",
+      "disposition": "PASS",
+      "reason": "Union over candidate k-sets is applied to the unconditional Q^(2jk) joint bound. No uniformly small bad-event probability conditional on arbitrary endpoints is assumed."
+    },
+    {
+      "claim": "Connected-set count",
+      "disposition": "PASS",
+      "reason": "Degree<=80 and a canonical spanning-tree traversal give at most b V_s 80^(2(k-1)) candidates. Dropping a factor 1/6400 yields the stated e_b."
+    },
+    {
+      "claim": "Hilbert-Schmidt root limit",
+      "disposition": "PASS",
+      "reason": "Finite sum of squared singular values bounds higher power sums above by s_max^(2j-2) times that sum and below by s_max^(2j). This yields the top singular value at fixed regulator."
+    },
+    {
+      "claim": "Physical gauge subspace and positivity",
+      "disposition": "PASS",
+      "reason": "Independent endpoint gauge invariance puts each kernel on the same physical subspace. Tensor-character positivity and the commuting gauge projection give positive T. L and D are only pointwise nonnegative; B=L*L supplies operator positivity."
+    },
+    {
+      "claim": "Relative normalization and physical-time powers",
+      "disposition": "PASS",
+      "reason": "Kernel domination gives norm(L)<=norm(A), then the 2e_b product estimate and at most 2e_b normalization cost give 4e_b. Contraction-power telescoping requires no commutation."
+    }
+  ],
+  "qualification_records": [
+    {
+      "item": "Relative operator norm",
+      "status": "The estimate is relative to the largest operator norm. No state-by-state relative form inequality or Loewner ordering is inferred."
+    },
+    {
+      "item": "Period two",
+      "status": "The proof uses only sufficiently large j with 2jb>=4. The separate thermal-density paragraph at period 2b is not used, and no Q-bound at 2b=2 is certified here."
+    },
+    {
+      "item": "Per-slab versus global clusters",
+      "status": "A global component can be assembled across seams while each slab passes its own rule. The source states this distinction and the audit preserves it."
+    },
+    {
+      "item": "Limits",
+      "status": "Constants may depend on each fixed spatial box. No arbitrary simultaneous volume/mesh error bound or restricted-theory contraction deficit is proved."
+    }
+  ],
+  "negative_result_status": "No actual counterexample or failure found within the challenged scope. No negative result was suppressed or replaced by control outcomes.",
+  "not_audited": [
+    "largest-plaquette lower-bound proof and reported controls",
+    "random-boundary/Dirichlet-response lane",
+    "local Gaussian and global-mode manuscript lanes",
+    "Lean declarations and build records",
+    "Fuchs-van de Graaf source/application as a separate theorem",
+    "partition and renormalized-observation conclusions beyond the norm proof",
+    "old production readings or arrays"
+  ],
+  "external_reference_scope": "FILS, Luscher, Osterwalder-Seiler and other external references listed by the manuscripts were not freshly acquired in this bounded lane. The provided finite-lattice kernel, character and Schatten arguments were checked directly.",
+  "execution_record": {
+    "scientific_runs": 0,
+    "numerical_tests_or_search": 0,
+    "controls_opened_or_run": 0,
+    "production_readings_opened": 0,
+    "proof_builds": 0,
+    "public_writes": 0,
+    "messages_to_inactive_Z4": 0,
+    "mechanical_actions": "Exact-pin source retrieval, Git object comparison, byte hashes, JSON and report writing only."
+  },
+  "receipt": {
+    "path": "g4-rough-transfer-audit.md",
+    "sha256": "812dc8c048f1d352dbb967c5c8191884b81ea158931c66d90a9e6f7e565558a0",
+    "bytes": 10415,
+    "lines": 143
+  },
+  "source_capture": {
+    "filename": "pr59-rough-transfer-source-intake.json",
+    "sha256": "3d19677bf91ebc7d514806c810ff17765881f68f5c09321f88cda874c152052c",
+    "status": "Scratch capture of the two primary analytic source reads, not a scientific output."
+  }
+}

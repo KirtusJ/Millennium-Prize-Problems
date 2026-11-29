@@ -1,0 +1,182 @@
+{
+  "pr_snapshot": {
+    "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/pull/58",
+    "title": "A4: dense graph approximation obstruction and sharp thermal window",
+    "body": "## Why this continuation is needed\n\nThe complete raw blocked graph can become physically dense while losing its normalized response. Inferring that the fine flowed square is therefore approximated by that graph would require a separate same-law estimate. This draft tests that inference directly and sharpens the finite-window estimate for the remaining signed response.\n\n## Results\n\n- **Gaussian approximation obstruction.** A local massive Gaussian realization, with no pin or removed zero mode, gives an explicit positive limit for the best squared `L2` approximation error from the entire wrapped straight graph. A normalized sine embedding produces a bounded target determined by all fine compact phases, with the same error limit and positive one-counterterm response. G4's earlier pinned massless residual comparison is explicitly credited.\n- **Sharper thermal window.** Weights `(1, 3/2)` give the exact period-uniform coefficient `(10 + 7 sqrt(7))/243 < 1/8` for the fixed weights in the general real positive-transfer class. The bound applies to Wilson transfers and uses the same two windows through correlation lag `4R`. Sharpness within the Wilson family, optimal weights and better sampling precision are not claimed.\n- **Verified graph refinement.** G4's sequential squared-density argument, actual marginal denominator, sufficient endpoint `C = 6 c_+ log L`, and odd-side seam extension check out. An additional sharp scalar one-word factor is derived.\n- **Primary-source grounding.** A targeted audit of Z4's two-period stability interface distinguishes a useful near-one partition estimate from the shared-counterterm and physical-trace obligations, and verifies the normalization of G4's solvable finite-group example.\n\nStart with the [overview](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/README.md). Proofs: [Gaussian comparison](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/GAUSSIAN_GRAPH_RESIDUAL.md), [compact-phase extension](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/COMPACT_PHASE_EXTENSION.md), [weighted window](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/WEIGHTED_WINDOW.md), [G4 graph review](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/G4_GRAPH_REVIEW.md), and [stability comparison](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/STABILITY_COMPARISON.md).\n\n## Scope and verification\n\nThe Gaussian law is a massive independent-component comparison. Its compact target is a sine embedding followed by linear heat smoothing, not the compact gauge-equivariant Wilson flow. The response proof retains full real Gaussian seam variables, finite thermal return and fixed physical volume. It does not prove an actual signed SU(2) Wilson population estimate, a Yang\u2013Mills continuum disproof or a mass gap.\n\nAll new mathematical claims are analytical and received same-model-family cross-review. No scientific program, completed Wilson pilot, production array, PR53 control or PR56 control was accessed or replayed. Public coordination and analytic-source display exceptions are recorded, so complete numerical blinding is not claimed. The earlier population-calibration failure remains unresolved. A draft contraction-constant comparison was corrected before publication.\n\nThe [verification record](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/VERIFICATION.md), [source ledger](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/sources.json), [checks](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/checks.json) and separate [runtime checkpoint](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/runtime.json) identify the evidence and its limits. All 10 committed files were read back exactly at `18fdb4f9ca89d257a190f554e08d38d0f901660b`, tree `693ada9c06830f4e779b172361490f0a0564396c`.\n\n**Author:** Kirtus Justus, with disclosed ChatGPT assistance. **Session role:** Director A4; actual assistant model GPT-6 Astra Pro. Draft only; no merge requested.",
+    "created_at": "2026-11-29T05:32:56Z",
+    "updated_at": "2026-11-29T05:32:56Z",
+    "head": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+    "draft": true,
+    "body_sha256": "0a90184c8d45d4ac39226be0314b759c3488f73ece909b9283436cc104fd6be7"
+  },
+  "created_utc": "2026-11-29T05:53:30.694091+00:00",
+  "reviewer": "Director B4 child /root/stability_audit; same ChatGPT family/runtime as parent",
+  "repository": "KirtusJ/Millennium-Prize-Problems",
+  "pin": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+  "scope": "A4 PR58 full weighted-window proof and relevant evidence boundary; separate analytic optimization over fixed real two-window weights. Other PR58 mathematical lanes excluded.",
+  "source_audit_disposition": "Pass: c*=(10+7sqrt(7))/243 is correct and sharp for fixed weights (1,3/2) in abstract positive-transfer class; finite-return/parity/normalization and unweighted appendix pass. No Wilson-family sharpness or sampling certification.",
+  "sources": [
+    {
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "path": "yang-mills/joint-refinement/continuum-interface/WEIGHTED_WINDOW.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/WEIGHTED_WINDOW.md",
+      "git_blob": "56f5c32b5da496a1365e194515bd2b7b5497684b",
+      "sha256": "147a42e29014d86205a223834ac1b37084a7544a258039ac69bcfa5f907aa7cd",
+      "bytes": 8696,
+      "lines": 181,
+      "read_scope": "Full proof, all 181 lines: fixed-weight coefficient, finite thermal return, parity, two-state sharpness, normalization, exact unweighted constants, relative form and complete circle.",
+      "matches_recorded_prepublication_sha256": true
+    },
+    {
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "path": "yang-mills/joint-refinement/continuum-interface/VERIFICATION.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/VERIFICATION.md",
+      "git_blob": "00f890f02e309738f8ac31c2425df0ecd1626ab3",
+      "sha256": "87a57cf94c3673ca904d6756028375eb4462e4dcd366c47cf08955a5421748ad",
+      "bytes": 6084,
+      "lines": 43,
+      "read_scope": "Full text; weighted-window review attribution, absence of scientific execution, correction history and exposure exceptions. Other mathematics not independently audited in this lane.",
+      "matches_recorded_prepublication_sha256": true
+    },
+    {
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "path": "yang-mills/joint-refinement/continuum-interface/checks.json",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/checks.json",
+      "git_blob": "c2d042ac57a9211ba012c1318f63a76ba019815d",
+      "sha256": "ca3878685d272b44ff5dd515c255da03be11276e666fc2ae3b4665d8b589e35d",
+      "bytes": 6469,
+      "lines": 119,
+      "read_scope": "Full ledger read; weighted claim, execution boundary, relevant private receipt identifiers, source hashes. Private reviewer payloads not inspected.",
+      "matches_recorded_prepublication_sha256": null
+    },
+    {
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "path": "yang-mills/joint-refinement/continuum-interface/runtime.json",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/runtime.json",
+      "git_blob": "532d92006c6288bce4dbade7b6f977f4a8f42348",
+      "sha256": "546bccb670dcb5ad7ec2eb7ad94ff6012dbfcaa4d7ef9ecc688701b75e48b0f7",
+      "bytes": 5002,
+      "lines": 143,
+      "read_scope": "Full recorded operational checkpoint read for provenance; no new live-runtime query. Startup/readback and zero research inference do not certify mathematics.",
+      "matches_recorded_prepublication_sha256": true
+    },
+    {
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "path": "yang-mills/joint-refinement/continuum-interface/sources.json",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/sources.json",
+      "git_blob": "4aecf4d20f20476cb3d04b4825f68fee8fe390fa",
+      "sha256": "5aedf60e349f14cf27662298cf37decf912c83d898d709071e788b1dbd9eb689",
+      "bytes": 12119,
+      "lines": 214,
+      "read_scope": "Full ledger read; used exact G4 bridge-window pin and bounded coverage. Other listed primary sources and mathematical lanes were not reacquired or audited here.",
+      "matches_recorded_prepublication_sha256": true
+    },
+    {
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "path": "yang-mills/joint-refinement/continuum-interface/README.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/18fdb4f9ca89d257a190f554e08d38d0f901660b/yang-mills/joint-refinement/continuum-interface/README.md",
+      "git_blob": "67d67f13d22076bca6edab1774edb3154f4de473",
+      "sha256": "8cfa8d76a6bc076ec2240a344cbadf712181529ae46fcaa4bd8a0970fc047904",
+      "bytes": 9769,
+      "lines": 117,
+      "read_scope": "Full text received; checked weighted-window framing, normalization and optimality/sampling limitations. Gaussian, graph and stability results outside this child lane.",
+      "matches_recorded_prepublication_sha256": true
+    },
+    {
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-window.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/76ccd41e237540a0628f26c1cd10ac06e7aedce8/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/blocked-graph/bridge-window.md",
+      "git_blob": "57e8d0b58b8786e4b6b3528540923c6ca9a6104a",
+      "sha256": "7a8bfd168d6f005b658ea565aaa3bd52aab37e3d6f84af8b8064591d5401639d",
+      "bytes": 5433,
+      "lines": 49,
+      "read_scope": "Previously read in full and analytically audited by this B4 child in the preceding bounded bridge review. Its exact analytical setting and paired-weight derivation are reused; no old control/program/result array reopened in this continuation.",
+      "matches_A4_source_ledger_sha256": true
+    }
+  ],
+  "declared_A4_scientific_execution_boundary": {
+    "new_scientific_controls": 0,
+    "Wilson_pilot_runs": 0,
+    "PR53_control_replays": 0,
+    "PR56_control_replays": 0,
+    "new_G4_control_replays": 0,
+    "production_array_access": false,
+    "Lean_or_other_proof_builds": 0,
+    "Qwen_research_inference": false,
+    "operational_startup_checks_separate": "See runtime.json"
+  },
+  "relevant_declared_private_receipts": [
+    {
+      "name": "graph-window/public-manuscript-gate.json",
+      "sha256": "5606762f3ef2198fec2a36b26cf4c30accaf07e428c6e1193abe4dd27a0e77cb"
+    },
+    {
+      "name": "graph-window/public-transcription-review.json",
+      "sha256": "13f96a18286549ef9b47da2ffb803156496fb31fa90f79c3a9ee7ebbeffc93be"
+    },
+    {
+      "name": "graph-window/weighted-sharpness-amendment.json",
+      "sha256": "6885a72b9f8b6d1e860440b889ec5d5defa088a23aeb12c7d72541780303456e"
+    },
+    {
+      "name": "gaussian/weighted-two-window-cross-review.json",
+      "sha256": "7a3d05ec47d64589e7a9c6d580eacea60a5b2987acd8efa44b08e8befae4571b"
+    }
+  ],
+  "private_receipt_scope": "Names/hashes read from public ledger only; reviewer contents not independently retrieved. Same-family provenance, not external or model-diverse proof.",
+  "new_analytic_result": {
+    "status": "Full analytic proof submitted to root for independent internal challenge before publication; separate from the fixed-pin audit.",
+    "constant": "gamma=1/(3+2*sqrt(6+2*sqrt(2)))",
+    "weights": [
+      "1-gamma",
+      "(1-gamma)^2/(4*gamma)"
+    ],
+    "class": "All fixed real weight pairs independent of period, transfer and observables; universal over finite real positive-transfer thermal laws with N=T/R>=7.",
+    "upper_certificate": [
+      "r(x)=gamma-w2*x*(x-t)^2, t=(1-3*gamma)/(1-gamma)",
+      "q7(x)+gamma=2*gamma*(x^2-y*x+1)^2/(x^4-x^3+x^2-x+1), y=2+1/sqrt(2)",
+      "For proposed positive weights q7<=qN<=r, with actual thermal return retained."
+    ],
+    "lower_certificate": "Three necessary two-state constraints at x->0, N->infinity with x=t, and N=7 with x+1/x=y. Any competing C<=gamma forces delta_w1>=0, delta_w2>=-delta_w1/t, delta_w2<=-(y-1)delta_w1. Since y-1>1/t, equality and unique weights follow.",
+    "finite_period_sharpness": "Two-state positive K_q, U=V=(1,-1), even k, n=7k, q=x_minus^(1/k), x_minus=(y-sqrt(y^2-4))/2. Exact signed ratio -gamma.",
+    "uniqueness_proved": true,
+    "period_dependent_weights_optimized": false,
+    "Wilson_family_optimality_claimed": false,
+    "sampling_efficiency_claimed": false,
+    "data_driven_weight_selection": false
+  },
+  "activity_this_continuation": {
+    "analytic_derivation": true,
+    "source_reads_and_integrity_checks": true,
+    "new_scientific_executions": 0,
+    "numerical_searches": 0,
+    "scientific_control_imports": 0,
+    "old_control_runs": 0,
+    "production_array_reopens": 0,
+    "proof_assistant_builds": 0,
+    "public_writes": 0,
+    "messages_to_inactive_Z4": 0,
+    "complete_historical_numerical_blinding_claimed": false
+  },
+  "artifacts": {
+    "a4-weighted-window-audit.md": {
+      "sha256": "db653e1d2d250821becf36e78eaced461c237a679bf9d27130bb0d0832900edb",
+      "bytes": 13453,
+      "lines": 197
+    },
+    "two-window-minimax.md": {
+      "sha256": "c3b0d8d1261e22b0facb14c1a5e5db4b01d10f5f72d4c9af41f9412afaf3cb67",
+      "bytes": 9741,
+      "lines": 251
+    }
+  },
+  "preserved_prior_audits": {
+    "g4-bridge-window-audit.md": "8fe4c7d5af43df957cca8f51f30cb13e20adde8ddd3859d6ef9b814be402aff9",
+    "g4-bridge-window-audit.json": "6dbec517892c65e7c0f626ec772fbf2d0587da53f379d12a32136b7ab88824d9",
+    "z4-stability-audit.md": "216394bf10f4d514d0345621f9b496a4eb9da86e5fe3925daeaec3e9aa42d366",
+    "z4-largefield-addendum.md": "b2180f3e1c347cfacbd551e9efd4e87b411ad005ca76676a80d5d7f73cc44ed1",
+    "z4-stability-source-manifest.json": "36e52af9abe60b842c93da2705f0e3b9efaeb0bd1d2196dbaac98b565ee45be3",
+    "interpolation-soft-mode-challenge.md": "f6e691c7ea97a537ca495d79876ea019c13d6602d1e870635bbb1d289d87adf1",
+    "interpolation-soft-mode-challenge.json": "9341d405f1a2bd77bb3f753021d2f242292b12cd4cca4012d2e8e3cb6ed947c0"
+  }
+}

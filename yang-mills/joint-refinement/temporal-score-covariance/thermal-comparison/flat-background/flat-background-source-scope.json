@@ -1,0 +1,168 @@
+{
+  "schema": "b4-flat-background-primary-read-scope-v1",
+  "prepared_utc_date": "2026-11-29",
+  "reviewer": "/root/stability_literature",
+  "task": "Primary grounding for commuting flat SU2 background fluctuations, especially spatial T2, and the boundary of a global-trace factorization claim.",
+  "active_collaborators": "A4/G4 continuation as instructed by parent; inactive Z4 not contacted.",
+  "execution_boundary": "No scientific runs, simulations, code controls, numerical estimates, or public writes. Web retrieval, artifact preparation, JSON validation and hashing only.",
+  "source_byte_boundary": "Web-rendered PDF/text extraction, not exact downloaded source-byte verification. Original PDF versions identified from displayed headers when available.",
+  "primary_sources": [
+    {
+      "id": "koller-vanbaal-1988",
+      "title": "A non-perturbative analysis in finite volume gauge theory",
+      "authors": ["Jeffrey Koller", "Pierre van Baal"],
+      "version": "Nuclear Physics B302 (1988), 1-64; received 1987-08-25",
+      "doi": "10.1016/0550-3213(88)90665-7",
+      "url": "https://www.lorentz.leidenuniv.nl/research/vanbaal/DECEASED/HOME/JOUR/NPB302_1.pdf",
+      "context": "Pure SU2 on spatial T3, not a 2+1 quantitative theorem.",
+      "read_scope": [
+        "Title, abstract and selected introduction",
+        "Equations 1.3-1.10: periodic gauge transformations and electric-center transformations",
+        "Section 2, equation 2.25 and immediate context: charged and neutral background labels",
+        "Section 3, equations 3.4-3.9 and surrounding adiabatic-coupling discussion",
+        "Section 4, discussion around equations 4.10-4.12: coordinate patches and modes that become soft"
+      ],
+      "not_read": "Complete 64-page proof/calculation, quantitative spectra, Rayleigh-Ritz results, and full validity estimates.",
+      "web_refs": ["turn438582829view0", "turn441780504view0", "turn441780504view1", "turn405703487view1"],
+      "screenshot_requests": [
+        {"pdf_page_index": 13, "web_ref": "turn720674867view0"},
+        {"pdf_page_index": 11, "web_ref": "turn720674867view1"}
+      ],
+      "ocr_caution": "Old scan has imperfect OCR; no delicate numerical coefficient was transcribed. Equations are cited for their structural content."
+    },
+    {
+      "id": "smilga-2012",
+      "title": "Once more on the Witten index of 3d supersymmetric YM-CS theory",
+      "author": "A.V. Smilga",
+      "version": "arXiv:1202.6566v1, 2012-02-29, 27 PDF pages",
+      "url": "https://arxiv.org/pdf/1202.6566",
+      "context": "Supersymmetric Yang-Mills-Chern-Simons on spatial T2. Geometry and mode-splitting issues only; no transfer of its index, masses, flux coefficients, or effective Hamiltonian to pure YM.",
+      "read_scope": [
+        "Introduction through four-corner equation 1.11 and nearby nonabelian matching discussion",
+        "Section 3 opening, equations 3.1-3.2",
+        "Equations 3.14-3.24: fast state, conditional normalization, effective derivatives",
+        "Appendix D equation D.3-D.4 and accompanying measure/operator discussion"
+      ],
+      "not_read": "Complete supersymmetric index derivation, corner matching proof, and all appendices.",
+      "wording_caution": "Report uses explicit periodic gauge identifications, not the source's informal characterization of those transformations as topologically large in the full SU2 gauge group.",
+      "web_refs": ["turn229660830view0", "turn460813725view2", "turn679228350view0", "turn441780504view3", "turn577471987view3", "turn941014986view1"],
+      "failed_retrievals": [
+        {"url": "https://arxiv.org/html/1202.6566v2", "result": "DisabledError", "web_ref": "turn697165138view0"}
+      ]
+    },
+    {
+      "id": "witten-1999",
+      "title": "Supersymmetric Index Of Three-Dimensional Gauge Theory",
+      "author": "Edward Witten",
+      "version": "arXiv:hep-th/9903005v2, 1999-04-11, 30 PDF pages",
+      "url": "https://arxiv.org/pdf/hep-th/9903005",
+      "context": "Supersymmetric 2+1 theory; only geometric flat-connection setup used.",
+      "read_scope": ["Metadata/abstract", "Section 3 introduction through equation 3.4, including commuting holonomies and generic diagonal versus off-diagonal zero modes"],
+      "not_read": "Full index computation and later orbifold dynamics; no pure Yang-Mills spectrum inferred.",
+      "web_refs": ["turn697165138view2", "turn460813725view0"]
+    },
+    {
+      "id": "garcia-perez-gonzalez-arroyo-okawa-2013",
+      "title": "Spatial volume dependence for 2+1 dimensional SU(N) Yang-Mills theory",
+      "authors": ["Margarita Garcia Perez", "Antonio Gonzalez-Arroyo", "Masanori Okawa"],
+      "version": "arXiv:1307.5254v1, 2013-07-19, 62 PDF pages",
+      "url": "https://arxiv.org/pdf/1307.5254",
+      "context": "Nonzero magnetic twist; not the periodic commuting-holonomy sector.",
+      "read_scope": [
+        "Abstract, introduction and explicit periodic-versus-twisted scope paragraph",
+        "Section 2.3, equations 2.51-2.64: physical Gauss-law Hilbert space, transverse oscillators and electric flux",
+        "Section 3.1, equations 3.1-3.12 and immediate discussion of Gauss-law corrections"
+      ],
+      "not_read": "Complete formalism, numerical results, all one-loop calculations, and appendices.",
+      "web_refs": ["turn697165138view3", "turn229660830view2", "turn941014986view0", "turn941014986view2", "turn577471987view5"]
+    },
+    {
+      "id": "tanizaki-unsal-2022",
+      "title": "Center vortex and confinement in Yang-Mills theory and QCD with anomaly-preserving compactifications",
+      "authors": ["Yuya Tanizaki", "Mithat Unsal"],
+      "version": "arXiv:2201.06166v2, 2022-02-28, 58 PDF pages",
+      "url": "https://arxiv.org/pdf/2201.06166",
+      "context": "Four-dimensional theory on R2 x T2; no import of potential coefficients into 2+1.",
+      "read_scope": ["Metadata", "Section 2.1 equations 2.3-2.7 and adjacent text"],
+      "not_read": "Remaining confinement/anomaly/twisted-sector construction and appendices.",
+      "web_refs": ["turn229660830view1", "turn460813725view1"],
+      "failed_retrievals": [
+        {"url": "https://arxiv.org/html/2201.06166v2", "result": "DisabledError", "web_ref": "turn697165138view1"},
+        {"url": "https://academic.oup.com/ptep/article/2022/4/04A108/6553859", "result": "Non-retryable inaccessible redirected page", "web_ref": "turn758388312view1"}
+      ]
+    },
+    {
+      "id": "herbst-neeb-schatten",
+      "title": "On the First Order Cohomology of Infinite-Dimensional Unitary Groups",
+      "authors": ["Manuel Herbst", "Karl-Hermann Neeb"],
+      "version": "Retrieved PDF header arXiv:1607.00181v2, 2017-12-04; title page separately displays 2022-05-24; 22 PDF pages. Both displayed dates are preserved without resolving their discrepancy.",
+      "url": "https://arxiv.org/pdf/1607.00181",
+      "context": "Infinite-dimensional Hilbert-space Schatten classes. The paper recalls a standard inequality; it is not claimed to originate that inequality.",
+      "read_scope": [
+        "Title-page metadata, abstract and selected opening introduction establishing the infinite-dimensional Hilbert setting",
+        "Proof of Lemma 7.7, printed page 18/PDF index 17: Schatten norms and generalized product Holder inequality, equation 16"
+      ],
+      "not_read": "Full representation-theory and cohomology proof; the cited GGK00 book theorem itself was not retrieved.",
+      "locator_caution": "Initial search extraction suggested equation 15, but the directly opened final passage labels the Holder inequality equation 16. Report uses 16.",
+      "web_refs": ["turn742357068view0", "turn742740244view0", "turn497390767view0", "turn399258283view0"]
+    },
+    {
+      "id": "brailovskaya-vanhandel-holder",
+      "title": "Universality and sharp matrix concentration inequalities",
+      "authors": ["Tatiana Brailovskaya", "Ramon van Handel"],
+      "version": "Author-hosted tuniv240625.pdf, 89 PDF pages; no publication date inferred from filename alone.",
+      "url": "https://web.math.princeton.edu/~rvan/tuniv240625.pdf",
+      "context": "Finite random matrices; deterministic specialization used only as a supplementary explicit multifactor trace statement and proof.",
+      "read_scope": [
+        "Title and abstract metadata",
+        "Section 5.1 printed pages 37-38/PDF indices 36-37: normalized trace and Schatten norm definitions",
+        "Lemma 5.2 interpolation statement and proof",
+        "Lemma 5.3 multifactor Holder statement and complete short proof"
+      ],
+      "not_read": "The paper's concentration, universality and spectral-statistics proofs. No infinite-dimensional extension inferred from this finite-matrix lemma alone.",
+      "normalization_caution": "Source uses normalized trace and normalized Schatten norms. For deterministic matrices the ordinary-trace version follows by cancellation of dimension factors because the reciprocal exponents sum to one.",
+      "web_refs": ["turn742357068view1", "turn742740244view1", "turn497390767view1", "turn399258283view1"]
+    }
+  ],
+  "additional_discovery_only": [
+    {
+      "title": "A rigorous non-perturbative result for the glueball mass and electric flux energy in a finite volume",
+      "authors": ["J. Koller", "P. van Baal"],
+      "version": "Nuclear Physics B273 (1986), 387-412",
+      "url": "https://www.lorentz.leidenuniv.nl/research/vanbaal/DECEASED/HOME/JOUR/NPB273_387.pdf",
+      "scope": "Opening paragraphs and Section 2 initial discussion read; not used for quantitative energies or a rigorous full-theory theorem.",
+      "web_refs": ["turn438582829view1", "turn441780504view2"]
+    },
+    {
+      "url": "https://inspirehep.net/files/570be1eefde2d9c0a637e04bba699248",
+      "scope": "Search-indexed snippets only; opened PDF returned no readable lines. Not used as an independently read primary proof.",
+      "web_refs": ["turn732709683search6", "turn758388312view0"]
+    },
+    {
+      "title": "On the deconfining limit in (2+1)-dimensional Yang-Mills theory",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0550321309006233",
+      "scope": "Search discovery only; not relied upon.",
+      "web_refs": ["turn732709683search1"]
+    }
+  ],
+  "prior_reading_reused": {
+    "manifest": "research/b4-stability-continuation/stability-primary-literature-sources.json",
+    "source": "J. Dimock, arXiv:2009.01156v2, Section 4.1 equation 409 and surrounding toron suppression discussion",
+    "url": "https://arxiv.org/html/2009.01156v2",
+    "use": "Reminder that a constrained partition function requires a separate unrestricted physical-trace comparison; no rereading of full paper.",
+    "web_refs": ["turn862326710view0"]
+  },
+  "direct_analytic_derivations": [
+    "Root commutator calculation yields charged momenta (2 pi n_i +/- theta_i)/L_i, with explicit generator convention.",
+    "Constant-link adjoint difference yields the sine-squared covariant Laplacian spectrum; no interacting spectrum claim.",
+    "Common stabilizer and charged zero-mode conditions; four enhanced points for strictly periodic SU2 on spatial T2.",
+    "Ordinary nonzero Fourier modes become covariantly soft near other central holonomies.",
+    "Differentiating a normalized fast basis produces inter-level connections; elementary oscillator derivative norm equals (d log omega)^2/8.",
+    "Vacuum subtraction at fixed holonomy is holonomy-dependent when promoted to a dynamical global coordinate.",
+    "Analytic review of parent's frozen two-dimensional Gaussian benchmark: centered finite residue shells, six real branches, retained <=54 coordinates, E>=m/L, T=12L and log P<1/64. No execution.",
+    "Conditional common-Hilbert pathwise upper fast factor from iterated Schatten Holder: for M time slices and T=M a, absolute trace of the product is bounded by the geometric mean of frozen traces at T. Nonnegativity requires a further common positive-kernel representation, not positive semidefiniteness alone.",
+    "Verification of parent's strengthened positive-kernel changing-vacuum counterexample: Ki=r I+(1-r)vi vi^T, with r=1/16 and v0=(4,1)/sqrt17, v1=(1,4)/sqrt17. Tr Ki^2=257/256 and Tr K0K1=739/2312. The general b family has frozen traces approaching one and product trace approaching zero despite strict entrywise positivity. This is generic finite-dimensional algebra, not a demonstrated SU2 realization."
+  ],
+  "excluded_reliance": "Secondary summaries, search results from unverified recent mass-gap claim sites, and unread paper bodies were not used as theorem evidence.",
+  "claim_boundary": "No exact global holonomy Hamiltonian, its heat trace, toron energies, interacting factorization estimate, or Yang-Mills mass gap established."
+}

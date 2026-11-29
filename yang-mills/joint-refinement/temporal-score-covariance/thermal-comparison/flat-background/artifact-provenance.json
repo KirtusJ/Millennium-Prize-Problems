@@ -1,0 +1,290 @@
+{
+  "schema": "b4-flat-artifact-editorial-provenance-v1",
+  "created_utc": "2026-11-29T06:03:31.011418+00:00",
+  "scope": "Original internal reviewer bytes versus deposited bytes; listed edits affect math delimiters, one relative link and completed-review/period wording. Scientific scripts and frozen outputs are unmodified.",
+  "artifacts": [
+    {
+      "file": "a4-gaussian-compact-graph-audit.md",
+      "reviewer_original_sha256": "d94790c4de5ee31d09b673078da3203901a0154266f3a251bf4c45eaeafb46d1",
+      "reviewer_original_bytes": 16727,
+      "deposited_sha256": "3d879bed73dd396d9cb6ed64a451086130c06b53599f1647c43b5e03b6cba48d",
+      "deposited_bytes": 16559,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "\\[",
+          "after": "$$",
+          "count": 24
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\]",
+          "after": "$$",
+          "count": 24
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\(",
+          "after": "$",
+          "count": 84
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\)",
+          "after": "$",
+          "count": 84
+        }
+      ]
+    },
+    {
+      "file": "a4-gaussian-compact-graph-audit.json",
+      "reviewer_original_sha256": "278b02a1f044c8b815254567ae66b1feff9c7534b8f6dcc67d9b79e066e3e2dc",
+      "reviewer_original_bytes": 26163,
+      "deposited_sha256": "278b02a1f044c8b815254567ae66b1feff9c7534b8f6dcc67d9b79e066e3e2dc",
+      "deposited_bytes": 26163,
+      "editorial_changes": []
+    },
+    {
+      "file": "a4-weighted-window-audit.md",
+      "reviewer_original_sha256": "db653e1d2d250821becf36e78eaced461c237a679bf9d27130bb0d0832900edb",
+      "reviewer_original_bytes": 13453,
+      "deposited_sha256": "ef8751f90b0e79594d48528fbd7dbd4734b0b6a36ac554af6f75218153ebb8d4",
+      "deposited_bytes": 13497,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "\\[",
+          "after": "$$",
+          "count": 1
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "and is submitted to root for an independent internal challenge before publication.",
+          "after": "and passed root and a separate internal child challenge before publication; see [the receipt](two-window-minimax-challenge.md).",
+          "count": 1
+        },
+        {
+          "kind": "normalize_eof",
+          "removed_trailing_characters": 2
+        }
+      ]
+    },
+    {
+      "file": "a4-weighted-window-source-manifest.json",
+      "reviewer_original_sha256": "abbe7b503ef1f2448aa2d3b141d7abd1c2e983d42ce402c83d6ffe4807677ff5",
+      "reviewer_original_bytes": 15760,
+      "deposited_sha256": "abbe7b503ef1f2448aa2d3b141d7abd1c2e983d42ce402c83d6ffe4807677ff5",
+      "deposited_bytes": 15760,
+      "editorial_changes": []
+    },
+    {
+      "file": "two-window-minimax.md",
+      "reviewer_original_sha256": "c3b0d8d1261e22b0facb14c1a5e5db4b01d10f5f72d4c9af41f9412afaf3cb67",
+      "reviewer_original_bytes": 9741,
+      "deposited_sha256": "3434ef2314246a9b033c355933d516278c062c35022e33a3f73433b7990dabf9",
+      "deposited_bytes": 9940,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "The parent reviewer will challenge this proof before publication.",
+          "after": "The parent reviewer and a separate graph/residual child completed analytic challenges before publication; see [the challenge receipt](two-window-minimax-challenge.md) and [root review](root-review.md).",
+          "count": 1
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "and $R=ka$, $T=na$, $N=T/R\\ge7$. Define",
+          "after": "and $R=ka$, $T=na$, $N=T/R\\ge7$. Here $k,n$ are positive integers; $N=n/k$ need not be integral. Define",
+          "count": 1
+        },
+        {
+          "kind": "normalize_eof",
+          "removed_trailing_characters": 2
+        }
+      ]
+    },
+    {
+      "file": "two-window-minimax-challenge.md",
+      "reviewer_original_sha256": "8c6d7165edcf99a39ab5cac0a2146ae273b9596a23ef47bb1fcc96e045350081",
+      "reviewer_original_bytes": 5168,
+      "deposited_sha256": "41cfed35fcf256f8c2c552b937d592a3d9ccd67aceec9faa7b68b567862744d1",
+      "deposited_bytes": 5076,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "\\[",
+          "after": "$$",
+          "count": 5
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\]",
+          "after": "$$",
+          "count": 5
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\(",
+          "after": "$",
+          "count": 46
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\)",
+          "after": "$",
+          "count": 46
+        }
+      ]
+    },
+    {
+      "file": "flat-background-primary-sources.md",
+      "reviewer_original_sha256": "b20a506906d0f82f439372fd9078f7288f78effa7ea5c4b9292c9eae87d65b9b",
+      "reviewer_original_bytes": 18301,
+      "deposited_sha256": "f748db6f47901975eea222035ad2a828c128c62d154f00463b8fbb55b8f43aa0",
+      "deposited_bytes": 18114,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "\\[",
+          "after": "$$",
+          "count": 16
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\]",
+          "after": "$$",
+          "count": 16
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\(",
+          "after": "$",
+          "count": 90
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\)",
+          "after": "$",
+          "count": 90
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "../b4-stability-continuation/stability-primary-literature.md",
+          "after": "../stability-response/stability-primary-literature.md",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "file": "flat-background-source-scope.json",
+      "reviewer_original_sha256": "c02a0ddea81025758892737024cf011978a2cf6e2c34a7822b9a3afa235f5b3e",
+      "reviewer_original_bytes": 12763,
+      "deposited_sha256": "c02a0ddea81025758892737024cf011978a2cf6e2c34a7822b9a3afa235f5b3e",
+      "deposited_bytes": 12763,
+      "editorial_changes": []
+    },
+    {
+      "file": "dimock-holonomy-fermion-audit.md",
+      "reviewer_original_sha256": "8b9ce10ba7441f63b1e2bd3dd75e4e6aebf026dc4edd1378bce4babf47bbfd3f",
+      "reviewer_original_bytes": 7883,
+      "deposited_sha256": "f6ac502f32e3dff0f2e46941618e8cd2d8bc3896e5a25cf8f9b16272d34e0dd5",
+      "deposited_bytes": 7809,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "\\[",
+          "after": "$$",
+          "count": 8
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\]",
+          "after": "$$",
+          "count": 8
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\(",
+          "after": "$",
+          "count": 37
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\)",
+          "after": "$",
+          "count": 37
+        }
+      ]
+    },
+    {
+      "file": "dimock-holonomy-fermion-source-scope.json",
+      "reviewer_original_sha256": "3df059e6b17ae0e6f48fe605beda71d5ad1ce8985c501598f03c82037b9fa49d",
+      "reviewer_original_bytes": 7803,
+      "deposited_sha256": "3df059e6b17ae0e6f48fe605beda71d5ad1ce8985c501598f03c82037b9fa49d",
+      "deposited_bytes": 7803,
+      "editorial_changes": []
+    },
+    {
+      "file": "gaussian-vacuum-overlap.md",
+      "reviewer_original_sha256": "1ba90c0170d5232797644c918f143c280e1b26c9a2d5359acd66e7382071bf0d",
+      "reviewer_original_bytes": 14260,
+      "deposited_sha256": "90233ec065deda3a35b083538fc75a305ab73024eb7b8531aeb8a29bfbf85942",
+      "deposited_bytes": 14285,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "submitted to the root reviewer for an independent internal challenge before publication.",
+          "after": "analytically challenged by the root reviewer before publication; see [root review](root-review.md).",
+          "count": 1
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "but\n$$\n\\boxed{",
+          "after": "but, for $N\\ge64$,\n$$\n\\boxed{",
+          "count": 1,
+          "reason": "Expose the proved N>=64 domain at the theorem statement."
+        }
+      ]
+    },
+    {
+      "file": "g4-rough-transfer-audit.md",
+      "reviewer_original_sha256": "812dc8c048f1d352dbb967c5c8191884b81ea158931c66d90a9e6f7e565558a0",
+      "reviewer_original_bytes": 10415,
+      "deposited_sha256": "8225e42f62ae5f6990f50af786d4e939eca76df0b78fdc1b853ed9e6901c16de",
+      "deposited_bytes": 10291,
+      "editorial_changes": [
+        {
+          "kind": "literal_replacement",
+          "before": "\\[",
+          "after": "$$",
+          "count": 11
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\]",
+          "after": "$$",
+          "count": 11
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\(",
+          "after": "$",
+          "count": 62
+        },
+        {
+          "kind": "literal_replacement",
+          "before": "\\)",
+          "after": "$",
+          "count": 62
+        }
+      ]
+    },
+    {
+      "file": "g4-rough-transfer-audit.json",
+      "reviewer_original_sha256": "9c4bdd3818458e4f5423220724feef7a26624569ed85cfd0941d0501ade43ed3",
+      "reviewer_original_bytes": 9783,
+      "deposited_sha256": "9c4bdd3818458e4f5423220724feef7a26624569ed85cfd0941d0501ade43ed3",
+      "deposited_bytes": 9783,
+      "editorial_changes": []
+    }
+  ]
+}
