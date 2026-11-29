@@ -1,0 +1,17 @@
+[
+  {
+    "label": "negative_cube",
+    "find": "(a^2-b^2) = 0 := by",
+    "replace": "2*(a^2-b^2) = 0 := by"
+  },
+  {
+    "label": "negative_cubic",
+    "find": "(c : -v-w=0)",
+    "replace": "(c : v-w=0)"
+  },
+  {
+    "label": "negative_cutoff",
+    "find": ": s/2 ≤ q := by",
+    "replace": ": s ≤ q := by"
+  }
+]
