@@ -210,4 +210,21 @@ The elementary steps of the proposition on compact U(1) with the Villain action 
 | `Villain.cube_exp_antitone` | `9aac66360b32a6d41545c9164aee65c462e6748d5dea9a1f768ad757fabc4ecf` | exit 0 | exit 1 |
 | `Villain.denom_antitone` | `c7c155489dd8ce29f316cbbd9c53fd12cfb2453d54b972286b731529250e8373` | exit 0 | exit 1 |
 
-Totals: thirteen files, 109 theorems, 50 pinned.
+Totals at this revision: thirteen files, 109 theorems, 50 pinned.
+
+## Compact Villain refinement
+
+The eight scalar declarations in `VillainRefinement.lean` compiled with Lean 4.19.0 and Mathlib v4.19.0. The compiler printed only the usual axioms and emitted no warnings. A doubled dispersion constant and an inflated charge cost each failed compilation. The analytic duality and transfer arguments are in Appendix F. [Replay instructions](REPLAY.md) · [Compiler and rational checks](../S16-partition-ratio/villain3_verification.json)
+
+| Theorem | SHA-256 of the statement | Correct pin | Altered pin |
+|---|---|---|---|
+| `VillainRefinement.arsinh_chord` | `2289fc61d2d9f4e6946a1b5c88e757e6d6e7b894e8d6c83cc15a18a91517cbdd` | exit 0 | exit 1 |
+| `VillainRefinement.sine_coordinate` | `c743a5040234da72d50c132280db55a711ea86b4237c179ca2f6648ee536613d` | exit 0 | exit 1 |
+| `VillainRefinement.photon_mode` | `6fabf03e082604e2d96e11c152a99ba7c38fea18cb4ac2cb2f5acb64e1698605` | exit 0 | exit 1 |
+| `VillainRefinement.photon_log` | `90c38af773efaf8b297b9b45b3ec007af2de18181645cc868c2473989f382c01` | exit 0 | exit 1 |
+| `VillainRefinement.photon_shell_series` | `c34d7813f3d614b4da55cb836f0c532965078f3b865d4b9e4cee8eaa1ff203f1` | exit 0 | exit 1 |
+| `VillainRefinement.shell_count` | `0e9b4cdefad699f0d55f2ab574132abd8449c0908403188a9ac9278dacb9fa86` | exit 0 | exit 1 |
+| `VillainRefinement.charge_tail` | `f029fa17b0d8d16f3a9212dc214e70f41c844fbb8aa80442322e8d416888fe3c` | exit 0 | exit 1 |
+| `VillainRefinement.monopole_tail` | `5e53367382b23e1f05f66184a92d5105eef7ac3c7b4021903604a29e2e3e0272` | exit 0 | exit 1 |
+
+Totals across S7 are fourteen proof files, 117 declarations and 58 statement pins.
