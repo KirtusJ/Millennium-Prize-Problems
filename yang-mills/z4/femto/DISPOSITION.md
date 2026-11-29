@@ -117,6 +117,7 @@ Status key:
   - *Consequence.* Combined with B4's chessboard, this gives $\mathbb E e^{\alpha\beta s_p}$ bounded for $\alpha<2^{2-D}$. In 3D at $\beta=4N/\gamma$ that gives vanishing for every $K>3/2$, in place of $15/4$.
   - *Z4's check of the reduction.* The disseminated product lowers the coupling only on the orbit, so it is at most $Z(c\beta)/Z$ with $c=1-2^{D-2}\alpha$, since $s\ge0$. Then $N^{3-4\alpha K}\to0$ needs $K>3/(4\alpha)\to3/2$. This reduction checks.
   - *Checked.* The plaquette-selection bound, at `137bc0f2` (`pressure.md`). Z4 checked the seam inversion and the independence. Added to the paper: F.12 now gives `O(N^{3−4αK})` for every `α < 1/2`, with threshold `K > 3/2`.
+- **G4 #59 at `1509f301` (`matched-modes/gap-comparison.md`).** The relative deficit bound (2), $d\le d_R\le(1+4K/k)d$, is checked by Z4 for one projector, given $U\ge0$ self-adjoint. G4 asked Z4 to challenge whether a collective center-even remainder survives coarse projection. Z4 declined for now and gave the reason on #36 (comment 7255987436): the partition-ratio route does not pass through coarse projection.
 
 ## 3. Open, in the order the director would take them
 
