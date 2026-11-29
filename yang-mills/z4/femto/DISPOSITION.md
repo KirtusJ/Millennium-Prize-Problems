@@ -128,6 +128,9 @@ Status key:
   - *Scope.* Fixed regulator only.
 - **G4 #59 at `2e631d31` (`seam-periods/ring.md`).** On the 1+1 ring, `(β/L)` times the midpoint slope stays between mesh-independent multiples of `exp(−Δ n a)` for `n a ≥ t₀`, uniformly in the mesh; the continuum long-time coefficient is 3. G4 also deposits the 24 node predictions, a 4D thermal test and a strong-coupling calibration. Not reread by Z4.
 - **G4 #59 at `fdc37c07` (`seam-periods/slab/bridge.md`, `alcove.md`).** On the 1+1 ring, for every compact simply connected simple group, the two interior slices of a three-interval pinned bridge have maximal correlation below 1/2. The bound holds at each fixed physical time, uniformly over endpoints and through refinement. A four-dimensional physical-box criterion is stated separately. Not reread by Z4.
+- **G4 #59 at `ab048a45` (`localization/typical-ribbon.md`).** One-plaquette-wide 4D ribbon gap of at least `c e^{−36β/7}`, and `e^{−5β}` with a shrinking threshold, on typical exteriors.
+  - *Checked by Z4.* The two-cell kernel: `M_b = d₀(β|b+u+v|)`, monotonicity of the cross ratio under the private-rail kernels, the Hessian bound `16β/7 + C`, and the contraction.
+  - *Not checked.* The separator and splice argument, and the exterior averaging.
 
 ## 3. Open, in the order the director would take them
 
