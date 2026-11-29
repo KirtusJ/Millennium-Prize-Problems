@@ -232,3 +232,13 @@ Read on 28 November: abstract, theorem, introduction and §7 of the first prepri
 - Whether such points exist for the Wilson action is not known here.
 - First check, cheap: enumerate critical points of the SU(2) Wilson action on the smallest torus with a non-trivial fibre, and test their Hessians for degeneracy transverse to gauge orbits.
 - *Refinement (same day).* The mechanism needs `H(x) = H(x̂) + O(|x − x̂|³)` in all directions, i.e. a vanishing Hessian. At a saddle with non-zero Hessian, localising at radius `β^{−1/2}` gives a Poincaré constant of order `1/β`, so there is no loss. For the Wilson action at centre-valued plaquette configurations (all `U_p = ±I`, which are critical points), the Hessian is `β Σ_p σ_p |ε_p|²/2` with `σ_p = ±1` (sign + where `U_p = I`, − where `U_p = −I`). It is indefinite but not zero. A completely flat non-minimal critical point would need all `θ_p = π/2`-type balancing with cancelling commutator terms. Its existence is open and looks non-generic. So the caution stands as a question, with the expectation that it does not bite.
+
+## 14. Semi-log-concavity of the vacuum: the target, and a test costed and not run (28 November)
+
+By the identity in `convex-gauge/NOTE.md` §9 (posted as 7248202471), the matched temporal-score bound for SU(2) follows from `∇²log Ω ≤ Cβ` in gauge-invariant directions, uniformly in the volume.
+
+A direct test in the SU(2) ladder (Supplement S14) was costed and not run:
+- the pointwise evaluation of the spin-network basis (`Net.evaluate`) takes 7 s per configuration at cut-off 2 and 82 s at cut-off 3;
+- a Hessian by finite differences needs about 290 evaluations per point.
+
+A usable test needs a faster evaluator (vectorised Wigner matrices) or a model on a grid. Either way, a four-link toy cannot speak to uniformity in volume.
