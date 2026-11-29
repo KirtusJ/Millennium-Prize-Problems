@@ -1,0 +1,133 @@
+{
+  "schema": "frozen-score-fresh-study-replay-recipe-v1",
+  "purpose": "Regenerate a fresh study at a different location and bind the unchanged analysis before its production arrays exist. No current production run or data rerun was performed to create this recipe.",
+  "historical_preservation": "Keep the original rule manifest, original and v2 code locks, original wording amendment, primary results and metadata hashes unchanged. The helper creates new files in a new directory.",
+  "required_reference_artifacts": [
+    "frozen-score-crossfit-prespecified.json",
+    "frozen-score-crossfit-analysis-v2.py",
+    "frozen-score-crossfit-wording-amendment.json",
+    "the archived original global-manifest.json (metadata only; original SHA0f097a573a7ebb55bd64ad48927c401e143de555c9e6885bd2e0780b24b27ebc)"
+  ],
+  "required_execution_code": [
+    "frozen_slice_probe.py",
+    "frozen_slice_controls.py",
+    "frozen_score_pilot_executor.py",
+    "the pinned f69e3d5615ece4087805bf49731f71b1f7ff2346 repository at the relative g4-latest location"
+  ],
+  "layout": "For the original executor without edits, put its three Python files under NEW_ROOT/research-a4/reading/ and the pinned source checkout under NEW_ROOT/research-a4/g4-latest/. The executor derives its fresh study root as reading/frozen-score-pilot-20261128. Keep reference audit artifacts separately; the analysis binding destination must not exist.",
+  "steps": [
+    {
+      "step": 1,
+      "action": "Create a fresh workspace and copy execution source files byte-for-byte. Retain all settings and seed formulas. Supply NumPy and mpmath; use the recorded thread limits."
+    },
+    {
+      "step": 2,
+      "action": "Generate deterministic sampler controls and the prespecified IID sampler gate. No Wilson/electric study arrays may exist yet.",
+      "commands": [
+        [
+          "python",
+          "-B",
+          "NEW_ROOT/research-a4/reading/frozen_slice_controls.py",
+          "--source-checkout",
+          "NEW_ROOT/research-a4/g4-latest",
+          "--output",
+          "NEW_ROOT/research-a4/reading/frozen-slice-controls.json"
+        ],
+        [
+          "python",
+          "-B",
+          "NEW_ROOT/research-a4/reading/frozen_score_pilot_executor.py",
+          "prepare-calibration"
+        ],
+        [
+          "python",
+          "-B",
+          "NEW_ROOT/research-a4/reading/frozen_score_pilot_executor.py",
+          "calibrate"
+        ],
+        [
+          "python",
+          "-B",
+          "NEW_ROOT/research-a4/reading/frozen_score_pilot_executor.py",
+          "lock-study"
+        ]
+      ]
+    },
+    {
+      "step": 3,
+      "action": "Run the relocation helper against the fresh global manifest before run-electric or run-wilson. It verifies original reference hashes, equality of settings/seeds/source contracts, fresh individual locks and absence of production paths. It changes only analysis metadata paths/hashes and the corresponding PRESPEC_SHA literal; normalized estimator AST equality is checked.",
+      "command": [
+        "python",
+        "-B",
+        "REFERENCE/frozen-score-crossfit-relocate.py",
+        "--new-study-manifest",
+        "NEW_ROOT/research-a4/reading/frozen-score-pilot-20261128/global-manifest.json",
+        "--destination",
+        "NEW_ROOT/fresh-analysis",
+        "--reference-prespec",
+        "REFERENCE/frozen-score-crossfit-prespecified.json",
+        "--reference-code",
+        "REFERENCE/frozen-score-crossfit-analysis-v2.py",
+        "--reference-study",
+        "REFERENCE/global-manifest.json",
+        "--reference-amendment",
+        "REFERENCE/frozen-score-crossfit-wording-amendment.json"
+      ]
+    },
+    {
+      "step": 4,
+      "action": "Only after the helper has written its relocation receipt and new code lock may the fresh study create production arrays.",
+      "commands": [
+        [
+          "python",
+          "-B",
+          "NEW_ROOT/research-a4/reading/frozen_score_pilot_executor.py",
+          "run-electric"
+        ],
+        [
+          "python",
+          "-B",
+          "NEW_ROOT/research-a4/reading/frozen_score_pilot_executor.py",
+          "run-wilson"
+        ]
+      ]
+    },
+    {
+      "step": 5,
+      "action": "After all planned arrays and receipts exist, run the copied analyzer once against a fresh summary path; keep all failures.",
+      "command": [
+        "python",
+        "-B",
+        "NEW_ROOT/fresh-analysis/frozen-score-crossfit-analysis-v2.py",
+        "run",
+        "--out",
+        "NEW_ROOT/fresh-analysis/frozen-score-crossfit-summary.json"
+      ]
+    },
+    {
+      "step": 6,
+      "action": "Optionally create the executor artifact index after all execution artifacts are final. Keep analysis files outside the execution root, as in the primary study."
+    }
+  ],
+  "metadata_hashes": "Do not claim equal full metadata hashes across directories. Absolute paths, timestamps and new locks legitimately change them. The helper records both original and rebound identities.",
+  "numerical_identity": "The helper requires identical estimator AST except for its metadata digest constant, identical conditions/settings/seeds and identical sampler/executor source hashes. Identical full numerical bytes across software/hardware environments are not promised by seed equality alone.",
+  "known_prior_outcomes": "This is a reproducibility replay after prior outcomes are known; it is not a newly blinded test or external independent data.",
+  "already_generated_archive": "The fresh-study helper deliberately refuses if any declared production sample/receipt/checkpoint path exists. It must not be used to manufacture a pre-outcome lock for an already populated relocated archive. Any retrospective archive reanalysis needs an explicit retrospective provenance record, preserving the original locks.",
+  "helper": {
+    "file": "frozen-score-crossfit-relocate.py",
+    "sha256": "c6016a7828d51a18f8761ffee7eea7b39948fa61c2ffa3141d644b0b8680dd51",
+    "validation_file": "frozen-score-crossfit-relocation-validation.json",
+    "validation_sha256": "3da056c0da0a2f0b7ad1626156d5189488cc1b49929e6cfbb8244b552e25cc5a",
+    "validation_scope": "Syntax inspection plus a metadata-only rejection test on the already populated original study. It refused before creating the destination, and original locks/results retained their hashes. No fresh production study was run."
+  },
+  "observed_analysis_environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "execution_thread_overrides": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    }
+  },
+  "public_data_boundary": "Reproducibility is via all code/settings/seeds and published compact summaries. Full primary arrays, checkpoints and detailed analysis remain private with hashes and must not be represented as publicly available."
+}

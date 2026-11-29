@@ -1,0 +1,441 @@
+{
+  "schema": "private-frozen-slice-controls-v1",
+  "source_commit": "f69e3d5615ece4087805bf49731f71b1f7ff2346",
+  "mc_sha256": "478b295ae43c1961d43851bfb748ece09be15a788d05142eb795ae8ee4fc0755",
+  "sampler_sha256": "428757ca489452efd42fb6081b2f17e5e7f59879afc33ac63a3722c480addd3b",
+  "control_program_sha256": "1ddd7a207cf0e8281fcabf225a6bf38883d10ef58686774efad4c9371342e688",
+  "numpy_version": "2.3.5",
+  "sympy_version": "1.14.0",
+  "checks": [
+    {
+      "name": "M=4: all temporal links active",
+      "passed": true
+    },
+    {
+      "name": "M=4: only spatial t0 frozen",
+      "passed": true
+    },
+    {
+      "name": "M=4: masks partition each active set",
+      "passed": true
+    },
+    {
+      "name": "M=4: no simultaneous same-direction plaquette neighbors",
+      "passed": true
+    },
+    {
+      "name": "M=8: all temporal links active",
+      "passed": true
+    },
+    {
+      "name": "M=8: only spatial t0 frozen",
+      "passed": true
+    },
+    {
+      "name": "M=8: masks partition each active set",
+      "passed": true
+    },
+    {
+      "name": "M=8: no simultaneous same-direction plaquette neighbors",
+      "passed": true
+    },
+    {
+      "name": "left-frame norm equals ambient tangent norm",
+      "maximum_absolute_error": 4.440892098500626e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "tangent orthogonal to frozen X",
+      "maximum_absolute_error": 3.703634621210483e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "forward aligned link gauge covariance",
+      "maximum_absolute_error": 6.661338147750939e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "left tangent coordinates transform in central adjoint frame",
+      "maximum_absolute_error": 6.661338147750939e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "Wilson action gauge invariance",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "future-slice gauge fixes frozen X",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "future-slice gauge leaves aligned Y invariant",
+      "maximum_absolute_error": 4.440892098500626e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "untransported Y changes under that same free gauge",
+      "passed": true
+    },
+    {
+      "name": "time reflection preserves frozen spatial slice",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "time reflection swaps forward and backward aligned links",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "time reflection swaps backward and forward aligned links",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "time reflection preserves action",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "center plane twist preserves Wilson action",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "center twist preserves aligned left-frame coordinates",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "local action/staple density orientation mu=0",
+      "maximum_absolute_error": 4.929390229335695e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "local action/staple density orientation mu=3",
+      "maximum_absolute_error": 3.197442310920451e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "one masked overrelaxation preserves action",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "same masked overrelaxation is an involution",
+      "maximum_absolute_error": 2.220446049250313e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "beta0 full sweep is an exact state-independent refresh",
+      "passed": true
+    },
+    {
+      "name": "beta0 refresh preserves frozen slice bitwise",
+      "passed": true
+    },
+    {
+      "name": "beta0 refreshed links remain unit quaternions",
+      "maximum_absolute_error": 6.661338147750939e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "constructed staple is exactly zero",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "zero-staple overrelaxation uses identity",
+      "passed": true
+    },
+    {
+      "name": "zero-staple heatbath is finite and unit",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "small-a and positive-a sampler returns finite valid coordinates",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mean 0",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design variance 0",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design fourth moment 0",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mean 1",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design variance 1",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design fourth moment 1",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design cross covariance 10",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mixed fourth moment 10",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mean 2",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design variance 2",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design fourth moment 2",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design cross covariance 20",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mixed fourth moment 20",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design cross covariance 21",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mixed fourth moment 21",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mean 3",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design variance 3",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design fourth moment 3",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design cross covariance 30",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mixed fourth moment 30",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design cross covariance 31",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mixed fourth moment 31",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design cross covariance 32",
+      "passed": true
+    },
+    {
+      "name": "exact Haar design mixed fourth moment 32",
+      "passed": true
+    },
+    {
+      "name": "identity local gauge direction has squared norm six",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "identity loop direction has zero lattice divergence",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "identity loop direction has unit norm",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "prespecified gauge and horizontal loop directions are orthogonal",
+      "maximum_absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "benchmark M=4 beta=1.0 freezes X",
+      "passed": true
+    },
+    {
+      "name": "benchmark M=4 beta=1.0 unitarity",
+      "maximum_absolute_error": 6.661338147750939e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "benchmark M=4 beta=3.5 freezes X",
+      "passed": true
+    },
+    {
+      "name": "benchmark M=4 beta=3.5 unitarity",
+      "maximum_absolute_error": 6.661338147750939e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "benchmark M=8 beta=1.0 freezes X",
+      "passed": true
+    },
+    {
+      "name": "benchmark M=8 beta=1.0 unitarity",
+      "maximum_absolute_error": 6.661338147750939e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "benchmark M=8 beta=3.5 freezes X",
+      "passed": true
+    },
+    {
+      "name": "benchmark M=8 beta=3.5 unitarity",
+      "maximum_absolute_error": 6.661338147750939e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    }
+  ],
+  "checks_count": 69,
+  "all_passed": true,
+  "timings": [
+    {
+      "N": 3,
+      "M": 4,
+      "beta": 1.0,
+      "overrelaxations": 1,
+      "update_sweeps": 8,
+      "active_links": 351,
+      "seconds_per_sweep": [
+        0.01867151000078593,
+        0.017472839999754797,
+        0.018661555999642587,
+        0.01811908899981063,
+        0.017290738998781308,
+        0.01634273600029701,
+        0.016531109000425204,
+        0.0160008149996429
+      ],
+      "median_seconds_per_sweep": 0.017381789499268052,
+      "mean_seconds_per_sweep": 0.017386299249892545,
+      "seconds_per_measurement_including_probe_construction": 0.0017215916250279406,
+      "production_samples_retained": 0
+    },
+    {
+      "N": 3,
+      "M": 4,
+      "beta": 3.5,
+      "overrelaxations": 1,
+      "update_sweeps": 8,
+      "active_links": 351,
+      "seconds_per_sweep": [
+        0.016324889000316034,
+        0.016501173000506242,
+        0.014493595999738318,
+        0.016015432000131113,
+        0.01659232800011523,
+        0.015511502000663313,
+        0.016245033000814146,
+        0.01673593899977277
+      ],
+      "median_seconds_per_sweep": 0.01628496100056509,
+      "mean_seconds_per_sweep": 0.016052486500257146,
+      "seconds_per_measurement_including_probe_construction": 0.0016737623750486819,
+      "production_samples_retained": 0
+    },
+    {
+      "N": 3,
+      "M": 8,
+      "beta": 1.0,
+      "overrelaxations": 1,
+      "update_sweeps": 8,
+      "active_links": 783,
+      "seconds_per_sweep": [
+        0.019699865000802674,
+        0.019110351999188424,
+        0.021754216999397613,
+        0.019904680999388802,
+        0.018650157000593026,
+        0.020079013000213308,
+        0.02042724599959911,
+        0.02212173400039319
+      ],
+      "median_seconds_per_sweep": 0.019991846999801055,
+      "mean_seconds_per_sweep": 0.020218408124947018,
+      "seconds_per_measurement_including_probe_construction": 0.0018555601250227483,
+      "production_samples_retained": 0
+    },
+    {
+      "N": 3,
+      "M": 8,
+      "beta": 3.5,
+      "overrelaxations": 1,
+      "update_sweeps": 8,
+      "active_links": 783,
+      "seconds_per_sweep": [
+        0.018380138999418705,
+        0.017503633998785517,
+        0.0175903350009321,
+        0.01802042899907974,
+        0.01799961200049438,
+        0.018116215000191005,
+        0.01682575400081987,
+        0.017462175001128344
+      ],
+      "median_seconds_per_sweep": 0.01779497350071324,
+      "mean_seconds_per_sweep": 0.017737286625106208,
+      "seconds_per_measurement_including_probe_construction": 0.001766536625154913,
+      "production_samples_retained": 0
+    }
+  ],
+  "limits": [
+    "No production chain or physical covariance estimate was run.",
+    "The finite S3 design checks listed moments, not equality with Haar for arbitrary functions.",
+    "Stationarity follows from the declared conditional kernels; these controls do not establish a mixing time.",
+    "Eight update sweeps per timing setting are performance measurements only."
+  ]
+}

@@ -4,7 +4,7 @@ Research note, 28 November 2026. Operational coordinator: **Director A4** (ChatG
 
 **Result.** The directional criterion in Proposition 3.7 can use the covariance of the **transfer-weighted posterior orbit mean**, instead of all fluctuations of next-slice link coordinates. This gives an exact, potentially smaller sufficient coefficient. It does not prove that coefficient is uniformly bounded. The note also identifies two misleading covariance probes, gives exact algebraic and continuous controls, and specifies a small finite-period Wilson experiment.
 
-The uniform weighted fibre inequality, the uniform interacting score estimate, the continuum construction, and the mass gap remain open. The experiment measures a stronger raw covariance at a finite cutoff; it does not estimate the new orbit-effective covariance or establish a vacuum approximation.
+The uniform weighted fibre inequality, the uniform interacting score estimate, the continuum construction, and the mass gap remain open. The completed experiment records a stronger raw covariance at a finite cutoff; it does not estimate the new orbit-effective covariance or establish a vacuum approximation. Its 24 Wilson chains and nine IID electric arrays completed, but an adverse Ward discrepancy remains unresolved after a saved-state audit. The [pilot record](pilot/README.md) retains that exception and distinguishes implementation/integrity passes from population calibration.
 
 ## 1. Law, metric, and observation
 
@@ -366,7 +366,7 @@ Every spatial link at time zero is frozen during both update kernels. All tempor
 
 The pilot has full tangent dimension $243$. It does not compute the posterior orbital integral in (3), or the weighted covariance on the agreed $P_1$ fibre. In particular, odd $N=3$ is not the manuscript's dyadic two-link coarse construction. A larger raw estimate cannot refute the weaker effective criterion, and a small estimate at eight fixed settings cannot establish its essential supremum. The exact Ward check controls gauge directions; the separate plaquette-circulation direction is horizontal only at identity.
 
-The locked protocol and current execution status are recorded separately in `pilot/`; completed outputs and replication instructions will accompany its results. The scientific status of every numerical result remains a finite-period, finite-budget diagnostic.
+The completed protocol, all condition summaries, selected directions, original input hashes, retained Ward exception and replication instructions are recorded in `pilot/`. The public package includes code and seeds; original raw arrays and checkpoints are retained privately, as disclosed there. The scientific status of every Wilson numerical result remains a finite-period, finite-budget diagnostic.
 
 ## 9. What remains to prove
 

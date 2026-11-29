@@ -1,0 +1,179 @@
+{
+  "schema": "a4-frozen-score-implementation-review-v1",
+  "reviewer": "/root/protocol_calibration",
+  "relation": "SAME_PARTY independent source review; not an external implementation audit or fresh reproduction of production.",
+  "scope": "Read-only review of sampler target, update independence, transports, Ward pairing, execution locking, and the training/holdout estimator. No code edits, production reruns, budget extensions, or new inference runs.",
+  "disposition": {
+    "implementation": "No target-law, update-mask, transport, score-normalization, or estimator-selection defect was identified in the reviewed code.",
+    "statistical_status": "UNRESOLVED FINITE-CHAIN WARD CONTROL DISCREPANCY. The integrity/numerical checks passing does not make the production run a statistical-control or equilibration pass.",
+    "limits": "The review supports the declared finite-period conditional target and estimator algebra in real arithmetic. It does not establish stationarity of the retained chains, an effective sample size, a vacuum approximation, or a population operator-norm bound."
+  },
+  "source_files": [
+    {
+      "name": "frozen_slice_probe.py",
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen_slice_probe.py",
+      "sha256": "428757ca489452efd42fb6081b2f17e5e7f59879afc33ac63a3722c480addd3b",
+      "lines": 378,
+      "coverage": "Full source read."
+    },
+    {
+      "name": "frozen_slice_controls.py",
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen_slice_controls.py",
+      "sha256": "1ddd7a207cf0e8281fcabf225a6bf38883d10ef58686774efad4c9371342e688",
+      "lines": 222,
+      "coverage": "Full source read."
+    },
+    {
+      "name": "frozen_score_pilot_executor.py",
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen_score_pilot_executor.py",
+      "sha256": "6aebc6a2253e04cc3a6346294926639cdca6001bdfdb3237ab3c7ffefe513829",
+      "lines": 371,
+      "coverage": "Full source read in untruncated chunks."
+    },
+    {
+      "name": "mc.py",
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/g4-latest/yang-mills/z4/reviews/r9-mc/mc.py",
+      "commit": "f69e3d5615ece4087805bf49731f71b1f7ff2346",
+      "sha256": "478b295ae43c1961d43851bfb748ece09be15a788d05142eb795ae8ee4fc0755",
+      "lines": 174,
+      "coverage": "Full pinned dependency read, including quaternion multiplication, staple, heatbath sampler, and action."
+    },
+    {
+      "name": "frozen-score-crossfit-analysis.py",
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-analysis.py",
+      "sha256": "843fec657743b854068f503e0fdee57be4ebd751c3bb8d18468413f209cbee62",
+      "lines": 499,
+      "coverage": "Full original implementation read before its code lock; no blocking estimator defect reported."
+    },
+    {
+      "name": "frozen-score-crossfit-analysis-v2.py",
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-analysis-v2.py",
+      "sha256": "52828d3c74dad987b954288288d6528e4d96734938b87082d6b20b9e2c7463ba",
+      "coverage": "Entire diff from the fully read original checked. Only scope wording, amendment checks/metadata, and separate code-lock name changed; estimators and rules unchanged."
+    }
+  ],
+  "prespecification_and_access": {
+    "analysis_manifest": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-prespecified.json",
+    "analysis_manifest_sha256": "6c79cdbd9f174f7de1c07e48692df06dd65ff9c303e648ff808b321c140246aa",
+    "study_manifest_sha256": "0f097a573a7ebb55bd64ad48927c401e143de555c9e6885bd2e0780b24b27ebc",
+    "original_code_lock_sha256": "74b4eadf0dce92909dd93090f4b331fd4928b05bd652c8fc539e8d6a95dcb7a5",
+    "v2_code_lock_sha256": "6084cb5825e15794ed8812652796009e487bb20a0050420e1c2da9dfb0fcbe27",
+    "wording_amendment_sha256": "325a0542723a9c11ea50f301e26c5dc83e8bc4fc0ccc670d3be1b2344aa81249",
+    "chronology": "Source and fixed rules were read before outcome access. The blind assessor explicitly authorized outcome inspection after the original code lock. This reviewer then read control/receipt metadata. Production summary values were read only after verifying the separate v2 lock and exact pre-outcome wording amendment.",
+    "no_feedback": "No outcome was used by this reviewer to alter an estimator, direction, run budget, lag, tolerance, or code."
+  },
+  "target_and_updates": {
+    "target": "Product-Haar Wilson density exp(beta sum_p ReTr U_p/2) conditioned on every spatial link at t=0 equal to the prespecified X, with all other links active.",
+    "frozen_slice": "active[:3,:,:,:,0]=False is used by both heatbath and overrelaxation masks. initialize installs X; every retained draw asserts exact equality. All temporal links, including the seam, stay active.",
+    "odd_side_independence": [
+      "For an odd coordinate cycle, the last vertex receives color value 2 while earlier vertices alternate 0/1; for even cycles the values alternate 0/1. Summing these values modulo 3 when any dimension is odd gives distinct colors at every nearest-neighbor pair.",
+      "A plaquette contains two links in a fixed direction only at bases separated by a different coordinate direction. Thus no same-direction links updated in one color mask interact in a plaquette.",
+      "The code checks this periodic independence, including all spatial and temporal seams. The extra separation along the update direction is conservative, not an error."
+    ],
+    "heatbath": [
+      "The pinned staple convention gives local weight exp(beta Re(U A)). If V=A/|A| and Q has tilt exp(beta|A| Q0), then U=Q V^dagger has the correct local conditional law.",
+      "The a<2 branch is exact Haar rejection with acceptance exp(a(q0-1)); it avoids zero/tiny-a division.",
+      "For a>=2 the pinned Kennedy-Pendleton proposal produces X distributed as Gamma(3/2, rate a), then accepts with sqrt(1-X/2) on [0,2], giving q0=1-X with density sqrt(1-q0^2) exp(a q0).",
+      "The conditional imaginary direction is uniform on S2 from an independent normalized three-dimensional Gaussian.",
+      "At zero staple the conditional law is Haar. At beta=0 each full heatbath sweep refreshes all unfrozen links independently of the previous state."
+    ],
+    "overrelaxation": "For fixed V the update U'=V^dagger U^dagger V^dagger sends Q=UV to Q^dagger, an involutive Haar-preserving isometry that keeps Re Q fixed. Mask independence makes the simultaneous update legitimate. The zero-staple identity update is valid. Floating-point renormalization is a roundoff operation, not an exact-arithmetic proof.",
+    "stationarity_caution": "These arguments establish invariance of the intended target under each update and their composition. They do not establish that a cold/hot chain has reached that target after the fixed warmup. The controls file phrase 'stationarity follows from the declared conditional kernels' should be read only as target invariance."
+  },
+  "transport_and_frame": {
+    "forward": "Y_plus,e = tau_0,s U_e(t=1) tau_0,t^dagger. The implemented source/destination shifts match the temporal plaquette Re[X_e tau_target Y_e^dagger tau_source^dagger].",
+    "backward": "Y_minus,e = tau_-1,s^dagger U_e(t=M-1) tau_-1,t. The code uses the opposite temporal orientation and the periodic seam.",
+    "left_frame": "vector(Y_e X_e^dagger) is the coefficient vector in the unit tangent basis i sigma_a X_e. The pinned quaternion product has the Pauli convention's negative cross product, used consistently throughout.",
+    "score": "The first temporal-bond score is beta times these coordinates. The factor 2 beta in a residual insertion is not the covariance normalization here.",
+    "independent_group_average": "Untransported t=1 links have the separate future gauge symmetry and therefore the stated I/4 tangent covariance in the target law for N>=3. Aligned links do not have that separate symmetry."
+  },
+  "finite_ring_and_ward": {
+    "aligned_conditional_derivation": [
+      "Fix the first temporal bond to identity by changing the future-slice frames, leaving the frozen t=0 links unchanged. Haar measure is preserved; the aligned Y becomes the next boundary variable.",
+      "All remaining temporal links stay integrated, so the return is the physical kernel Tphys^(M-1), not an unprojected raw periodic kernel.",
+      "Hence mu_M,x^aligned(dy) is proportional to T0(x,y) Tphys^(M-1)(y,x) dy. The effective weight W(y)Tphys^(M-1)(y,x) is separately gauge invariant in y for fixed x."
+    ],
+    "sign_and_coefficient": "For skew G and v=Gx, Haar IBP is E[D_G f]=beta E[f<v,Y>]. Taking f=<v,Y>/||v||^2 gives beta E[q^2]=E[r] with the code's q=<v,Y>/||v|| and r=<v,GY>/||v||^2. There is no minus sign or factor-two correction.",
+    "paired_recording": "The sampler records q, q*q, and r in the same draw. The crossfit analysis forms beta*q_squared-r before batching. It does not add independent standard errors for correlated terms or replace q^2 by a centered sample variance.",
+    "independent_simplification": [
+      "For the chosen unit color generator at a single vertex on N>=3, L=||Gx||^2=6 at every frozen unit-link field, not just identity.",
+      "Per draw, r is the average of X_e dot Yaligned_e over the six incident links.",
+      "Outgoing q contributions are color1 of Y_e X_e^dagger. Incoming contributions are minus color1 of X_e^dagger Y_e. Their sum is divided by sqrt(6). The incoming body-frame rotation matters for nearflat fields and is included by the code's ambient formula.",
+      "Equality of E[r] to the GLOBAL mean aligned scalar needs the identity/spatial-symmetry setting; the nearflat code makes no such substitution."
+    ],
+    "limit": "The exact target identity is not guaranteed at finite warmup from a nonstationary initial law. The implemented law and algebra do not identify which finite-chain effect caused the observed discrepancy."
+  },
+  "crossfit_estimator": {
+    "selection": "fit() receives only the designated training feature, with its own training sample centering. Aligned and untransported features are fit separately. No held-out value enters the direction, sign convention, eigenvalue rank, or tuning.",
+    "pair": "For distinct holdout streams A and B, s_i=0.5*(w dot (Z_A[i]-Z_B[i]))^2 is correctly implemented. At a common stationary law its expectation conditional on the independent training direction is w^T Sigma w. For different laws it is the average directional covariance plus half the squared directional mean difference.",
+    "orientation": "Backward arrays are evaluated in the SAME forward-trained direction. Same-ring forward/backward half squared differences are explicitly labeled as dependent-branch diagnostics, not independent variance estimates.",
+    "cross_period": "Each period's training direction is evaluated on both periods' independent held-out pairs; no direction is reselected on those values.",
+    "uncertainty": "Batch means, their nominal standard-error scale, and lag correlations are explicitly descriptive. No confidence bound, ESS, stationarity, vacuum, or operator-norm upper certificate is claimed.",
+    "bias_correction": "The original unqualified 'upward biased' wording was corrected before the blind assessor's first outcome access. IID selection inflation is valid when the sample covariance is unbiased; autocorrelation or transience can bias the covariance itself in the opposite direction. The verified v2 change affects interpretation only."
+  },
+  "observed_receipts": {
+    "controls": {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-slice-controls.json",
+      "sha256": "2a351faf49e4b22eb2f946b8183307a84527b53080693364bb42c6bb29ee25ed",
+      "checks": 69,
+      "reported_all_passed": true,
+      "reviewer_action": "Read source and receipt; did not rerun controls."
+    },
+    "iid_sampler_calibration": {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/sampler-calibration-summary.json",
+      "sha256": "d3d67eff646c59b38f64c46f4fd335e1fa01b88a44c0c9f4c9650ef2f7127a0c",
+      "moment_checks": 152,
+      "samples": 524288,
+      "reported_all_passed": true,
+      "reviewer_action": "Read receipt metadata and calibration-source formulas; did not generate new samples."
+    },
+    "production_completion": {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-pilot-20261128/wilson-completion.json",
+      "sha256": "e002e3ae4999d28cf9c560c75b03b8d2d4cd77f00708286ddef45423b42e28a2",
+      "planned": 24,
+      "reported_successful": 24,
+      "meaning": "Completed execution, not a statistical pass."
+    },
+    "crossfit": {
+      "path": "/workspace/scratch/1fbc4dbe89f4/research-a4/reading/frozen-score-crossfit-summary.json",
+      "sha256": "05a00f0e038e0d6cb67a802add523feb4df640eb57ad707dc47e7eeb972043cd",
+      "analyzed_conditions": 11,
+      "planned_conditions": 11,
+      "integrity_and_numerical_checks": 2712,
+      "reported_failed_integrity_checks": 0,
+      "reported_analysis_failures": 0,
+      "meaning": "Input provenance, array consistency and numerical-algebra checks; excludes statistical-control or equilibration status."
+    }
+  },
+  "retained_statistical_exception": {
+    "status": "UNRESOLVED; MUST REMAIN IN PUBLIC DISPOSITION",
+    "source": "Existing locked v2 summary; no production rerun or resampling by this reviewer.",
+    "primary": {
+      "condition": "nearflat beta=3.5 M=8 holdout_b",
+      "ward_mean": -0.14282483489312273,
+      "descriptive_batch_mean_se": 0.02621525619399175,
+      "q_mean": 0.026176073431245252,
+      "q_squared_mean": 0.1884471801045668,
+      "r_mean": 0.8023899652591064,
+      "comparison_holdout_a_ward_mean": -0.03480124589200856,
+      "comparison_holdout_a_batch_se": 0.03517479458423994
+    },
+    "further": {
+      "condition": "identity beta=3.5 M=8 training",
+      "ward_mean": -0.09153739725199371,
+      "descriptive_batch_mean_se": 0.03402610307117833
+    },
+    "interpretation": "These are appreciable departures from the exact target Ward expectation. No correction to law, quaternion convention, generator sign, beta normalization, coloring, or update order was identified that explains them as an implementation error. Finite-chain bias, dependence and sampling fluctuation remain possible; the descriptive batch SE is not a certified null-test scale.",
+    "forbidden_conclusion": "Do not describe the entire pilot as 'all controls passed' or infer equilibration from the 2712 integrity checks.",
+    "followup_scope": "Runtime agent is separately checking saved-state algebra and existing checkpoints. This review neither duplicates that computation nor resolves the statistical exception."
+  },
+  "nonblocking_failure_path_limits": [
+    {
+      "component": "frozen_slice_controls.py and crossfit global preflight",
+      "issue": "Some failures abort before a structured JSON failure report is written. The controls helpers raise immediately after appending an in-memory failed record; the global crossfit hash/role preflight is outside its per-condition exception handler.",
+      "impact": "These paths fail closed and do not silently analyze corrupt data, but a future failure would rely on stderr/execution logs rather than the full structured failed-check collection. They were not triggered in the observed run.",
+      "recommendation": "If revised in future, preserve such failures in an exclusive structured receipt. Do not rewrite the locked current programs or rerun production for this review."
+    }
+  ],
+  "final_statement": "The algorithmic implementation and estimators are consistent with the declared finite-period diagnostic, subject to the limits above. The retained Ward discrepancy remains scientifically unresolved; this source review is not a statistical validation."
+}
