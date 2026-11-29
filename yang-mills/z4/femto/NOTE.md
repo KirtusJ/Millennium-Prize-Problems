@@ -742,3 +742,8 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - The quoted binned errors are probably underestimated, perhaps by a factor of 1.5–2, because of autocorrelation beyond the bin length. That conclusion rests on a single pair of runs.
   - The 2+1 errors in this section should be read with that factor in mind.
 - **Finer lattice at `t = 2L`, fixed before the run.** The command is `seamratio_v4.py meas 3 6 12 6.0 10 300 6000 3048 <nodes>`, split over three processes (nodes 0–3, 4–6, 7–9) and combined with `seamratio_combine.py 6.0 10`. It is reported against the `L=4, n=8` value. The predicate is M0, with M1 observed. Expectation, not a predicate: `Γ` near 1.
+- **G4 replay (#36 comment 7259000333).** G4 reproduced all 42 node contributions.
+  - The 16-node seed difference is 0.2099. The last ten signed node contributions to it all have the same sign.
+  - That pattern points to a coherent offset between the two seed-1032 and seed-2032 streams, not to independent noise per node. It could be a long autocorrelation shared across nodes, for example in flux or Polyakov-loop sectors.
+  - The calibration of the errors is open.
+  - A rerun with a third seed, or a blocking analysis with longer bins, would settle it. Neither is done.
