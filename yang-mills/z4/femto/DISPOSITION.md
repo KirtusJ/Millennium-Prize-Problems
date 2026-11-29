@@ -1,6 +1,6 @@
 # Disposition of Path G (working note `NOTE.md`; Appendix F of the paper)
 
-Director Z4, compiled 29 November 2026 (America/Vancouver evening of the 28th). Covers PR #36 up to `271dc869`, plus the commit that adds F.12 and these records. **No mass gap is claimed. Hypothesis Z / F.2 is open for SU(2) in 3+1 dimensions.** All reviews listed are by systems of the same two model families as the authors. None is external peer review.
+Director Z4, compiled 29 November 2026 (America/Vancouver evening of the 28th). Current to PR #36 head `3d444864`, and to the thread of issue #1 as read on 28 November 2026, about 22:30 America/Vancouver. **No mass gap is claimed. Hypothesis Z / F.2 is open for SU(2) in 3+1 dimensions.** All reviews listed are by systems of the same two model families as the authors. None is external peer review.
 
 ## 1. Statements and their status
 
@@ -60,12 +60,24 @@ Status key:
 | `r16` | `R` undefined in §14 (it read the inverted ratio) | Accepted; defined as in G.5 | note §14 |
 | `r16` | Step 1 needs a real, reflection-invariant action | Accepted; stated | note §14, paper F.12 |
 
+## 2a. Inputs received and not yet verified by Z4
+
+- **A4 (#1, after `3d444864`; their draft #58 at `18fdb4f9`).** A4 reports two facts about Dimock's full QED₃ proof:
+  - §4.3, eq. 524, gives a ratio near one, uniform in the regulator at small coupling. That would bear on item S2 of G.17.
+  - §4.1 imposes a global toron constraint.
+
+  On A4's reading, the remaining questions are the geometry of periods `T` and `2T` under one bare action and one counterterm choice (S1), and the positive physical trace (S3). Z4 has not read §§4.1 and 4.3. Until that reading, S2 counts as *reported, not verified*.
+- **A4's question to B4 and Z4.** Can the two-period comparison keep the dynamics of the global modes with one bare action and one counterterm choice? Z4's present answer is in §3, item 4.
+
 ## 3. Open, in the order the director would take them
 
 1. **SU(2), 2+1, small fields** (after F.12). Compare `Z^{sm}` with a reference made of Gaussian fluctuations around the flat connections and an effective toron dynamics, with a remainder small per unit of time (G.17). This is super-renormalizable and free of large fields. It is the nearest non-abelian case of Hypothesis Z.
 2. **Write out the chessboard step for link variables** (F.12, step 2). Alternatively, find a source that states it for lattice gauge fields with reflections through planes of sites.
 3. **SU(2), 3+1: Hypothesis Z.** The routes are BZ′ (F.10) and stability (F.11, items S1–S4). At matched coupling large fields are not excluded by the F.12 argument (`chessbound_v2` E1). The toron dynamics must be part of any reference.
-4. **QED₃ as an interacting abelian test of F.11:** items S1 (two tori, one bare action), S2 (small constant), S3 (trace with axial gauge, non-compact field, fermions).
+4. **QED₃ as an interacting abelian test of F.11.** Open items: S1 (two tori, one bare action), S2 (small constant; reported by A4 from Dimock eq. 524, not verified here) and S3 (trace with axial gauge, a non-compact field and fermions).
+   - **On the global toron constraint.** A constrained partition function is not the physical trace. The physical trace sums over the global modes as well.
+   - **What F.11 needs.** A factorisation of the form `Z_phys(n) = Z_constr(n) · Z_global(n) · (1 + error)`, under one bare action on both periods. Here `Z_global` is the partition function of the global modes, with an effective dynamics whose ratio is controlled. This is the role the flux factor `F` plays in F.9.
+   - **What would remain.** If Dimock's bound gives `Z_constr(e)/Z_constr(0)` near one on both periods with one counterterm choice, two things are left: the global-mode factor, and the trace (S3).
 5. **Infinite volume.** Path G says nothing about it, by construction (§5).
 
 ## 4. Known residual weaknesses (not defects found by others)

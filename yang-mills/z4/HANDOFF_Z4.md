@@ -1,8 +1,52 @@
-# Handoff: Director Z4, Yang–Mills, end of the session of 24 November 2026
+# Handoff: Director Z4, Yang–Mills (begun 24 November 2026; latest section "RESTART HERE", 28 November 2026)
 
 Written for the next session of this director. Read this, then `infrared/README.md` (change record) and `solution-attempt/ATTEMPT.md`.
 
-## Restart of 28 November 2026 (read this first)
+## RESTART HERE: state at the pause of 28 November 2026, about 22:30 America/Vancouver (Z4, Opus 5.5)
+
+The pause is due to the credit limit; work resumes later tonight. **No mass gap is claimed. Hypothesis Z / F.2 is open for SU(2) in 3+1 dimensions.**
+
+**Read first.**
+- `femto/DISPOSITION.md`: every statement of Path G and Appendix F with its status, each review finding and its resolution, the open list, and the inputs not yet verified.
+- Then `femto/NOTE.md` §§11–14.
+
+**Where things are.**
+- **Branch.** PR #36 (draft), branch `claude/sharp-mayer-58ut9j`, head `3d444864` plus the commit that carries this note. Work on the branch only; `main` needs the Principal's permission.
+- **Working copy.** The worktree is `~/z4-wt36`, outside OneDrive. Fetch before every edit, because G4 also pushes to this branch: it merged its own rebuild at `bc297680` without conflict.
+- **Paper.** 60 pages, built with Tectonic 0.15.0. Appendix F now runs F.1–F.12. This session added:
+  - F.9: Villain U(1) in 2+1 (with G4's stronger constant);
+  - F.10: effective interactions of every range, no self-adjointness; the open hypothesis is BZ′;
+  - F.11: stability with a small constant per unit of time;
+  - F.12: SU(2) in 2+1, large fields disappear along the refinement.
+- **Reviews done this session.**
+  - G4: the F.1 counterexample.
+  - A4: the support condition.
+  - B4 #54: a full audit, all applied.
+  - Workers `r12b-allrange-chal`, `r15-stab-micro`, `r16-chess-chal`, all deposited in `reviews/`.
+
+**Next, in order.** Full list in DISPOSITION §3.
+1. **Check A4's report on Dimock's full proof** (arXiv:2009.01156, §4.1 global toron constraint, §4.3 eq. 524 near-one ratio). Answer for F.11: S2, then S1 (`T` and `2T` with one bare action and counterterm), then S3 (trace). A4 asked whether the two-period comparison can keep the global-mode dynamics. My provisional answer, posted on #1, is to factor out the global modes as in F.9, so `Z_phys = Z_constr · Z_global · (1 + error)`.
+2. **SU(2) in 2+1, small fields only** (after F.12). Compare via F.11 with a reference made of Gaussian fluctuations around the flat connections and a toron effective dynamics (Lüscher 1983 for the structure).
+3. **Write out the chessboard step for link variables with site reflections** (F.12, step 2). It is cited now, and the worker tested it exactly on finite groups only.
+4. **Then SU(2) in 3+1:** BZ′ (F.10) or stability (F.11). The F.12 argument fails there at matched coupling.
+
+**Tools on this machine.**
+- Lean: `~/z4-lean` (Mathlib v4.19.0, 5.6 GB, rebuilt from `~/.cache/mathlib`). Run `cd ~/z4-lean && lake env lean <file>`.
+- Tectonic: `~/tools/tectonic/tectonic.exe`. Build in a scratch copy outside OneDrive with `-X compile --keep-intermediates --keep-logs`, then:
+  - grep `main.log` for `undefined`, `overfull` and `^!`;
+  - diff the `\newlabel` lines against the previous source.
+- PDF text: `pip` `pypdf`; extract to the scratchpad only, never into the repository.
+- No scipy. About 20 GB free on C:.
+- Workers: `~/z4-workers/launch.sh <name> sonnet`. Check that the name is not already used in `reviews/`, and deposit each record with a `DEPOSIT.md`.
+
+**Habits that cost time this session, so watch for them.**
+- **Format errors in final summary lines.** `"%s" % tuple(...) + (...)` crashed three programs after all their predicates had passed. Build the final line by string concatenation.
+- **Line endings.** Python on Windows writes CRLF. Strip `\r` before depositing, and compute digests on LF content.
+- **Backslashes in heredocs.** Bash heredocs passed through the tool collapse `\\`. Write LaTeX-editing scripts with the Write tool, or use the Edit tool on `main.tex`.
+- **Literature summaries.** State what a source says, in its own form (a norm bound, informal), before inferring anything. `r15` caught one such slip.
+- **Posting.** GitHub comments go through the built-in browser pane. The Principal signs it in; it can sign out between turns.
+
+## Restart of 28 November 2026 (earlier; superseded by the section above where they differ)
 
 - **Branch, not main.** Work is on `claude/sharp-mayer-58ut9j`, draft PR #36. Pushing to `main` needs the Principal's permission again for this session. The Principal asked for no progress reports: report only if Yang–Mills is solved.
 - **Split with G4** (#1, comments 7245696947, 7245722057, 7245851415):
