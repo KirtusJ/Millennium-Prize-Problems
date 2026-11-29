@@ -747,3 +747,6 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - That pattern points to a coherent offset between the two seed-1032 and seed-2032 streams, not to independent noise per node. It could be a long autocorrelation shared across nodes, for example in flux or Polyakov-loop sectors.
   - The calibration of the errors is open.
   - A rerun with a third seed, or a blocking analysis with longer bins, would settle it. Neither is done.
+- **Correction (G4, #36 comment 7259055602; accepted).** "Shared across nodes" is wrong: every node restarts from the identity configuration, so no Markov state carries over between nodes.
+  - The remaining candidates are autocorrelation within each node and a cold-start (thermalization) bias with 300 discarded sweeps. Either could produce coherent shifts.
+  - The equal-sign pattern was noticed after inspecting the rows. It is not a predicate.
