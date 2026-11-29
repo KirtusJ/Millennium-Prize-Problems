@@ -1,0 +1,78 @@
+{
+  "runtime": "Hosted Python PCP OS. Director > program coordinator > child supervisor > model. Same-director model challenges. Lean program checks used a separate supervisor/child register.",
+  "native_execution": false,
+  "independent_party_review": false,
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "model_checks": [
+    {
+      "topic": "trace",
+      "query": "Review actual periodic isotropic SU2 Wilson temporal cylinder residual. Raw Haar normalized transfer T kernel W(x)c(x,y)W(y), projected to spatial gauge invariants with Gauss projection on temporal seam; inserted derivatives use aligned neighbor links in X frame, or average independent vertex-time rotations between adjacent slices. Real smooth invariant g,v, D=g+[Delta,M_v] on Haar space. Single decorated edge B=(D T) physical since D commutes gauge; its kernel (before projecting adjacent gauge) equals R(x,y)T(x,y), R=g+Delta v+2V dot grad log W+2 beta sum V_e dot y_e. For period M>=3 E_M(R+R-)=Tr(B T^(M-2) B*)/Tr(T^M)=sum p_j ||D psi_j||\u00b2, p_j=lambda_j^M/Z_M physical. Ground term ||D Omega||\u00b2=vacuum residual squared. Thus normalized periodic Q_M maybe less than ground, finite Q_M nonnegative; unbounded D cannot estimate bias by naively bounding each diagonal by sup R\u00b2. Critique traces, simultaneous/independent gauge, seam, operator domains.\n",
+      "query_sha256": "9b74f3e8ff30e8a78ceda7dfa9ad3ca41d8a2009ac089f949438788e6f8a5693",
+      "reply": "The trace identity survives if both insertions differentiate at the shared slice and the temporal seam inserts the Gauss projector \\(P\\). In the physical space, \\(B=DT\\) gives \\(BT^{M-2}B^*=DT^MD^*\\). Its normalized trace is the stated spectral average for Haar-orthonormal physical eigenvectors. It is nonnegative and has no general lower bound by the ground-state term.\n\nThe first open step is identifying the measured product with those two decorated edges. The projected one-edge insertion is \\(P(RT)/PT\\), with \\(P\\) acting on a kernel endpoint. It is a transfer-weighted gauge average. A flat average of \\(R\\) over independent slice rotations generally gives a different answer. A simultaneous gauge rotation preserves the raw contraction and does not implement the projection. The \\(2\\beta\\) coefficient assumes the temporal factor is \\(\\exp(\\beta\\sum_e x_e\\cdot y_e)\\) in unit-quaternion coordinates.\n\nAt fixed finite volume and coupling, smooth kernels on compact link space make \\(DT\\) Hilbert\u2013Schmidt, and positive-eigenvalue eigenvectors lie in the domain of \\(D\\). The large-\\(M\\) limit averages over the top eigenspace. A single vacuum requires simplicity, and joint limits require uniform control.\n\nCompare explicit seam-projected integration at \\(M=3\\) against each proposed gauge prescription.",
+      "reply_sha256": "576a46796eeaf3b4c4803e90122d7c2baf5c8b852204642cc52e845526959f6c",
+      "register": "bd89f9ae7ea517b608a632a091d7a5f83c932dc75b4006f6900cbbeb5d1c3da1",
+      "exit_code": 0,
+      "receipt_sha256": "c7c48145154ce03118cea36f76ad3ecbf5210d06a197049e094b7d825fb108d2"
+    },
+    {
+      "topic": "purity",
+      "query": "Check a posteriori finite-time bound from two periods and purity at same beta and spatial box. Q_M=sum w_j b_j with w_0 largest, w>=0 sum1, b_j=||D psi_j||\u00b2>=0, p=Z_{2M}/Z_M\u00b2=sum w_j\u00b2. Q_{2M}=sum w_j\u00b2 b_j/p. Let l=p or improved max(p,(1+sqrt(2p-1))/2) if p>1/2. Then max(0,Q_2M-(1-l)Q_M/p)<=b0<=min(Q_M/l,p Q_2M/l\u00b2). No assumed physical gap. Prove. Ratio from replicas rewire one temporal bond on each periodic physical ring with spatial gauge-projected kernel K, K(x1,y2)K(x2,y1)/(K(x1,y1)K(x2,y2)); expectation equals p and naive estimator may fail. Does equality at two periods exclude large bias? give exact finite example with equal Q_M,Q_2M and different b0 if possible.\n",
+      "query_sha256": "f44991c6a228b7bea5007ab3d7ff0886f3ec824d245095f1a747cddf42921025",
+      "reply": "The bound holds for the stated spectral weights. Since \\(p\\le w_0\\) and \\(p\\le w_0^2+(1-w_0)^2\\), the proposed \\(l\\) satisfies \\(l\\le w_0\\). Keeping only the \\(j=0\\) term gives both upper bounds. For the lower bound, \\(w_j\\le 1-l\\) for \\(j>0\\), so\n\\[\npQ_{2M}\\le w_0^2 b_0+(1-l)Q_M\\le pb_0+(1-l)Q_M.\n\\]\nNo gap or limit is needed. Both periods must use the same transfer operator on the physical Hilbert space and the same observable.\n\nThe first open hypothesis is support for the bond-ratio estimator. Swapping the bonds gives the \\(2M\\)-period trace when the bonds use the same gauge-projected kernel and compatible integration measure. The ratio expectation also requires a nonnegative replica sampling measure and zero swapped weight wherever the original weight vanishes. Otherwise the estimator can miss contributions even with infinitely many samples. As a control, exactly enumerate both traces and the swap expectation on a small gauge-projected lattice, including configurations with zero denominator.\n\nEqual moments can conceal the entire bias. For \\(w=(8,7,5)/20\\), \\(p=69/200\\). Both \\(b=(1,1,1)\\) and \\(b=(0,19/7,1/5)\\) give \\(Q_M=Q_{2M}=1\\), with \\(b_0=1\\) and \\(0\\), respectively.",
+      "reply_sha256": "1ac7f497d55d12237a94b9cb3e709135274655c38da1c374ede4c2b4c5b38030",
+      "register": "c3e054409e0330f3a4fcc4d1e78ae027aea0479f4bfe3638205f8b88be1d7884",
+      "exit_code": 0,
+      "receipt_sha256": "5cf4dab4fe8d3f1d70844984d0265f7ca80bc62b508f2a7906d82649ced6548c"
+    },
+    {
+      "topic": "buffer",
+      "query": "Audit gap-free (finite-regulator) boundary estimate via Wilson transfers physical projected kernel. Each spatial slice d=3N^3 links. Temporal dot-product sum in [-d,d], c=e^{beta sum}; spatial W cancels in cross-ratios of projected kernel K=W E_g c W. Normalized transitions along a finite bridge with fixed far endpoint multiply K by same positive right message. TV distance <=theta=tanh(beta d) from log-likelihood oscillation 4beta d. Cut ring of M time steps at opposite slice and view as length M bridge from b to b. Conditional law of window [-1,0,1] vs vacuum differs by <=theta^(floor(M/2)-1)+theta^(ceil(M/2)-1): change one exterior endpoint at a time, integrate arbitrary vacuum endpoints, same conditional law for two internal time-link alignments. This gives absolute |Q_M-b0| <=2 Rmax\u00b2 times that sum and cap Rmax\u00b2 from positivity. Optional even ring exact opposite endpoint conditional mean square and residual using nu_M diagonal derivative + nonnegative exterior variance. Test gauge conditioning and indexing.\n",
+      "query_sha256": "fe3ed0ff8fa0c18643c4e5f0c2264fcb753420373eeb1b415ad606b33393ad34",
+      "reply": "The bridge bound survives for a finite regulator, \\(\\beta\\ge0\\), and \\(M\\ge3\\). The projected temporal factor stays in \\([e^{-\\beta d},e^{\\beta d}]\\). Spatial weights and the common positive bridge message cancel in cross-ratios, giving likelihood-ratio log oscillation at most \\(4\\beta d\\) and TV contraction at most \\(\\tanh(\\beta d)\\). Changing the left and right endpoints separately uses forward and reverse contraction, respectively. The exponents count steps from the cut to the nearest window edges. The bound holds uniformly in the endpoint values, so it survives mixing over the ring and vacuum endpoint laws.\n\nThe first open hypothesis is that the two internal alignments have the same conditional law given the spatial window in both ensembles. This requires matching gauge integration, including any temporal holonomy constraint. The \\(2R_{\\max}^2\\) prefactor follows for a shared observable bounded in absolute value by \\(R_{\\max}^2\\). The sharper cap requires both expectations to lie in \\([0,R_{\\max}^2]\\). The diagonal derivative identity is unspecified.\n\nAs a control, enumerate a tiny ring and compare the joint window law including the two alignments before and after conditioning on the opposite slice and reconstructing from the projected bridge. This estimate gives decay as \\(M\\to\\infty\\) at fixed regulator.",
+      "reply_sha256": "99a1e9ff1a11993fb02dc7edd5e28c16088b51e3c40ee8ce57bf67eb5a9a3262",
+      "register": "868885896fba8717e2b6403ed4a9028c7e4bd3694695c639236276b4714e27e9",
+      "exit_code": 0,
+      "receipt_sha256": "69893d3d3aa49ac463abe8835b3d67582784f1c889171df4df2fa1d7ee843692"
+    },
+    {
+      "topic": "trial",
+      "query": "Review trial for concrete matched 5^3,10^3 physical boxes at r=N/5. Anchors (0,0,0),(0,0,r) both in left retained cluster. g=difference of squared norms of twice tree-averaged xy plaquette vectors, exactly centered by translations. F=1-w\u00b2 for w=(1/2)ReTr elementary xy plaquette, v=(F_A-F_B)/32. Four distinct SU2 links each Laplacian F=6-8F, so Delta v=-(F_A-F_B); derivative wrt each link norm <=1/32. Real Wilson R\u00b1=g+Delta v + beta sum_e V_e dot spatial sum of 4 staples in link orientation + 2 beta sum_e V_e dot Y\u00b1 aligned by temporal links. Bound |R|<=2+1.5 beta (or 1.5 beta for r=1). Ranges and symmetry, gauge invariance and norm tested numerically. Fixed couplings beta5=3.196581051 beta10=3.493705679; periodic M vs 2M small time no uniform statement. Suggest useful negative control.\n",
+      "query_sha256": "ea1a255f0c785c566b8efc78f6541418ae0bf09874718c098f3f1ac5859eda79",
+      "reply": "With the SU(2) metric in which \\(S^3\\) has unit radius, the one-link identity \\(\\Delta_e F=6-8F\\) and the gradient bound \\(\\|\\nabla_e F\\|\\le1\\) hold. Four links per plaquette give \\(\\Delta v=-(F_A-F_B)\\). If each spatial staple and transported temporal vector has norm at most one, the eight differentiated links give the stated \\(1.5\\beta\\) bound on the drift. Translation symmetry centers \\(g\\) in the ensemble.\n\nThe first open step is the normalization of the tree-averaged vectors. The \\(2+1.5\\beta\\) bound needs \\(|g-(F_A-F_B)|\\le2\\), and the proposed \\(r=1\\) cancellation needs a pointwise identity. Translation centering and numerical range checks establish neither. Gauge invariance also requires each vector to be transported to the same base point before averaging. The two fixed-coupling \\(M\\) versus \\(2M\\) comparisons give no uniform control over the order of limits.\n\n**Negative control.** At \\(r=1,\\beta=0\\), prescribe unequal plaquette traces and evaluate \\(R\\) before and after a sitewise gauge transformation. The claimed bound requires zero on every configuration. A gauge-invariant nonzero residual falsifies the cancellation, and a change under the transformation exposes a gauge covariance error.",
+      "reply_sha256": "6f248f49b1e0f5f8caddccc4af3498851c95d189d6e4e507c9b4c24c692d3eec",
+      "register": "baa2ef24e217c0a07b0fff701eed504dc66c7a5a86574a924d6e509615481c4d",
+      "exit_code": 0,
+      "receipt_sha256": "59eaca34c16807765f4b6cb28dea73d660315f0a5984579d1195b90d695f4743"
+    }
+  ],
+  "lean": {
+    "version": "4.19.0",
+    "source_sha256": "191dcc704ead99278f41cd8dc19bd03c3824b09542fda32d88b621866b3d9309",
+    "mutations_sha256": "1fa76cf0bc79164f571adf35f6a767b1c2a45930c892e5b201d90bb0256e13bd",
+    "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+    "supervisor_register": "9f6892d5605e914f726ff73ae5ac362d75daa1ed9a69747458fe51686065ef74",
+    "child_register": "8eae672649a1548d2646e02917a45d2d2d03f2bdc50810b40f1cb350476210b8",
+    "results": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "expected_success": true,
+        "control_passed": true,
+        "output_sha256": "f46868167c374078ca6f40fce65d59958c359b5d3e95f8822fa2c2f4615882f0"
+      },
+      {
+        "label": "negative_ground_factor",
+        "exit_code": 1,
+        "expected_success": false,
+        "control_passed": true,
+        "output_sha256": "5c89fb3f074474b21ec92a79562c4f98b96eb86b6524730e287da4644090097b"
+      }
+    ],
+    "axioms": "'Millennium.G4.Boundary.groundUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Boundary.doubledLower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+}

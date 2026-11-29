@@ -1,0 +1,42 @@
+{
+  "scope": "Two hosted recursive PCP challenges covering the one-slice Wilson geometry and compact group convolution estimate. G4 added the separated-time corollary and encoded the temporal incidence control after the read-back.",
+  "native_execution": false,
+  "independent_party_review": false,
+  "reviews": [
+    {
+      "id": "g4tubekick",
+      "input_sha256": "fca46397f7a8983ecb66dd20022d1f1fe57fa51ca041e5e82611c0f6855cacf3",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "dc8c2cb6de5edbfa022ac8d729f682fc6c2e8abf4f9064a3ccd0f9e036422f07",
+      "child": "4b303e9f205213b9c17044bbc040a03fd4a0f418c71987723b664ec2745d3c24",
+      "reply": "With unit-quaternion metric and Wilson log weight \\((\\beta/2)\\operatorname{ReTr}U_p\\), the \\(12w\\beta\\) bound survives. An \\(x\\)-plaquette stays within one \\(x\\)-layer, including a temporal staple. Its second derivative is bounded by \\(\\beta n^2\\le 2\\beta n\\) for \\(n\\le2\\) selected incidences. Tube independence requires the stated plaquette separation.\r\n\r\nOne transverse-only spatial APE step is covered when the straight bond and four staples use distinct \\(x\\)-links and their transverse legs are fixed and unmasked. Haar disintegration gives the sum \\(VQ\\), with projection \\(VQ/|Q|\\). For fixed weights with at least one nonzero coefficient, \\(Q=0\\) is Haar-null by conditioning on all but one active dressed bond.\r\n\r\nThe first open hypothesis is the passage from conditional winding laws to both operator norms. Each retained observable must be measurable in the conditioning data. A random prefix cancels if it acts by common conjugation on the traced product. Vacuum boundaries need the same factorization and measurability checks. The estimates are at fixed finite \\(\\beta,w\\), with joint errors accumulating with \\(M\\). They give no uniform conclusion as \\(\\beta\\) or \\(M\\) grows.\r\n\r\nControl: at \\(\\beta=0\\), test exact product Haar conditional on each retained data set."
+    },
+    {
+      "id": "g4tubeharm",
+      "input_sha256": "8cbece2cec75cd1120eeff7b78efbff4ddd6144282f84401f21d68b7e89f5eab",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "94d35c9e4f3530e86c6799c6f0449c141b104a72a98541b680567d7263c2ddb2",
+      "child": "9028ce902b0c9b9a22603dd64785315a4bb0382ad8a2c8dac4e2517ac22f82c5",
+      "reply": "The single-tube bound survives. The right-translation score integrates to zero, Pinsker gives overlap at least \\(1/2\\), and \\(q=h^m\\) gives \\(\\|(D(q)-I)u\\|\\le m\\|(D(h)-I)u\\|\\). Normalized Haar integration gives mean squared displacement \\(2\\) for a nontrivial irrep. The round \\(S^3\\) ball bound gives the stated \\(D_{\\max}\\). The convolution estimate works in any fixed layer order, including for different independent densities with the same \\(B\\).\r\n\r\nThe first open hypothesis in the scaling conclusion is a uniform bound \\(B=O(w\\beta)\\) for the actual layer laws. The sufficient condition is \\(N^2(D_{\\max}-1)\\lambda^{r-2}\\to0\\). Fixed \\(w\\) and logarithmic \\(\\beta\\) alone do not ensure this. With that Hessian bound and logarithmic \\(\\beta\\), the stated depth-ratio limit suffices.\r\n\r\nThe joint relative bound covers measurable nonlinear tests and survives a common measurable gauge projection. Conditioning both laws on the same positive-Haar-probability event preserves a relative bound with a normalization factor. Applying the layer argument after conditioning requires checking independence and the Hessian bound anew.\r\n\r\nNegative control: take independent Haar layers in one tube and copy them into a second. Both tube products are Haar, but their joint law is supported on the diagonal."
+    }
+  ],
+  "lean": {
+    "source_sha256": "d56db4aea56864d4caa15fac2fcdd3bf84ec7e68c5b24b0c98a706638ee0983b",
+    "register": "2e4570bea72187e72336cf2a366a5c21421e0a12fe991c9e864cfb32f4c9ebba",
+    "child_register": "a3375ce7895a27bcfb49ef9eaf250280112f97cbd8495ae0bee2a8565e95d398",
+    "records": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "8d8b4f206afe5a69711913b8daebe734721f6f8698100eb3d2d138637057964c",
+        "control_passed": true
+      },
+      {
+        "label": "negative_half_motion",
+        "exit_code": 1,
+        "output_sha256": "505497671586423ca1b0d340f335414bdc1ac3a124c23cdc079ea43fe2c3c172",
+        "control_passed": true
+      }
+    ]
+  }
+}

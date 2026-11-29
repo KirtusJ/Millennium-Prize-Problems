@@ -1,0 +1,101 @@
+{
+  "scope": "Three bounded hosted PCP challenges, program coordinator to child supervisor to model. G4 derived the finite Gram test after the challenges. The Lean program worker checked the scalar clock lemma and its mutation.",
+  "native_execution": false,
+  "independent_party_review": false,
+  "reviews": [
+    {
+      "id": "wilsoncurrent",
+      "input_sha256": "a8785a3534fa1ef132349443fd22188a7eb8e96ba75c66807ba841289c4ffc1e",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "5679bd6006c705d17b721d1e8ef702ab6a722da9ec112641698aa8de2eaa713d",
+      "verified": true,
+      "child": "7e84bed0dbc21a9a4f5625c09352e07f1b8fe6ae708dbe22175d8d1eb091d41a",
+      "reply": "The finite-lattice bound survives for the positive vacuum at \\(\\beta\\ge0\\) and with four plaquette incidences per link. The conditional integration by parts gives \\(E[j\\mid X]=g\\). The mixed term has the stated minus sign, and the fixed-\\(y\\) Bochner identity uses the covariant Hessian. Since \\(E[(Bg)(X)-(Bg)(Y)]\\) is unnecessary here, the decisive pairing is\r\n\\[\r\n\\langle g,f\\rangle=\\tfrac12 E[j(f(X)-f(Y))].\r\n\\]\r\nCauchy–Schwarz gives \\(|\\langle g,f\\rangle|^2\\le \\tfrac12 E[j^2]\\langle f,(I-S)f\\rangle\\), with the inverse bound in the stated direction.\r\n\r\nThe strictly positive kernel gives a unique positive vacuum. Gauge symmetry fixes it and makes the gauge projection commute with \\(S\\). For gauge-invariant \\(g\\), uniqueness of the centered Poisson solution makes \\(u\\) gauge invariant too. For general \\(g\\), physical functions test only its gauge average.\r\n\r\nThe first open hypothesis for a volume-uniform or continuum lower bound is control of the displayed Poisson cost along the chosen lattice and coupling sequence. Dimension-free coefficients alone leave that cost open.\r\n\r\nAt \\(\\beta=0\\), \\(Q\\) is independent Haar, \\(j=g(X)-g(Y)\\), and \\(\\tfrac12E[j^2]=\\|g\\|^2\\). This checks the normalization exactly.",
+      "disposition": "The current calculation in (1) uses the unprojected kernel only on gauge-invariant lifts. The conditional-energy dual test covers arbitrary fine physical extensions. The normalization and mixed sign have separate deterministic checks."
+    },
+    {
+      "id": "wilsonclock",
+      "input_sha256": "e2dabdc75576982301b8106ea5dbf24312ba20a2c61b6eb8c0c32c700ed28f95",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "2a4c3c2c6d85f1ff1526625c800966a632c6f5eaac0a9da13a4302d0acbf7c29",
+      "verified": true,
+      "child": "9a1ee212d26ba83563e01eff1ca5193af6fc1cb6ec15cc53c2e350c445c0a7b6",
+      "reply": "The scalar inequality survives for \\(k\\ge1\\) on the centered subspace if \\(S\\) is a positive self-adjoint contraction with a gap. It follows from \\(x^{-k}-1\\ge k(x^{-1}-1)\\) for \\(0<x<1\\), with \\(x=0\\) by continuity. The Bochner bound and the stated physical-clock bound follow under the supplied hypotheses, with the Poisson generator normalized as \\(-\\operatorname{div}_\\nu\\nabla\\). Uniform projected regularity on shape sources suffices if both big-O bounds include \\(\\|g\\|_2^2\\).\r\n\r\nThe first open hypothesis is the fine-step current comparison for the actual Wilson transfer operator, with the stated constants and on gauge-invariant lifts. It must hold uniformly over the claimed extensions and cutoffs. A smooth compact gauge slice is a separate hypothesis. Marginal curvature alone gives no estimate here for the full-slice Poisson solution.\r\n\r\nFor a discriminating control, take a centered gauge-invariant rotor harmonic with normalized one-step eigenvalue \\(e^{-aE}\\), \\(E>0\\). At fixed physical time \\(ka=T\\), its inverse eigenvalue is \\((1-e^{-TE})^{-1}\\). Taking \\(a\\to0\\) at fixed \\(k\\) instead gives divergence. Product Haar with \\(S=\\Pi\\) gives exactly \\(1\\) on centered modes for every \\(k\\), so it checks normalization but cannot test a closing fine-step gap.",
+      "disposition": "The finite Wilson comparison is derived from the displayed temporal gauge kernel. The elliptic equation is solved on the compact product of links. The closing-eigenvalue check fixes the physical lag as the number of steps grows."
+    },
+    {
+      "id": "wilsondefect",
+      "input_sha256": "86fcc5a70af85076b99061704e6f773c6f1549c20d3da2005d6271114a015dba",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register": "e39f61c771a32b2e193bfbebbd9531ad65a2416449258b6426e2d9876e86049d",
+      "verified": true,
+      "child": "8b51e45ebef412233b0ab8b49270ed0f86fd852e2bb50d3916c5e881a1cbcffe",
+      "reply": "The first error is arithmetic. The two Hessian bounds give \\(\\operatorname{Hess}\\log\\Omega(V,V)\\ge\\beta\\). Since \\(\\nu\\propto\\Omega^2\\), they yield \\((\\operatorname{Ric}-\\operatorname{Hess}\\log\\nu)(V,V)\\le2-2\\beta\\), as claimed. This normalization is essential. Four adjacent plaquettes contribute \\(4(\\beta/2)=2\\beta\\), assuming four distinct faces. A threshold on traceless plaquette vectors admits this configuration because both \\(I\\) and \\(-I\\) have zero traceless part.\r\n\r\nThe projection argument needs gauge invariance under the group being quotiented. Global conjugation fixes the central configuration, so its orbit tangent there is zero. For local gauge projection, local invariance and criticality imply that the Hessian annihilates the orbit tangent. Projection then preserves the Hessian numerator and reduces the round Ricci term.\r\n\r\nThe inverse bound implies the \\(1/2\\) coefficient if the retained component lies in the static spectral subspace at or above the cutoff. Orthogonality to projected low modes ensures this when \\(C\\) is an orthogonal projection and the component lies in its range.\r\n\r\nA discriminating control is to compute the conditional score covariance operator norm at fixed \\(\\beta\\) across volumes. This tests whether the \\(\\beta^2d\\) term can be replaced by a volume-uniform bound.",
+      "disposition": "The review's opening arithmetic objection supplies the same 2−2β as the derivation. Four distinct faces and the vacuum square give that value. The receipt is retained verbatim. The proof uses full-link curvature and makes no assertion on quotient curvature."
+    }
+  ],
+  "lean": {
+    "source_sha256": "64a37c48b5310bff880fb0ba1a24ed811229724167ffa28c040e5da66cf5f419",
+    "mutations_sha256": "f672dc6faf5002511c0993d1302051b89d6a0e76ecc34f7255d9445dec90d0c6",
+    "register": "afa30644ab10a1b14f575362f130333c9a7bbcbc1d84b56f5f0f9228acaefe97",
+    "child_register": "4dac3ce6a2e16b93c6cfb49003ea58dcc71650a8729b7998245d687b13db8a66",
+    "records": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "887d68146eb57be0aeabcb51f20bb70d80700d58a4f98d4949959e46e3efd973",
+        "control_passed": true
+      },
+      {
+        "label": "negative_double_clock_gain",
+        "exit_code": 1,
+        "output_sha256": "3eef4c6cd5eb90cf878e49e9875ed473b6b39afa85505f3ac43718640c5e1463",
+        "control_passed": true
+      }
+    ]
+  },
+  "controls": {
+    "circle": [
+      {
+        "beta": 0,
+        "identity_error": 4.440892098500626e-16,
+        "inverse": 1.1344620610672065,
+        "current_bound": 1.1344620610672067
+      },
+      {
+        "beta": 0.4,
+        "identity_error": 4.440892098500626e-16,
+        "inverse": 1.3429624964005884,
+        "current_bound": 1.3638177457237948
+      },
+      {
+        "beta": 2,
+        "identity_error": 8.881784197001252e-16,
+        "inverse": 2.9437409679371473,
+        "current_bound": 3.1425534143349605
+      },
+      {
+        "beta": 4,
+        "identity_error": 8.881784197001252e-16,
+        "inverse": 5.758572645141571,
+        "current_bound": 5.915421649440858
+      }
+    ],
+    "defect": {
+      "negative_faces": 4,
+      "magnetic_hessian_per_beta": 1.999999833302013
+    },
+    "rotor": {
+      "electric_comparisons": 36,
+      "minimum_slack": 0.003101462117855558
+    },
+    "clock": {
+      "fixed_physical_inverse": 2.4203803822484757
+    },
+    "projected": {
+      "unremoved_shapes": 2,
+      "shape_inverse": 7.629371641564901,
+      "gram_upper": 14.069495031640399
+    }
+  }
+}

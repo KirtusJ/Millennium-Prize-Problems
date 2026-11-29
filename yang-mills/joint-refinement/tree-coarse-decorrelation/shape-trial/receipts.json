@@ -1,0 +1,76 @@
+{
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "executor": "Hosted Python PCP OS, director > program coordinator > child supervisor > model. Separate supervisor and child program registers for Lean.",
+  "native_pcp_os_execution": false,
+  "independent_party_review": false,
+  "model_checks": [
+    {
+      "topic": "occupation",
+      "query": "Falsify this finite Wilson occupation bound. V=N^3, d=3V, pi=(V-1)/d, a(b)=int_{SU2}exp(b ReTr(u)/2)du. T=W P C W gauge projected. The one-link positive convolution has constant eigenvalue a(beta), so T >= a(beta)^d |W><W| on the physical space. The physical diagonal integrates exp(beta sum x_e dot (h_i x_e h_j^-1)) over vertex gauges. Uniform random spanning tree has equal inclusion prob pi by torus symmetries. Generalized Holder bounds this integral by a(beta/pi)^(V-1), since on each tree leaf integration yields the one-link moment. Thus w0(M)>=lambda0/Tr T>=a(beta)^d/a(beta/pi)^(V-1) independently of W; paired time variational improvement using eigenratio upper theta gives w0(M)>=1/(1+(1/wlower-1)*theta^(M-1)). Check projector, trace, exponents and validity.\n",
+      "query_sha256": "f41b92ddeaa900b74ac915718a6c59a23239d429641b402a1ffe1e8796924aa1",
+      "reply": "For \\(N\\ge2\\), \\(\\beta\\ge0\\), and a nonzero real gauge-invariant multiplication weight \\(W\\in L^2\\), the finite-volume bound survives. With normalized Haar measures, the constant mode survives gauge projection. Positivity of the remaining convolution spectrum gives \\(\\lambda_0\\ge a(\\beta)^d\\|W\\|_2^2\\).\n\nIn the diagonal integral, the uniform spanning-tree inclusion probability is \\(\\pi=(V-1)/d\\). For \\(K\\) trees, write the integrand as the product of their exponentials at coupling \\(\\beta/\\pi\\), each raised to \\(1/K\\). H\u00f6lder with exponents \\(K\\) and successive leaf integrations give \\(\\operatorname{Tr}T\\le a(\\beta/\\pi)^{V-1}\\|W\\|_2^2\\).\n\nThe first open hypothesis is \\(\\beta\\ge0\\). At negative coupling the spin-\\(\\tfrac12\\) coefficient is negative, so the asserted one-link positivity fails. At \\(N=1\\), the displayed formula has \\(\\pi=0\\).\n\nFor \\(w_0(M)=\\lambda_0^M/\\operatorname{Tr}T^M\\), the exponent \\(M-1\\) is correct for integers \\(M\\ge1\\) if every competing eigenratio is at most \\(\\theta\\). A discriminating control is a two-level spectrum \\((1,\\theta)\\), which saturates the improvement and catches an off-by-one exponent. No interchange of limits is needed.",
+      "reply_sha256": "2adffb42e0c6d99dca7247273fb9018c10692c5f2a6709d40b24848df84c8f50",
+      "register": "b641c1369adf57cc0947482b34a2ef6aa26e4a0155930f38499e5e64ec37a860",
+      "receipt_sha256": "861742a16beb797b3a921ea77623a0462da25bb32b1f4e2d2eafa723f40fbdf2"
+    },
+    {
+      "topic": "seam",
+      "query": "Check a rigorous and computable alternative purity bound: two full matched Wilson M rings; vary s from identity seam pairing to crossed pairing. Keep FOUR independent groups of site temporal seam variables (one for each ordered pair); active diagonal seam plaquettes weights (1-s)*beta and crossed s*beta, all other factors identical. Haar normalize all. Endpoints partition functions Z_M\u00b2 and Z_2M. F'=E D, D=sum crossed actions minus diagonal actions; F''=Var(D)>=0. Equal-grid left rectangle of expectations supplies lower log purity; right upper; deterministic width <=8 beta d/K, d=3N\u00b3. Discuss variance, statistical and computational cost, gauge invariance, possible bridges. Challenge any promotion to a practical occupation certificate.\n",
+      "query_sha256": "434edf0e9559202807d6ef01cca8d86167b18b87943329cdb94be6694a424818",
+      "reply": "For finite \\(N,M\\) and \\(\\beta\\ge0\\), the bound survives. Each seam link transforms under the gauge transformations at its two endpoints, making every seam plaquette gauge invariant independently of \\(s\\). Normalized Haar integration gives a factor of one for inactive links. With identical Wilson normalization throughout, the crossed endpoint is one \\(2M\\)-ring. In the transfer-matrix representation, temporal-link integration implements the gauge projection, so \\(F(1)-F(0)=\\log\\operatorname{Tr}\\rho_M^2\\) for the normalized gauge-projected thermal state.\n\nWith the Boltzmann exponent convention and plaquette term \\(|\\operatorname{ReTr}U/n_c|\\le1\\), \\(F'=\\mathbb E_sD\\), \\(F''=\\operatorname{Var}_sD\\), and \\(|D|\\le4\\beta d\\). The left and right sums bracket the integral. Their gap is \\((\\mathbb E_1D-\\mathbb E_0D)/K\\le8\\beta d/K\\).\n\nThe first open hypothesis for a practical certificate is affordable estimation with controlled bias and simultaneous error bounds. Convexity gives neither a mixing bound nor protection against poor overlap between neighboring ensembles. The deterministic guarantee requires \\(K\\ge8\\beta d/\\epsilon\\) for log-width \\(\\epsilon\\) as volume or coupling grows. Purity lower-bounds the largest occupation, and identifying it with a particular state requires spectral information.\n\nAs a control, compare the full error bracket against independently computed gauge-projected transfer-matrix traces on a tiny lattice.",
+      "reply_sha256": "4651068e02800b2a9b860234ef560b331b679162c56573c890188a1f738c2a70",
+      "register": "8713c9e8f467c76d274a05d64e87ee0766840b67173881d34f8ca586fea9d372",
+      "receipt_sha256": "34070913e7fb1116f40d6d3ca4762a30625b6cf2dc435f74c9e09d0ed609b2a2"
+    },
+    {
+      "topic": "slope",
+      "query": "Falsify thermal trial polynomial q(c)=sum w_j||g psi_j + c[Delta,g]psi_j||\u00b2 for v=cg on the physical space. Its exact slope is -2 E_thermal |grad g|\u00b2 by integration by parts including the density, at fixed nonzero period. Likewise at vacuum. Its curvature coefficient is the squared commutator norm. Thus at every fixed regulator there is a positive c improving the thermal and vacuum residual simultaneously for a smooth nonconstant g, but a size-independent choice is open. Check domain, signs, graph derivatives, training slope vs samples and interpretation of any matched pilot.\n",
+      "query_sha256": "80e6a4f1e41f21eb1ebb65795310f1db62c8a796e129217c658c4076791727d4",
+      "reply": "The quadratic survives if the commutator vectors are square-integrable and the thermal sum converges. With \\(A=\\sum_j w_j\\|[\\Delta,g]\\psi_j\\|^2\\), the \\(c^2\\) coefficient is \\(A\\) and \\(q''=2A\\).\n\nThe first open hypothesis is the physical-space integration-by-parts identity. For real \\(g\\), the claimed negative sign requires the convention \\(\\Delta=\\operatorname{div}_{\\rho}\\nabla\\), compatible domains and boundary conditions, and a multiplier preserving the physical space. With explicit gauge projection, verify the identity for the projected multiplier and commutator. On a weighted graph, derive the edge sum with its actual weights and counting convention. Normalize thermal weights before calling the slope an expectation, and check that both the thermal and vacuum measures see nonzero gradient energy. Nonconstancy alone does not establish strictness.\n\nIf both slopes are \\(-2B\\) with \\(B>0\\), any \\(0<c<\\min(2B_{\\rm th}/A_{\\rm th},2B_{\\rm vac}/A_{\\rm vac})\\) improves both at fixed regulator and period. A uniform choice requires a positive lower bound on that threshold along the stated limit.\n\nOn matched held-out states, compare the centered slope and curvature with the projected commutator calculation and the independently computed gradient energy. A matched pilot tests its sampled setting only.",
+      "reply_sha256": "62265db141cd7893edef81f070460696b80b1785617cb1b311db639c1d8d1a76",
+      "register": "be4d6ad58bab59c1eff8f4a5bc1c6f1b9c0105b6090d8ce7475c36fa787850e4",
+      "receipt_sha256": "dd05da7dd113a6bc332de6517be079323daa2b69761e1b414c8cec4ac293bd9a"
+    },
+    {
+      "topic": "band",
+      "query": "Falsify this interacting Wilson bound. Given both temporal neighboring slices and temporal links, center has Gibbs density mu with four spatial and two temporal staples per link. D+g,D-g are the two branch generator insertions, arithmetic mean -L_mu g. Product = (L_mu g)^2 minus half-difference squared. Let g be difference of two twice-averaged xy shape squares. Each monomial uses at most m=12(r-1)+8 distinct links, link degree D<=6. For h=L_mu g polynomial expansion uses <=m+3 links per term and degree <=7: derivative preserves support/degree and drift term shares differentiated link with a single spatial plaquette or temporal linear term. Previous weighted one-link inverse estimate + 13-color conditional product Hoeffding => E_mu|grad h|\u00b2<=13 (m+3) A7(1+6beta)^2 Var_mu(h). Then E_mu h\u00b2=E_mu grad h.grad g <=sqrt(R E_mu h\u00b2)*sqrt(E_mu|grad g|\u00b2). Thus thermal and vacuum curvature <=R B, where B=expected grad norm\u00b2, and v=g/R achieves improvement >=B/R uniformly in ring period at each spatial cutoff without occupation. Under refinement R=O(r(1+beta)^2), no uniform relative decrement. Check Haar left fields, link multiplicity, conditioning, sign, 13 coloring.\n",
+      "query_sha256": "35b9dfd683b3aaa30df27e37cc69703a65ec578705a1f08495a9380fb1d89e02",
+      "reply": "The conditional bound survives if the stated monomial counts and weighted one-link estimate hold. In three spatial dimensions, each link lies in four spatial plaquettes, so its conflict degree is at most 12 and 13 colors suffice. At fixed temporal data and fixed links outside a color, the Wilson density factorizes over that color. Product Hoeffding then gives \\(\\sum_\\ell E\\operatorname{Var}_\\ell(h)\\le(m+3)\\operatorname{Var}(h)\\) within the color, since each monomial involves at most \\(m+3\\) links. Conditioning and summing gives the claimed direction.\n\nThe first open check is the branch normalization and sign. With \\(L_\\mu=\\Delta+\\nabla\\log\\mu\\cdot\\nabla\\) in the same Haar-field metric used for \\(B\\), integration by parts gives \\(E_\\mu h=0\\) and \\(E_\\mu h^2=-E_\\mu\\nabla h\\cdot\\nabla g\\). The displayed equality therefore requires \\(L_\\mu\\) to denote the negative generator. Cauchy\u2013Schwarz survives either convention.\n\nOn a small periodic lattice, expand both branches and \\(g\\) explicitly, counting repeated links after periodic identification and checking gauge invariance before projection. Compare the branch mean and first variation with conditional Haar integration to catch sign and factor-of-two errors. A fixed-cutoff vacuum limit requires convergence of the relevant expectations. The scaling of \\(R\\) alone cannot rule out a uniform relative decrement.",
+      "reply_sha256": "c499aed06d2aaeb5c7ff935256a6128a50bcaf6af011d8acbf463b692c965457",
+      "register": "1985653698b6116962e376cefb0bd2b1f06e5009346b1e5868826ac89217cb72",
+      "receipt_sha256": "a3f55960915c969cffed2832d837d819e21b7deb11767db0c01ca28a1b6efb4e"
+    }
+  ],
+  "lean": {
+    "version": "4.19.0",
+    "source_sha256": "891cd7c7222d6e6bcf54840fd8251a507d1061247ff26ebb7f3e0d963866ad53",
+    "mutations_sha256": "75f841f122e9652d260702a9e96cf056f1cd65e64e3e1b44c4bc5f706c03ab4e",
+    "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+    "supervisor": "b6b1377236f68b548664512cf4a705829ec2e45af707ccc58740cd2b2aeffb5a",
+    "child": "456c0225fe37f6e67d7145d337683895b66107412b25b385f22893a39cf82308",
+    "checks": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "control_passed": true,
+        "expected_success": true,
+        "output_sha256": "f7b375385265f5bd389221836156ba14510fd19e47aaca58967474bef186c50e"
+      },
+      {
+        "label": "negative_double_gain",
+        "exit_code": 1,
+        "control_passed": true,
+        "expected_success": false,
+        "output_sha256": "3f77e81c660343e69ea6ab95fd35736dee8d126c7f8d948364fc8c2937c6035e"
+      }
+    ],
+    "readback": "'Millennium.G4.Shape.descent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Shape.vacuumComparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "development": "The first solver script failed to clear a denominator. The final script proves the ordered division explicitly and the doubled-gain negative control fails."
+  },
+  "replay": "Independent regeneration of the N=10, M=20 cold selection-stage chain reproduced all archived batch means exactly."
+}

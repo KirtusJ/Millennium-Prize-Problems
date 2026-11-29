@@ -1,0 +1,122 @@
+{
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "executor": "Hosted Python PCP OS, director > program coordinator > child supervisor > model; separate program supervisor/child for Lean",
+  "native_pcp_os_execution": false,
+  "independent_party_review": false,
+  "model_challenges": [
+    {
+      "topic": "g4micboch",
+      "query": "Challenge a proposed analytic proof for N=5 r=1, Wilson matched beta=3.196581051. g=F_p-F_q with disjoint plaquettes F=1-z\u00b2, z=real trace/2. Product round S3, Gamma=16(z\u00b2-z\u2074), Delta F=24-32F, Ric=2 hence ||Hess F||\u00b2=half Delta Gamma+30Gamma=64-160z\u00b2+288z\u2074. Middle slice conditional Gibbs mu at fixed aligned temporal neighbours. Weighted Bochner bounds E(L_mu g)^2 \u2264 E||Hess g||\u00b2+(2+18beta) E Gamma(g), by at most four spatial plaquettes per link, each directional Hess \u22644 sum |v_e|\u00b2, two single-link temporal dot terms. To bound Hess condition one link per plaquette, tilt exp(k t), k\u22646beta, z another unit coordinate. In even-power expansion Haar tilted by t^{2j}, u=squared cosine of axes, Ez\u00b2=(1+2ju)/(2j+4), Ez\u2074=(3+12ju+4j(j-1)u\u00b2)/((2j+4)(2j+6)); defect Hess-KGamma convex in u. Endpoints ratios \u226430+8j, and with a_j=(k\u00b2/4)^j/(j!(j+1)!), gamma_j=E_j Gamma, gamma_j/gamma_{j-1}\u2264(j+1)/j in both cases. Thus weighted E j\u00b2\u2264k\u00b2/4, and Hess/Gamma\u226430+4k. A/B\u226432+42beta<256. Exact vacuum gain for c=1/128 by conditioning or limiting M. Check all steps and constants.\n",
+      "query_sha256": "b21eb8bd3d22895b3ba89a3fcad1d26bd79a4b9f2a3213bbbe41c195be5c8c97",
+      "reply": "The bound \\(A/B\\le 32+42\\beta=166.2564\\ldots<256\\) survives for the stated conditional Wilson measure, with \\(A=E(L_\\mu g)^2\\) and \\(B=E\\Gamma(g)\\). The round-\\(S^3\\) normalizations and Hessian polynomial check out. The curvature estimate uses the Hessian of the Wilson trace \\(z\\), whose directional magnitude is bounded by \\(4\\sum_e|v_e|^2\\) per spatial plaquette. Disjoint supports make the Hessian and gradient squares additive. The tilted moments check out. Convexity reduces the defect to the two endpoints, and the stated weight recurrence gives \\(E j^2\\le k^2/4\\), hence \\(E j\\le k/2\\).\n\nThe first open step is the exact vacuum gain. With \\(L_\\mu=\\Delta+\\nabla\\log\\mu\\cdot\\nabla\\), integration by parts gives the conditional gain \\(\\|g\\|_\\mu^2-\\|g+cL_\\mu g\\|_\\mu^2=c(2B-cA)>0\\) for \\(B>0\\). The argument still needs to identify this conditional update with the gauge-projected vacuum trial state. For a proof by \\(M\\to\\infty\\), it also needs convergence of the relevant norms and a positive limiting \\(B\\).\n\nA discriminating control is to compare the physical projected norm difference at finite \\(M\\) with the neighbour-averaged conditional gain, then check whether the difference stays positive as \\(M\\to\\infty\\).",
+      "reply_sha256": "6b31895d8882adb43db390dfe1f947de3af65780c6238838068b1ecc88a91615",
+      "register": "79ad344969080f7ae5d99b7450d72a83a434c96ee81c0165362ad13a21ae3743",
+      "receipt_sha256": "5a66ec6899dec2ee82c3865604bb9be7b7b2ab6e94cfd1dac4ef51b919fec11a"
+    },
+    {
+      "topic": "g4finevac",
+      "query": "Seek a concrete rigorous solution or discriminating countercontrol for A/B<256 for g=diff of two retained twice-averaged SU2 shape squares at r=2, side10 beta3.4937. A=vacuum ||L_nu g||\u00b2, B=E|grad g|\u00b2. Weighted conditional bridge Bochner needs average ||Hess g||\u00b2/B<254-18beta. Positions share links and transports, degree\u22646 per link. Does a bound on each plaquette term extend to their signed sum? Try a sharp localized matrix inequality, independently challenge any inference and suggest quantitative measurement. For r=1 analytic ratio achieved separately.\n",
+      "query_sha256": "e507f2718b599d4c7af9d609b20797becafa55e6ae5717ebfc44066065ad7acc",
+      "reply": "The per-plaquette bounds do not establish \\(A/B<256\\) for the retained \\(r=2\\) difference. The stated Bochner route requires the weighted Hessian-to-gradient ratio to be strictly below \\(254-18(3.4937)=191.1134\\). The \\(r=1\\) result leaves that \\(r=2\\) hypothesis open.\n\nThe first unsupported inference is passing a bound on each term to the signed sum. In the gradient norm, shared links can make the two squares\u2019 gradients positively correlated, so subtraction reduces \\(B\\). The Hessian cross term need not reduce its numerator proportionally. Degree \\(\\le6\\) alone gives no lower bound on \\(B\\) relative to the separate gradient energies.\n\nUse the two retained squares to form \\(2\\times2\\) Gram matrices \\(D\\) for gradients and \\(H\\) for weighted Hessians, using the bridge measure, gauge projection, and link-generator normalization prescribed by the inequality. With \\(s=(1,-1)\\), estimate \\(s^\\top(H-191.1134D)s\\) and verify \\(s^\\top Ds>0\\). An uncertainty interval entirely below zero supports the sufficient bound. One entirely above zero rules out that route for this difference. Measure \\(A-256B\\) directly to discriminate the original claim.",
+      "reply_sha256": "d17cb69e30c6cc7457bf5ed048eaa06e95d93c97ca0f41ba189329f733c4b8e9",
+      "register": "a3cab34d82acaaa8f1c703c2e187263c13778d0f585319936f63ea7e18c5d775",
+      "receipt_sha256": "4c731e928182af2b16e2d7bcdc6d3d00f812ab318e38cc31b8fc459bdfeae215"
+    },
+    {
+      "topic": "g4occimp",
+      "query": "Test a sharper full Wilson thermal purity floor. For physical PSD T=WPCW use Rayleigh on W, sigma=W\u00b2/Haar normalization is 3D Wilson. For a set of k link-disjoint elementary plaquettes, products chi_S of fundamental characters (normalized trace times 2) form orthonormal eigenfunctions for PC, eigenratios rho^(4|S|), rho=I2/I1. Thus lambda0 \u2265 a(beta)^d ||W||\u00b2 times sum_S rho^(4|S|) E_sigma(chi_S)^2. Weighted Cauchy on product(1+s chi_p) lower bounds that sum by [exp(2 E log(1+s chi))/(1+s\u00b2/rho^4)]^k, Jensen log first, then log on [-2,2] lower bounded by chord. u=E chi/2 >= log a(beta)/(3beta) via convexity of 3D log partition in beta and lower Z3D >= a(beta)^V from dropping z-containing plaquettes by Haar Jensen and 2D torus character formula. Check orbit projection, normalization and any nonuniformities. Purity >= square of improved occupation floor; useful magnitude tested separately.\n",
+      "query_sha256": "74751cc594b5ddf60390a2ee9e7ae57d823de06c55cb62aa86243a11a93e499c",
+      "reply": "The finite-volume Rayleigh improvement survives for SU(2) with normalized Haar measure, action \\((\\beta/2)\\sum_p\\chi_p\\), and plaquettes whose boundaries each use four distinct links. With \\(\\chi_p=\\operatorname{Tr}U_p\\), character orthogonality and link disjointness give unit norms and orthogonality. Gauge averaging fixes every \\(\\chi_S\\), and central link convolution gives eigenratio \\(\\rho^{4|S|}\\) relative to the constant mode.\n\nWeighted Cauchy\u2013Schwarz and Jensen give the stated direction for \\(|s|<1/2\\). The chord yields \\(2E\\log(1+s\\chi)\\ge(1+u)\\log(1+2s)+(1-u)\\log(1-2s)\\). If plaquette means differ, use their average over the **selected** plaquettes. Convexity bounds the **lattice-wide** average by \\(\\log a/(3\\beta)\\), with \\(a=2I_1(\\beta)/\\beta\\). Haar Jensen and the positive 2D torus character sum support that partition-function bound.\n\nThe first open hypothesis is that the selected mean inherits the lattice-wide bound. Cubic periodic symmetry suffices. Anisotropic geometry requires a separate check. Purity is at least \\((\\lambda_0/\\operatorname{Tr}T)^2\\), so a numerical floor also needs trace normalization. No thermodynamic or continuum limit follows without uniform estimates.\n\nA discriminating control is an unequal-sided periodic box. Compare selected and lattice-wide means and check the occupation bound using the projected trace at the same finite volume.",
+      "reply_sha256": "8ce728cb39e6e3c218511199fa0cbd7e88a40275f2fba12f2d64795ca6717b26",
+      "register": "5929b33e0a9fec7f580466c14f7ab9de63eb071f39369bc0933b8407c9d84c41",
+      "receipt_sha256": "401f4a6b47c91fd5e54e2c29ff02765e79984a5c09916d2f64de92a938778704"
+    },
+    {
+      "topic": "g4purmoment",
+      "query": "Try to falsify two refinements. For physical eigenratios r0=1, sum r_j<=K, holder with alpha=M/(2M-1) gives sum r_j^M<=(sum r_j)^alpha (sum r_j^(2M))^(1-alpha), hence p_M>=K^(-2M/(2M-1)). For actual descent c=1/128 form thermal Gram matrix G_M of g psi_j and c[Delta,g]psi_j with weights r_j^M/Z, H=[[0,1],[1,1]], d_M=Tr H G_M. pG_{2M}=w0\u00b2 G_0+E, 0<=E<=s G_M, s upper bounds largest excited thermal weight. Thus w0\u00b2 d0<=p d_2+s F(G_M), F=(sqrt(d_M\u00b2+4det G_M)-d_M)/2. Can use s=min(sqrt(p/2),1-l(p)) with l=p or (1+sqrt(2p-1))/2 for p>1/2. Are there singular-matrix or normalization issues? Could p be inferred from q matrices without an independent global input?\n",
+      "query_sha256": "f3a5219181423a8d6065053385dfcb328bba3e35cf633a3313d1184b768e5bda",
+      "reply": "Both inequalities survive for \\(M\\ge1\\) if the sums and Gram matrices use the same physical spectrum. With \\(Z_m=\\sum_j r_j^m\\) and \\(p=Z_{2M}/Z_M^2\\), H\u00f6lder gives \\(p\\ge K^{-2M/(2M-1)}\\) using \\(Z_{2M}\\ge1\\).\n\nWith \\(w_j=r_j^M/Z_M\\), each excited weight satisfies \\(w_j^2\\le s w_j\\), giving \\(0\\preceq E\\preceq sG_M\\). The magnitude of the negative part of \\(G_M^{1/2}HG_M^{1/2}\\), summed over eigenvalues, is \\(F(G_M)\\), including when \\(G_M\\) is singular. This gives the stated upper bound with \\(d_2=\\operatorname{Tr}(HG_{2M})\\). Both bounds on \\(s\\) follow from \\(w_0\\ge w_j\\), \\(p\\le w_0\\), and \\(p\\le w_0^2+(1-w_0)^2\\).\n\nThe first open hypothesis is that the actual descent uses the stated Gram representation after gauge projection, with \\(G_0\\) the contribution of one normalized ground eigenvector. Ground-space selection as \\(M\\to\\infty\\) requires uniqueness or a separate argument. A joint volume and moment limit needs uniform tail control.\n\n**Discriminating control.** Tensor with a physical spectator having a unique ground state and a tunable excited eigenratio. Probe operators acting trivially on it leave normalized probe matrices unchanged while multiplying \\(p\\) by spectator purity. Thus such matrices alone cannot identify \\(p\\).",
+      "reply_sha256": "c0501a0d9cd8b5bab9eff916f7a35baf98b8861111278023b91ecb27fa7ba4fd",
+      "register": "e6bd479a55d4265f4f2fe87e5c2444dd6369c77f01c54ce0d842b03ea4f564d6",
+      "receipt_sha256": "fbeca00691c09daa71abac83e06355b84db5d0dc4fc37db964fa29a95381a296"
+    },
+    {
+      "topic": "g4flatfiber",
+      "query": "Falsify this side10 obstruction ONLY to the sufficient one-link Bochner bound. All other spatial links identity, one x-link at anchor zero arbitrary in SU2. Global conjugation rotates it to exp(i theta); at this configuration the stabilizer U1 forces every link's transverse gradient components of gauge invariant g to vanish. On the abelian product subgroup transports cancel. Squared shape difference uses plaquette sin angles with weights [1,2,1] tensor cubed /64 and translate z+2. Let a,b be weighted incidence vectors of old/new plaquettes, d root xy plaquette incidence, alpha=1/64, z=cos. Only the root plaquette in the observed supports changes. Grad energy exactly 4 alpha\u00b2(1-z\u00b2)||a+alpha(z-1)d||\u00b2. Abelian Hess block=2vv\u1d40-2bb\u1d40-2alpha\u00b2(1-z\u00b2)dd\u1d40, v=a+alpha(z-1)d. Product abelian subgroup totally geodesic. Restrict both Hess slots to span(a,d) perpendicular in this flat. Then Hess\u00b2>=4||b_perp||^4. Counts |a|\u00b2=|b|\u00b2=9/128, a.b=3/256, d\u00b2=4, a.d=b.d=0. Thus uniform along this whole link fiber Hess\u00b2/Gamma exceeds (35/36*9/128)^2/[alpha\u00b2(9/128+16alpha\u00b2)]>250 (interpret at critical points in cross-multiplied form). Check near identity continuity and limits: disproves direct uniform one-marked-link Hess criterion, not average vacuum or whether trial wins.\n",
+      "query_sha256": "9143554c77e1cf13f68b901b702f42bc716efca2f2228b0bf953485f8d33985d",
+      "reply": "The obstruction survives for the pointwise one-link criterion in the stated flat metric. The overlap gives \\(\\|b_\\perp\\|^2=(35/36)(9/128)\\). Compressing the Hessian to \\(\\operatorname{span}(a,d)^\\perp\\) leaves \\(-2b_\\perp b_\\perp^\\top\\). The test direction \\(b_\\perp\\) is a linear combination of plaquette incidences, so its lattice divergence vanishes. As a Cartan direction on this abelian background, it is orthogonal to the infinitesimal gauge orbit.\n\nThe bound is strict in cross-multiplied form throughout the fiber, including at critical points where the ratio is undefined. Continuity and compactness then give an open neighborhood at fixed side 10. Neither step controls its vacuum weight or gives a neighborhood uniform in lattice size.\n\nThe first open hypothesis is that the intended Bochner criterion uses the same metric normalization and Hessian norm. With the convention \\(\\Gamma=\\|\\nabla g\\|^2\\), rescaling the metric by \\(c\\) divides the ratio by \\(c\\). A discriminating control is to use the criterion\u2019s own metric and differentiate twice along the normalized horizontal \\(b_\\perp\\) geodesic at a noncritical marked-link angle. Compare the squared second derivative with \\(250\\Gamma\\) in that same normalization.",
+      "reply_sha256": "1094a5f0c4040de664bc9fc7a0c7227e4dabfa5ffa159633c3853dd427813ea2",
+      "register": "66591db4eb948b35bde95d762c30fe11042127d159bc9e739cdd71701b52c632",
+      "receipt_sha256": "7ed0b24c40ce0704b106af27545e4246c056f79b5c999335722ada9b7565a400"
+    },
+    {
+      "topic": "g4vacpair",
+      "query": "Check a purity-independent SU2 finite-volume vacuum criterion from full opposite slices. Kernel K=T^m/sqrt(Z2m)>0, with pair density K\u00b2. On a finite Haar partition C_i of positive mass let Sij=sqrt(pair mass ij), lift S to normalized piecewise-constant basis. Suppose log K oscillates by \u2264\u03b4 on each cell pair, so |K-Slift|\u2264(e^\u03b4-1)Slift pointwise and op norm diff \u2264eta||S|| by positivity and absolute-value domination. If gaphat=1-max(lambda2(S),0)/lambda1(S)>eta, for top unit vectors the sine angle is \u2264eta/(gaphat-eta) by projection onto S-top-perp, Weyl lower for true eigenvalue. For h=Hess\u00b2-(254\u221218beta)grad\u00b2, E_vac h <= sum v_i\u00b2 HaarMeanCell(h)+osc(h)*sin angle. Sign certifies side10 without global purity. Test conceptual assumptions about square-root kernel, hidden fine degrees, sectors, cell masses, eigenvalues.\n",
+      "query_sha256": "70467518382eee7795a0b9162f8f1abe1ebe8f9fdebfca854a6f69656341c91e",
+      "reply": "The finite-volume bound survives under the stated hypotheses. On each cell pair, the lifted \\(S\\) is the Haar RMS of \\(K\\). The log-oscillation bound therefore controls the entire operator, including fluctuations within cells. Weyl\u2019s bound and projection onto the complement of the top \\(S\\) eigenvector give the stated angle bound. The total variation distance between the two squared eigenvectors is at most the sine of that angle, so the bound on \\(\\mathbb E_{\\rm vac}h\\) has the correct direction.\n\nThe first open hypothesis is the identification of the full-slice density with \\((T^m)^2/Z_{2m}\\) **pointwise**, using the same Haar measure and the physical transfer operator, with \\(Z_{2m}=\\operatorname{Tr}(T^{2m})\\). A marginal over hidden variables can yield an RMS kernel with a different top eigenvector. Gauge projection must be accounted for in that identity. If \\(T\\) is positive self-adjoint and the identity holds, the vacuum eigenvector is obtained at fixed \\(m\\); no large-\\(m\\) limit is needed. A strictly negative upper bound certifies the negative sign, with \u201cside10\u201d requiring the corresponding identification.\n\n**Discriminating control.** In the same finite volume, independently compute the gauge-projected \\(T^m\\) and compare its normalized squared kernel with measured pair masses on nested Haar partitions.",
+      "reply_sha256": "5605bbd8b158ad1c45036a0478390f0a3778a38de179234716ec0dd3a5356ebd",
+      "register": "6c744ca3c84ffc703fd2047e511f7d99cce2d62975905f10eabd1c65ba5a60fe",
+      "receipt_sha256": "47820c1b8df9378830c15c7a6b10cf5162b6c4d701161b8549794112db4e6dbd"
+    }
+  ],
+  "lean": {
+    "version": "4.19.0",
+    "source_sha256": "fb2c5c97d8d1df822d2bb3f52e440b620cf12ae84a86db52000b533cd89666e1",
+    "mutations_sha256": "0d6021ae53a484cd43eaa88a0f131d772d28850da5ee5d13dd9e127478559402",
+    "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+    "supervisor": "3df41c846eb216281537ae888e8c381117064815be2750a062c33421ed78c62a",
+    "child": "3d4492611a5a03d1d32ebf949404b15d5d1dfceec498a4a607261db0e9161f95",
+    "checks": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "expected_success": true,
+        "control_passed": true,
+        "output_sha256": "3d9ec7aed000e38167b724f3e7aebf6dcda0a5b425d7daae91a35c4c9474aee4"
+      },
+      {
+        "label": "negative_gain",
+        "exit_code": 1,
+        "expected_success": false,
+        "control_passed": true,
+        "output_sha256": "76a319c80b9ef358451786d735ff35fa8585a9efd3172d15320bc52f6555d267"
+      }
+    ],
+    "readback": "'Millennium.G4.Vacuum.perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Vacuum.parallelAxis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Vacuum.sideFive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "director_replays": [
+    {
+      "director": "A4",
+      "commit": "93c3f11373670951f374d0a88eeece981c6ef19f",
+      "checker": "checks.py",
+      "source_sha256": "55cda7035fe19c83778d7c333b511c84992eff7260c373b2023cb80b1ca040ee",
+      "predicates": 47,
+      "vacuum_correct": "1/4",
+      "vacuum_naive": "0"
+    },
+    {
+      "director": "B4",
+      "commit": "045b1826186265a06a9b121f2eef0947175ca1c2",
+      "checker": "thermal-check.py",
+      "source_sha256": "2ac7878d1aed08d59878d35f7118571890c155536a296ad0ea3e99ca8d271481",
+      "predicates": 24,
+      "strict_improvement": {
+        "old_lower": "36/41",
+        "new_lower": "72/73",
+        "actual": "1",
+        "upper": "82/81"
+      }
+    }
+  ],
+  "observed": {
+    "hessian_periodic_origins": 40,
+    "maximum_laplacian_trace_discrepancy": 4.440892098500626e-15,
+    "pinned_samples": 24,
+    "tilt_comparisons": 35
+  }
+}

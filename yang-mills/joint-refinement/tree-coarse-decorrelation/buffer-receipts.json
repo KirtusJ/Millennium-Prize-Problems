@@ -1,0 +1,38 @@
+{
+  "reviews": [
+    {
+      "id": "g4twotrip",
+      "input_sha256": "f8599c7df06ea9018cf1a309fbbdff394a727361efc312054346b995a3f770f0",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register_head": "0c7c49a69494e59f3a567449f94b74bd2319fc1a2fe92730e88a5ade9438f3ab",
+      "child_receipt": "fce22e3aee5e3e792d33eeecfbdd88bc179f607b6d1181e53f6ef0097e5b6a53",
+      "readback": "The conditional product and SO(3) bound survive if the \\(r\\) links are absent from both triples and each occurs exactly once on the connector. With normalized Haar measure, spin \\(j\\) contributes at most \\((2j+1)^2 z^j\\) for integer \\(j\\ge1\\). The sum gives \\(d\\). If \\(\\beta=o(r)\\), then \\(z\\to0\\).\r\n\r\nThe first potential error is setting the Haar average \\(g(L)\\) equal to zero. Centering uses the actual vacuum law. The estimate still follows: test against an exterior function \\(h\\), replace it by \\(h-E[h\\mid L]\\), and subtract \\(g(L)\\) inside the connector integral. Cauchy–Schwarz and \\(\\rho\\ge1-d\\) give the stated bound since Haar averaging minimizes squared distance to constants.\r\n\r\nThe time step needs \\(S\\) to be a contraction of exterior conditioning in the same vacuum norm. For a positive self-adjoint transfer contraction, the squared bound controls the top norm increment by splitting the domain of its half-power into local and residual subspaces. A residual diagonal bound alone leaves cross terms unchecked.\r\n\r\nDiscriminating control: enumerate link incidences on the support and connector, including periodic wraps. For overlapping anchors, verify a separating connector segment before reusing the bound."
+    },
+    {
+      "id": "g4bufferfinal",
+      "input_sha256": "ab256c16e25f97396d90a2be63f4a38b17c0e99ad1fb1d39ee89dfd28d2ce421",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "register_head": "4f088e20ddf259000a7b6e78c63aedaad5ca33a40c466e27eb8de961618f10ba",
+      "child_receipt": "5a12401b56d47229c62dbdee38e34f4bb7050d8dc54837e49213e5dc6683cee4",
+      "readback": "The bounds survive conditional on the stated tree geometry and the vacuum-normalized physical transfer representation. I find no algebraic counterexample. The Bessel ratio is bounded by \\(2s/(2\\ell+1+2s)\\le q\\), and the \\(SO(3)\\) inversion uses normalized Haar and integer spins, giving the stated \\(d\\). Centering under the vacuum law given the separate orbits is essential. The Haar mean can be nonzero, and the conditional contraction accounts for it. Leaving temporal links integrated is consistent with testing against gauge-invariant adjacent-slice states. The direction \\(S^k\\le S^2\\) is correct for \\(k\\ge2\\).\r\n\r\nThe first open hypothesis is geometric. The supplied text asserts that the actual tree paths and twice-averaged fields make the separate orbits exterior-measurable, with the erased links entering the retained data only through one common right-cluster rotation. The referenced observation definition is needed to verify this. The vanishing estimate takes refinement at fixed \\(L,a_0,E\\), with \\(\\beta=o(r)\\). For fixed positive lag, \\(k\\ge2\\) eventually. No full-sector gap follows.\r\n\r\nA discriminating control is to hold the exterior fixed and vary each erased link independently in the actual observation map. Both separate orbits must stay fixed, and every right-hand vector must transform by the predicted common rotation, including at the periodic seam."
+    }
+  ],
+  "lean": {
+    "source_sha256": "fd0c623558e80c060ba96c13948534c3452b02733eeaf47a5768efbbf9383636",
+    "head": "16d6b88d30d39cbf0a8f55cdd976f37f239a8d4dd084dfb86b361cb1d4fe9c41",
+    "checks": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "output_sha256": "a1f627f30c708d3bbb3d97103f95541633e3837897a8b86c08aca98966efb8ca",
+        "control_passed": true
+      },
+      {
+        "label": "negative_reach",
+        "exit_code": 1,
+        "output_sha256": "768180473c58be5937ad22e0a0dd433fb60ecb7bddc01102c9040ddc5160023f",
+        "control_passed": true
+      }
+    ]
+  }
+}

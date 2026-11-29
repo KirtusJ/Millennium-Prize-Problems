@@ -1,0 +1,288 @@
+{
+  "method": "hosted Python PCP OS",
+  "model_worker_hierarchy": "Director / program coordinator / child supervisor / hosted model",
+  "independent_party_review": false,
+  "method_calibration": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "model_tasks": [
+    {
+      "task": "multibuilder",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "7e4284c147e191d68cd7399d14c19fb5d6e38bbadf8c90ab1fb212f41cbf6c22",
+      "request": "Find a new rigorous multi-link certificate or obstruction for finite side10 SU2 vacuum, beta3.493705679, target A/B<256 with g=|twice-averaged xy plaquette vector|² at 0 minus z+2, unit S3 links, A=||L_nu g||², B=E|grad g|². Conditional middle slice Bochner suffices E Hess² <191.1133 B, but full-link coefficient at fixed flat exterior for just root link always >=257.9. Could use finite conditional block generator, colors, exact Fisher/Hessian or an alternative variational identity and certified bounds. Try to solve or sharply falsify; give an actual test.",
+      "candidate_sha256": "f21d776f49c4868ab26031d58f9007884ff75f9aabb7285b6d6864d99437c707",
+      "register_head": "99cec50b52950f02e20978cb2cd17baab9226c573c80aea8ca4319fd2dad5256",
+      "parent_receipt_sha256": "13fd4435792761dd25ac735314aef319407919251e8c8ec413d9ecbe6a6edf1b",
+      "workers": [
+        {
+          "role": "draft",
+          "reply": "There is an exact multi-link test with a rational error bound at \\(\\beta=3.493705679\\). It works on the joint conditional block of all links on which \\(g\\) depends, and it can also test the full vacuum expectation. I verified the truncation bound. The sign of \\(A-256B\\) remains unresolved because I did not contract the polynomial for the specific twice-averaged observable.\n\n### The joint block test\n\nAssume the Wilson weight is \\(\\exp(\\beta\\sum_p q_p)\\), with \\(q_p=\\tfrac12\\operatorname{ReTr}U_p\\), and each link has the unit round \\(S^3\\) metric. Let \\(S\\) contain every link on which \\(g\\) depends, let \\(y\\) be the exterior, and let \\(P_S\\) be the plaquettes touching \\(S\\). Put \\(F_S=\\beta\\sum_{p\\in P_S}q_p\\). For the three orthonormal left-invariant derivatives \\(D_{\\ell a}\\) on a link, form the polynomials\n\\[\nh=\\sum_{\\ell\\in S,a}\\left[D_{\\ell a}^2g+(D_{\\ell a}F_S)D_{\\ell a}g\\right],\n\\qquad\nb=\\sum_{\\ell\\in S,a}(D_{\\ell a}g)^2 .\n\\]\nThen \\(h=L_\\nu g\\) exactly. In particular, the conditional numerator is the integral of the **square of the sum**. Squaring or bounding each link contribution separately can lose cancellations.\n\nFor each plaquette use the rational polynomial\n\\[\nW_p=\\sum_{j=0}^{32}\\frac{[\\beta(1+q_p)]^j}{j!}.\n\\]\nWith \\(d\\mu_S\\) normalized product Haar measure, compute\n\\[\nI_A(y)=\\int h^2\\prod_{p\\in P_S}W_p\\,d\\mu_S,\\qquad\nI_B(y)=\\int b\\prod_{p\\in P_S}W_p\\,d\\mu_S .\n\\]\nSet \\(r_S=1-|P_S|/(5\\cdot10^{11})\\). The test is\n\n| Exact polynomial inequality | Conclusion at exterior \\(y\\) |\n|---|---|\n| \\(I_A(y)<256r_S I_B(y)\\) | The conditional contribution to \\(A-256B\\) is strictly negative. |\n| \\(r_S I_A(y)\\ge256 I_B(y)\\) | The conditional contribution to \\(A-256B\\) is nonnegative. |\n| Neither | Increase the polynomial degree or retain the resulting interval. |\n\nThe all-flat exterior is a concrete first setting for this test. If the second inequality holds there, it rules out a strict certificate on that block that is uniform over exteriors. If the first holds, it establishes the multi-link inequality at flat exterior despite the quoted root-link coefficient. The root-link coefficient alone supplies neither sign because the joint numerator includes cross terms. A negative bound for every exterior with \\(I_B(y)>0\\) certifies the vacuum inequality by conditioning, provided \\(B>0\\).\n\n### Exact arithmetic and a full-vacuum fallback\n\nThe integrals require only polynomial multiplication and the following moments. For one Haar unit quaternion, any monomial with an odd coordinate exponent integrates to zero, and\n\\[\n\\int_{S^3}\\prod_{i=0}^3 u_i^{2k_i}\\,d\\mu\n=\\frac{\\prod_{i=0}^3(2k_i-1)!!}{2^K(K+1)!},\n\\qquad K=\\sum_i k_i .\n\\]\nUse quaternion multiplication for plaquettes and apply \\(D_{\\ell a}\\) by differentiating \\(u_\\ell\\mapsto e^{t e_a}u_\\ell\\) at \\(t=0\\). Fixing flat exterior links to the identity makes the block test a rational contraction for rational averaging weights. Retaining the exterior variables produces polynomials in \\(y\\).\n\nFor the error bound, write \\(x=\\beta(1+q_p)\\in[0,7]\\). The relative Taylor tail increases with \\(x\\), so\n\\[\n0\\le 1-e^{-x}\\sum_{j=0}^{32}\\frac{x^j}{j!}\n\\le e^{-7}\\frac{7^{33}}{33!}\\frac{34}{27}\n<\\frac{1}{5\\cdot10^{11}}.\n\\]\nI checked the last bound using integer arithmetic and \\(e^7>\\sum_{j=0}^{11}7^j/j!>1000\\). Multiplying the per-plaquette bounds and integrating the nonnegative functions \\(h^2\\) and \\(b\\) gives the two tests above. The constant shift by \\(+\\beta\\) per plaquette cancels.\n\nIf a uniform block test fails, the exterior measure can be included in the same contraction. Replace \\(P_S\\) by all plaquettes and integrate over all links. On a periodic four-dimensional side-10 lattice there are \\(60{,}000\\) plaquettes, and the same integer tail bound gives \\(r=0.9999999\\). For \\(I_B>0\\), the resulting exact bracket is\n\\[\n0.9999999\\,\\frac{I_A}{I_B}\n\\ \\le\\ \\frac{A}{B}\\ \\le\\\n\\frac{I_A}{0.9999999\\,I_B}.\n\\]\nThus degree 32 per plaquette resolves the target whenever the contracted ratio lies below \\(255.9999744\\) or at or above \\(256/0.9999999\\). This removes the Hessian threshold and the single-link coefficient from the decision. The remaining cost is the contraction, which is why the flat **joint** block is the first sign check to run.",
+          "reply_sha256": "f21d776f49c4868ab26031d58f9007884ff75f9aabb7285b6d6864d99437c707",
+          "prompt_sha256": "13cf02f8ad619870304427100501f2d5e49081382510120f8f3d51586762f7ed",
+          "child_receipt_sha256": "11af28e0f318ee6a454b23ee32d47e7e9bf39c2d7bcd481e6188a5e66aeb8d39",
+          "exit_code": 0,
+          "post_exit_readback": true
+        },
+        {
+          "role": "challenge",
+          "reply": "The joint-block test survives for a real polynomial \\(g\\) in the stated SU(2) normalization. The unit-round metric gives the indicated derivatives, and the numerator is the square of the full generator, including cross terms. The Haar moments and both inequality directions check out. If \\(I_B(y)=0\\), positivity of the weight forces \\(g\\) to be constant on that block, so its numerator also vanishes.\n\nThe full-volume factor \\(0.9999999\\) requires the sharper tail estimate: the displayed bound with \\(e^7>1000\\) gives a per-plaquette error below \\(1/(6\\cdot10^{11})\\), sufficient for 60,000 plaquettes. The coarser bound alone gives \\(0.99999988\\).\n\nThe first unresolved step is the sign for the actual twice-averaged \\(g\\), with its averaging weights and any required gauge projection specified. Flat exterior tests one conditional sign. A nonnegative result there defeats pointwise uniform strict negativity, while the vacuum sign still depends on exterior averaging. The finite-volume bracket establishes no limit statement.\n\n**Discriminating control.** Contract the specified observable at flat exterior and repeat after a gauge transformation of the exterior. For gauge-invariant \\(g\\), both integrals must agree exactly. Use the full-volume contraction to decide the vacuum sign if the uniform test fails.",
+          "reply_sha256": "61e499a736379beec02b85422850272f0c1ab962dc5a1b571b8e2e94d83d1fdc",
+          "prompt_sha256": "0486135c46664a0f607644bbb2f26b94ed020e4840cd0d8070a6ffbd3ecfa175",
+          "child_receipt_sha256": "41215e9c61d24cce6e473a0ec346a3fe29e4c80749c47223416a1ec1eca7d6bd",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Retained the positive polynomial truncation with an exact 585-face count. The conditional generator squared is only an upper comparison for the vacuum. Used the signed mark product and two nonnegative integrals. A finite periodic contraction alone cannot settle the vacuum."
+    },
+    {
+      "task": "multicolor",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "c297eb4540c688931b6801a72c96aed29d4e00ce7b9ebbca639114a5eb9b54bd",
+      "request": "Investigate exact conditional certificate for multiple independent Wilson links of a colour (same direction, no common plaquette), exterior fixed. Tilt product on S3, Hess² and gradient² polynomials of per-link degree <=12; exact moment functional. Can invariant random rotations of exterior, block splitting or bounded tilt parameters give feasible rigorous tests? Need distinguish downstream mixed Hessian contributions, uniform vs averaged sufficiency. Look for counterexample integrating an entire colour of links.",
+      "candidate_sha256": "f271d1da567f3b747e2cac2b6b070ba35dbeb7cf7762f0e786137ee336cf7e33",
+      "register_head": "072533548cf974209fb82add0ec315d34740494acad3fe7aa24febcf5bdd7c44",
+      "parent_receipt_sha256": "c553691cc512491f6b3ca92856f2258b56f720134a0a1bd699f69c131cb03429",
+      "workers": [
+        {
+          "role": "draft",
+          "reply": "Integrating a whole colour gives an exact **conditional expectation certificate**. It can certify an inequality after averaging over that colour, uniformly in the exterior if the conditional test passes for every exterior. It can also certify the fully integrated inequality by the tower property. Even a strict certificate uniform in the exterior can miss a pointwise failure. A single Wilson plaquette observable gives a counterexample.\n\n## Exact conditional test\n\nLet \\(C\\) be a set of \\(SU(2)\\) links in the same direction, with at most one in each plaquette, and fix the exterior \\(\\eta\\). Identify \\(SU(2)\\) with the unit quaternion sphere \\(S^3\\) with its round metric. Absorb the action normalization and coupling into the staple vectors \\(h_i(\\eta)\\). The conditional Wilson law is\n\\[\nd\\mu_\\eta(q_C)\n=\\prod_{i\\in C}\\frac{e^{h_i(\\eta)\\cdot q_i}}{Z(h_i(\\eta))}\\,d\\sigma(q_i),\n\\qquad\nZ(h)=\\frac{2I_1(|h|)}{|h|},\\quad Z(0)=1,\n\\]\nwhere \\(\\sigma\\) is probability Haar measure. There is no conditional interaction within \\(C\\) because each Wilson action term contains at most one link in \\(C\\).\n\nFor the candidate inequality \\(\\|\\nabla^2 f\\|_{\\rm HS}^2\\ge c\\|\\nabla f\\|^2\\), form the difference \\(P_c\\) using the **full** gradient and Hessian before fixing the exterior for integration. If \\(P_c=\\sum_\\alpha a_\\alpha(\\eta)\\prod_i q_i^{\\alpha_i}\\), the exact conditional test is\n\\[\nF_c(\\eta)=\n\\sum_\\alpha a_\\alpha(\\eta)\\prod_{i\\in C}\n\\frac{\\partial_h^{\\alpha_i} Z(h_i(\\eta))}{Z(h_i(\\eta))}\n\\ \\ge 0 .\n\\]\nFor the stated degree bound, each link needs only moments through order 12. The power series\n\\[\nZ(h)=\\sum_{k=0}^{\\infty}\\frac{(|h|^2/4)^k}{k!(k+1)!}\n\\]\ngives the moments at zero tilt and a way to enclose them rigorously at bounded tilt by termwise differentiation and a tail bound. Multiplying \\(F_c\\) by the product of the positive normalizers gives an equivalent test without denominators. The per-link degree bounds the moment order, while the number of links in each term and the number of distinct terms control the contraction cost.\n\nThe full product-metric Hessian contributes\n\\[\n\\|\\nabla^2 f\\|_{\\rm HS}^2\n=\\|H_{CC}\\|_{\\rm HS}^2+2\\|H_{CE}\\|_{\\rm HS}^2+\\|H_{EE}\\|_{\\rm HS}^2 .\n\\]\nThe Wilson action has zero off-diagonal \\(C,C\\) blocks under the colouring hypothesis. An arbitrary test function can have such blocks, and the Wilson action itself generally has mixed \\(C,E\\) blocks. Exterior–exterior blocks can also depend on several colour links. When several plaquette terms contribute to the same block, square their sum before taking the expectation. Conditional independence factors the resulting monomial moments, including those from cross terms.\n\n## Which reductions give rigorous tests?\n\n| Reduction | What it certifies |\n|---|---|\n| Invariant rotations | For a scalar gauge-invariant \\(P_c\\), lattice gauge transformations rotate the links and their staples coherently and preserve \\(F_c(\\eta)\\) along each exterior gauge orbit. One can evaluate an orbit representative. Rotating integration coordinates can also align each staple individually, provided the polynomial is transformed with them. Averaging over transformations that change \\(F_c\\) gives an averaged test, with the chosen rotation law. |\n| Block splitting | Iterated conditional integration is exact. If the polynomial is a sum of local terms, integrate each term only over the colour links it actually depends on. This can avoid a whole-colour tensor product. If a blockwise lower bound is used in place of exact integration, it must hold uniformly in the still-unintegrated variables for a uniform certificate. |\n| Bounded tilts | A bound \\(|h_i|\\le R_i\\) gives uniform moment enclosures. A uniform exterior certificate also needs control of the coefficient functions \\(a_\\alpha(\\eta)\\) and their relation to the staples. For a local term, interval subdivision or a Haar comparison can be tractable. Applying a density comparison to a large block typically incurs an exponential loss in the sum of its tilt bounds. |\n\nFor example, if \\(A,B\\ge0\\) depend on the integrated links in \\(S\\subset C\\) and \\(\\mathbb E_0 A\\ge c_0\\mathbb E_0 B\\) at fixed exterior under product Haar, then\n\\[\n\\mathbb E_\\eta A\\ge c_0 e^{-2\\sum_{i\\in S}R_i}\\mathbb E_\\eta B .\n\\]\nThis follows by bounding the unnormalized density above and below and cancelling the common normalizer. Using the actual link support of the term matters. A test involving just one colour link pays for just that link.\n\n## A whole-colour counterexample\n\nTake \\(f=\\tfrac12\\operatorname{Re}\\operatorname{Tr} U_p\\) for a plaquette \\(p\\) with four distinct links, one of which belongs to \\(C\\). Write \\(t=f\\). With the unit round metric on every link,\n\\[\n\\|\\nabla f\\|^2=4(1-t^2),\\qquad\n\\|\\nabla^2 f\\|_{\\rm HS}^2=24+36t^2 .\n\\]\nEach link sees \\(f\\) as a linear coordinate on \\(S^3\\), so its diagonal Hessian block is \\(-t g\\). For a pair of distinct links, the mixed block is, up to orthogonal frame changes, the restriction of an orthogonal bilinear pairing to two tangent hyperplanes. Its squared norm is \\(2+t^2\\), since the two corresponding unit normals have inner product of magnitude \\(|t|\\). The four diagonal blocks contribute \\(12t^2\\) and the twelve ordered mixed blocks contribute \\(12(2+t^2)\\).\n\nAt zero coupling the integrated colour link in \\(p\\) is Haar, so \\(\\mathbb E[t^2\\mid\\eta]=1/4\\) for **every** exterior. All other colour integrations give a factor of one. Consequently,\n\\[\n\\mathbb E[\\|\\nabla^2 f\\|_{\\rm HS}^2\\mid\\eta]=33,\\qquad\n\\mathbb E[\\|\\nabla f\\|^2\\mid\\eta]=3.\n\\]\nThe conditional ratio is \\(11\\), while at \\(t=0\\) the pointwise ratio is \\(6\\). Thus \\(c=8\\) passes the whole-colour test with a uniform margin and fails pointwise. At those same configurations, the entire Hessian norm comes from the mixed blocks.\n\nThis also holds at positive Wilson coupling. If \\(R\\) bounds the staple tilt of the one integrated link in \\(p\\), the conditional ratio is at least \\(11e^{-2R}\\), uniformly in the exterior. Hence \\(c=8\\) still passes whenever \\(R<\\tfrac12\\log(11/8)\\), which holds at sufficiently small positive coupling on a fixed finite lattice. The pointwise failure persists on the open set \\(t^2<2/17\\), which has positive conditional probability for every exterior and every finite tilt.\n\nThese calculations use the round \\(SU(2)\\) metric and the ordinary full Hessian. I derived them analytically. The workspace draft was unavailable for inspection, so the numerical thresholds apply to the normalization stated here.",
+          "reply_sha256": "f271d1da567f3b747e2cac2b6b070ba35dbeb7cf7762f0e786137ee336cf7e33",
+          "prompt_sha256": "32f82e11e2bf713367fd439712f7f4d4ea9cf1a9167614f4837c458a672cd4d3",
+          "child_receipt_sha256": "1b75d67b285336366b33fbad2a91858aab86317a813bf4d4636c73860f0693c8",
+          "exit_code": 0,
+          "post_exit_readback": true
+        },
+        {
+          "role": "challenge",
+          "reply": "The counterexample survives for the full product Hessian with unit round metrics. At fixed exterior the plaquette trace \\(t\\) is a linear coordinate of the integrated link. The four diagonal blocks contribute \\(12t^2\\), and the twelve ordered mixed blocks contribute \\(12(2+t^2)\\). Thus \\(P_8=68t^2-8\\). Haar gives \\(\\mathbb E[t^2\\mid\\eta]=1/4\\) for every exterior, so the conditional margin is \\(9\\). The bounded-tilt comparison preserves strict positivity for \\(R<\\tfrac12\\log(11/8)\\), and \\(P_8<0\\) on \\(t^2<2/17\\) at every finite tilt. The tower property gives the fully averaged inequality. These checks are at fixed finite lattice size and require no exchange of limits.\n\nThe first unsupported assertion is the order-12 truncation. No per-link degree hypothesis on \\(f\\) or \\(P_c\\) is supplied. The moment identity holds for the displayed finite polynomial expansion, with the required order determined by its actual degree. Gauge invariance gives exterior-orbit invariance. A claim about a gauge-projected Hessian would require a separate calculation.\n\n**Discriminating control:** Fix any exterior at zero coupling. Choose the integrated link to make \\(U_p\\) traceless and obtain \\(P_8=-8\\). Haar-average that same link and obtain \\(+9\\).",
+          "reply_sha256": "97d0a8c3002bb403a06285ff0a9a7b82e27881a3ed6864ce3cbe41708b40983e",
+          "prompt_sha256": "64aa7227dd1ff13e881f6720b63a738bda377b791af3e85a8c42b0e3f899a3ff",
+          "child_receipt_sha256": "afc7f1569dfe953d86fe1b3a1b4a80ff316d9ffd045a0d78e4952322ceddae26",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Used product tilted Haar only when the released links share no face. The ambient single-link degree was bounded both from paths and from the actual expression graph. No whole-colour uniform inequality assumed."
+    },
+    {
+      "task": "multiselection",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "cad313805116d53189dc00cf8934d9ed4ba49ed25be023ae13f934fc11369bab",
+      "request": "Challenge possible new direct reduction: with full active set S (156 links) given rest of spacetime, conditional negative weighted generator L_S, expectation L_Sg at center X is L_nu g. Conditional spectral bounds too loose; exploit actual pointwise comparison after applying one integration by parts: E_mu(Lg)^2=E_mu grad g · grad(Lg). Expand = Hess drift + Haar terms, combine with Bochner/Stein witnesses that average to zero for chosen whole color. Try to obtain a tractable pointwise bound or counterexample for the true residual, not only Hess overestimate. Propose stronger useful inequality and negative controls.",
+      "candidate_sha256": "39e8e8a3414d1dec7686cb3090ce2ed517d8f6f3f7f9b10a510c4ead25948a72",
+      "register_head": "1bbf6f23e2b405f3701c97b7709f2976c65c8cc419f07be0360d173dbf29300c",
+      "parent_receipt_sha256": "fcb38dc22d26f49ee1caf9c8685654a467a66cb9ebd8966fc461dbcc36ced315",
+      "workers": [
+        {
+          "role": "draft",
+          "reply": "If the target is the squared-generator comparison, the exact residual is the conditional variance of the drift projected onto \\(\\nabla g\\). The useful pointwise comparison is therefore at fixed \\(X\\), after averaging over the variables hidden from the center. A whole-color Stein identity can help certify the resulting integrated bound, but a witness that averages to zero over the color does not automatically give a bound at each \\(X\\).\n\nI use the nonnegative convention \\(L=-\\Delta+\\nabla V\\cdot\\nabla\\), which matches the integration-by-parts identity in the question. I could not inspect the workspace files, so the reduction below assumes smooth positive densities on compact products with the same Haar metric on the center for both generators. The identification \\( \\mathbb E[L_Sg\\mid X]=L_\\nu g\\) must hold under the same measure used for the comparison. If the exterior is fixed, \\(\\nu\\) is the center marginal for that fixed exterior.\n\n### Exact residual\n\nWrite the active variables as \\((X,Y)\\), let \\(g=g(X)\\), and put \\(u=\\nabla_Xg\\), \\(b=\\nabla_XV\\), and \\(\\bar b(X)=\\mathbb E[b\\mid X]\\). The second-order terms in the two generators coincide, so\n\\[\nh:=L_Sg-L_\\nu g=u\\cdot(b-\\bar b),\\qquad\nr_g(X):=\\mathbb E[h^2\\mid X]=u^\\top C(X)u,\n\\quad C(X)=\\operatorname{Cov}(b\\mid X).\n\\]\nConsequently,\n\\[\n\\|L_Sg\\|_{L^2(\\mu)}^2-\\|L_\\nu g\\|_{L^2(\\nu)}^2\n=\\mathbb E_\\nu r_g(X).\n\\]\nIn particular, any proposed comparison with a vanishing additive error at \\(g\\) requires the projected drift to be conditionally deterministic wherever \\(\\nabla g\\) is nonzero.\n\nThe one-integration-by-parts route gives exactly the same residual. With \\(W\\) the center marginal potential, differentiation of the conditional integral gives the pointwise identity\n\\[\nC(X)=\\mathbb E[\\nabla^2_{XX}V\\mid X]-\\nabla_X^2W(X).\n\\]\nIn the integrated Bochner comparison the Haar Ricci and \\(\\|\\nabla_X^2g\\|^2\\) terms cancel. The mixed and hidden Hessian entries of \\(g\\) vanish on the product. There is also a direct check before integrating over \\(X\\):\n\\[\n\\mathbb E[\\langle u,\\nabla_X h\\rangle\\mid X]=r_g(X).\n\\]\nIndeed, differentiating \\(\\mathbb E[h\\mid X]=0\\) yields \\(\\mathbb E[\\nabla_X h\\mid X]=\\mathbb E[h(b-\\bar b)\\mid X]\\). This identifies precisely which averaging step produces the nonnegative term. Bounding the full conditional Hessian before subtracting the marginal Hessian can discard all of that cancellation.\n\n### A stronger inequality to try\n\nFor a relative comparison with constant \\(1+\\eta\\), test the quadratic-form inequality\n\\[\n\\boxed{\\quad\n\\mathbb E_\\nu[u^\\top C(X)u]\\le\n\\eta\\,\\mathbb E_\\nu\\!\\left[\n\\|\\nabla_X^2g\\|^2+\n\\langle u,(\\operatorname{Ric}_X+\\nabla_X^2W)u\\rangle\n\\right].\\quad}\n\\]\nThe bracket integrates to \\(\\|L_\\nu g\\|^2\\). It can have either sign pointwise, so keep the Hessian term and test the integrated form. This retains the actual drift covariance and the coercivity of the center generator on the same test gradients.\n\nFor a pointwise certificate, decompose the projected drift into its actual action contributions \\(u\\cdot b=\\sum_a f_a\\). If the hidden links factor into blocks conditional on \\(X\\) and the exterior, regroup the \\(f_a\\) by block whenever each term uses only one block. Then the residual is exactly the sum of the block variances. If blocks interact, retain their conditional cross-covariances or use the exact martingale variance decomposition from revealing hidden blocks successively. Neither calculation requires a spectral bound for all 156 active links. The relevant check is whether the action and conditioning give factorization or low-dimensional conditional moments.\n\nIf the color supplies a usable Stein witness, distinguish the two certificate types. For a hidden-coordinate field \\(A\\), the weighted divergence \\(T_Y A=e^V\\operatorname{div}_Y(e^{-V}A)\\) has conditional mean zero at fixed \\(X\\). A verified inequality \\(h^2\\le q(X)+T_Y A\\) therefore proves \\(r_g(X)\\le q(X)\\). A full-color divergence generally has mean zero only after integration over \\(X\\) as well. It can certify the boxed **integrated** inequality by compensating the difference between its two sides. These witnesses enter additively outside the square. Replacing \\(h^2\\) by \\((h-T_Y A)^2\\) changes the residual unless the cross and square terms are accounted for.\n\n### Negative controls\n\n- **Nonzero residual with flat center marginal.** On two Haar circles take \\(V(x,y)=-\\kappa\\cos(x-y)\\) and \\(g(x)=\\cos x\\). The center marginal is uniform and \\(L_\\nu g=g\\), but\n  \\[\n  r_g(x)=\\kappa\\,\\mathbb E[\\cos(X-Y)\\mid X=x]\\,\\sin^2x.\n  \\]\n  This follows by integrating the derivative of \\(\\sin\\theta\\,e^{\\kappa\\cos\\theta}\\) over a period. For every \\(\\kappa>0\\) the coefficient is positive. At \\(x=\\pi/2\\), the residual is positive while \\(L_\\nu g(x)=0\\), ruling out a pointwise bound by any finite multiple of \\((L_\\nu g)^2\\) in this class. The integrated ratio is \\(1+\\kappa I_1(\\kappa)/I_0(\\kappa)\\), which is unbounded as \\(\\kappa\\) grows. This is a toy counterexample to a universal comparison, without a conclusion about the coupling range of the 156-link model.\n- **Large Hessian with zero residual.** Take \\(V(X,Y)=U(X)+B(Y)\\) and scale \\(U\\) arbitrarily. The center Hessian contribution can be arbitrarily large, while \\(C(X)=0\\) and the two squared norms are equal. This checks that the proposed certificate captures the marginal subtraction.\n- **Cross-covariance sign.** Give two action contributions projected scores \\(Z\\) and \\(-Z\\) under the same conditional law, and then test \\(Z\\) and \\(Z\\). With centered \\(Z\\), the exact residuals are \\(0\\) and \\(4\\mathbb E[Z^2\\mid X]\\). Summing the individual variances gives the same value in both cases. A color-local estimate that drops cross terms without checking factorization can fail in either direction.\n\nFor the 156-link case, the decisive calculation is which hidden links each center drift term shares, and what conditional second moments those shared links produce. That determines whether the true residual reduces to local block moments and whether the resulting quadratic form is small enough for the desired comparison constant.",
+          "reply_sha256": "39e8e8a3414d1dec7686cb3090ce2ed517d8f6f3f7f9b10a510c4ead25948a72",
+          "prompt_sha256": "fa9e3a46d747639756e8439767ea2f2705b080a06dbabc8358a223af10fd44a6",
+          "child_receipt_sha256": "7c4f4d9ad92de6fc4336fee084a45e012a68cc4ecc9d194c7ab90a166bbafe22",
+          "exit_code": 0,
+          "post_exit_readback": true
+        },
+        {
+          "role": "challenge",
+          "reply": "The variance identity, its nonnegative sign, the integrated Bochner comparison, and the two-circle normalization survive for smooth positive densities on a product with a common center metric and the marginal taken under the same fixed-exterior law. The integrated relative bound is equivalent to the squared-norm comparison. A whole-color Stein identity alone gives no bound at fixed \\(X\\).\n\nThe first overstatement is the claim about “vanishing additive error.” For a fixed law and \\(g\\), sending the additive error to zero at comparison factor one forces conditional determinism of the projected drift almost everywhere. Along a sequence of laws or test functions, it only forces the integrated variance to tend to zero. With a positive relative allowance, the variance can remain positive.\n\nFor the 156-link model, it remains open whether the product-space generator calculation applies to the intended gauge projection. For gauge-invariant tests, only drift fluctuations paired with admissible gradients contribute. Check that the projected generators use the same second-order operator and marginal before applying the identity.\n\n**Discriminating control.** At fixed exterior, use an admissible gauge-invariant \\(g\\) and compute the integrated projected variance both directly and from the full conditional covariance matrix of action contributions, including shared-link cross terms. Compare it with \\(\\eta\\|L_\\nu g\\|^2\\).",
+          "reply_sha256": "3cd2c36db56d1ba11ecc79cb4f12c7cabb15bda6e18a0b298a9452f9f2c147ca",
+          "prompt_sha256": "4f6a5652d191ee39b31f3dc9bd1404eceb7b3182b5d44132dc2e30ceb58daf70",
+          "child_receipt_sha256": "1f53d77283c83651164a193f7e4630660cc6c7fe24fdab7db550db7459c92fc5",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Kept the mixed terms after conditionally integrating the full shape gradient. No comparison of joint and marginal generators as pointwise equals."
+    },
+    {
+      "task": "pairfactor",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "f966194648e6239fbc6a59f4aecdaaeb87c7a46430ee64358518182c8218ec0e",
+      "request": "Review two exclusive islands in full side10 N=10 r=2 Wilson signed defect F=256|grad g|²-D+g D-g. Islands are sets of x,y links based in planes z=0 and 4; first shape z=0..2, second z=2..4. Marked derivatives use all 156 unconditioned link directions, including shared z=2. No staple differentiating first shape involves z=4; similarly for second and z=0. Thus fixed all other spacetime links, island laws independent and each full branch for a single shape depends on only its own island. Gradient conditional mean coupling survives. At centre exteriors (fixed +/-I), initially release one link each; independent tilted Haar class laws. At a one-link perturbation all gradients are Cartan-parallel by global conjugation, other shape has zero grad; ensemble cross inner product zero by independent axes. Conditional branch-square at identical temporal neighbours has D=D0+f(x)+h(y), scalar class polynomials deg<=7, each energy deg<=12. Positive/negative conditional means on open sets don't decide vacuum. Challenge any hidden dependence/gauge sign and interpretation.",
+      "candidate_sha256": "f966194648e6239fbc6a59f4aecdaaeb87c7a46430ee64358518182c8218ec0e",
+      "register_head": "9405e7867966e811fff3804709b72169c81cf28e051fc4bd320e7b46f348e8ab",
+      "parent_receipt_sha256": "361600ab7e424c36744ba5e1aab766d37b8644c443865cdf1ed342413264411b",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The Wilson conditional law factors if no plaquette contains links from both islands. For branch locality, check that every marked derivative depends on at most its own island, including derivatives along the shared \\(z=2\\) links. Their shared support still permits a cross term.\n\nAt central exteriors with one released link per island, the stabilizer of that link forces its branch gradients into the same Cartan line. Independent, conjugation-invariant tilted Haar laws make the mean cross inner product zero, provided both gradients are expressed in the same invariant metric and the projection or gauge choice preserves the averaging argument. This cancellation is conditional and does not establish the vacuum sign.\n\nThe first open step is the degree-12 energy bound. For \\(t=\\tfrac12\\operatorname{tr}U\\), even the released-link contribution is proportional to \\((1-t^2)p'(t)^2\\), which generically has degree 14 for degree-seven \\(p\\). A structural restriction or cancellation in the full energy is needed. Also verify the signed definitions of \\(D_\\pm\\) before treating their product as a square at identical temporal neighbours.\n\nA discriminating control is to extract the degree-14 and degree-13 coefficients of the full 156-direction energy in the one-link slice, with the metric and any projection made explicit.",
+          "reply_sha256": "878f20814b4e7a4d049e8f358e4a0dec80e567d812e48f2262bea5f01f41b499",
+          "prompt_sha256": "d7e2b54944f6da04d44631a63e37d10b94610354901baea354afb8817cabf939",
+          "child_receipt_sha256": "4fac0c9d93aeca104f1bbf7d4024b5db3565f243a0d3db7358cfb23fe082a63b",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Verified full spatial staple range and the common U*i,U*j,U*k coordinates. The ambient graph gives degree at most four per link for g before differentiation. Computed both branch marks on noncommuting inputs."
+    },
+    {
+      "task": "pairhull",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "d555dd0feedafbfa3f82f3042c6ed299f9d912191bbc76571cdf10599394f3e5",
+      "request": "Check sign-proof arithmetic at a centre exterior: exact integer quaternion product-sphere jet + rational interpolation at 8/13 distinct cosines for full one-link Dg and gradient norm. Per-link degree at most 6 per shape-square, right fields preserve degrees, force adds at most 1. Class polynomial in cosine by conjugation. Tilt signed k=beta*(six oriented central plaquette signs), t=real part relative to central link. F using differences of independent one-link drift increments and summed gradient norms with independent axes. Evaluate by exp(kx) Taylor order144 and exact Haar Catalan(ell)/4^ell even moments; normalized moment interval by ratio endpoints. A strictly negative interval for all 576 fixed-pair conditional operators at the same central configuration defeats every constant convex mixture pointwise, but each retains the true vacuum mean averaged over exterior. Can local Lipschitz positivity and finite energy give nonzero bad vacuum mass? Qualify.",
+      "candidate_sha256": "d555dd0feedafbfa3f82f3042c6ed299f9d912191bbc76571cdf10599394f3e5",
+      "register_head": "9ca53289a3dc1ad27ddd1332cb69fa3211502d3394aceaa7b403ec386662a865",
+      "parent_receipt_sha256": "8e8cf11fe2ecac1b443a551bebe991e86c17f7ac47230658d9d35f30671408a2",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The pointwise mixture inference survives: if all 576 values are strictly negative at one configuration and the mixture is linear in those values, every constant convex mixture is negative there. The Haar moments are correct for normalized \\(SU(2)\\) Haar measure. Eight and thirteen distinct nodes suffice for degrees seven and twelve, respectively, provided the full observables satisfy those degree bounds and conjugation invariance with the exterior held fixed.\n\nThe first open check is the normalized sign certificate. Exact moments and order-144 Taylor arithmetic alone do not enclose the exponential integrals. Bound the remainder for both numerator and denominator at every signed tilt, certify a positive denominator, and use sign-aware interval division. Vacuum-mean preservation separately requires the correctly signed and normalized conditional generator to integrate to zero under the actual conditional law.\n\nA discriminating control is to compute a fixed pair directly at an unused cosine using independent link variables before any gauge projection. Check the interpolant, drift orientation, and squared-gradient normalization there. Include projection in the check if the claim concerns projected operators.\n\nAt fixed finite coupling, strict negativity and continuity give an open bad set. A positive finite-region conditional density gives it positive vacuum mass if the set contains an open cylinder. A positive bound in a further limit requires separate control.",
+          "reply_sha256": "e0ef7ba3eaed99c5054eea9a9c27a275003ca66c26f3b6202d91673d813c79fa",
+          "prompt_sha256": "24ac569858590d424f707e2e71921d7ce3832ee34185829dd2ecbe44041e16b7",
+          "child_receipt_sha256": "c545348c926db16a58159d53495321fc1413597f1b6dfef09094043ae6c1195a",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Enclosed the exponential tail in numerator and positive denominator. The 576 strict signs have a common open neighbourhood; vacuum averaging is claimed for constant mixtures only."
+    },
+    {
+      "task": "transportblock",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "8ba7d6a0e582d79627adccaa7df4933bfc1c3d9b64640c8427f98872e58dcb14",
+      "request": "Check obstruction to ANY z-only multiblock signed-defect bound at side10. Freeze all xy central links identity, all z links arbitrary. Then Bplus=Bminus=0 for each shape; full grad of g zero; F=−(Delta g)^2 independent of neighbours. But Delta g=2(||DB1||²-||DB2||²) may differ: choose one z transporter near first shape a unit imaginary i, all other links identity. Compute DB by oriented xy plaquette incidence weighted by path adjoint rotations from 64 ordered pairs of one-step box offsets. If nonzero, conditional average strictly negative under smooth Wilson law, even after integrating all spatial z links and the time neighbours. Challenge logical or geometric issues.",
+      "candidate_sha256": "8ba7d6a0e582d79627adccaa7df4933bfc1c3d9b64640c8427f98872e58dcb14",
+      "register_head": "3cddde98706f7fcf32a97f4d4cd04535e83960402822221fb0969843c94a8c82",
+      "parent_receipt_sha256": "ada40fa24552156c8d39cf642282810c05d0bcc377a7f061b7b5188733a101fd",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The first open hypothesis is the strict inequality between the two derivative norms. A nonzero \\(DB_1\\) is insufficient: \\(DB_2\\) may have the same norm. “Near” also leaves open which paths traverse the modified link. In the adjoint representation, \\(i\\) and \\(i^{-1}\\) induce the same half-turn, so reversing a traversal does not reverse its adjoint weight. The signs come from the plaquette incidences.\n\nIf \\(g=\\|B_1\\|^2-\\|B_2\\|^2\\) and both fields vanish throughout the frozen slice, then \\(Dg=0\\) there and \\(\\Delta g=2(\\|DB_1\\|^2-\\|DB_2\\|^2)\\) for the positive-sign sum-of-squares convention, using the generator’s metric and normalization. These are ambient derivatives evaluated after freezing. For gauge-covariant fields, \\(DB_j\\) annihilates gauge directions at \\(B_j=0\\), so horizontal projection preserves the norms.\n\nAs a control, compute both normalized incidence matrices at side 10 with the same single \\(i\\) insertion, combining all signed contributions on each link before squaring. A strict norm gap persists on an open set and gives a strictly negative average under the full-support Wilson law defined by freezing first. That rules out a nonnegative lower bound on this slice. The claim about **any** \\(z\\)-only bound needs a specified bound and direction.",
+          "reply_sha256": "365443703fc9be1cfcce520ef8b0039169b6b8a140e1500000fa115ba5f615ce",
+          "prompt_sha256": "5669af72c2eda1b03bfba64936ed64277da32493cee5f3277baa16c682d22e89",
+          "child_receipt_sha256": "da8a6552e3534a1189c8c7a3ababd2b839eb33d0a8982c5b1d3bf25207dcccec",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Independent signed path incidences and quaternion differentiation give Delta g=-3/64 for the specified z link. Both shape derivative norms are included."
+    },
+    {
+      "task": "fullsigned",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "37969c14ebf8a5c06a5659490fda3dbda9827840f0474163689d9f5395fde8cb",
+      "request": "Check the following conditional certificate, no sampling. For all 156 active central-slice links integrate the full Wilson conditional law with fixed exterior. Aligned unit temporal neighbours y_e± define s=(y+ + y-)/2 and t=(y+ - y-)/2 with orthogonality and |s|²+|t|²=1. The action on the moving links contains all spatial plaquettes touching the block and the potential 2 beta sum s_e dot u_e. M=Delta g+grad S dot grad g; H=2 beta sum t_e dot h_e, h_e the ambient R^4 representation of the tangent gradient at link e. Signed gain is 256 Gamma+H²-M². For fixed spatial exterior and s, law of u, M and h depend only on s. With K=E[h h^T], restricted to t_e perp s_e, K >= direct sum lambda_e I implies E H² >=4 beta² sum lambda_e(1-|s_e|²). For fixed real endpoints, both G+=256 Gamma+H² and G-=M² are nonnegative quaternion polynomials. With p physical face terms each beta(1+q) in [0,7], truncate each shifted exponential at 32, relative per-face loss <= exp(-7)*7^33/33!*34/27 < 2e-12, including the two temporal faces per link separately. If r=1-p*2e-12 then r W<= Wtr<=W. Writing I±=integrals of G± Wtr, conditional gain strictly positive if r I+>I-, strictly negative if I+<r I-. Contracting the full tensor and extending to actual vacuum unclear. Look for normalization mistakes, temporal alignment issues, or loss of sign information. 200 words.",
+      "candidate_sha256": "37969c14ebf8a5c06a5659490fda3dbda9827840f0474163689d9f5395fde8cb",
+      "register_head": "6356122dc5656df5ae3d7a1f1b0b39e94631fd245f808bc27bc20c7337add745",
+      "parent_receipt_sha256": "d20da8a98a1c8389718af2fbea2106cbc1e070f8b7eac03505aded5345872b83",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The sign tests survive. For \\(0<r\\le1\\), each unnormalized integral lies in \\([I_\\pm,I_\\pm/r]\\), and the common positive partition function leaves the sign unchanged. The Poisson tail bound is valid on \\([0,7]\\), and \\(1-p\\epsilon\\) bounds the product of the retained fractions from below. The factor \\(4\\beta^2\\) is correct for unit-normalized quaternions with Wilson face variable \\(q=\\tfrac12\\operatorname{ReTr}U_p\\).\n\nThe first open check is temporal alignment. Each staple must include the appropriate dagger and temporal transport so both endpoints transform like the moving link. Given that alignment, the covariance bound requires the full second-moment matrix, including cross-link blocks, projected onto \\(\\bigoplus_e s_e^\\perp\\), with all four directions retained where \\(s_e=0\\). Gauge fixing or quotienting requires justification with the exterior held fixed.\n\nA discriminating control is to gauge-transform a fixed configuration, recompute both temporal staples directly from the oriented plaquette traces, and verify \\(2\\beta s_e\\cdot u_e\\) before and after the transformation. Then evaluate the full Haar polynomial integrals and check the strict margin. A certificate for one exterior gives no vacuum-wide sign without control of the exterior average and any claimed limits.",
+          "reply_sha256": "f899dd525305a1a90b5456b3f2a5dd43d1fb4a58bbb6fcdcbeab17a40dae3dc6",
+          "prompt_sha256": "8f356f886c4fc779d52051e7d123559fcd0a78488df85836665e75030ed00374",
+          "child_receipt_sha256": "c8726d9f8762352466e9c7485175734e4226100eff02d567a16cd44088885d38",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Checked the 585-face truncation and both inequalities. A different gauge at each spacetime site tests direct temporal plaquette traces and both branch marks. The projected matrix is a full second moment on the specified tangent subspace. The 156-link contractions and vacuum signs remain unverified."
+    },
+    {
+      "task": "anglepair",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "8d5d2f88c5313f2ea953fa5e10dcdb778a5b724513f51d9f643a15a616e958eb",
+      "request": "Side ten two compact SU(2) links active in horizontal z=1 and 3 planes. No shared face. Only shape F0 depends on z1 and only F2 depends on z3, although their spatial force neighbourhoods overlap. Two equal identity temporal neighbours, all other links centre elements, unit round S3. Write moved links σ(x+sqrt(1-x²)n) and σ'(y+sqrt(1-y²)m), independent axes. Shared ambient link gradients of g=F0-F2 sum exactly as the two single-link gradients because the sources have separate moving-link dependence and both gradients vanish at centre configuration. Total force in invariant frame is sum of single-link forces (no shared plaquette). Thus marked drift D0+f(x)+h(y)+sqrt((1-x²)(1-y²)) (n dot m)(k(x)+l(y)), with k,l obtained by pairing each single gradient divided by its sine with the other link's force divided by its sine including beta. Both opposite temporal branches coincide. Haar averaging adds E[(1-x²)(1-y²)(k(x)+l(y))²]/3 to the drift-square and zero to mean gradient cross term. Class polynomials k,l degree <=5 by the single-link degree <=6 of g and invariant odd axial gradient. Full signed defect = two single-perturbation additive gain minus angular correction. Direct native quaternion checks compare 2 noncommuting points per pair/exterior. Check especially if frame or support invalidates cross terms, degree, or probabilistic scope. 180 words.",
+      "candidate_sha256": "8d5d2f88c5313f2ea953fa5e10dcdb778a5b724513f51d9f643a15a616e958eb",
+      "register_head": "97f0fac0f9db9335ad4cda596443b48bab820dbb188e4bf441eddaac44d1ab6a",
+      "parent_receipt_sha256": "84184b22a29ed3655b444a81b9a099613eb8c2f3fea3eab4a361dc1c25a62266",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "The first gap in the drift decomposition is additivity of the **full force**. Disjoint plaquette support suffices for a Wilson plaquette force evaluated at the same configuration in a common invariant frame. If the force includes larger loops or a field-dependent projection, check their joint dependence separately. Gradient additivity follows from the stated separation and vanishing at the centre, provided both single-link gradients use the same ambient frame.\n\nFor independent Haar links on unit \\(S^3\\), the axes are conditionally uniform given \\(x,y\\). Hence \\(\\mathbb E[n\\cdot m\\mid x,y]=0\\) and \\(\\mathbb E[(n\\cdot m)^2\\mid x,y]=1/3\\). The angular correction survives if the proposed drift holds, but squaring its scalar part also leaves \\(2\\mathbb E[f]\\mathbb E[h]\\). The signed-defect formula needs this term to vanish or cancel against another contribution. The degree bound needs a polynomial bound on the ambient gradient before restriction. A bound on the restricted scalar alone does not control transverse derivatives.\n\nControl: at fixed interior \\(x,y\\), evaluate the full projected drift at axis dot products \\(0,+1,-1\\). Check the scalar baseline and the signed angular coefficient separately.",
+          "reply_sha256": "06721c57018eaa0a8fa0d1bf2503bddf9c8e7eb8398251bc0934ed4eb36a5836",
+          "prompt_sha256": "03c2063d45406189a468c5ea732a5fd83c2dd744aa15a109147634bf189ce227",
+          "child_receipt_sha256": "5c4a87cc6892995666fb7f815ce46a8d01b2eb37cf14cc22e6b6b213051455bf",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "The Wilson action contains single plaquettes only. The cube graph bounds degree before restriction. The additive part of the square includes 2 E[f] E[h]. Independent noncommuting points check the full signed cross coefficient."
+    },
+    {
+      "task": "coherentmarks",
+      "method": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "request_sha256": "64c4355bd1fbb80a238cce4789fd8863d09204b3a5975848fb09424ec7a43516",
+      "request": "Try to falsify the signed temporal-boundary counterexample. At spatially flat SU2 centre background release one horizontal central link z1 and one z3 (each belongs to only one of the two shape squares). Keep both time neighbours at identity on every candidate link. At other fixed central links set both past/future aligned marks to sign(c_e)i, where c_e are the combined weighted plaquette incidence entries of the two shape anchors. Central link there is I. This changes neither conditional density of the two moving links nor their axis-independent Haar tilts. For two perturbations (cosines x,y, independent imaginary unit axes n,m), old branch = F(x,y)+G(x,y) n·m, new branch adds 2[(1-x²)^(1/2)u(x)n1+(1-y²)^(1/2)v(y)m1] from the full gradient paired with the modified temporal marks. Both branches always equal because future and past coincide. Angular independence and isotropy kill all old/new cross terms. The signed gain decreases exactly by 4/3 times E[(1-x²)u(x)²+(1-y²)v(y)²]. One common boundary yields strictly negative gain for a fixed family of 16 pairs. Full-support finite-volume physical cylinder smooth positive density. Distinguish a common bad neighbourhood from a vacuum-wide sign determination. Review the identity and whether the changed boundary is physically realizable after temporal Gauss projection.",
+      "candidate_sha256": "64c4355bd1fbb80a238cce4789fd8863d09204b3a5975848fb09424ec7a43516",
+      "register_head": "842b4b9544d0d7b16457833c9d64412b091a0b1e2b06a47b7241fbec762570f4",
+      "parent_receipt_sha256": "ba2a622e3d07fb85bd88e1a944765b22f5a51aeab7895d61bd5b98eaadfd4782",
+      "workers": [
+        {
+          "role": "challenge",
+          "reply": "Under the stated product angular law, the variance identity survives. Write \\(B=F+G\\,n\\cdot m\\) and let \\(L\\) be the displayed increment. Conditional on \\(x,y\\), simultaneous reversal of \\(n,m\\) gives \\(\\mathbb E[BL\\mid x,y]=0\\). Independence gives \\(\\mathbb E[n_1m_1\\mid x,y]=0\\), and each first coordinate has second moment \\(1/3\\). Thus \\(\\mathbb E[(B+L)^2-B^2]=\\mathbb E[L^2]\\) with the stated \\(4/3\\) factor. The signed decrease requires the gain to subtract this square, holding its other terms fixed. Strict decrease alone does not establish negative gain.\n\nThe first open step is the passage to the Gauss-projected measure. Coincidence of past and future marks must be checked after transport into the central frame. Full support alone cannot establish that the projected conditional law retains the product angular law or the same branch increment.\n\nAs a control, perform the finite-volume Gauss group average with the temporal transporters and evaluate all 16 projected gains at the same boundary orbit. Strict negativity for every pair, plus continuity and support there, gives a common bad neighbourhood. A vacuum-wide sign requires control of the remaining boundary average.",
+          "reply_sha256": "44e28e2af3e3969697c5d9c528954bbdb365523c087353a462e4081097ab7e53",
+          "prompt_sha256": "ca52a5d75b2de588793dcfd00ffa15e1153c51d2a413ac7e7dc3bd4e906c7ed0",
+          "child_receipt_sha256": "3cae3f87b882ad1d7fd95f88a574def56e7784ac7bfc3d9ce9445362abee114e",
+          "exit_code": 0,
+          "post_exit_readback": true
+        }
+      ],
+      "g4_disposition": "Centre-link time neighbours can be specified with identity transports in the unprojected positive integral; their open neighbourhoods persist after joint gauge averaging for the invariant signed test. Both branches and their common change were directly recomputed on 48 noncommuting samples. No sign is inferred for the vacuum."
+    }
+  ],
+  "lean": {
+    "source_sha256": "091119dcb8e9f404182c4a43f42e2cc565869474314a889719ffe49c1d662aeb",
+    "mutations_sha256": "ddd87ff08b538f5c6e051a37a42c9588ad318291061ea49aa1678a2228158c66",
+    "checker_sha256": "a0cdcf8ec6843b36a1efd62c5d6e736ba115cf7d29d504515b8a5ad9945190ff",
+    "parent_receipt_sha256": "d0c26c646ab0c4b9f2ed89ea231591a60b431a01351917644ae78e7e8e6b7467",
+    "child_receipt_sha256": "5015e0110c6a4b7349101bb8088cbeb8c85cc92efd32ddf4e2573e8c9696f90c",
+    "checks": [
+      {
+        "label": "positive",
+        "exit_code": 0,
+        "control_passed": true,
+        "output_sha256": "954ae7a50fa7541313266829b58a6f5ea48b9208814b2a96688010d1cfe506f9",
+        "diagnostic": "'Millennium.G4.Islands.twoIslandProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.mixtureBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.truncatedGain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_cross_term",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "7a33d03048560ea7a51cbcbe1499d50d6e109c39fc43650e4a67ab851d9a5fa4",
+        "diagnostic": "Try this: ring_nf\n[worker]\\child\\negative_cross_term.lean:9:65: error: unsolved goals\nlp lm rp rm lpm rpm : ℝ\n⊢ lpm + rpm + (lp * rm - rp * lm) = lpm + rpm + (-(lp * rm) - rp * lm)\n'Millennium.G4.Islands.twoIslandProduct' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.mixtureBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.truncatedGain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_strict_mixture",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "386fb1b9bca065ffed36507b2279cdb2a6263a760010ae6092c222c8eea50cd5",
+        "diagnostic": "[worker]\\child\\negative_strict_mixture.lean:15:30: error: unsolved goals\ncase calc.step\nι : Type u_1\ns : Finset ι\nw v : ι → ℝ\nc : ℝ\nhw : ∀ i ∈ s, 0 ≤ w i\nht : ∑ i ∈ s, w i = 1\nhb : ∀ i ∈ s, v i ≤ c\n⊢ c < c\n'Millennium.G4.Islands.twoIslandProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.mixtureBound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.truncatedGain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "label": "negative_truncation",
+        "exit_code": 1,
+        "control_passed": true,
+        "output_sha256": "89f43816da5a2834b14451ce087f68759efe88fb23e90350e63f5fc3d442bbd9",
+        "diagnostic": "[worker]\\child\\negative_truncation.lean:26:78: error: application type mismatch\n  mul_le_mul_of_nonneg_left hPlus\nargument\n  hPlus\nhas type\n  wPlus ≤ iPlus : Prop\nbut is expected to have type\n  iPlus ≤ wPlus : Prop\n'Millennium.G4.Islands.twoIslandProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.mixtureBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Millennium.G4.Islands.truncatedGain' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      }
+    ]
+  },
+  "artifacts": {
+    "aligned-results.json": "c22ac7db55d6c7191f537d91962da0c655021ae2e9552abe3d36ccee3247c679",
+    "aligned_challenge.py": "f0010de2aa18088702fa2ab03b3376d24628b71b33f63151bc36aebe1db4eca8",
+    "controls.py": "f297f2cb1e8be254ccf61930e03332a7b0f7f6f2029de1e78c45c3a35b083dc6",
+    "full_block.py": "cbf0765441ec5e9597c9bd8cdace4d49b1ec53cd11bf97c5b5c27c1aa3cdba47",
+    "interior-results.json": "060aaabfdcf593400f88dacb63edb3933eb33ae0eb2c1b9f5a1a2ef774910661",
+    "interior_pairs.py": "88b310742bcc1be3204dc5de08be3b96322c7a5ff36bf73e9165462712724c94",
+    "island-mutations.json": "ddd87ff08b538f5c6e051a37a42c9588ad318291061ea49aa1678a2228158c66",
+    "Islands.lean": "091119dcb8e9f404182c4a43f42e2cc565869474314a889719ffe49c1d662aeb",
+    "islands.py": "b8dd99cdf83315a54b08ade6ba00fd6d28da297a338347fefb4460697ab733c0",
+    "large-aligned.json": "93e9ca11b97beb4018ae2c10fc162629f86bcd6f904e8bc17e96d3cc0b516794",
+    "large-flat.json": "912928161433925bea62fcfc757710b6014b6f92c06af79c28a5b11544f1e21d",
+    "large-interior.json": "a3dcc03e211141534c3d7302d9772e1a16df7fcc93abcdf492ea6ba350c1ebbd",
+    "larger_blocks.py": "eefa8acba7a5c8275ebd70f2531b3be4a9355e9cf7bb6d4e1821f1a2d38ff146",
+    "layer-results.json": "f619f63705e000eb0ecf2af49ed4f12a35535d0a7e7792cf43558fa8a7e13730",
+    "layer_challenge.py": "a766559906afaa67605dc6a9ae1a294f2f520e1e6e7e462e955de63e8f5270c6",
+    "outer-results.json": "9c158d3ea31cfd184c000f46d870bba4c13ca28f66e905817f4541d75f6843f0",
+    "outer_scan.py": "0c1f91afcf57ba88c7d22d29647e6c31d3b3e30a8157a6db5a3628223ee9cc89",
+    "pair-results.json": "9bb76240816d1f3c0ea2b4cd624d7fa93603590d4f5023c09f8a59dda3e50bf5",
+    "single-results.json": "c6e3fc509e6197b5243bfabb09421925fae5082cdd64abccb9e0127b3161557f",
+    "single_scan.py": "bc8114e1e228687d3b3be32beaa991b82b54d4066ec305cc47e70dadfb7fbccb"
+  }
+}
