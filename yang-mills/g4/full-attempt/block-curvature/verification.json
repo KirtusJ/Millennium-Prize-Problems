@@ -1,0 +1,100 @@
+{
+  "scope": "One 4D bare Wilson block on sampled configurations; regular constrained stationary backgrounds; 3D compact Villain in separately specified limits.",
+  "prior_head": "a44024d8044d1af56eadbf244456971d89a43cd2",
+  "method": "PCP Enterprise method, recursive program supervisor / child supervisor / bounded hosted reviewer. These reviewers read the candidate and used no external tools. G4 checked sources and computations.",
+  "reviews": {
+    "background-dipoles": {
+      "file": "yang-mills/g4/program-review/villain-debye.md",
+      "published_sha256": "a5a09c1a506d3cac8397171069107f50a9a4efd4cd80279c741913f9ef0ac028",
+      "reviewed_sha256": "24bfa1691f4078375f789f52d524eafa79645e14cbd73a5c8bcbca4a59d49905",
+      "change_after_review": "EOF whitespace only",
+      "parent_receipt": "ccea61d6860d23ef1f85618b7feed8595b92e29f1cbedc6b58933c34f7762109",
+      "child_register": "dc83832335104f1d0b00f4e13a1823ed76e3190c9087e177d7081d44dadf7f46",
+      "output_sha256": "40344a4295b3683ed5215e4187f75c996b56bc72a9ef7791abbe77472dee5c94"
+    },
+    "background-vloops": {
+      "file": "yang-mills/g4/program-review/villain-loops.md",
+      "published_sha256": "7e2fe79ef01097fee3fc5ede0551eb2ce8eb115ed30397ca3a38cbe3acefe757",
+      "reviewed_sha256": "7702448451c6da1be0928ccd2a36c64e65122868b89c2b9aacba81b35d0923e0",
+      "change_after_review": "EOF whitespace only",
+      "parent_receipt": "53b28dab9c1592d9094ac3a100d63971009a8470f57e042b5dd8ee360a883cd7",
+      "child_register": "9a4417b3623a09106ec4537d727e2185738e7ce99fafbedbfd1581cc52f3cbec",
+      "output_sha256": "66270aca9056491eecb7f5a4ac2907eb629fe10f758ce8c1ec92137bcf281610"
+    },
+    "background-defect": {
+      "file": "yang-mills/g4/full-attempt/block-curvature/README.md",
+      "published_sha256": "dbf147a4f611a9044ee13c4706e7f191853dcf3c765362bed006d369318e5700",
+      "reviewed_sha256": "e55b516769877a18a67231218b61499ad1d33a4af53f1068bbc43b9f70cb83fc",
+      "change_after_review": "EOF whitespace only",
+      "parent_receipt": "d090357d8a7447842be7f66bad6d580830bcc4b04a5966e18c72ee9bcad78e34",
+      "child_register": "a744c6ca8cd609137ffab6c97653517a43b7f721655fdcbcfb4597d2706de039",
+      "output_sha256": "c26405c2e66fd1a4977da5f800e39e5e3fc410d369b1b579d0a0e1f1d22e08d3"
+    },
+    "background-regular": {
+      "file": "yang-mills/g4/full-attempt/block-curvature/regular-background.md",
+      "published_sha256": "de089c439de0b82ab0eb11b60d30bf0f7be938a802a4b9f25c401eb637fa3ca0",
+      "reviewed_sha256": "3ee853968596ef18bfacb5514f6258cadbd5a1ee584369c5448de5872b9eb242",
+      "change_after_review": "EOF whitespace only",
+      "parent_receipt": "28c0a95b155b96affb6b08688253c0a47708c6a6b39b87259d561833a8b23b11",
+      "child_register": "311f0412ba2d999d190ac8d11471d2d1eaba8425fb1ffe72b2674b789270d1e7",
+      "output_sha256": "fe909f9d6ac4d4d24ce5825ddb608f528fa16d492bd4cda524930f9649e86b0c"
+    }
+  },
+  "lean": {
+    "version": "4.19.0",
+    "file": "BlockDefect.lean",
+    "parent_receipt": "a84bf9337d1a95fb189a01907961ecc5d4f3c32f9a07c49b35df7b67fd6fe472",
+    "source_sha256": "59c2818036761f2eabb9bffd346a2dbcb8c4dfa48939eaef4bcfb40aa17fb9c7",
+    "positive_declarations": [
+      "negative_direction",
+      "count_bound",
+      "dipole_exponent"
+    ],
+    "negative_controls": [
+      "negative_curvature",
+      "negative_green"
+    ],
+    "scope": "Numerical curvature and its sign, a scalar trace-bound consequence, and the strict exponent inequality. The Wilson probability, Hodge, continuum and operator arguments are manuscript proofs.",
+    "build_note": "Initial check lacked the real-number import; released version passed from the shared mathlib cache."
+  },
+  "replays": {
+    "dipole_check.py": {
+      "sha256": "daf0183ecbf23c770f4b72b20bbe4b43aa544a7df4f430114cbac4d0dbf22d65",
+      "stdout": [
+        "returns up to time 12: v0 >= 80838979/362797056 > 2/9"
+      ]
+    },
+    "villain_loop_check.py": {
+      "sha256": "73a07aaf5effb5cb4e73e9d4b4b2cbf2dd501d6694ed82786a66282c5fd67fa5",
+      "stdout": [
+        "side 6: Hodge self energy 2.734155042",
+        "side 9: Hodge self energy 2.827553974",
+        "scaled rectangle tail: 0.91073896, 0.97573727, 0.99379725, 0.99844047"
+      ]
+    },
+    "defect_check.py": {
+      "sha256": "961fe713b172f6f8ccf39162ea38c1b8060c47779dc4478091420f1f2c8b1c68",
+      "stdout": [
+        "6 incident plaquettes, Hessian -255/196, Rayleigh quotient -255/224",
+        "noise=0: chart -1.138393, ambient -1.138393",
+        "noise=0.002: chart -1.119854, ambient -1.119986",
+        "noise=0.01: chart -1.021864, ambient -1.026164"
+      ]
+    }
+  },
+  "inputs": {
+    "desy81-036.kek.pdf": {
+      "pdf_pages": 51,
+      "sha256": "c919a971cf6c279b275515168f5a38fece968bb78c573a9ee8f12cb1e9dbbfb2"
+    },
+    "documenteqweqweqwe.pdf": {
+      "pdf_pages": 62,
+      "sha256": "74066d63c7fbebc3363e77c6b15bfdc2d346a52b1c584f5fb3ec49a70c6cb1a1"
+    }
+  },
+  "literature": {
+    "Gopfert_Mack": "Journal pp. 545–552, including Eqs. (1.3), (1.8), Theorem 1, Corollary 2, Theorem 4 and the conjectural status of fixed-charge Wilson loops. Compared with the 1981 DESY scan.",
+    "logarithmic_map": "Original versioned Hexagon chapter 1 source, 2610.00506v1, source ZIP SHA256 b38aea11a1376355b0c2d70d95aee8bf9125f1fe4fce9de26d3d6507e2a5a0f3. Its centered odd 3D cells differ from our side-two 4D cells; no transfer of its global theorem assumed.",
+    "regime": "The 4D negative-direction occurrence theorem uses N^4 exp(-8 beta_N) tending to infinity. It does not identify a separately calibrated external bare trajectory or the physical mass spectrum."
+  }
+}
