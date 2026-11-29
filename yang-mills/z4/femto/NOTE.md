@@ -1017,3 +1017,9 @@ This supports, at one scale and in the abelian case, the lower bound and exponen
   - The constrained Gaussian terms and the per-site normalisation terms are not shown in the excerpt.
 
 **Status.** If the quotations are accurate and the 4D vacuum counterterm has the 3D four-term form, G.26 gives continuum spectral limit points for **4D SU(2) in a small box**. That is still weak existence in the sense of Jaffe–Witten footnote 2. Checking against the primary text remains blocked: CMP 109 and CMP 122 are behind the paywall.
+
+**Bloch check of the same constrained Gaussian on the infinite lattice (`constrbloch.py`).**
+- **B0: FAIL (kept).** The control's expected value was wrong. At block momentum 0 the unconstrained kernel has dimension **10**, not 11: of the 8 block-periodic gauge modes, the constant one has `dλ = 0`, leaving 7 pure-gauge modes, plus 3 harmonic forms. This is the same count as `V − 1 + 3` on a finite torus. The program found 10.
+- **B1: PASS.** Over a `33³` grid of block momenta, the smallest eigenvalue of the constrained symbol is `0.224658`. A refined search near the minimiser, at `θ ≈ (π, π, 0)`, gives **`0.224528`**, the value found on every finite torus.
+
+So the constrained form has a **uniform lower bound `m = 0.2245` on the infinite lattice** (abelian, first step, identity background). Its symbol is a trigonometric polynomial, so `m > 0` gives exponential decay of the constrained propagator by the standard analytic-continuation (Combes–Thomas) argument. At the identity background every RG step has this same block structure in rescaled units, and SU(2) is three abelian copies. So the Gaussian input of G.24/G.25 for `E` is established here numerically, without ref. [5], up to two points: making the grid minimum rigorous (interval arithmetic, not done), and Balaban's exact averaging operator (here the straight-path abelian version).
