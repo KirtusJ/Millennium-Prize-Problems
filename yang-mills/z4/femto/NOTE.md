@@ -903,3 +903,10 @@ For an exponentially local `A` with `A ≥ m > 0`, write `log det A_θ = Σ_w c_
    - For SU(2), the torons and the constant-mode counts at each scale must be checked against (H3).
 
 Status of G.24: conditional on Balaban as published together with (H1), (H2) and (H3). Open: (a) the common deck-invariant lift, (b) vacuum diagrams, (c) (H3).
+
+**(H3) against eq. (62).** As printed, `E^{(k)}` consists of exactly four kinds of term:
+- `log σ₀|T₁^{(k)*}|` and `d(g) log g_k |T₁^{(k)}|`, both proportional to the number of sites;
+- `log Z^{(k)}(T₁^{(k)}, 1)`, the constrained Gaussian at scale `k`;
+- `Σ_X 𝒫′_{k+1}(g_k, X, 1)`, which is localised.
+
+So (H3) reduces to the Gaussian term. The constrained Gaussian, with block averages fixed by `δ(QA)` and axial gauge inside the blocks, has no constant fluctuation mode. Its log-determinant should then be site-proportional plus local plus winding terms. That is covered by G.25 once (a), the common lift, holds. The final integral on the unit lattice `∫ρ_K`, which contains the torons, is bounded two-sidedly by `e^{±O(1)|T₁^{(K)}|}` in Theorem 1. So, on this reading, no per-scale `O(1)` term outside these is visible in (62). Not checked against Sect. C line by line.
