@@ -265,3 +265,17 @@ the increments of `E_k` being at least 3.5 from `k = 3` on. Then `R ≤ 2S + S²
 - `twod_bound.py` (kept, A0 FAILED): I had recalled Amos's **lower** bound as the upper one. The rest of the argument did not depend on which, because it uses only `x/(x + ν + ½)`.
 
 This is the only case in which Hypothesis Z is established along a refinement. The theory is exactly solvable there and its gap is not in question.
+
+## 9. Hypothesis Z for the free field in 3+1 dimensions (proved)
+
+**Proposition G.11.** Take the free lattice gauge field of Appendix E of the paper in a periodic box of `N³` sites, with time step equal to the mesh, on the Fock space of the two transverse photons of each non-zero momentum (energies `ω(m) = 2 arsinh|s(m)|` in lattice units, `s_i = sin(πm_i/N)`). For the time `t = τL`, that is `n = τN` steps,
+
+`log(1 + S_n) ≤ 2[((1 + q)/(1 − q))³ − 1] / (1 − e^{−cτ})`, with `q = e^{−cτ/√3}` and `c = 4 arsinh(√3)/√3 = 3.0414`,
+
+for every `N`. At `τ = 3` the right side is `0.0629`, so `S_n ≤ 0.0649` and `R_n ≤ 0.134 < 1` on every lattice.
+
+*Proof.* `1 + S_n = Π_m (1 − e^{−nω(m)})^{−2}`. With `|m_i| ≤ N/2`: `sin(πm_i/N) ≥ 2|m_i|/N`, and `arsinh(y) ≥ y·arsinh(√3)/√3` on `[0, √3]` by concavity. So `nω(m) ≥ cτ|m|₂ ≥ cτ|m|₁/√3`. Then `−log(1 − x) ≤ x/(1 − x)` and `Σ_{m ∈ Z³∖0} q^{|m|₁} = ((1 + q)/(1 − q))³ − 1`. ∎
+
+**Test** (`freeratio.py`, `freeratio_result.txt`, rerun byte-identical): the mode inequality holds for every momentum on ten lattices from `N = 2` to `48`, with equality at the corner of the Brillouin zone for even `N`. The exact `log(1 + S_n)` is between 1.6·10⁻⁴ and 8·10⁻⁸ against the bound 0.0629. The hand values are met.
+
+The free field has no interaction, and its zero-momentum mode is excluded by hand. In an interacting compact theory those modes (the torons) carry the smallest energies. The proposition shows only that the ultraviolet modes do not obstruct the hypothesis: their contribution to the purity is bounded uniformly in the mesh.

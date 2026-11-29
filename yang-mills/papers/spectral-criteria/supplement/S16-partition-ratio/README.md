@@ -13,6 +13,7 @@ The docstrings refer to a working note by section and to its numbering. In the p
 | `twod.py`, `twod_result.txt` | SU(2) Wilson theory in 1+1 dimensions along a refinement; all met. Command: `python3 twod.py OUT` (needs `mpmath` for a control) |
 | `twod_bound.py`, `twod_bound_result.txt` | first version of the check of the bound in 1+1 dimensions; A0 FAILED (a lower bound for Bessel ratios had been recalled as the upper one) |
 | `twod_bound_v2.py`, `twod_bound_v2_result.txt` | second version: both bounds for the Bessel ratios, the hand values and the comparison with the exact sums; all met. Command: `python3 twod_bound_v2.py OUT` |
+| `freeratio.py`, `freeratio_result.txt` | the free field in 3+1 dimensions: the mode inequality and the bound on the thermal sum on ten lattices; all met. Command: `python3 freeratio.py OUT` |
 | `chain.py`, `chain_result.txt` | first version of the test of the chain bounds; K1 FAILED (an absolute tolerance without a basis) |
 | `chain_v2.py`, `chain_v2_result.txt` | second version; all met. Command: `python3 chain_v2.py OUT` |
 | `rotor_slc.py`, `rotor_slc_result.txt` | curvature of the logarithm of the ground state of a compact rotor, computed directly; the expectation formally failed because the ground state underflows at the antipode |

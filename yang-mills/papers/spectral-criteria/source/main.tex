@@ -1459,6 +1459,7 @@ Proposition~\ref{p:ratio} & A gap from the ratio of two torus partition function
 Lemma~\ref{l:osc}, Corollaries~\ref{c:cut}, \ref{c:wilsongap} & Contraction of oscillation (classical); the maximal correlation across a cut; an explicit bound for every finite Wilson lattice, of no use along a refinement. The two algebraic steps of the lemma are machine-checked. \\
 Proposition~\ref{p:chain} & A chain with a bounded kernel: conditional on a form of the partition function that is not derived. \\
 Proposition~\ref{p:twod} & The hypothesis below in $1+1$ dimensions, from the character expansion and a cited bound for Bessel ratios. \\
+Proposition~\ref{p:freeratio} & The ratio for the free field in $3+1$ dimensions without its zero mode, bounded uniformly in the mesh. \\
 \addlinespace
 \multicolumn{2}{@{}l}{\emph{Open}}\\[2pt]
 Hypothesis~\ref{h:ratio} & Not established in four dimensions. Proved along a refinement only in $1+1$ dimensions, where the theory is solvable (Proposition~\ref{p:twod}). \\
@@ -2914,6 +2915,30 @@ This is the only case in which the hypothesis is established along a refinement.
 solvable there and its gap is not in question; the proposition shows that the criterion can be verified
 uniformly when the spectrum is under control, and nothing more.
 
+\begin{proposition}[The free field in $3+1$ dimensions]\label{p:freeratio}
+Take the free lattice gauge field of Appendix~\ref{app:free} in a periodic box of $N^3$ sites with time step
+equal to the mesh, on the Fock space of the two transverse photons of each non-zero momentum $m$, whose
+energies in lattice units are $\omega(m)=2\operatorname{arsinh}|s(m)|$, $s_i=\sin(\pi m_i/N)$. For a time
+$t=\tau L$, that is for $n=\tau N$ steps,
+\[
+\log(1+S_n)\ \le\ \frac{2}{1-e^{-c\tau}}\Big[\Big(\frac{1+q}{1-q}\Big)^{3}-1\Big],\qquad
+q=e^{-c\tau/\sqrt3},\quad c=\frac{4\operatorname{arsinh}\sqrt3}{\sqrt3}=3.0414\ldots,
+\]
+for every $N$. At $\tau=3$ the right side is $0.0629$, so that $S_n\le0.0649$ and $R_n\le0.134$ on every
+lattice.
+\end{proposition}
+\begin{proof}
+$1+S_n=\prod_m(1-e^{-n\omega(m)})^{-2}$. Take $|m_i|\le N/2$. Then $\sin(\pi|m_i|/N)\ge2|m_i|/N$, and
+$\operatorname{arsinh}y\ge y\operatorname{arsinh}(\sqrt3)/\sqrt3$ on $[0,\sqrt3]$ by concavity, so
+$n\omega(m)\ge c\tau|m|_2\ge c\tau|m|_1/\sqrt3$. Now use $-\log(1-x)\le x/(1-x)$ and
+$\sum_{m\in\Z^3\setminus\{0\}}q^{|m|_1}=((1+q)/(1-q))^3-1$.
+\end{proof}
+
+The free field has no interaction, and its mode of zero momentum is left out by hand; in an interacting
+compact theory the corresponding modes carry the smallest energies. The proposition shows only that the
+ultraviolet modes do not obstruct Hypothesis~\ref{h:ratio}: their contribution to the ratio is bounded
+uniformly in the mesh.
+
 \emph{Checks} (Supplement~S16; predicates fixed before each run; reruns identical). The bound of
 Corollary~\ref{c:cut} holds in $30{,}120$ finite instances, including the outcome of a search for a
 violation, with the largest excess $3\cdot10^{-16}$. Proposition~\ref{p:ratio} holds on $4{,}000$ random
@@ -2927,7 +2952,8 @@ the two partition functions is $0.3476\,g^2L$ at every mesh from sixteen sites o
 $\tfrac38g^2L$. That case is exactly solvable and its gap is not in question; it shows only that the
 criterion is uniform along a refinement when the spectrum is. The two-sided bounds of~\cite{Am74} used in
 Proposition~\ref{p:twod} hold at $120{,}400$ points of a grid and at $30$ points in $40$-digit arithmetic, and the
-exact sums lie below the bound of that proposition for $\beta$ from $16$ to $10^8$. The bounds of Proposition~\ref{p:chain} hold
+exact sums lie below the bound of that proposition for $\beta$ from $16$ to $10^8$. The mode inequality in the proof of Proposition~\ref{p:freeratio} holds for every momentum on ten lattices of
+side $2$ to $48$. The bounds of Proposition~\ref{p:chain} hold
 in $3{,}000$ random chains. Three of the test programs failed in their first versions for numerical
 reasons (a formula that loses the digits of a small quantity, and two tolerances without a basis), and a
 fourth tested a lower bound for Bessel ratios in the place of the upper one; the failed versions and their
