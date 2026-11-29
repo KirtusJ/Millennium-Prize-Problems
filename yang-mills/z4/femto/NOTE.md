@@ -945,3 +945,29 @@ Hence:
 - `E_{k+1} = E_k − E^{(k)}` (eq. (62)) has the same four-term form at each scale.
 
 Remaining dependence: the propagator bounds and random-walk expansions of refs. [5] and [7] (cited, not reread), and Balaban's own description of the proof as sketchy. G.24 is recorded as **P·c**: proved given Balaban (1985) and the cited refs. [5] and [7], with the counterterm convention above.
+
+## 20. The structural form of G.24, and the four-dimensional target (29 November 2026)
+
+**G.26 (structural; proved, elementary given the inputs).** Consider a family of lattice gauge theories on tori `L_s^{d−1} × t`, with lattice spacing `ε` and positive transfer operators. Suppose a multiscale construction with blocking factor `L` and final scale `ε₀` supplies:
+- **(S1) A two-sided bound.** `|log Z_ε(T) − E_ε(T)| ≤ C|T₁^{(K)}| = Cε₀^{−d}|T|`, uniformly in `ε`, for all tori `T` whose sides are multiples of `ε₀`.
+- **(S2) The form of the counterterm.** `E_ε(T) = Σ_k E^{(k)}`. Each `E^{(k)}` is a sum of three kinds of term:
+  - terms proportional to the number of sites of `T^{(k)}`, with coefficients independent of `T`;
+  - `log` of a constrained Gaussian on `T^{(k)}` whose quadratic form and constraints are block-translation covariant, exponentially local with rate `κ` in scale-`k` units, and bounded below by `m > 0` on the constraint space;
+  - a sum `Σ_X` of activities over domains of diameter `< D` blocks, built from local objects, independent of `T` for non-winding `X`, and bounded by `C|T₁^{(k)}|` in total.
+
+Then for every `t ∈ ε₀ℕ`, `sup_ε Γ_ε(t) < ∞`. Hence the box spectral measures are vaguely precompact, with `e^{−tE}μ_ε` tight (G.23).
+
+*Proof.* As in G.24, with G.25 for the Gaussian terms:
+- the site terms cancel;
+- non-winding activities cancel;
+- winding is possible only at the `≤ log_L(Dε₀/t) + 1` coarsest scales, each contributing `O(|T₁^{(k)}|)`;
+- the winding part of the Gaussian terms at scale `k` is `≤ C V_s e^{−κt/(L^kε)}`, which is summable. ∎
+
+**Applications.**
+- `d = 3`: Balaban (1985) supplies (S1) and (S2) (G.24, P·c).
+- **`d = 4`, the target.**
+  - *Inputs.* Balaban's four-dimensional series is reported to establish ultraviolet stability for lattice SU(2)/SU(N) Yang–Mills in a finite box, with coupling-constant renormalisation along the asymptotically free trajectory and the final coupling `g_K` small. That is, a **small physical box**, in the femto-universe regime. The papers are CMP 109 (1987), CMP 116 (1988), and "Large field renormalization" I–II, CMP 122 (1989).
+  - *Conditional conclusion.* If those papers give (S1) and (S2), G.26 gives continuum spectral limit points for **4D SU(2) in a small box along the asymptotically free refinement**. If the lattice gap bound is uniform, it passes to every limit point. In 4D the coupling renormalisation enters the action, not `E`, so it does not affect (S2).
+  - *What this would and would not give.* It would be the first continuum statement on this side for four-dimensional Yang–Mills. It is about the spectrum in a box only: no uniqueness, no observables, no infinite volume.
+
+**Block (29 November).** The four-dimensional papers cannot be read from this container. The Deep Blue bitstream URL pattern, which worked for G4, returns **HTTP 403** to `curl` from here; Springer requires a login. Needed: CMP 109, 249–301 (1987); CMP 116, 1–22 (1988); CMP 122, 175–202 and 355–392 (1989). The next step is to check (S1) and (S2) in them, in particular the form of the vacuum counterterm and whether the bounds are uniform in the time extent of the torus.
