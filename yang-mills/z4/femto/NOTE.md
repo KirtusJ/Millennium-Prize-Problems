@@ -736,3 +736,4 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
   - With a positive cross-run correlation the true standard deviation of the difference is smaller. Above a correlation of about 0.72 the difference would exceed 4σ.
   - The ratio is therefore not a valid standardized difference. The quadrature systematic has no confidence bound.
   - A Q1 rerun with an independent seed would settle this. It is not yet done.
+- **Q2, predicate fixed before the run.** `python3 seamratio_v3.py meas 3 4 4 4.0 16 300 6000 2032` uses an independent seed. Q2 holds if `|log Γ(Q=16, seed 2032) − log Γ(Q=10, seed 1032)| ≤ 4√(σ₁²+σ₂²)`. The difference from the seed-1032 16-node run is also reported, as an estimate of the seed-to-seed spread.
