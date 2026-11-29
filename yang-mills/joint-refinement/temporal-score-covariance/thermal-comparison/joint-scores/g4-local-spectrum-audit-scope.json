@@ -1,0 +1,151 @@
+{
+  "read_scope": {
+    "reviewer": "/root/g4_physical_continuation",
+    "identity": "B4 internal specialist, not external Director G4",
+    "model_scope": "Same inherited model family; analytical cross-review only",
+    "target_commit": "0ad387de163dd0c443f066c5852789da86a329e9",
+    "complete_target_reads": [
+      "spectrum.md",
+      "patch-transfer.md",
+      "trial.md",
+      "response.md"
+    ],
+    "prerequisite_scopes": [
+      {
+        "snapshot": "prereq-scalar.md",
+        "scope": "Spatial reflected covariance, straddling one-step insertion, variation and three-direction Fourier multiplier paragraph; unrelated scalar-score theorem not audited here."
+      },
+      {
+        "snapshot": "prereq-covariance-README.md",
+        "commit": "28c0d88212dd7c3de030e3f137377e415661a179",
+        "scope": "One-coordinate covariance proof, vacuum-limit passage and contact restriction needed to iterate Fourier summation; private packing and whole coarse-coupling theorem not audited here."
+      },
+      {
+        "snapshot": "prereq-maxwell-transfer.md",
+        "scope": "Opening discrete-time Maxwell covariance and omega definitions; unrelated alias/Fock comparison not audited here."
+      },
+      {
+        "snapshot": "prereq-tangent.md",
+        "scope": "Explicit observation-scale window, equation (3), coefficient norms and characteristic/Fourier application; foundation reflection and global tangent proof coordinated with companion reviewer."
+      },
+      {
+        "path": "local-limit/curvature.md",
+        "source_file_git_blob": "2bd149a98f07ccdcb27eeb82096e0235166751a2",
+        "scope": "Tool-returned lines 1-30: limit geometries, polynomial-moment claim, pressure moment/path inputs, independent-axis Haar identity. No full-file byte identity claimed by this child."
+      }
+    ],
+    "delegated_foundations": {
+      "reviewer": "/root/a4_rotor_continuation",
+      "scope": "Complete curvature/tangent/local-laws foundation audit plus essential pressure and transfer-insertion prerequisites. The downstream disposition is conditional on that companion scope; no unexamined Gaussian/Wilson identification is assumed."
+    },
+    "essential_limit_qualifications": [
+      "Periodic local-law comparison requires all four even periods tending to infinity and bounded (log beta)/full spacetime vertex count; fixed time circumference excluded.",
+      "Vacuum takes time-circle limit first at each spatial regulator.",
+      "Fixed physical-energy escape additionally requires a tending to zero.",
+      "Momentum count fixes h first; onset may depend on h; no substitution h=a Lambda.",
+      "Rare unit L2 patch tests require all-input single-slice transfer tail, not total variation alone."
+    ],
+    "excluded": [
+      "scientific scripts and controls",
+      "numerical arrays and histories",
+      "formal files/builds",
+      "Qwen prompts",
+      "GitHub writes and peer edits",
+      "fresh external-paper certification",
+      "unrelated retrieved-prerequisite claims"
+    ],
+    "scientific_program_runs": 0,
+    "formal_builds": 0,
+    "qwen_prompts": 0,
+    "external_writes": 0,
+    "disposition": "Downstream analytical arguments pass with explicit foundation dependency and limit qualifications; no physical continuum gap or disproof inferred.",
+    "report": {
+      "file": "audit.md",
+      "bytes": 18717,
+      "sha256": "0afc97898a54f01406b6813902683f21a828c51b1666ecd83acf46e7d255eb0a"
+    }
+  },
+  "receipt": {
+    "source_identities_file": "source-identities.json",
+    "read_scope_file": "read-scope.json",
+    "report": {
+      "file": "audit.md",
+      "bytes": 18717,
+      "sha256": "0afc97898a54f01406b6813902683f21a828c51b1666ecd83acf46e7d255eb0a"
+    },
+    "disposition": "Downstream analytical arguments pass with explicit foundation dependency and limit qualifications; no physical continuum gap or disproof inferred.",
+    "source_identity_checks": "All eight full snapshots reproduce their immutable Git blobs; target four also match requested byte counts."
+  },
+  "source_identities": {
+    "repository": "KirtusJ/Millennium-Prize-Problems",
+    "target_directory": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/local-limit",
+    "records": [
+      {
+        "snapshot": "spectrum.md",
+        "bytes": 5621,
+        "git_blob": "0501b75509e4a0c7635852adf58ee7a08586e99d",
+        "sha256": "d41c1b3b3c24d062db65ccc4891f78f817b9e3681618498fc78277fc6d48fb1d",
+        "scope": "Complete target mathematical text",
+        "commit": "0ad387de163dd0c443f066c5852789da86a329e9"
+      },
+      {
+        "snapshot": "patch-transfer.md",
+        "bytes": 6580,
+        "git_blob": "07cfc408ca6fba50427dd99676cba48e865395bb",
+        "sha256": "d368e05f435a33c583c1af4791a577a16a6f90b4a76771ab24114844df64dcc2",
+        "scope": "Complete target mathematical text",
+        "commit": "0ad387de163dd0c443f066c5852789da86a329e9"
+      },
+      {
+        "snapshot": "trial.md",
+        "bytes": 7433,
+        "git_blob": "26fa470add0d17f8158a7aad3307f17683f5a3e9",
+        "sha256": "a7aa67a95d493caa54535f4089c2284db5a3709596ded51f16865d3d03eb93f4",
+        "scope": "Complete target mathematical text",
+        "commit": "0ad387de163dd0c443f066c5852789da86a329e9"
+      },
+      {
+        "snapshot": "response.md",
+        "bytes": 3738,
+        "git_blob": "5226876151d44cf843f67dca4b8d93d955552f0f",
+        "sha256": "132ffa1655ebb0776078452b649c255a852872361718db01fb160f5c1562779f",
+        "scope": "Complete target mathematical text",
+        "commit": "0ad387de163dd0c443f066c5852789da86a329e9"
+      },
+      {
+        "snapshot": "prereq-scalar.md",
+        "bytes": 7074,
+        "git_blob": "6b50323c6368b5419263466586ca405e72aff2d0",
+        "sha256": "58072cfa044cfaa4b829a0c0e9627bafec6236c02143950f5ab5560c64672674",
+        "scope": "Complete text retrieved; analytical review limited to the prerequisite sections enumerated in read-scope.json",
+        "commit": "0ad387de163dd0c443f066c5852789da86a329e9"
+      },
+      {
+        "snapshot": "prereq-covariance-README.md",
+        "bytes": 10432,
+        "git_blob": "eaba05f4ce209479ec6e6398a940dffee3936ee5",
+        "sha256": "6c843640ca81031ad2f17f4854913dea6762fc9438d58dd6dce6c25b95c071d6",
+        "scope": "Complete text retrieved; analytical review limited to the prerequisite sections enumerated in read-scope.json",
+        "commit": "28c0d88212dd7c3de030e3f137377e415661a179"
+      },
+      {
+        "snapshot": "prereq-maxwell-transfer.md",
+        "bytes": 5708,
+        "git_blob": "4676ad7cdb61331273ca95e181def4de57b5b0b0",
+        "sha256": "272c5e8719b4457310282c921e150275ea0d4ba26f34cb0c1852804077e342a6",
+        "scope": "Complete text retrieved; analytical review limited to the prerequisite sections enumerated in read-scope.json",
+        "commit": "0ad387de163dd0c443f066c5852789da86a329e9"
+      },
+      {
+        "snapshot": "prereq-tangent.md",
+        "bytes": 7569,
+        "git_blob": "e54b860034997bcc7c83436ec0a5a861e9461fa4",
+        "sha256": "e9c9c1da1d2da496101128f2d5b22f48d6149fa8cd4516bd0d3fd5c94823645b",
+        "scope": "Complete text retrieved; analytical review limited to the prerequisite sections enumerated in read-scope.json",
+        "commit": "0ad387de163dd0c443f066c5852789da86a329e9"
+      }
+    ]
+  },
+  "report": "g4-local-spectrum-audit.md",
+  "reference_note": "Original scratch filenames are preserved inside these receipts. The publication mappings and combined source manifest identify the deposited reports and exact source bytes."
+}

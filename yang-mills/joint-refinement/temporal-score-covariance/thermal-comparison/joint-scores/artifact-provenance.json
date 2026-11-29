@@ -1,0 +1,145 @@
+{
+  "research_author": "Kirtus Justus",
+  "assistance": "ChatGPT / Director B4 and disclosed same-model-family internal children",
+  "proof": {
+    "file": "joint-score-threshold.md",
+    "bytes": 18638,
+    "sha256": "58cfe8e32c1d2c03801569ac455843a97496a862ae9ec7d8722b078645f0a0cf",
+    "git_blob": "bd77bd3946c8b06b29e324c1e7d069da69a4ca36"
+  },
+  "exact_publication_copies": [
+    {
+      "author_snapshot": "README.md",
+      "publication_file": "README.md",
+      "bytes": 5207,
+      "sha256": "7be1e1f1eb8e570b469cc0270bfface4b681ca5dd352c6d0f06e2b90b58e7cef",
+      "git_blob": "304d082b6ab19cd9586cb4310cefd723dbf431ee",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "joint-score-threshold.md",
+      "publication_file": "joint-score-threshold.md",
+      "bytes": 18638,
+      "sha256": "58cfe8e32c1d2c03801569ac455843a97496a862ae9ec7d8722b078645f0a0cf",
+      "git_blob": "bd77bd3946c8b06b29e324c1e7d069da69a4ca36",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "root-source-review.md",
+      "publication_file": "root-source-review.md",
+      "bytes": 17230,
+      "sha256": "54673cd1593ace8e8bdaa380ace9a9dfa37e83dce1afb3709e3dffdb1f069b41",
+      "git_blob": "3a25ccfa417ccaeaf62bd461d69620f3769c9e77",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "thermal-and-collective-audit.md",
+      "publication_file": "thermal-and-collective-audit.md",
+      "bytes": 15667,
+      "sha256": "a8a4d6a5564a4bafa60321f538e455bd6f114639110d32ae98a5edf49a39492f",
+      "git_blob": "c3fcdd7066ac6c36e7c2cebc97a972d40c8f105e",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "g4-scores/g4-score-space-audit.md",
+      "publication_file": "g4-score-space-audit.md",
+      "bytes": 25313,
+      "sha256": "3c959800bc271ba591b3b342d5c3fa60dbcf1fb0017884b6f7ad6fab98b0edde",
+      "git_blob": "f0ab1cef208c1664ee92d7ac41149c69b4281e1a",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "g4-local-foundation/audit.md",
+      "publication_file": "g4-local-foundation-audit.md",
+      "bytes": 21004,
+      "sha256": "4cd3fdb5cfcad037e3c51b54bd1f58c3eeca06b41eb8d198ae3471ada1bcfc61",
+      "git_blob": "a8729c64bfcfaa9d69e2787d24325b4ca9ebcc1e",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "g4-local-spectrum/audit.md",
+      "publication_file": "g4-local-spectrum-audit.md",
+      "bytes": 18717,
+      "sha256": "0afc97898a54f01406b6813902683f21a828c51b1666ecd83acf46e7d255eb0a",
+      "git_blob": "5dac466053f851ac1d0250c567d0850c27a5b572",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "joint-score-review/review.md",
+      "publication_file": "joint-score-first-review.md",
+      "bytes": 20578,
+      "sha256": "0e0b784acce7aa41adb704771ffcc2779b8f5ccf813032097c3942dc87ae2c4e",
+      "git_blob": "c27f629137bf894b03e29f0ebfe0e50058368447",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "joint-score-review/receipt.json",
+      "publication_file": "joint-score-first-review-receipt.json",
+      "bytes": 11746,
+      "sha256": "8b9efbfa1e5080a14678b425168c3dd45b0dc233459919c986dc126e748251b7",
+      "git_blob": "52bd8494955e8f85303549d7c571b2d5d705accb",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "joint-score-second-review/review.md",
+      "publication_file": "joint-score-second-review.md",
+      "bytes": 16734,
+      "sha256": "e7d0c54951c516b4696553324091db4a6a043250c3edcaa3ff6d76163a70d241",
+      "git_blob": "22a2e48fbd91f66784138f15c88d7725d8ca73c1",
+      "copy": "Exact bytes"
+    },
+    {
+      "author_snapshot": "joint-score-second-review/receipt.json",
+      "publication_file": "joint-score-second-review-receipt.json",
+      "bytes": 4633,
+      "sha256": "884dbd87c097e8eec4f3f11b91fd7f94f096d1017e8a142de5d340476204273c",
+      "git_blob": "74f5835d567cee9d6cce41962c6ea78b6bec7ff7",
+      "copy": "Exact bytes"
+    }
+  ],
+  "review_bindings": [
+    {
+      "proof": "joint-score-threshold.md",
+      "review": "joint-score-first-review.md",
+      "receipt": "joint-score-first-review-receipt.json",
+      "status": "Exact publication bytes accepted"
+    },
+    {
+      "proof": "joint-score-threshold.md",
+      "review": "joint-score-second-review.md",
+      "receipt": "joint-score-second-review-receipt.json",
+      "status": "Exact publication bytes accepted"
+    },
+    {
+      "review": "root-source-review.md",
+      "status": "Root complete source/review reconciliation; root authored the theorem"
+    }
+  ],
+  "parent": {
+    "pr": 69,
+    "commit": "6bc87012532d7afe065329a016b6df60edce77ff",
+    "tree": "1b7b930e47f03a7dabd446bb1fa94369e60ae583"
+  },
+  "retained_qualifications": [
+    "Abstract empty retained excited variational space uses standard min-max infimum +infinity; actual Wilson coarse range is nontrivial.",
+    "Periodic local-law limit requires all four periods to grow; growing tangent proof is vacuum-specific.",
+    "Single-slice all-input tails are not an arbitrary weighted two-slice theorem.",
+    "Momentum count fixes dimensionless h before regulator limit; it does not allow h=a Lambda substitution.",
+    "Three-score application is SU(2), N divisible by four, fixed degree, sufficiently large coupling and spatial size.",
+    "Whole-slice thermal criteria and inter-mesh identification remain open."
+  ],
+  "operation_exceptions": [
+    "An early root source output truncated scalar/coarse/group texts; separate complete reads closed the gap.",
+    "Combined first theorem review/receipt output was truncated; remaining review text was reread separately before disposition.",
+    "Receipt inventories queried before two reviewers finished writing returned absent files; final exact artifacts are now bound.",
+    "The primary DOI endpoint failed and was replaced by the successfully retrieved original DESY report.",
+    "No source/theorem correction was required. Standard empty-domain notation was clarified in reviews, without changing reviewed theorem bytes."
+  ],
+  "scientific_execution": {
+    "scientific_programs": 0,
+    "numerical_controls": 0,
+    "array_reads": 0,
+    "formal_builds": 0,
+    "qwen_or_external_model_prompts": 0
+  }
+}
