@@ -276,3 +276,27 @@ With the time-like cap `δ_t`, the increment of magnetic flux through any region
 So in 2-d and 3-d boxes the support of `Λ` has faces at coherent increments of order `δ_t/L`. These faces lie inside the reachable cube `|w_i| ≤ 2δ_s` for every fixed `δ_s` once `L` is large. Near them `H_Λ` is unbounded, so the **pointwise** supremum of §8 must diverge with the box in 2-d and 3-d. On a 1 × n strip, perimeter grows like area, and the levelling-off in `stripwide.py` is a strip effect.
 
 What remains possible is the ess sup over `x` of the conditional expectation (§7). Coherent flux changes of size `δ_t/L` per plaquette over the box are large deviations under `p(y|x)`: typical changes are of order `L/√β` in total, against an allowed `4Lδ_t`. The expectation also stays finite if `Λ` vanishes at its faces to an order above one, since `Λ·H_Λ ~ dist^{m−2}`; G4's example `1 − w²` has order one and diverges. The gauge fibre suggests a high order, but this is not proved. Proving the bound is the remaining step for the compact capped U(1) model in 2-d and 3-d.
+
+### 9a. Pointwise semi-log-concavity fails at large field (29 November)
+
+Take a single compact rotor, `H = −(1/2β)∂² + β(1 − cos θ)`, with `Ω` its ground state. The Riccati form of the ground-state equation, `(log Ω)'' = 2β(V − E) − ((log Ω)')²`, together with `(log Ω)'(π) = 0` by symmetry, gives exactly
+
+`(log Ω)''(π) = 2β(2β − E) = β(4β − 2E)`, with `E → 1/2`.
+
+Numbers (`rotor_slc_v2.py`, `rotor_slc_v2_result.txt`, rerun byte-identical; control R1 against direct values met to 4·10⁻⁵):
+
+| β | `(log Ω)''(π)/β` |
+|---|---|
+| 1 | 3.07 |
+| 4 | 15.02 |
+| 16 | 63.00 |
+| 128 | 511.0 |
+
+Version 1 (`rotor_slc.py`, result kept) computed the curvature directly, and its expectation formally failed because `Ω(π) ≈ e^{−8β}` underflowed for β ≥ 16.
+
+The mechanism is general. `log Ω ≈ −βΦ`, where `Φ` is the Agmon distance to the classical vacuum, and on a compact configuration space `Φ` has a concave kink at its cut locus. So `∇²log Ω` is of order `β²` there. On the SU(2) configuration space the same happens near a link at `−I`, which is G4's example of a configuration with every retained vector zero.
+
+**Consequence for §9.**
+- The **pointwise** bound `∇²log Ω ≤ Cβ` is false at large field. It can hold at best on a small-field region.
+- Prop. 3.7 uses the score bound pointwise in `x`, against `Var(g|x)`, so it cannot be fed by a vacuum curvature bound without excluding large fields at the level of the fine slice. G4's exceptional sets are defined by coarse data or by mean action, and neither excludes a single rough link.
+- G4's **integrated** quantity `I(g) = E_ν[Var(score along ∇u | x)]` weights such configurations by `ν = Ω²`, where they are rare. It is not affected by this obstruction, though it still needs an estimate.
