@@ -1,0 +1,773 @@
+{
+  "unit": "B4 vacuum blocks and optimal Gaussian source cost",
+  "date": "2026-11-29",
+  "pinned_repository_sources": [
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/README.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/README.md",
+      "bytes": 4791,
+      "sha256": "851a6eb2a1cecb1cc0179a708150ccdb2357dd0ba0afa9626af01651aba3e821",
+      "git_blob": "822c12809286f1c3b217e1beaefb8b3d49c52e64",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": []
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/refinement.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/refinement.md",
+      "bytes": 6543,
+      "sha256": "e4a4c817ab72f0e64cbe6524f8ea9bd6e635363a00fedf10bb644d833916adea",
+      "git_blob": "366bd8cabdce039cc0e67ffa5ab37262a1d8a1f6",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": [
+        {
+          "reader": "/root/g4_physical_continuation",
+          "scope": "Complete source",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/cells.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/cells.md",
+      "bytes": 5233,
+      "sha256": "85f6d3049f5513453bd11e29b89b692bc9820ca21cfad549bad3356b79366c78",
+      "git_blob": "c1ec6040a8cd971146a97a7396f4f6a6f6eb8c12",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": [
+        {
+          "reader": "/root/g4_physical_continuation",
+          "scope": "Complete source",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/singlet.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/singlet.md",
+      "bytes": 10530,
+      "sha256": "12584a700790e47d95e88f63f214cb4caea37b51d278c3848500182d73e44856",
+      "git_blob": "400c5327ad271d25b8ef2bcf1c3f291a78cee4e0",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": [
+        {
+          "reader": "/root/g4_physical_continuation",
+          "scope": "Complete source",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/strong-coupling.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/strong-coupling.md",
+      "bytes": 8629,
+      "sha256": "847afe51ddd6e3dd3ff7ec311cfa08045b9892d1badabc560b82ff4375eae6b7",
+      "git_blob": "6808253574e9f52ef07bae10f73353e33f67aa25",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": [
+        {
+          "reader": "/root/g4_physical_continuation",
+          "scope": "Complete source",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/maxwell.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/maxwell.md",
+      "bytes": 6639,
+      "sha256": "376f84c5e5f1cb338874552991e5f93e3189b6a3613e42f51d168cb7208727f6",
+      "git_blob": "17eb2edbb8cd8a9fe0b493889c51c1f769902cf9",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": []
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/static.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/static.md",
+      "bytes": 7618,
+      "sha256": "961ddc5caede137f85a7818efca0250c845cb16bd59f6504cf6fc1e02d1363b9",
+      "git_blob": "b3831dc5d6b9b0c07a19d55d4bcad155cc74f533",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": []
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/seam.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/ffdf5913998d0be4401699b31f5af7bd5e1f0637/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/seam.md",
+      "bytes": 3742,
+      "sha256": "4d5249e9666a072237bafbc5f1ad81efa5354c3e7952c4ea5a8be6833c239da6",
+      "git_blob": "a1c50db21c3c8260a6e357bbef9cd7354b7b56cb",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": []
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+      "path": "yang-mills/joint-refinement/transverse-response/README.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a6c773e6337dc21b68944a263c4c21456876e125/yang-mills/joint-refinement/transverse-response/README.md",
+      "bytes": 13850,
+      "sha256": "d33a5aca726cba9d9965b5f0281cc70f28642d30a3bb096fb1889771990ed4c1",
+      "git_blob": "dce7df2d519df3dc05bd4c31e800e065e60c099a",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": []
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+      "path": "yang-mills/joint-refinement/transverse-response/QUANTIZED_THREE_SPATIAL_DIMENSIONS.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a6c773e6337dc21b68944a263c4c21456876e125/yang-mills/joint-refinement/transverse-response/QUANTIZED_THREE_SPATIAL_DIMENSIONS.md",
+      "bytes": 22420,
+      "sha256": "21ffe33e4a63e9bae24b8464e40a89254c163cb0419f674f8ee4c874b130854c",
+      "git_blob": "a6294c2d80042505b5b201027548238f4f80366b",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": [
+        {
+          "reader": "/root/a4_rotor_continuation",
+          "scope": "Complete source",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+      "path": "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a6c773e6337dc21b68944a263c4c21456876e125/yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md",
+      "bytes": 14056,
+      "sha256": "2bc420c9cbd29601539fe480e813d846cf6bdbb3378dfeba32c8935bddcbad27",
+      "git_blob": "a219ff471f0e8a326fd7b0aa8a67ea1bc1ff00c3",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": [
+        {
+          "reader": "/root/a4_response_continuation",
+          "scope": "Complete source",
+          "independent_capture_identity_matches": true
+        },
+        {
+          "reader": "/root/a4_rotor_continuation",
+          "scope": "lines1-245",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+      "path": "yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a6c773e6337dc21b68944a263c4c21456876e125/yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md",
+      "bytes": 14391,
+      "sha256": "dd9ebec2fdbcbacc1b1baa3bbae6c9e1a216b2f85b10239c400cb08b05c9cb30",
+      "git_blob": "68a4b0734d42f55e0cd5c14aac162cb5777e56cd",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": [
+        {
+          "reader": "/root/a4_response_continuation",
+          "scope": "Complete source",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+      "path": "yang-mills/joint-refinement/transverse-response/THREE_DIRECTION_LOCALIZATION.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a6c773e6337dc21b68944a263c4c21456876e125/yang-mills/joint-refinement/transverse-response/THREE_DIRECTION_LOCALIZATION.md",
+      "bytes": 21665,
+      "sha256": "f633df331d94ea7c50e3b3d10c8014f88ca353960a16d76ab3e453a75c2b1302",
+      "git_blob": "e2f2f948d8f2cadcd1006490b52b28ec2e72fa38",
+      "root_scope": "Complete mathematical text read; embedded numeric prose unused/unverified",
+      "other_readers": []
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+      "path": "yang-mills/joint-refinement/spatial-exterior-path-cost/THREE_SPATIAL_DIMENSIONS.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/2c4ed56cb42d3c6d476090738cd24bc37112f12b/yang-mills/joint-refinement/spatial-exterior-path-cost/THREE_SPATIAL_DIMENSIONS.md",
+      "bytes": 21038,
+      "sha256": "abfb8b3331cbff7a6d64e792c2a9c69f8c3f3482bf1ffe18742bdbc46e6ccfdb",
+      "git_blob": "a0cb342744003f7ffa4747188f985040e10ace2d",
+      "root_scope": "Full bytes retrieved for identity only; no fresh complete root read",
+      "other_readers": [
+        {
+          "reader": "/root/a4_rotor_continuation",
+          "scope": "lines 19–55 and 182–305 read; full source fetched and hashed",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    },
+    {
+      "repository": "KirtusJ/Millennium-Prize-Problems",
+      "commit": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+      "path": "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/1facc627311d20fe516a64dafd2b7a2eb52f1d9f/yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md",
+      "bytes": 13077,
+      "sha256": "c94048caebbbc3fec4ac3650be527eef546d33473a065675df854730472697b4",
+      "git_blob": "ac7e9b95a493fc7049b39c4571dc8ed495062620",
+      "root_scope": "Full bytes retrieved for identity only; no fresh complete root read",
+      "other_readers": [
+        {
+          "reader": "/root/a4_rotor_continuation",
+          "scope": "lines 1–70 read; full source fetched and hashed",
+          "independent_capture_identity_matches": true
+        }
+      ]
+    }
+  ],
+  "unique_repository_sources": 15,
+  "root_complete_new_text_reads": 13,
+  "root_identity_only_prerequisite_fetches": 2,
+  "primary_sources": [
+    {
+      "url": "https://dlmf.nist.gov/18.18.E28",
+      "root_scope": "Bounded identity 18.18.28, parameter domain and immediately adjacent positivity statement",
+      "root_refs": [
+        "turn369424051view0",
+        "turn700653399view0"
+      ],
+      "raw_pdf_hash": null
+    },
+    {
+      "url": "https://web.math.princeton.edu/~rvan/dobrushin130819.pdf",
+      "root_scope": "Bounded §§2.3–2.4; Corollaries 2.6, 2.8, total variation specialization and surrounding definitions. No complete paper read.",
+      "root_refs": [
+        "turn369424051view1",
+        "turn882251371view0",
+        "turn882251371view1"
+      ],
+      "raw_pdf_hash": null
+    },
+    {
+      "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "root_scope": "Bounded pure-gauge Hilbert-space definition, §II.B equations 17/20/21 and Proposition 1; visually inspected PDF page 6 (printed 8–9). No full fermionic reconstruction audit.",
+      "root_refs": [
+        "turn369424051view2",
+        "turn882251371view2",
+        "turn490872795view0"
+      ],
+      "raw_pdf_hash": null
+    },
+    {
+      "url": "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+      "root_scope": "Official problem locator and previously read §4 carried from PR66; not a new complete paper read.",
+      "fresh_read": false
+    }
+  ],
+  "excluded": [
+    "Scientific scripts",
+    "Scientific numerical control files",
+    "Pilot and production arrays",
+    "Formal source/builds",
+    "Qwen research prompts",
+    "Fresh complete Z4 manuscript/implementation audit"
+  ],
+  "source_identity_comparisons": [
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/README.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/README.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/refinement.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/refinement.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/cells.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/cells.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/singlet.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/singlet.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/strong-coupling.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/strong-coupling.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/maxwell.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/maxwell.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/static.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/static.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/seam.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/seam.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/README.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/README.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/QUANTIZED_THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/QUANTIZED_THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/THREE_DIRECTION_LOCALIZATION.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/THREE_DIRECTION_LOCALIZATION.md"
+      ],
+      "field": "directory byte count",
+      "match": true
+    },
+    {
+      "source": [
+        "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+        "yang-mills/joint-refinement/spatial-exterior-path-cost/THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md"
+      ],
+      "field": "Git blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/QUANTIZED_THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/QUANTIZED_THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/QUANTIZED_THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+        "yang-mills/joint-refinement/spatial-exterior-path-cost/THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+        "yang-mills/joint-refinement/spatial-exterior-path-cost/THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+        "yang-mills/joint-refinement/spatial-exterior-path-cost/THREE_SPATIAL_DIMENSIONS.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/exterior/line-transfer/rotor.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "reader": "/root/a4_response_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "reader": "/root/a4_response_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "reader": "/root/a4_response_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md"
+      ],
+      "reader": "/root/a4_response_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md"
+      ],
+      "reader": "/root/a4_response_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md"
+      ],
+      "reader": "/root/a4_response_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/cells.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/cells.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/cells.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/refinement.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/refinement.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/refinement.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/singlet.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/singlet.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/singlet.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/strong-coupling.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/strong-coupling.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/strong-coupling.md"
+      ],
+      "reader": "/root/g4_physical_continuation",
+      "field": "git_blob",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "bytes",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "sha256",
+      "match": true
+    },
+    {
+      "source": [
+        "a6c773e6337dc21b68944a263c4c21456876e125",
+        "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md"
+      ],
+      "reader": "/root/a4_rotor_continuation",
+      "field": "git_blob",
+      "match": true
+    }
+  ]
+}

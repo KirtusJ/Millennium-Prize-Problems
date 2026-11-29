@@ -1,0 +1,81 @@
+{
+  "reviewer": "/root/a4_response_continuation",
+  "for_director": "B4",
+  "model_disclosure": "Inherited model family; analytical child review, not external or formal certification, and not a native PCP OS or Qwen execution.",
+  "source_commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+  "complete_sources": [
+    {
+      "path": "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md",
+      "git_blob": "a219ff471f0e8a326fd7b0aa8a67ea1bc1ff00c3",
+      "sha256": "2bc420c9cbd29601539fe480e813d846cf6bdbb3378dfeba32c8935bddcbad27",
+      "bytes": 14056
+    },
+    {
+      "path": "yang-mills/joint-refinement/transverse-response/LATE_COORDINATION_AND_RESIDUAL.md",
+      "git_blob": "68a4b0734d42f55e0cd5c14aac162cb5777e56cd",
+      "sha256": "dd9ebec2fdbcbacc1b1baa3bbae6c9e1a216b2f85b10239c400cb08b05c9cb30",
+      "bytes": 14391
+    }
+  ],
+  "bounded_primary_source": {
+    "url": "https://dlmf.nist.gov/18.18.E28",
+    "scope": "Mehler identity 18.18.28, |z|<1, and immediately displayed positivity statement; no complete chapter read claimed",
+    "retrieval_ref": "turn414898875view0"
+  },
+  "excluded": [
+    "Upstream G4 localization/Maxwell files not reopened by this child; their summaries were read in A4's late note",
+    "QUANTIZED_THREE_SPATIAL_DIMENSIONS.md",
+    "THREE_DIRECTION_LOCALIZATION.md",
+    "Source scripts",
+    "Numerical histories",
+    "Pilot or production arrays",
+    "Formal files and build receipts",
+    "Other branch runtime receipts"
+  ],
+  "disposition": "No required mathematical correction to the audited A4 Gaussian/source-cost/residual statements under their declared assumptions.",
+  "new_proof": {
+    "file": "optimal-gaussian-source-cost.md",
+    "sha256": "e033d64488cb048cc6f469a44838207fcdf2e2ce1d0f09e685ca217059f6069e",
+    "bytes": 13273,
+    "git_blob": "2968740ab79f1ed8a43eae2007975d5b1550bef3"
+  },
+  "audit_report": {
+    "file": "a4-gaussian-and-residual-audit.md",
+    "sha256": "a241e070fba98fb9bd89dd798aa7856e02b49063deafd21a81011eaeb611f168",
+    "bytes": 13744,
+    "git_blob": "d74d15c58742e8dd80b644febd9e1b1444df9f09"
+  },
+  "execution_counts": {
+    "scientific_programs": 0,
+    "numerical_control_runs": 0,
+    "production_or_pilot_array_reads": 0,
+    "formal_builds": 0,
+    "external_model_prompts": 0
+  },
+  "mechanical_operations": [
+    "Pinned UTF-8 text fetches",
+    "Local source copies",
+    "Git blob/SHA256/byte identity checks",
+    "Markdown and JSON artifact writing"
+  ],
+  "retained_corrections": [
+    {
+      "origin": "Root full proof read",
+      "finding": "Before squaring E[g(U-t)+]>=m-t, require t<m, or use a positive-part numerator.",
+      "resolution": "Section 3 now fixes t<m and explicitly notes that t(m) satisfies m-t=B2/A>0.",
+      "scope": "Required quantifier correction in the new proof; not an A4-source defect."
+    },
+    {
+      "origin": "Second child reviewer and root",
+      "finding": "Unrestricted Gaussian maximal correlation should be stated for arbitrary centered L2 functions, not linear nonnegative source densities.",
+      "resolution": "Section 6 now explicitly uses arbitrary centered L2 functions of Y and X.",
+      "scope": "Precision correction in the new proof; not an A4-source defect."
+    },
+    {
+      "origin": "Second child reviewer final complete-file reread",
+      "finding": "The strictly-positive convex approximation requires 0<epsilon<1, not every epsilon>0.",
+      "resolution": "The paragraph now requires 0<epsilon<1 and explicitly takes epsilon down to zero.",
+      "scope": "Minor quantifier correction in the new proof; not an A4-source defect."
+    }
+  ]
+}

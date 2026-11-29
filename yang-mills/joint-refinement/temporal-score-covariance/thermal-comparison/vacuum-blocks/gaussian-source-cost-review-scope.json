@@ -1,0 +1,82 @@
+{
+  "reviewer": "/root/a4_rotor_continuation",
+  "reviewed_file": "/workspace/scratch/eb2486a1f4c4/research/b4-after66/a4-response/optimal-gaussian-source-cost.md",
+  "final": {
+    "bytes": 13273,
+    "sha256": "e033d64488cb048cc6f469a44838207fcdf2e2ce1d0f09e685ca217059f6069e",
+    "git_blob": "2968740ab79f1ed8a43eae2007975d5b1550bef3"
+  },
+  "earlier": [
+    {
+      "bytes": 12499,
+      "sha256": "69c2393747e1e876930c0977144a07254988ed1f74653cba4575bc5bee18c9ae",
+      "scope": "full read"
+    },
+    {
+      "bytes": 13241,
+      "sha256": "09c4d835015144e74cebb23b8b04469e475bcdaac3947154b1d37a191bcc4a34",
+      "scope": "full read"
+    }
+  ],
+  "final_scope": "Read exact final changed paragraph; reverse of exactly the two declared final wording changes reproduces preceding full-read file SHA256.",
+  "corrections": [
+    {
+      "by": "root",
+      "issue": "Eq11 squaring requires t<m",
+      "status": "closed"
+    },
+    {
+      "by": "this reviewer",
+      "issue": "Unrestricted linear L2 functions cannot be conflated with nonnegative affine source densities",
+      "status": "closed"
+    },
+    {
+      "by": "this reviewer",
+      "issue": "Strictly positive approximation must use 0<epsilon<1 and epsilon downarrow0",
+      "status": "closed"
+    }
+  ],
+  "supporting_source": {
+    "commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+    "path": "yang-mills/joint-refinement/transverse-response/GAUSSIAN_PHYSICAL_SEPARATION.md",
+    "bytes": 14056,
+    "git_blob": "a219ff471f0e8a326fd7b0aa8a67ea1bc1ff00c3",
+    "sha256": "2bc420c9cbd29601539fe480e813d846cf6bdbb3378dfeba32c8935bddcbad27",
+    "scope": "lines1-245"
+  },
+  "primary_web": {
+    "url": "https://dlmf.nist.gov/18.18.E28",
+    "refs": [
+      "turn514589363view0",
+      "turn113646961view0"
+    ],
+    "scope": "Mehler eq18.18.28 and parameter domain, bounded identity read"
+  },
+  "scientific_programs": 0,
+  "numerical_runs": 0,
+  "arrays": 0,
+  "formal_builds": 0,
+  "qwen_prompts": 0,
+  "disposition": "Pass after recorded corrections; same-model-family analytical review only.",
+  "publication_format_readback": {
+    "scratch": {
+      "path": "/workspace/scratch/eb2486a1f4c4/research/b4-after66/a4-response/optimal-gaussian-source-cost.md",
+      "bytes": 13273,
+      "sha256": "e033d64488cb048cc6f469a44838207fcdf2e2ce1d0f09e685ca217059f6069e"
+    },
+    "publication": {
+      "path": "/workspace/scratch/eb2486a1f4c4/millennium-b4/yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/vacuum-blocks/optimal-gaussian-source-cost.md",
+      "bytes": 13027,
+      "sha256": "ac5bfea0d2975b067836750cfd700c76b51176da6a5128e656f1f7eb056cf283",
+      "git_blob": "0b5de25fb34426f4bd95e86efd5f6df2fff053d5"
+    },
+    "transform": "Only \\( and \\) to $, and \\[ and \\] to $$",
+    "exact_equality": true,
+    "inline_pairs": 123,
+    "display_pairs": 30,
+    "boundaries": "All original display delimiters occupy standalone lines and alternate correctly; inline delimiters balance on each original line; corresponding final standalone $$ counts agree.",
+    "scope": "Publication formatting verification only; no repeated analytical audit.",
+    "acceptance": "The analytical pass applies to the exact publication bytes because the prescribed delimiter transformation is the sole difference."
+  },
+  "review_report_format": "Converted to matching dollar and double-dollar delimiters; analytical text unchanged except appended publication acceptance."
+}

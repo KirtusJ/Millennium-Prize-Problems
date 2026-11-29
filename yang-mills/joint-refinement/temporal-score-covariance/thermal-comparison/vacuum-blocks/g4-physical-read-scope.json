@@ -1,0 +1,52 @@
+{
+  "reviewer": "/root/g4_physical_continuation",
+  "model_scope": "same inherited model family; analytical review only",
+  "source_commit": "ffdf5913998d0be4401699b31f5af7bd5e1f0637",
+  "complete_sources": [
+    "refinement.md",
+    "cells.md",
+    "singlet.md",
+    "strong-coupling.md"
+  ],
+  "primary_sources": [
+    {
+      "url": "https://web.math.princeton.edu/~rvan/dobrushin130819.pdf",
+      "scope": "Bounded: \u00a72.3 Corollary 2.6 and TV specialization; \u00a72.4 Corollary 2.8 row-norm hypotheses, surrounding definitions",
+      "web_refs": [
+        "turn837015253view1",
+        "turn403079586view0",
+        "turn956551901view1"
+      ],
+      "raw_sha256": null
+    },
+    {
+      "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "scope": "Bounded text extraction: pure-gauge Hilbert space; \u00a7II.B equations (17),(20)-(23), Proposition 1. PDF screenshot outputs requested, no additional raw-byte verification claimed.",
+      "web_refs": [
+        "turn956551901view0",
+        "turn487896231view0",
+        "turn487896231view1"
+      ],
+      "raw_sha256": null
+    }
+  ],
+  "excluded": [
+    "scientific scripts",
+    "measurements and arrays",
+    "histories",
+    "checks logs",
+    "formal files/builds",
+    "recomputation of numerical values",
+    "other files in physical-time directory"
+  ],
+  "scientific_program_runs": 0,
+  "formal_builds": 0,
+  "qwen_prompts": 0,
+  "external_comments": 0,
+  "disposition": "No substantive failure found in the four scoped analytical sources; weak-coupling uniform physical gap and continuum existence remain open.",
+  "audit": {
+    "file": "audit.md",
+    "bytes": 15771,
+    "sha256": "b3fbb515001d4ba1e627db3f7bfc92f9f0e3ca9ac9d0c5ff1c9bd3a11273a24c"
+  }
+}
