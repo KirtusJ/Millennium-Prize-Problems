@@ -1,0 +1,27 @@
+{
+  "kind": "Mechanical source/artifact verification plus separately documented analytical review",
+  "base_commit": "f23da31a84331b387f042dce5cc876953b1f0b8e",
+  "base_tree": "4f2483b3bae5c498c382ac8e00cd5f66ea9b4e26",
+  "branch": "research/b4-conditional-transfer-20261129",
+  "prepublication_context_time_utc": "2026-11-29T15:39:32Z",
+  "new_branch_absence_verified": true,
+  "root_complete_new_source_files": 40,
+  "root_complete_new_source_bytes": 313865,
+  "all_primary_source_lengths_and_git_blobs_match": true,
+  "main_proof_exact_two_review_bindings_match": true,
+  "seam_final_reviewed_snapshot_matches": true,
+  "root_entrypoint_local_links_resolve": true,
+  "scientific_execution": false,
+  "formal_verification": false,
+  "different_model_certification": false,
+  "numerical_bound_14_certified": false,
+  "analytical_typical_bound_27": "Derived in slab-audit.md and separately checked; no numerical integration",
+  "publication_status_at_manifest_build": "Prepared; immutable remote file/tree/commit and draft-PR readbacks are recorded after publication, not presupposed in this file.",
+  "exceptions": [
+    "The exact reviewed g4-slab-box-audit.md retains one extra terminal blank line. It is explicitly checked and preserved rather than changing the reviewed bytes.",
+    "Truncated tool displays were reread in bounded pieces before full-read claims.",
+    "Trailing-slash directory URL failed; corrected immutable request succeeded.",
+    "Initial Holevo endpoint timed out; alternate abstract retrieved.",
+    "Numerical/formal/model claims embedded in full prose were read but not independently certified."
+  ]
+}
