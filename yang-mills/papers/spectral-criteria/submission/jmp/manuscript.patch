@@ -11,8 +11,8 @@
  \author{Kirtus Justus}
 +\makeatletter
 +\g@addto@macro\@setauthors{\begin{center}\small
-+Port Coquitlam, British Columbia, Canada\\
-+\textit{Author review: confirm affiliation and correspondence email for Kirtus Justus.}
++Independent researcher, Port Coquitlam, British Columbia, Canada\\
++\href{mailto:kirtusjustus@gmail.com}{\texttt{kirtusjustus@gmail.com}}
 +\end{center}}
 +\makeatother
  \date{29 November 2026}
@@ -98,7 +98,7 @@
  \subsection*{Status of verification}
  Appendix~\ref{s:lean} identifies the statements compiled in Lean, their hypotheses and
  the steps needed to pass from each formal statement to the corresponding result in the text.
-@@ -1649,7 +1667,22 @@
+@@ -1649,7 +1667,18 @@
  prepared with OpenAI Codex assistance. Supplement~S10 records the earlier internal reviews.
  The paper has received no independent human mathematical peer review.
 
@@ -108,21 +108,17 @@
 +internal reviews by the claims they support. Appendix~\ref{app:supp} maps the same
 +collections to the text. Reference~\cite{Supp} gives the fixed repository revision.
 +
-+\subsection*{Acknowledgments and funding}
-+\textit{Author review: confirm any funding, in-kind support and acknowledgments.}
-+
-+\subsection*{Author declarations}
-+\emph{Conflict of interest.} \textit{Author review: enter the author's disclosure.}
-+
-+\emph{Author contributions (CRediT).} \textit{For confirmation by Kirtus Justus:
-+Conceptualization and Project administration. Specify any additional roles personally
-+performed and the checks completed on the central arguments.}
++\subsection*{Author contributions}
++Kirtus Justus defined the research objective, directed the comparison of approaches,
++and coordinated the manuscript revisions (CRediT: Conceptualization and Project
++administration). The roles of the AI systems in deriving and checking results are
++documented above.
 +
 +\subsection*{Data availability}
  The archived version of 25 November 2026 is \href{https://doi.org/10.5281/zenodo.24520818}{Zenodo v1.0.0}.
  For the present revision, Appendix~\ref{app:supp} lists the public programs, seeds, summaries, Lean
  sources and review records. Reference~\cite{Supp} links directly to the deposited supplement. Two limits apply: the run of
-@@ -1657,6 +1690,7 @@
+@@ -1657,6 +1686,7 @@
  from seeds and not stored.
 
  \appendix

@@ -11,7 +11,7 @@ Section 9 relates the open four-dimensional problem to the physical states being
 - [Paper (PDF)](Spectral%20criteria%20and%20conditional%20infrared%20estimates%20for%20four-dimensional%20lattice%20Yang-Mills%20theory.pdf)
 - [Supplementary material: catalogue with locations and digests](SUPPLEMENT.md)
 - [Source (LaTeX)](source/)
-- [Journal of Mathematical Physics submission draft for author review](submission/jmp/README.md)
+- [Journal of Mathematical Physics submission package](submission/jmp/README.md)
 - [Pinned comparison records for this edition](supplement/S17-comparisons/README.md)
 
 The earlier public deposit is [Zenodo v1.0.0, 25 November 2026](https://doi.org/10.5281/zenodo.24520818). The PDF above is the revised manuscript. To build it from the three files in the source directory, run `tectonic main.tex`. Figures and references are included in the LaTeX source.
