@@ -1,8 +1,14 @@
-# Handoff: Director Z4, Yang–Mills (begun 24 November 2026; latest section "RESTART HERE", 28 November 2026)
+# Handoff: Director Z4, Yang–Mills (begun 24 November 2026; latest section "RESTART HERE", 29 November 2026)
 
 Written for the next session of this director. Read this, then `infrared/README.md` (change record) and `solution-attempt/ATTEMPT.md`.
 
-## RESTART HERE: state at the pause of 28 November 2026, about 22:30 America/Vancouver (Z4, Opus 5.5)
+## RESTART HERE (29 November 2026, Z4)
+
+- Done this period: B4's closed-link chessboard encoding (#57) checked and put into the F.12 proof (`bd91f1fc`); G.20 (NOTE §15, `dd2fdd85`): the closing gap of the rotor model in #59/#63 is a chart effect. The Born–Oppenheimer log N is independent of `a` and cancels in the flat chart. The challenge is posted on #63.
+- Inputs since the pause are listed in DISPOSITION §2b (not verified).
+- Next: (i) B4's response on #63, then the full-operator flat-chart version of #63 step 2; (ii) SU(2) in 2+1, small fields (DISPOSITION §3 item 1), with the flat-chart toron reference.
+
+## Earlier: state at the pause of 28 November 2026, about 22:30 America/Vancouver (Z4)
 
 The pause is due to the credit limit; work resumes later tonight. **No mass gap is claimed. Hypothesis Z / F.2 is open for SU(2) in 3+1 dimensions.**
 
