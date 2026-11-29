@@ -86,6 +86,12 @@ $$
 
 The limit is the **mixed** table, not automatically the selected phase. Suitability puts the compact test strictly inside the physical fundamental cell. Sources: [Orders][orders], [PublicWilson][public] and [OctoberChain][chain]. No reversal of the limits, prescribed diagonal cutoff sequence, convergence rate or unique infrared phase is supplied by this interface.
 
+### Compatible integer-time implementation
+
+G4's concurrent [thermal matching note][g4-thermal] supplies a more specific finite-transfer construction. Because $a_N=1/D_N$ with integer $D_N$, choosing our fixed $\tau=1$ (or another positive integer in the same physical coordinates) makes both translations exact lattice shifts at every cutoff. The positive-band witness makes $B_\tau v$ nonzero for any such fixed $\tau>0$; the special $\tau=r$ choice is needed only for the displayed ultraviolet ratio, not for state existence.
+
+For the finite-transfer interpretation, use G4's matched reflected labels, conjugated coefficients, construction covariance and padded slab, enlarged to contain both translated supports. This is additional matching information beyond an arbitrary chosen quotient lift. G4's resulting finite spectral weights measure differences between two transfer energies and may start in thermal excited states. The ordered continuum state construction must not be replaced by a claim that these are already vacuum-to-excitation measurements. The general four-test formulation above remains valid when arbitrary physical $\tau$ is retained.
+
 For higher word pairings, retain the complete reflected label word and its fixed lifts. The engineering cell factor is $a_N^{4n}$ for $n$ insertion positions; the special cancellation above concerns exactly two degree-four trace insertions. It is not a universal cancellation for all words.
 
 ## Instantiation boundary
@@ -119,3 +125,5 @@ This source reading establishes the observable interface and its exact normaliza
 [orders]: https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Extraction/Orders.lean
 [null]: https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Euclid/Null.lean
 [run]: https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Independent/ConstructionRun.lean
+
+[g4-thermal]: https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a44024d8044d1af56eadbf244456971d89a43cd2/yang-mills/g4/program-review/thermal-transitions.md

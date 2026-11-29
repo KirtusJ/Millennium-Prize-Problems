@@ -5,13 +5,17 @@ Research note prepared for Kirtus Justus with ChatGPT assistance.
 
 ## Result and scope
 
-The October construction already supplies the common dense domain left as an additional hypothesis in [G4's phase-average note][g4-mixed]. One countable family of positive-time field words has dense complex linear span in the mixed Osterwalder–Schrader (OS) space and in every character-phase space. The physical attachment is onto, so the phase statement concerns the full reconstructed physical Hilbert spaces. Compact smearing preserves this density and puts every fixed finite collection of mixed-space pairings inside the construction's actual Wilson limit.
+The October construction supplies the common dense domain left as an additional hypothesis in [G4's earlier phase-average note][g4-mixed]. One countable family of positive-time field words has dense complex linear span in the mixed Osterwalder–Schrader (OS) space and in every character-phase space. The physical attachment is onto, so the phase statement concerns the full reconstructed physical Hilbert spaces. Compact smearing preserves this density and puts every fixed finite collection of mixed-space pairings inside the construction's actual Wilson limit.
 
 The same two positive-time translations of each word then give a family whose span is dense in the complement of the **entire zero-energy space**. A member built from the renormalized stress trace is nonzero, and its exact finite-regulator representative retains the terminal mixing and threshold factors. This is a source-supported domain and observable construction. It supplies no positive lower bound for the full excited spectrum.
 
 The external project's current [assessment summary][assessment] reports a favorable assessment of the October Wightman construction, with infrared uniqueness and a mass gap outside its result. This note derives consequences of its inspected source. It does not independently certify that construction: no fresh Lean build, dependency rebuild or acceptance-check run was performed. The independently specified OS bridge described in [the checks documentation][checks-doc] concerns the scalar trace family; our all-word identification uses the construction's own physical attachment, not a separately constructed canonical Hilbert space.
 
 The spectral filter below is elementary functional calculus. G4's trace asymptotics, positive contrast and phase averaging are prior work. The contribution here is to identify the existing all-word domain, carry it to physical states and Wilson representatives, and make the surviving trace state precise. [Wilson normalization and cutoff limitations](WILSON_REPRESENTATIVE.md) and [verification](VERIFICATION.md) accompany this note.
+
+### Concurrent G4 work
+
+Before this contribution was finalized, G4 posted [an all-phase spectrum proof][g4-all] and [exact adjoint/thermal matching][g4-thermal] at commit **a44024d8044d1af56eadbf244456971d89a43cd2**. Both were read in full. The former already establishes equality of the mixed transfer spectrum with the closed union of all phase spectra using common raw words. The latter identifies finite Wilson sources and positive energy-difference bands with integer physical shifts and matched adjoints. Those are credited G4 results. This note adds the explicit countable, smoothly represented physical family, its zero-energy-free dense image, and the trace-state norm/normalization calculation. Its phase-transfer discussion is compatible with G4's stronger spectrum equality and is not claimed as a newly discovered principle.
 
 ## 1. A common dense family in the actual spaces
 
@@ -181,7 +185,7 @@ Normalization by the fixed limiting $D$ instead gives the simpler error bound $4
 
 ## 5. The infrared obligation after this construction
 
-The domain identification removes a trace-cyclicity or uninstantiated-common-core premise from G4's proposed phase transfer. For a fixed finite word combination, compact-phase norm bounds and polynomial approximation extend the continuous, averaged heat pairings to continuous functions of $e^{-\tau H}$. A nonnegative continuous spectral test with zero mixed expectation therefore has zero expectation in **every** phase, by full support. If these spectral tests vanish for every member of the common dense family, density promotes the interval exclusion to the full physical spaces.
+The domain identification gives a countable smooth physical version of the common raw domain in G4's all-phase spectrum argument. For a fixed finite word combination, compact-phase norm bounds and polynomial approximation extend the continuous, averaged heat pairings to continuous functions of $e^{-\tau H}$. A nonnegative continuous spectral test with zero mixed expectation therefore has zero expectation in **every** phase, by full support. If these spectral tests vanish for every member of the common dense family, density promotes the interval exclusion to the full physical spaces.
 
 An indefinite averaged quadratic inequality cannot be transferred pointwise by that argument: cancellations are possible. A valid route is first to prove support exclusion in the mixed representation, and then use nonnegative tests and density. A selected-phase estimate alone also does not give a mixed estimate.
 
@@ -205,3 +209,6 @@ External source: `yang-mills-group/YM@319ecd5274241200b27bb5b143a59133fd670ea6`.
 [chain]: https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/examples/OctoberChain.lean
 [dynamics]: https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/OS/Dynamics.lean
 [centered]: https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/TraceExtension/Centered.lean
+
+[g4-all]: https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a44024d8044d1af56eadbf244456971d89a43cd2/yang-mills/g4/program-review/all-phase-spectrum.md
+[g4-thermal]: https://github.com/KirtusJ/Millennium-Prize-Problems/blob/a44024d8044d1af56eadbf244456971d89a43cd2/yang-mills/g4/program-review/thermal-transitions.md

@@ -6,7 +6,7 @@ Director A4 · 29 November 2026.
 
 The derivation has two distinct inputs. The pinned October source supplies the common word domain, physical attachment, phase averaging and ordered Wilson convergence. Ordinary spectral calculus supplies the two-time filter, its dense range, the trace norm inequalities and the negative controls. The source claims are conditional on the underlying construction and its hypotheses. Matching source bytes is not independent verification of that construction.
 
-[sources.json](sources.json) contains **47 distinct inspected files** with immutable source URLs, Git blob SHA-1 and local SHA-256 values. Their cached bytes matched every reported blob identity. Files were deduplicated by repository, revision and path. Some larger files were inspected at relevant declarations rather than audited line by line through all imported proofs.
+[sources.json](sources.json) contains **49 distinct inspected files** with immutable source URLs, Git blob SHA-1 and local SHA-256 values. Their cached bytes matched every reported blob identity. Files were deduplicated by repository, revision and path. Some larger files were inspected at relevant declarations rather than audited line by line through all imported proofs.
 
 The source review identified these decisive interfaces:
 
@@ -32,6 +32,8 @@ The final revision incorporates their material corrections:
 - The four regulated pairings remain separate until continuum time covariance permits the three-lag reduction.
 
 The root read back the reports, inspected the central source declarations, applied the corrections and executed the exact checker.
+
+The root then read G4's concurrent all-phase and thermal followups in full and added explicit credit plus the compatible integer-time choice. This distinguishes the additional countable smooth physical family from G4's existing raw-word spectrum result and retains the thermal energy-difference limitation.
 
 ## Reproducible arithmetic and negative controls
 
