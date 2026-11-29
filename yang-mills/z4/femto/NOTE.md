@@ -726,3 +726,8 @@ Seeds are fixed in the code: `1000 + 7L + n` for the measurements, and 11, 12, 2
 - If Q1 fails, the quadrature error of the 10-node 2+1 readings is not negligible.
 - Reruns in fresh directories of the `L=6, n=6` and `L=4, n=8` runs are compared byte for byte.
 - **Fresh-directory reruns.** The `L=6, n=6` and `L=4, n=8` runs were rerun in fresh directories. Each rerun's result file is identical to the original except for the wall-clock `time` field on one line (1051 s against 1006 s, and the corresponding pair for `L=4, n=8`). Every number in the results is reproduced exactly.
+- **Q1 result: PASS by its stated bound, but the agreement is weak.**
+  - `L=4, n=4, β=4` with 16 nodes gives `log Γ = 0.378 ± 0.073` (`Γ = 1.46`), against `0.585 ± 0.063` with 10 nodes.
+  - The difference is 0.207, which is inside the bound `4√(σ₁²+σ₂²) = 0.385`. It is nevertheless 2.15 combined σ.
+  - A quadrature (or other systematic) error of about 0.2 in `log Γ` at `L=4` cannot be excluded. The 2+1 readings carry this uncertainty.
+  - At `t = L` the ratio on the coarse lattice is 1.5 to 1.8.
