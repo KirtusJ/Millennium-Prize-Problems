@@ -892,3 +892,14 @@ For an exponentially local `A` with `A ≥ m > 0`, write `log det A_θ = Σ_w c_
 **What remains for G.24 (agreeing with G4 at `c3b92b89`, `periodized-shell.md`):**
 - (a) Is Balaban's scale-`k` constrained precision on the `2n`-torus the deck-invariant lift of that on the `n`-torus? Axial gauge on maximal trees, block choices and background fields must be compatible with `τ`; tree gauge fixing is not translation invariant, so the gauge-fixed Gaussian must be related to a deck-invariant one.
 - (b) The interacting vacuum terms `Σ_X 𝒫′(X, 1)` need a path-level winding bound.
+
+**G.23/G.24 challenge (`reviews/g24-challenge.md`; same model family as the author, so not independent).** The challenger's toy program `g24_toy.py` (seed 20261129) was rerun by Z4 in a fresh directory: byte-identical, exit 0. Control P0 found 0 failures of `z(2t) ≤ z(t) ≤ Γ(t)` in 20,000 cases. The control fails for non-positive `T`, so positivity is required. Findings, all accepted:
+1. **Step 2.** Confirmed defect, already corrected (H1, H2 above). The challenger also notes that polymers with time extent between `n` and `2n` exist only on the `2n`-torus; they are moved into step 3. The weakened hypothesis "differences ≤ `e^{−κd(X)}e^{−κ′u_k}`" suffices. In the toy RG the scale sum of the wrapping terms is flat in `K`.
+2. **Step 1.** "Cancel exactly" becomes "cancel up to `O(e^{−κu_k})` per site", because per-site counterterms that are themselves localised sums may contain wrapping polymers. The bound survives.
+3. **Wording of G.23.** `μ_N` has infinite mass. It is *vaguely precompact*; the tight family is `e^{−tE}μ_N`.
+4. **Regulator sequence.** The statement holds for `N ∈ (L_s/ε₀)L^ℕ` and `t ∈ ε₀ℕ`, the sizes Balaban's blocking allows. `T ≥ 0` and `T_ref ≥ 0` are explicit hypotheses.
+5. **(H3), new, moderate.** `E^{(k)}` contains no term that is neither site-proportional nor localised, for example an `O(1)` per scale from global zero modes or gauge-fixing counts. If such a term exists with a positive sign in `2E(n) − E(2n)`, it accumulates over `K ~ log(ε₀/ε)` scales. The source as read does not rule it out.
+   - Toy P5: a massless ring with its zero mode removed gives `−log n + log 2`, a term of the harmless sign.
+   - For SU(2), the torons and the constant-mode counts at each scale must be checked against (H3).
+
+Status of G.24: conditional on Balaban as published together with (H1), (H2) and (H3). Open: (a) the common deck-invariant lift, (b) vacuum diagrams, (c) (H3).
