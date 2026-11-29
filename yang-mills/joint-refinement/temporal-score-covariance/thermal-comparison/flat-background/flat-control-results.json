@@ -1,0 +1,835 @@
+{
+  "arithmetic": "stdlib Fraction and integers only",
+  "failure_count": 0,
+  "failures": [],
+  "negative_defect_detected": true,
+  "old_programs_or_production_arrays_accessed": false,
+  "passed": true,
+  "required_check_counts": {
+    "coordinate_count": 22,
+    "hard_distance": 41625,
+    "index_geometry": 22,
+    "matrix": 24,
+    "negative_control": 1,
+    "panel_coverage": 13,
+    "product": 5,
+    "reality": 3894,
+    "shell": 36
+  },
+  "required_checks_total": 45642,
+  "schema": "b4.flat_control.v1",
+  "scope": "Frozen exact rational, two-matrix, centered-index and specified negative control",
+  "sections": {
+    "finite_index_panel": {
+      "alpha_components": [
+        {
+          "denominator": "1",
+          "exact": "-1",
+          "numerator": "-1"
+        },
+        {
+          "denominator": "2",
+          "exact": "-1/2",
+          "numerator": "-1"
+        },
+        {
+          "denominator": "1",
+          "exact": "0",
+          "numerator": "0"
+        },
+        {
+          "denominator": "2",
+          "exact": "1/2",
+          "numerator": "1"
+        },
+        {
+          "denominator": "1",
+          "exact": "1",
+          "numerator": "1"
+        }
+      ],
+      "counts": {
+        "alpha_pairs_per_period": 25,
+        "branch_shift_panels": 825,
+        "hard_coordinate_checks": 41625,
+        "hard_radius_shells": 25,
+        "index_shift_branch_cases": 48675,
+        "periods": 11,
+        "positive_radius_shells": 36,
+        "real_coordinate_labels": 3894,
+        "reality_branch_indices": 1947,
+        "retained_index_shift_branch_cases": 7050,
+        "retained_real_coordinate_labels": 564,
+        "retained_spatial_indices": 94,
+        "spatial_indices": 649
+      },
+      "expected_counts": {
+        "alpha_pairs_per_period": 25,
+        "branch_shift_panels": 825,
+        "hard_coordinate_checks": 41625,
+        "hard_radius_shells": 25,
+        "index_shift_branch_cases": 48675,
+        "periods": 11,
+        "positive_radius_shells": 36,
+        "real_coordinate_labels": 3894,
+        "reality_branch_indices": 1947,
+        "retained_index_shift_branch_cases": 7050,
+        "retained_real_coordinate_labels": 564,
+        "retained_spatial_indices": 94,
+        "spatial_indices": 649
+      },
+      "maximizing_coordinate_rule": "first coordinate attaining max(abs(n_i))",
+      "per_period": [
+        {
+          "N": 2,
+          "centered_interval": [
+            0,
+            1
+          ],
+          "real_coordinate_count": 24,
+          "retained_real_coordinate_count": 24,
+          "retained_spatial_index_count": 4,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 3,
+              "m": 1
+            }
+          ],
+          "shift_branch_counts": {
+            "index_shift_branch_cases": 300,
+            "retained_index_shift_branch_cases": 300
+          },
+          "spatial_index_count": 4
+        },
+        {
+          "N": 3,
+          "centered_interval": [
+            -1,
+            0,
+            1
+          ],
+          "real_coordinate_count": 54,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            }
+          ],
+          "shift_branch_counts": {
+            "index_shift_branch_cases": 675,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 9
+        },
+        {
+          "N": 4,
+          "centered_interval": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "real_coordinate_count": 96,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 7,
+              "m": 2
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 525,
+            "index_shift_branch_cases": 1200,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 16
+        },
+        {
+          "N": 5,
+          "centered_interval": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "real_coordinate_count": 150,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 1200,
+            "index_shift_branch_cases": 1875,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 25
+        },
+        {
+          "N": 6,
+          "centered_interval": [
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "real_coordinate_count": 216,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            },
+            {
+              "count": 11,
+              "m": 3
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 2025,
+            "index_shift_branch_cases": 2700,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 36
+        },
+        {
+          "N": 7,
+          "centered_interval": [
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "real_coordinate_count": 294,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            },
+            {
+              "count": 24,
+              "m": 3
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 3000,
+            "index_shift_branch_cases": 3675,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 49
+        },
+        {
+          "N": 8,
+          "centered_interval": [
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "real_coordinate_count": 384,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            },
+            {
+              "count": 24,
+              "m": 3
+            },
+            {
+              "count": 15,
+              "m": 4
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 4125,
+            "index_shift_branch_cases": 4800,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 64
+        },
+        {
+          "N": 9,
+          "centered_interval": [
+            -4,
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "real_coordinate_count": 486,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            },
+            {
+              "count": 24,
+              "m": 3
+            },
+            {
+              "count": 32,
+              "m": 4
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 5400,
+            "index_shift_branch_cases": 6075,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 81
+        },
+        {
+          "N": 10,
+          "centered_interval": [
+            -4,
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "real_coordinate_count": 600,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            },
+            {
+              "count": 24,
+              "m": 3
+            },
+            {
+              "count": 32,
+              "m": 4
+            },
+            {
+              "count": 19,
+              "m": 5
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 6825,
+            "index_shift_branch_cases": 7500,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 100
+        },
+        {
+          "N": 11,
+          "centered_interval": [
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "real_coordinate_count": 726,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            },
+            {
+              "count": 24,
+              "m": 3
+            },
+            {
+              "count": 32,
+              "m": 4
+            },
+            {
+              "count": 40,
+              "m": 5
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 8400,
+            "index_shift_branch_cases": 9075,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 121
+        },
+        {
+          "N": 12,
+          "centered_interval": [
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "real_coordinate_count": 864,
+          "retained_real_coordinate_count": 54,
+          "retained_spatial_index_count": 9,
+          "shell_counts": [
+            {
+              "count": 1,
+              "m": 0
+            },
+            {
+              "count": 8,
+              "m": 1
+            },
+            {
+              "count": 16,
+              "m": 2
+            },
+            {
+              "count": 24,
+              "m": 3
+            },
+            {
+              "count": 32,
+              "m": 4
+            },
+            {
+              "count": 40,
+              "m": 5
+            },
+            {
+              "count": 23,
+              "m": 6
+            }
+          ],
+          "shift_branch_counts": {
+            "hard_coordinate_checks": 10125,
+            "index_shift_branch_cases": 10800,
+            "retained_index_shift_branch_cases": 675
+          },
+          "spatial_index_count": 144
+        }
+      ],
+      "periods": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reality_pairing": "(n,sigma) -> (centered(-n),-sigma), with fixed alpha",
+      "retention_rule": "max(abs(n_1),abs(n_2)) <= 1",
+      "shell_zero_scope": "m=0 is recorded but excluded from the positive-radius 8m bound",
+      "sigma_values": [
+        0,
+        1,
+        -1
+      ]
+    },
+    "matrix_control": {
+      "Holder_squared_left": {
+        "denominator": "5345344",
+        "exact": "546121/5345344",
+        "numerator": "546121"
+      },
+      "Holder_squared_right": {
+        "denominator": "65536",
+        "exact": "66049/65536",
+        "numerator": "66049"
+      },
+      "matrices": {
+        "K0": {
+          "characteristic_polynomial_coefficients": [
+            {
+              "denominator": "1",
+              "exact": "1",
+              "numerator": "1"
+            },
+            {
+              "denominator": "16",
+              "exact": "-17/16",
+              "numerator": "-17"
+            },
+            {
+              "denominator": "16",
+              "exact": "1/16",
+              "numerator": "1"
+            }
+          ],
+          "determinant": {
+            "denominator": "16",
+            "exact": "1/16",
+            "numerator": "1"
+          },
+          "entries": [
+            [
+              {
+                "denominator": "272",
+                "exact": "257/272",
+                "numerator": "257"
+              },
+              {
+                "denominator": "68",
+                "exact": "15/68",
+                "numerator": "15"
+              }
+            ],
+            [
+              {
+                "denominator": "68",
+                "exact": "15/68",
+                "numerator": "15"
+              },
+              {
+                "denominator": "17",
+                "exact": "2/17",
+                "numerator": "2"
+              }
+            ]
+          ],
+          "root_checks": [
+            {
+              "root": {
+                "denominator": "1",
+                "exact": "1",
+                "numerator": "1"
+              },
+              "value": {
+                "denominator": "1",
+                "exact": "0",
+                "numerator": "0"
+              }
+            },
+            {
+              "root": {
+                "denominator": "16",
+                "exact": "1/16",
+                "numerator": "1"
+              },
+              "value": {
+                "denominator": "1",
+                "exact": "0",
+                "numerator": "0"
+              }
+            }
+          ],
+          "trace": {
+            "denominator": "16",
+            "exact": "17/16",
+            "numerator": "17"
+          },
+          "trace_of_square": {
+            "denominator": "256",
+            "exact": "257/256",
+            "numerator": "257"
+          }
+        },
+        "K1": {
+          "characteristic_polynomial_coefficients": [
+            {
+              "denominator": "1",
+              "exact": "1",
+              "numerator": "1"
+            },
+            {
+              "denominator": "16",
+              "exact": "-17/16",
+              "numerator": "-17"
+            },
+            {
+              "denominator": "16",
+              "exact": "1/16",
+              "numerator": "1"
+            }
+          ],
+          "determinant": {
+            "denominator": "16",
+            "exact": "1/16",
+            "numerator": "1"
+          },
+          "entries": [
+            [
+              {
+                "denominator": "17",
+                "exact": "2/17",
+                "numerator": "2"
+              },
+              {
+                "denominator": "68",
+                "exact": "15/68",
+                "numerator": "15"
+              }
+            ],
+            [
+              {
+                "denominator": "68",
+                "exact": "15/68",
+                "numerator": "15"
+              },
+              {
+                "denominator": "272",
+                "exact": "257/272",
+                "numerator": "257"
+              }
+            ]
+          ],
+          "root_checks": [
+            {
+              "root": {
+                "denominator": "1",
+                "exact": "1",
+                "numerator": "1"
+              },
+              "value": {
+                "denominator": "1",
+                "exact": "0",
+                "numerator": "0"
+              }
+            },
+            {
+              "root": {
+                "denominator": "16",
+                "exact": "1/16",
+                "numerator": "1"
+              },
+              "value": {
+                "denominator": "1",
+                "exact": "0",
+                "numerator": "0"
+              }
+            }
+          ],
+          "trace": {
+            "denominator": "16",
+            "exact": "17/16",
+            "numerator": "17"
+          },
+          "trace_of_square": {
+            "denominator": "256",
+            "exact": "257/256",
+            "numerator": "257"
+          }
+        }
+      },
+      "switched_trace": {
+        "denominator": "2312",
+        "exact": "739/2312",
+        "numerator": "739"
+      }
+    },
+    "negative_control": {
+      "N": 8,
+      "alpha": [
+        {
+          "denominator": "1",
+          "exact": "1",
+          "numerator": "1"
+        },
+        {
+          "denominator": "1",
+          "exact": "0",
+          "numerator": "0"
+        }
+      ],
+      "claim_refuted": "covariant_squared >= c * ordinary_squared for any c>0",
+      "covariant_circular_distances": [
+        {
+          "denominator": "1",
+          "exact": "0",
+          "numerator": "0"
+        },
+        {
+          "denominator": "1",
+          "exact": "0",
+          "numerator": "0"
+        }
+      ],
+      "covariant_squared": {
+        "denominator": "1",
+        "exact": "0",
+        "numerator": "0"
+      },
+      "defect_detected": true,
+      "expected_defect": "removing only n=(0,0) leaves a covariant zero mode",
+      "n": [
+        -1,
+        0
+      ],
+      "naive_necessary_positive_bound_holds": false,
+      "naive_rule_keeps_index": true,
+      "ordinary_circular_distances": [
+        {
+          "denominator": "1",
+          "exact": "1",
+          "numerator": "1"
+        },
+        {
+          "denominator": "1",
+          "exact": "0",
+          "numerator": "0"
+        }
+      ],
+      "ordinary_squared": {
+        "denominator": "1",
+        "exact": "1",
+        "numerator": "1"
+      },
+      "proper_maxabs_le_one_rule_retains_index": true,
+      "shifted_index": [
+        {
+          "denominator": "1",
+          "exact": "0",
+          "numerator": "0"
+        },
+        {
+          "denominator": "1",
+          "exact": "0",
+          "numerator": "0"
+        }
+      ],
+      "sigma": 1
+    },
+    "product_ceiling": {
+      "B": {
+        "denominator": "22889719125",
+        "exact": "268435456/22889719125",
+        "numerator": "268435456"
+      },
+      "P_bound": {
+        "denominator": "22621283669",
+        "exact": "22889719125/22621283669",
+        "numerator": "22889719125"
+      },
+      "P_comparison_ceiling": {
+        "denominator": "63",
+        "exact": "64/63",
+        "numerator": "64"
+      },
+      "cross_multiplied_difference": 17129549823,
+      "ratio_ceiling": {
+        "denominator": "3969",
+        "exact": "4096/3969",
+        "numerator": "4096"
+      },
+      "raw_B_denominator": "68669157375",
+      "raw_B_numerator": "805306368"
+    }
+  },
+  "weighted_window_numerical_tests": false
+}

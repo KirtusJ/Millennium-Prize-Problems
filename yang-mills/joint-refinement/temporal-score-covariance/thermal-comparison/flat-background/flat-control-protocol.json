@@ -1,0 +1,35 @@
+{
+  "schema": "b4-flat-control-freeze-v1",
+  "frozen_utc": "2026-11-29T05:59:58.793127+00:00",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance as Director B4",
+  "source_file": "flat_control.py",
+  "source_sha256": "2c8bf49b09304902348b40cf75a4c6ac57d3fd71172f6b432df2eca27e0e22e3",
+  "root_source_read_complete": true,
+  "authorized_executions": 1,
+  "prior_executions_in_this_continuation": 0,
+  "command": [
+    "python",
+    "flat_control.py"
+  ],
+  "arithmetic": "Python standard-library integers and Fraction only; no float or trigonometric evaluation",
+  "frozen_scope": [
+    "Exact B=48*4096^2/4095^3, cross difference17129549823, P<64/63 and squared ratio<2",
+    "Specified positive 2x2 matrices, characteristic roots1,1/16, frozen traces257/256, switched trace739/2312 and Holder comparison",
+    "All N2..12, 25 shifts from {-1,-1/2,0,1/2,1}^2, sigma0,+1,-1; centered indices, retained set, reality pairing, shell counts and first-maximal-coordinate circular distance",
+    "Expected negative detection at N8, alpha(1,0), sigma+, n(-1,0): ordinary nonzero but covariant zero"
+  ],
+  "expected_coverage": {
+    "index_shift_branch_cases": 48675,
+    "hard_coordinate_checks": 41625,
+    "reality_branch_indices": 1947,
+    "positive_radius_shells": 36,
+    "hard_radius_shells": 25
+  },
+  "success_rule": "All required predicates pass and the frozen negative defect is detected; preserve all failures and complete stdout/stderr.",
+  "limits": [
+    "The finite panel does not prove the all-cutoff or continuous-shift inequalities; the analytic proof does.",
+    "Six-coordinate label counts are combinatorial controls, not an independent physical-Hilbert-space identification.",
+    "No weighted-window numerical search, Gaussian determinant evaluation, pilot, old scientific control, external-model inference or proof-assistant build."
+  ],
+  "same_family_internal_review": true
+}
