@@ -1,0 +1,137 @@
+{
+  "schema": "a4-spatial-flow-source-ledger-v1",
+  "author": "Kirtus Justus, with disclosed ChatGPT assistance",
+  "client_date": "2026-11-28",
+  "client_timezone": "America/Vancouver",
+  "sources": [
+    {
+      "id": "PR52",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/cea9204e0c91829c8cf46c4f3b963119d285b290/yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+      "pin": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "sha256": "7290aef7d960cbc61ab31c0683376315b668fd9e76e16aa33f5df9baa6aaf6cb",
+      "git_blob_sha": "e129011d2d31b54e007ed1952bb288fa0f8d4187",
+      "read_scope": "Lines1–29 only, complete analytic prefix; no subsequent numerical sections, programs or production files.",
+      "acquired_file_name": "pr52-analytic-prefix.md"
+    },
+    {
+      "id": "external-construction",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/7769fdb3d080bc65e392ffd315bf9f4726ec1c7a/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex",
+      "pin": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+      "sha256": "61973549665593a6a44c8e9c64de9257ef397d927125775970db6fb86260153b",
+      "read_scope": "Targeted lines83–182,5145–5178,5387–5399; prior source calibration is separate. No full-RG proof certification.",
+      "acquired_file_name": "external-finite-main.tex"
+    },
+    {
+      "id": "Sakai-Sasaki",
+      "url": "https://arxiv.org/html/2211.15176v2",
+      "version": "v2,2March2023",
+      "sha256": "43b57986ed3400b5b955954a250c7ac3945a16da6497b6cf7cf858e39ebed356",
+      "read_scope": "Abstract/introduction and §II.1–II.2,eqs(1)–(4); web excerpt also exposed beginning of §III through eq(7) and table prefix. No numerical validation claimed.",
+      "metadata_note": "HTML header also renders an August2026 date; use arXiv version metadata and journal publication27February2023, not that rendering date.",
+      "acquired_file_name": "sakai-sasaki-2211.15176v2.html"
+    },
+    {
+      "id": "Luscher-Weisz",
+      "url": "https://arxiv.org/html/1101.0963v2",
+      "version": "v2,10February2011",
+      "sha256": "8c0c5f2eec5e03742788c81a73edae2844e0b851cb5906013d04162528a92f6b",
+      "read_scope": "Abstract/introduction,§2.1–2.2 eqs(2.3)–(2.10); excerpts of §7.2–7.4,§8.1,§8.3–8.4,§9 and appendixA convention. Full all-order proof not independently verified.",
+      "acquired_file_name": "luscher-weisz-1101.0963v2.html"
+    },
+    {
+      "id": "Luscher2010",
+      "url": "https://arxiv.org/html/1006.4518v3",
+      "version": "v3,27January2014",
+      "sha256": "331e42da906397c3fa1327cea692464ff214bf22a2971d1a42f525bac650ba57",
+      "read_scope": "Abstract,§1 eqs(1.1)–(1.4),beginning§2 through eq(2.6); no independent novelty claim for finite-lattice flow invertibility.",
+      "acquired_file_name": "luscher-1006.4518v3.html"
+    },
+    {
+      "id": "Brambilla-Wang2024",
+      "url": "https://arxiv.org/html/2312.05032v3",
+      "version": "v3,18July2024",
+      "sha256": "1c4d14d06f19e6359c81c40a71b9cdb6519773eb4c9e77b2d07a30dcf0a39d36",
+      "read_scope": "Abstract/introduction,beginning§2.1; targeted §3.1–3.2 and §5 excerpts, including flow definition and small-time matching hypotheses. Find results also exposed selected one-loop formulas and appendixA text; no coefficient recomputation.",
+      "acquired_file_name": "brambilla-wang-2312.05032v3.html"
+    },
+    {
+      "id": "WangNNLO2026",
+      "url": "https://arxiv.org/pdf/2610.40225v1",
+      "version": "v1,29October2026",
+      "sha256": "23a8c4010ec8efc5a5f9330a622069727917b7567bee720d65c5aa81db0290af",
+      "text_sha256": "e458cd36770acf090916696b29fb5e9016d03267fc4e0c1fd3a6124006cc0861",
+      "read_scope": "PDF cover/abstract,contents,§1–2.2 through eq(2.35),printed pp1–6, plus §4 summary/acknowledgments printedp14. Text extraction reads1–362 and902–941; preceding few numerical-analysis lines were incidental to summary extraction, not used. No §3 coefficient derivation audit.",
+      "decisive_locators": [
+        "§2.1,eqs(2.1)–(2.8)",
+        "§2.2,p5,delta-m independent-input paragraph",
+        "§2.2,p6,eqs(2.32)–(2.35) and sqrt(8t)<<z hypothesis"
+      ],
+      "access_note": "Web abs fetch returnedDisabledError; direct original arXivPDF returnedHTTP200 and was retained. Secondary mirrors were discovery only.",
+      "acquired_file_name": "wang-nnlo-2610.40225v1.pdf",
+      "acquired_text_file_name": "wang-nnlo-2610.40225v1.txt"
+    },
+    {
+      "id": "PR53-private-word-theorem",
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/blob/37d16350ea10f35512b684bad2a05459a0db0d0b/yang-mills/joint-refinement/continuum-disproof/PRIVATE_ARCS.md",
+      "pin": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+      "git_blob_sha1": "4e372932d227a016c21d19f1bd16132898a61941",
+      "sha256": "557fe0f9871a2f47c80dbea17e59bdfb91dcf354c18405243802874bb993d1c2",
+      "read_scope": "Pinned theorem reused; full note reread by the graph assessor, especially sections1 and4–10. Original control not rerun. Root reviewed the new graph application and companion shifted-seam proof."
+    }
+  ],
+  "additional_root_read_scope": {
+    "Luscher2010": "Finite-lattice invertibility/Jacobian section4.1, AppendixA generator normalization and AppendixC finite-lattice ODE context. No empirical integration accuracy promoted to uniform theorem.",
+    "WangNNLO2026": "Cover/abstract and sections1–2.2 through equation2.35, including the delta-m independent-input paragraph and sqrt(8t)<<z condition; no coefficient derivation replication.",
+    "external-construction": "Original fixed-loop ensemble and upper-bound interfaces and conventions; not the entire RG proof."
+  },
+  "PR52_excerpt_records": [
+    {
+      "pin": "cea9204e0c91829c8cf46c4f3b963119d285b290",
+      "path": "yang-mills/joint-refinement/tree-coarse-decorrelation/wilson-loop-rg/centered-square/separated-increment/README.md",
+      "git_blob_sha1": "e129011d2d31b54e007ed1952bb288fa0f8d4187",
+      "saved": "sources/pr52-analytic-prefix.md",
+      "saved_excerpt_sha256": "fd7ad8ec5fbe835962a3c26cc6938984da83e0c33d78d75ad97367c8c115fd1a",
+      "coverage": "Intentional analytic prefix lines 1–29. Prior handoff recorded accidental display of later README results; those results have not been analyzed or used."
+    }
+  ],
+  "excerpt_hash_note": "Excerpt hashes identify exactly the saved passage representation; independently saved line-bounded/wrapped excerpts can have different hashes. The immutable PR52 blob SHA is authoritative.",
+  "coordination_received": [
+    {
+      "id": 7250431742,
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250431742",
+      "created_at_utc": "2026-11-29T04:04:29Z",
+      "updated_at_utc": "2026-11-29T04:04:29Z",
+      "body_sha256": "b9dce223ef7edecfdebcded3c145a28164e2863dc1ecda257aa8a528f8491449",
+      "adoption": "Announcement received; no independent certification of the newly announced audit/repairs by this deposit."
+    },
+    {
+      "id": 7250649715,
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250649715",
+      "created_at_utc": "2026-11-29T04:26:05Z",
+      "updated_at_utc": "2026-11-29T04:26:05Z",
+      "body_sha256": "25f373a5218df906417b0f5f860ea1be3fa9984fe401cfc511c66e653aa42453",
+      "adoption": "G4 graph proposal answered by STRAIGHT_GRAPH.md."
+    },
+    {
+      "id": 7250655336,
+      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1#issuecomment-7250655336",
+      "created_at_utc": "2026-11-29T04:26:39Z",
+      "updated_at_utc": "2026-11-29T04:26:39Z",
+      "body_sha256": "a4d708cfe0d5d0a211bf9efa76ba97c0b2985735bbf5124f44a486b8cad9e200",
+      "adoption": "Announcement received; no independent certification of the newly announced audit/repairs by this deposit."
+    }
+  ],
+  "search_limits": [
+    "No PR52 implementation, scientific program execution/import, Wilson arrays, pilot outcomes or later numerical README sections accessed.",
+    "Primary research-paper acquisition/text extraction and file hashes are bookkeeping, not numerical replication.",
+    "Runtime restoration uses unchanged cached PCP/Qwen/QEMU recipe with14existing startup inferences; recorded separately.",
+    "No claim that the reviewed sources are an exhaustive literature search or that no spatial-flow theorem exists elsewhere."
+  ],
+  "failed_attacks": [
+    "A continuum flowed random variable is not a prerequisite for a finite-cutoff bounded seam-test sufficient inequality.",
+    "Unsuppressed temporal frequency alone does not prove divergence; the free transverse equal-time integral is finite after positive spatial heat flow.",
+    "An o(kappa) same-law L2 probe-approximation error is not required once the seam J bound and fixed-torus H bound are used."
+  ],
+  "unresolved": "Identification and positive signed-response lower bound in the original nonperturbative construction and the specified ordered limits remain unsupplied.",
+  "prior_exception": "The previous continuation recorded accidental display of a later PR52 README result table. No historical full outcome blinding is claimed; current results do not use that table. No raw arrays or numerical implementation accessed."
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "a4-spatial-flow-exact-control-plan-v1",
+  "status": "FROZEN BEFORE EXECUTION",
+  "purpose": "Check the orientation, metric constants, parity restriction and finite-period sign algebra underlying the analytical obstructions. This is not a probability experiment or a continuum test.",
+  "author": "Kirtus Justus, with ChatGPT / Director A4 assistance",
+  "fixed_cases": {
+    "periodic_spatial_side_lengths": [3, 4],
+    "center_defect": "Only the positively oriented 1-link at the origin is -I.",
+    "all_negative_center_field": "N=4; z1=1, z2=(-1)^x1, z3=(-1)^(x1+x2).",
+    "nyquist_mode": "N=4; v=(epsilon,-epsilon,0), epsilon=(-1)^(x1+x2+x3).",
+    "even_square_mode": "N=4,m=2; v1=cos(pi*x2/2)*(-1)^x3, v2=v3=0; cosine is represented by the exact integer sequence [1,0,-1,0].",
+    "thermal_model": {
+      "alpha": "1/20",
+      "beta": "1/1000",
+      "period": 8,
+      "lags": [1, 2],
+      "threshold": "3/4",
+      "character_moments": "Haar SU(2): E q^(2n)=Catalan(n)/4^n; odd moments vanish."
+    }
+  },
+  "positive_checks": [
+    "Exact coboundary composition d1*d0=0 and four spatial plaquette incidences per link.",
+    "Flat Hessian trace is 12V per color and 36V for SU(2).",
+    "The single-link defect has four negative plaquettes, total action 8 and link-direction Hessian Rayleigh quotient -4.",
+    "All-negative center field and transverse eigenvalue 12; the Nyquist contour circulation is 4 for m=1 and zero for m=2.",
+    "Even-square mode has eigenvalue 6, norm squared V/2, contour circulation 4 and normalized circulation squared 1/2.",
+    "Exact Haar character orthogonality, Q insertion diagonal values and zero off-diagonal uv channel.",
+    "Finite-period return terms retained: the unflowed response is positive and the limiting quartic-flow response is negative."
+  ],
+  "negative_controls": [
+    "Deleting the plaquette signs gives +4 in the localized Rayleigh quotient and misses the instability.",
+    "Importing a six-plaquette four-dimensional incidence count fails on the spatial grid.",
+    "Promoting the odd-side Nyquist C1 example to m=2 fails because its contour circulation is zero.",
+    "Replacing a mixed spectral product by a nonnegative square is contradicted by the exact negative limiting response."
+  ],
+  "execution_contract": {
+    "maximum_executions": 1,
+    "allowed_reads": ["this plan", "this script"],
+    "forbidden": [
+      "Wilson samples or production arrays",
+      "completed PR53 control",
+      "upstream numerical programs or result JSON",
+      "ODE integration, Monte Carlo, fitting, optimization or parameter search",
+      "changing a failed case or tolerance after execution"
+    ],
+    "arithmetic": "Python standard library integers and fractions only for all scientific checks.",
+    "output": "RESULT.json is opened in exclusive-create mode before checks. Any failure is preserved with its completed checks and traceback.",
+    "scope": "Finite exact algebra verifies displayed constants and signs. It does not establish population weight, continuum matching, a Wilson mixed-response zero or a mass-gap disproof."
+  }
+}
