@@ -1,0 +1,12 @@
+[
+  {
+    "label": "negative_upper",
+    "find": "b/a ≤ D*r/d := by",
+    "replace": "b/a ≤ D*r/(2*d) := by"
+  },
+  {
+    "label": "negative_product",
+    "find": "1 - (n : ℝ)*e ≤ (1-e)^n := by",
+    "replace": "1 - (n : ℝ)*e/2 ≤ (1-e)^n := by"
+  }
+]
