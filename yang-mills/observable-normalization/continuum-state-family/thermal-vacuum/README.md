@@ -277,6 +277,27 @@ Still unproved here:
 
 The displayed sharpening, source matching and arithmetic checks form this contribution. The scalar bridge, its use on separated clusters, G4's thermal-transition interpretation and general failure of necessity of global (Z) remain credited prior work.
 
+## 8. Interface with G4's sparse-link vacuum estimate
+
+G4's subsequent [finite-energy note](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/c9c81b8926087b08d701eef97952eea0831d683d/yang-mills/g4/full-attempt/block-curvature/finite-energy.md) and [rectangular-time improvement](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/c9c81b8926087b08d701eef97952eea0831d683d/yang-mills/g4/full-attempt/block-curvature/temporal-gauge.md) concern the actual vacuum slice measure at each regulator. Their input classes must remain distinct. The one-link physical-time bound is an $L^2$ operator bound and needs no higher-moment hypothesis. The up-to-five-link statement has a definite-momentum/finite-energy qualification, or a spatially averaged alternative. The growing-set extension to $k=o(\beta)$ uses an $L^p(\pi)\to L^2(\pi)$ bound for $p>2$.
+
+For the growing-set application, write the actual normalized vacuum slice function as $u=\psi/\Omega$ and $\pi(dU)=|\Omega(U)|^2dU$, so $\|u\|_{L^2(\pi)}=1$. A sufficient additional hypothesis is, for some $\eta>0$,
+$$
+\sup_{N,p}\|u_{N,p}\|_{L^{2+\eta}(\pi_{N,p})}<\infty
+$$
+on the regulators and volumes being compared. It implies uniform integrability of the squared amplitudes, since
+$$
+\int_{\{|u|>A\}}|u|^2\,d\pi
+\le A^{-\eta}\|u\|_{2+\eta}^{2+\eta}.
+$$
+A direct uniformly integrable squared-amplitude bound also suffices through truncation. For centered spatial-loop inputs this means controlling the normalized higher moment relative to the variance, rather than using boundedness of the unnormalized loop alone.
+
+The present Gram construction does not supply that hypothesis. Even its finite-cylinder $L^2$ norm convergence is conditional on the thermal/vacuum estimate in §5. Higher **separated Euclidean** word moments are not automatically higher moments of $\psi/\Omega$ under the single-time vacuum measure. If the actual slab insertion $F$ realizes $u$ by vacuum conditional expectation, conditional Jensen would bound its $L^{2+\eta}$ norm by a vacuum path moment of $F$, with its normalization retained. Even integer path moments already involve overlapping copies of the insertion; the separated-test interface by itself does not control those contact configurations.
+
+There is also a coupling obligation: G4's stated trajectory is $\beta/\log(1/a)\to11/(3\pi^2)$ in its displayed SU(2) Wilson action convention. The finite action-normalization identity in §3 does not establish that trajectory for the October witness. Consequently this note makes no automatic application of the growing-set theorem to the normalized trace state. It identifies the additional slice-integrability and trajectory inputs; it does not impose them on G4's already unconditional one-link $L^2$ statement within its own hypotheses.
+
+
+
 ## Primary source locators
 
 - **V2:** Bhattacharjee et al., [Lattice Yang–Mills at Weak Coupling, version 2](https://doi.org/10.20944/preprints202611.1282.v2), posted 20 November 2026, not peer reviewed. [Official PDF](https://www.preprints.org/frontend/manuscript/45164ff2d060ed374e9d7894f6574814/download_pub). Inspected printed pp.19–22, 28–32, 71. PDF SHA-256: c0923925e8cf776a8676fe0293915375335f9adab1a10ae54ca4da8f5e2db410.
