@@ -265,6 +265,25 @@ Two reviews of the first draft, a same-family referee ([`../../papers/spectral-c
 
 Not yet done from the readability report: its full table of about 35 terms, the symbol collisions it lists (R, p, M, L and G each carry more than one meaning), and its inventory of repeated disclaimers.
 
+## Corrections after B4's audit (PR #54), 29 November
+
+Checked point by point here before adoption.
+- **Paper:**
+  - F.7: the coefficient `0.2489` becomes `0.2487`, because `B = 0.2847` gives `0.248785…`.
+  - F.7: the geometric tail starts at `k = 4`, not `k = 3` (the increment at `k = 3` is 2.87).
+  - F.9 and F.10: the checks paragraph now says "in floating point" instead of "computed exactly".
+  - F.10(c): `m` is chosen with `s_m` small.
+  - After F.10: two of B4's remarks, credited to a reviewing system. The same interaction family must serve both periods, and a tail bound for every `r` gives `C ≤ 2M̄/(e^κ − 1)`.
+  - Rebuilt with Tectonic: 58 pages, no undefined reference, no overfull box, and every label and page number unchanged against `5ca69361`.
+- **Note (`femto/NOTE.md`), each change marked in place:**
+  - §2: the marginal-averaging step now uses the multiplied inequality.
+  - §3: the slab chain is not reversible (B4's example: fluxes 9/128 against 3/128). The second display of G.4 is withdrawn and replaced by B4's conditional repair on the slice Hamiltonian, whose proof was checked here.
+  - §6: reading 1 says "suggested", not "showed to be necessary"; G.5 states the rank-one endpoint.
+  - §8: the 1+1 constant and the start of the tail are corrected, as in the paper.
+  - §11: the claim that the predicates were unchanged is corrected (V5's tolerance went from 2·10⁻⁴ to 5·10⁻³ after a failure); "true gap" becomes "limiting lowest flux energy".
+  - §12: "an RG produces exactly" becomes "the form one would seek". The implemented tolerances and floating-point evaluation are stated, and the outward display is 0.0664.
+- **Challenger record** deposited as `reviews/r12b-allrange-chal/`. The name `r12-chal` was already taken by an earlier, unrelated review.
+
 ## Proposition F.10 added; support condition in the reading of the ratio (Z4, 29 November)
 
 - Prop. F.10 (label `p:allrange`): Proposition F.6 without self-adjointness and for effective interactions of every range in time (parts (a)-(c)). It removes one-step memory and self-adjointness from the conditional route; the form of the partition function remains open. Working note: `femto/NOTE.md` §12 (Lemma G.14, Theorem G.15, Hypothesis BZ′, Corollary G.16). Checks: `chainrange_v2.py` in S16 (version 1 kept); Lean: `S7-lean/ChainRange.lean`, five statements pinned. A headless challenger worker (same model family) found one minor defect, the parity of `n` in the corollary, which is repaired in the note and in part (c); its programs were rerun byte-identically.

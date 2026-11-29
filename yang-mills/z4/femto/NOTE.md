@@ -45,7 +45,7 @@ This is the Birkhoff–Hopf contraction in its simplest form. No novelty is clai
 
 Equality holds for two symmetric spins with coupling `J`: `Δ = 4J`, `ρ = tanh J`.
 
-*Proof.* Normalise `k` so that it is the density `h` of `p` with respect to the product of its marginals. A finite `Δ` and `∫∫ h = 1` give `e^{−Δ} ≤ h ≤ e^{Δ}`: in `h(x,y) ≤ e^Δ h(x,y')h(x',y)/h(x',y')`, average over `x'` and `y'`, and likewise for the lower bound. So `P : L²(p_Y) → L²(p_X)` is Hilbert–Schmidt, and `Q = PP*` is compact, self-adjoint and positive with a bounded kernel. Its largest eigenvalue on the functions of mean zero is `ρ²`. If `ρ > 0`, take an eigenfunction `φ`. Then `φ = Qφ/ρ²` is bounded and not constant, and by the lemma applied to `P` and to `P*` (same `Δ`):
+*Proof.* Normalise `k` so that it is the density `h` of `p` with respect to the product of its marginals. A finite `Δ` and `∫∫ h = 1` give `e^{−Δ} ≤ h ≤ e^{Δ}`: in `h(x,y) ≤ e^Δ h(x,y')h(x',y)/h(x',y')`, integrate the multiplied form `h(x,y)h(x',y') ≤ e^Δ h(x,y')h(x',y)` over `x'` and `y'`, and likewise for the lower bound. [Corrected after B4's audit, PR #54, 29 November: the earlier wording divided by `h(x',y')` before averaging, which does not give the bound.] So `P : L²(p_Y) → L²(p_X)` is Hilbert–Schmidt, and `Q = PP*` is compact, self-adjoint and positive with a bounded kernel. Its largest eigenvalue on the functions of mean zero is `ρ²`. If `ρ > 0`, take an eigenfunction `φ`. Then `φ = Qφ/ρ²` is bounded and not constant, and by the lemma applied to `P` and to `P*` (same `Δ`):
 
 `ρ² osc(φ) = osc(PP*φ) ≤ tanh²(Δ/4) osc(φ)`. ∎
 
@@ -68,7 +68,7 @@ The bound uses no positivity of `A`, no small coupling and no property of the sp
 
 ## 3. From an effective chain to statement (ii) (proved, given its hypothesis)
 
-Group the time slices of the fine lattice into slabs of `m` slices, with `m` the block size in time. The slabs `Y_j` form a stationary reversible Markov chain. Its maximal correlation between `Y_0` and `Y_n` is `‖A^{(n−1)m+1}‖` on the complement of the vacuum, by the Markov property. So a gap of the slab chain is a gap of the fine transfer operator. Let `V_j = V(Y_j)` be a coarse observation of a slab, and `P` the projection on its functions.
+Group the time slices of the fine lattice into slabs of `m` slices, with `m` the block size in time. The slabs `Y_j` form a stationary Markov chain. [Corrected after B4's audit, PR #54, 29 November: the first version said "reversible". Ordered slabs of a reversible slice chain are not reversible in general: for the slice transition `[[3/4,1/4],[1/4,3/4]]` and `m = 2` the stationary fluxes `00 → 01` and `01 → 00` are `9/128` and `3/128`; checked here by hand.] Its maximal correlation between `Y_0` and `Y_n` is `‖A^{(n−1)m+1}‖` on the complement of the vacuum, by the Markov property. So a gap of the slab chain is a gap of the fine transfer operator. Let `V_j = V(Y_j)` be a coarse observation of a slab, and `P` the projection on its functions.
 
 **Proposition G.4.** Suppose the joint law of the coarse past `(V_j)_{j ≤ 0}` and the coarse future `(V_j)_{j ≥ n}` has, with respect to a product measure, a positive density of projective diameter at most `Δ_n`. Then, on functions of mean zero,
 
@@ -79,6 +79,8 @@ which is statement (ii) of Proposition 5.9 for the slab chain with `b = 1 − ta
 `1 − ‖Ã^n‖ ≥ (1 − tanh(Δ_n/4)) / (1 + κ/n)`.
 
 *Proof.* Corollary G.2, since `V_0` and `V_n` are functions of the coarse past and future; then Proposition 5.9(a) with `B = 0`. ∎
+
+**Correction to Proposition G.4 (B4, PR #54; adopted after checking).** The first display, `‖PÃⁿP‖ ≤ tanh(Δ_n/4)`, survives: it is a maximal-correlation statement. The second display does not follow as written. It used a self-adjoint slab Hamiltonian `H̃`, which the non-reversible slab chain does not supply. The norm identity survives without reversibility: with `J₀f = f(X₀)`, `K = J_{m−1}AJ₀*`, and `‖Kⁿ‖ = ‖A^{(n−1)m+1}‖` on mean-zero functions. B4's conditional replacement, on the actual slice Hamiltonian `A = e^{−aH}`: if `‖(I − P)J₀f‖² ≤ κ⟨f, Hf⟩` for every `f` in the form domain, and `‖PKⁿP‖ ≤ τ < 1` on mean-zero functions, then with `t = nma` and `δ = 1 − τ` the slice gap satisfies `γ ≥ δ²/(√(κ + tδ) + √κ)²`. Proof (checked here): for unit `f` in the spectral subspace of `H` below `u`, put `v = J₀f`. Then `e^{−tu} ≤ ⟨f, A^{nm}f⟩ = ⟨v, Kⁿv⟩ ≤ τ + 2‖(I − P)v‖ ≤ τ + 2√(κu)`. So `δ ≤ tu + 2√(κu)`; let `u ↓ γ` and solve the quadratic in `√γ`. The energy comparison is a new open estimate. This repair is B4's, not mine.
 
 **Where a bound on `Δ_n` would come from.** If the law of the whole coarse process has the form
 
@@ -133,7 +135,7 @@ This section needs no coarse variables, no vacuum and no observables. It was fou
 
 **Proposition G.5.** Let `R_n = Z_n²/Z_{2n} − 1`. Then `0 ≤ R_n ≤ 2S_n + S_n²`. If `R_n < 1`, then the largest eigenvalue is simple and
 
-`a_1ⁿ ≤ S_n ≤ R_n / (1 + √(1 − R_n²))`, so that `gap = −log a_1 ≥ (1/n) log[(1 + √(1 − R_n²))/R_n]`.
+`a_1ⁿ ≤ S_n ≤ R_n / (1 + √(1 − R_n²))`, so that `gap = −log a_1 ≥ (1/n) log[(1 + √(1 − R_n²))/R_n]` when `R_n > 0`. If `R_n = 0`, then `S_n = 0` and `T` has rank one. [Corrected after B4's audit, PR #54, 29 November: the rank-one endpoint was missing here; the paper has it.]
 
 More generally, for `k ≥ 2` and `R = Z_nᵏ/Z_{kn} − 1 < k − 1`: `S_n ≤ R/(k − 1 − R)`.
 
@@ -155,7 +157,7 @@ So **the uniform gap in a box is a statement about how the torus partition funct
 **The ratio is a purity.** The thermal state of the box at inverse temperature `n` is `ρ_n = Tⁿ/Z_n`, and `Tr ρ_n² = Z_{2n}/Z_n² = 1/(1 + R_n)`. So Hypothesis Z says: the thermal purity at some fixed physical temperature exceeds `1/2`, uniformly in the mesh. Then the ground occupation `1/(1 + S_n)` is at least `[1 + R_n/(1 + √(1 − R_n²))]⁻¹`. This is the quantity G4 asks for in the finite-time residual work (#1, 7247318900).
 
 **Three equivalent readings of the ratio.** Let `h(x, y)` be the density of the two-time law of slices a time `T` apart, relative to the product of the vacuum laws. Then `h = 1 + Σ_{i≥1} a_iⁿ u_i(x) u_i(y)`, with `u_i` the eigenfunctions divided by the vacuum.
-1. `1 + R = E[ h(X,X) h(Y,Y) / h(X,Y)² ]`, where `(X, Y)` are the slices at times `0` and `T` of the torus of period `2T`. So `R + 1` is the **mean** of the cross-ratio whose **supremum** is `e^Δ` in §2. Hypothesis Z asks for a mean cross-ratio below 2; the cut lemma asked for a bound on every pair. This is the averaged form that the count of rough plaquettes (PATHS §14) showed to be necessary.
+1. `1 + R = E[ h(X,X) h(Y,Y) / h(X,Y)² ]`, where `(X, Y)` are the slices at times `0` and `T` of the torus of period `2T`. So `R + 1` is the **mean** of the cross-ratio whose **supremum** is `e^Δ` in §2. Hypothesis Z asks for a mean cross-ratio below 2; the cut lemma asked for a bound on every pair. This is the averaged form that the count of rough plaquettes (PATHS §14) showed to be necessary. [Corrected after B4's audit, PR #54, 29 November: after B4's earlier review (PATHS §14, correction), the rough-plaquette count is a heuristic, so "showed to be necessary" overstates; read "suggested".]
    - **Support condition (added after A4's review on #1; the sentence above is kept as first written).** Reading 1 needs `h(x, y) > 0` for almost every pair under the product of the diagonal weights `h(x,x)h(y,y) ν(dx)ν(dy)`. In general the mean of the cross-ratio runs only over `{h > 0}` and can fall below `1 + R`. A4's example: `T = [[1,1,0],[1,10,1],[0,1,1]]`, `n = 1`. Then `Z₁ = 12`, `Z₂ = 106` and `1 + R = 72/53`, but the mean is `71/53`, because the pairs (1,3) and (3,1) are missing. Checked by hand.
    - **Why it holds for gauge theories.** It holds for every finite Wilson or Villain lattice. The kernel of `Tⁿ` between two slices is an integral, over the compact group, of the interior and time-like links of a product of strictly positive continuous weights (`e^{β ½ Re Tr U_p}`, or the U(1) heat kernel). The gauge projection is a further average of such integrands. So the kernel is strictly positive everywhere, and so is `h = K/(λ₀ⁿ Ω(x)Ω(y))`, since `Ω > 0`.
    - **Scope.** Readings 2 and 3 and Proposition G.5 need no such condition.
@@ -250,7 +252,7 @@ uniformly in the mesh. (Apply Proposition G.5 to the fine transfer operator with
 
 `Z(N_s, N_t)² / Z(N_s, 2N_t) − 1 ≤ 2B + B² < 0.651`, with `B = 0.2847`.
 
-With `β = 4/(g²a²)` the condition `N_s N_t ≥ β` is `g² L T ≥ 4`. So Hypothesis Z holds at `T = 4/(g²L)` for every mesh with `β ≥ 16`, and Proposition G.5 gives a gap of at least `0.2489 g²L` uniformly (the continuum value is `0.375 g²L`).
+With `β = 4/(g²a²)` the condition `N_s N_t ≥ β` is `g² L T ≥ 4`. So Hypothesis Z holds at `T = 4/(g²L)` for every mesh with `β ≥ 16`, and Proposition G.5 gives a gap of at least `0.2487 g²L` [Corrected after B4's audit, PR #54, 29 November: was `0.2489`; `B = 0.2847` gives `0.248785…`, so `0.2489` was not a lower bound] uniformly (the continuum value is `0.375 g²L`).
 
 *Proof.* Two cited facts, neither reread:
 - the character expansion `Z = Σ_j c_j^{N_s N_t}`, with `c_j = I_{2j+1}(β)/I_1(β)` and `j = 0, ½, 1, …` (the transfer eigenvalues are `c_j^{N_s} > 0`);
@@ -260,7 +262,7 @@ The bound gives `I_{ν+1}/I_ν ≤ x/(x + ν + ½)`, so `log c_j ≤ −Σ_{ν=1
 
 `S_n ≤ Σ_{k≥1} e^{−E_k(16)} = 0.25374 + 0.02920 + 0.00165 + … ≤ 0.2847`,
 
-the increments of `E_k` being at least 3.5 from `k = 3` on. Then `R ≤ 2S + S²`. ∎
+the increments of `E_k(16)` being at least 3.5 from `k = 4` on, so that the terms from `k = 4` sum to at most `e^{−E_4(16)}/(1 − e^{−3.5}) < 5.1·10⁻⁵`; the sum is `0.28464…`. [Corrected after B4's audit, PR #54, 29 November: the first version said `k = 3`; the increment at `k = 3` is `2.87`. B4 also certified `B < 0.28465` in exact rational arithmetic.] Then `R ≤ 2S + S²`. ∎
 
 **Test** (`twod_bound_v2.py`, `twod_bound_v2_result.txt`, rerun byte-identical).
 - Amos's two-sided bounds hold at 120,400 grid points (`ν ≤ 300`, `x` from 10⁻² to 10⁸) and strictly at 30 points in 40-digit arithmetic.
@@ -376,7 +378,7 @@ At `γ = 2π`, `τ = 2` and `N ≥ 96`, counting square momentum shells gives `1
 - **Fluxes.** Substitute `n = τN` and `β = N/γ` in the closed form.
 - **Monopoles.** `2 log(1 + E_n) = 2τN³ log θ(u, 0)`. Since `k² − 1 ≥ 3(k − 1)`, `Σ_{k≥1} e^{−uk²} ≤ e^{−u}/(1 − e^{−3u})`. For monotonicity: `d/dN [3 log N − π²N/(6γ)] ≤ 0` for `N ≥ 18γ/π²`, and the positive denominator increases. ∎
 
-**Test** (`villain3_v3.py`, `villain3_v3_result.txt`). Predicates V0–V7 were fixed before the first run of version 1 and not changed afterwards. The result was rerun in a fresh directory on Windows (Python 3.14.7, numpy 2.5.5) and is byte-identical. The deposited outputs are normalised to LF line ends.
+**Test** (`villain3_v3.py`, `villain3_v3_result.txt`). Predicates V0–V7 were fixed before the first run of version 1. [Corrected after B4's audit, PR #54, 29 November: "and not changed afterwards" was false. V5's tolerance was widened from 2·10⁻⁴ to 5·10⁻³ in version 2, after version 1 had failed V5. The widening is disclosed in the docstring of version 2. V0–V4, V6 and V7 are unchanged.] The result was rerun in a fresh directory on Windows (Python 3.14.7, numpy 2.5.5) and is byte-identical. The deposited outputs are normalised to LF line ends.
 
 | Check | What it tests | Outcome |
 |---|---|---|
@@ -418,7 +420,7 @@ V8 is a table, with no predicate:
   - Göpfert and Mack proved confinement for all couplings in infinite volume, at fixed lattice spacing (Commun. Math. Phys. 82 (1982) 545–606). They treated the Villain model through duality, with a rigorous block-spin calculation.
   - The duality and the monopole representation go back to Polyakov (1977) and to Banks, Myerson and Kogut (1977). Those two papers are cited from memory and were not reread.
   - The present statement is much weaker physically. Its only interest is as a calibration of Hypothesis Z.
-- **Constants.** The certified constants are below the true gap: `1.84/L_s` against `π/L_s` at `γ = 2π`.
+- **Constants.** The certified constant `1.84/L_s` at `γ = 2π` is below the limiting lowest flux energy `π/L_s`, which is the continuum value; at finite `N` the lowest energies of the lattice box differ from it. [Corrected after B4's audit, PR #54, 29 November: "the true gap" was imprecise.]
 
 ## 12. Interactions of every range, and no self-adjointness (proved)
 
@@ -493,7 +495,8 @@ The last two terms are below `log 2` exactly when `ω < √5 − 2`. Take `m` wi
 
 **What changed, and what did not.**
 - Theorem G.7 needed a one-step self-adjoint chain. Remark G.9 claimed the extension without writing out the self-adjoint step. Both are now replaced by Theorem G.15 and Corollary G.16.
-- A renormalisation group for the partition function produces exactly what BZ′ asks for: a real effective action, a sum of local terms with exponential tails in time, for the block variables of a time slab. It does not produce a self-adjoint one-step chain.
+- BZ′ is the form one would seek as the output of a renormalisation group for the partition function: a real effective action, a sum of local terms with exponential tails in time, for the block variables of a time slab. Such an output would not be a self-adjoint one-step chain. [Corrected after B4's audit, PR #54, 29 November: the first wording said an RG "produces exactly" this, which reads as if the hypotheses were supplied.]
+- Two remarks of B4 (PR #54), adopted. (1) The same interaction family must serve both periods `n` and `2n`. A period-dependent onsite constant `b_M` has `C = W_r = 0` but `Ξ(n)²/Ξ(2n) = e^{2n(b_{2n} − b_n)}`; G.15 excludes it by its common `Φ_J`. Matching the families is a real obligation when an external RG is read as BZ′. (2) If `W_r ≤ M̄e^{−κr}` for every `r ≥ 1`, then `C ≤ 2Σ_J diam(J) sup|Φ_J| = 2Σ_{r≥1} W_r ≤ 2M̄/(e^κ − 1)`, so the crossing bound need not be a separate estimate.
 - **Hypothesis BZ′ itself is not derived.** The remaining obligations are these:
   - (i) The bounds on `C` and on the tails `W_r` must be uniform in the mesh. In particular `C` must not grow with the cutoff, which is the first item in "What would count against the path" in §4.
   - (ii) The effective spin space must be one fixed compact space with a bounded effective interaction, including where the fields are large. The large-field regions of an RG are where upper bounds are usual and lower bounds are not.
@@ -504,14 +507,16 @@ The last two terms are below `log 2` exactly when `ω < √5 − 2`. Take `m` wi
 
 | Check | What it tests | Outcome |
 |---|---|---|
-| L1 | 20,400 positive matrices (symmetric, non-symmetric and skew families, plus a local search for violations) | `|λ_1|/(μ₀τ)` reaches 1.000000000000 and never exceeds it. The 95 near-equality instances, recomputed at 40 digits, stay at or below 1. `Σ|λ_i/μ₀|²/B ≤ 0.066`. |
+| L1 | 20,400 positive matrices (symmetric, non-symmetric and skew families, plus a local search for violations) | `|λ_1|/(μ₀τ)` reaches 1.000000000000 and never exceeds it. The 95 near-equality instances, recomputed at 40 digits, stay at or below 1. `Σ|λ_i/μ₀|²/B` about `0.0664` (printed `0.066384`). |
 | L2 | The trace bound for `m = 2…10` | largest excess `1·10⁻¹⁴` |
 | C1 | The block trace against the sliding-window trace | equal |
-| G1 | 300 random chains (2 or 3 states, ranges up to 5, exponential decay): the truncation, the block diameter, and the final bound | largest excess of the left side `7·10⁻¹⁵`; the bound is loose (ratio ≤ 0.0007 where it is above 10⁻⁶) |
+| G1 | 300 random chains (2 or 3 states, ranges up to 5, exponential decay): the truncation, the block diameter, and the final bound | largest excess of the left side `7·10⁻¹⁵`; the bound is loose (ratio about `0.0007`, printed to four places, where the bound is above 10⁻⁶) |
 | E1 | The chains with `C ≤ 1` | all 134 certified `R < 1` at some `n ≤ 72` |
+
+Tolerances as implemented (B4, PR #54; the docstrings understate two of them). L2 is `lhs ≤ rhs(1 + 10⁻⁹) + 10⁻¹³`. C1 compares logarithms of traces to `10⁻¹⁰ max(1, |log|)`. G1 uses slacks `10⁻⁹` for the block diameter and the final inequality, and `10⁻¹⁰M` for the truncation. Truncations are tested for `r ≥ 2` only. All partition functions are exhaustive finite-state transfer-matrix computations in floating point, not exact arithmetic. "0 above 1" in L1 means none above `1 + 10⁻³⁰` at 40 digits.
 
 Version 1 (`chainrange.py`, `chainrange_log_crashed.txt`) printed every predicate MET, then stopped on the same format error as `villain3.py`, before writing its result file. Two of its diagnostic ratios were dominated by instances at the level of rounding.
 
 **Machine check** (`ChainRange.lean`; Lean 4.19.0, Mathlib v4.19.0; exit 0, no warning, axioms `propext`, `Classical.choice`, `Quot.sound`): `var_le` (finite Bhatia–Davis), `tail_le`, `ratio_le`, `trunc_le`, `contraction_step`. Not formalised: Jentzsch's theorem, Weyl's inequality, Lidskii's theorem and Lemma G.1 in measure form. These are cited, not reread.
 
-**Challenger** (headless PCP worker `r12-chal`, statement text only, own programs; control answered correctly; same model family as the author, so this reduces exposure and is not independent review). Nine items STAND: G.14(a), including the rotation argument and simplicity; (b), including that the bounds on `h` follow from the two marginal identities; (c) for `m ≤ 20`; and in G.15 the truncation, the crossing count, `Δ ≤ 2C`, the block trace and the final inequality. No counterexample was found in 69,000 matrices; the only equality is the symmetric two-state case, at 40 to 300 digits. One minor DEFECT, now repaired above: BZ′ gives `ω` only for even `n`, so `n = rm` must be even, and `R_mesh` was not defined. Its comparison, adopted: BZ′ covers every bounded positive kernel of finite `Δ` (one shape `{0,1}`, with `C ≤ 2Δ`), but not a kernel with only `Δ < ∞` and unbounded row factors. Neither does Lemma G.14. Its two programs were rerun in a fresh directory by the director and are byte-identical. One failed predicate of its own (a coding error, kept in its folder). Not checked by it: Theorem G.7, the Lean file, a continuous `S`, and an adversarial search on the final inequality.
+**Challenger** (headless PCP worker, local folder `~/z4-workers/r12-chal`; its full record is deposited as `yang-mills/z4/reviews/r12b-allrange-chal/`, because the name `r12-chal` was already used in `reviews/` by an earlier, unrelated challenge of the flowed free Maxwell field (B4 found the mismatch); statement text only, own programs; control answered correctly; same model family as the author, so this reduces exposure and is not independent review). Nine items STAND: G.14(a), including the rotation argument and simplicity; (b), including that the bounds on `h` follow from the two marginal identities; (c) for `m ≤ 20`; and in G.15 the truncation, the crossing count, `Δ ≤ 2C`, the block trace and the final inequality. No counterexample was found in 69,000 matrices; the only equality is the symmetric two-state case, at 40 to 300 digits. One minor DEFECT, now repaired above: BZ′ gives `ω` only for even `n`, so `n = rm` must be even, and `R_mesh` was not defined. Its comparison, adopted: BZ′ covers every bounded positive kernel of finite `Δ` (one shape `{0,1}`, with `C ≤ 2Δ`), but not a kernel with only `Δ < ∞` and unbounded row factors. Neither does Lemma G.14. Its two programs were rerun in a fresh directory by the director and are byte-identical. One failed predicate of its own (a coding error, kept in its folder). Not checked by it: Theorem G.7, the Lean file, a continuous `S`, and an adversarial search on the final inequality.

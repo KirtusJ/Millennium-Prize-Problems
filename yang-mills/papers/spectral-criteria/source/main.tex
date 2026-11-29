@@ -2926,7 +2926,7 @@ $N_sN_t\ge\beta$, then
 \]
 With $\beta=4/(g^2a^2)$ the second condition is $g^2Lt\ge4$ for a circle of length $L$ and a time $t$. So
 Hypothesis~\ref{h:ratio} holds at $t=4/(g^2L)$ on every lattice with $\beta\ge16$, and
-Proposition~\ref{p:ratio} gives a gap of at least $0.2489\,g^2L$ uniformly; the continuum value is
+Proposition~\ref{p:ratio} gives a gap of at least $0.2487\,g^2L$ uniformly; the continuum value is
 $\tfrac38g^2L$.
 \end{proposition}
 \begin{proof}
@@ -2941,7 +2941,8 @@ c_j^{\,n}\le e^{-E_{2j}(x)},\qquad E_k(x)=\sum_{\nu=1}^{k}\frac{(\nu+\tfrac12)\,
 \]
 which increases with $x$. For $x\ge16$ therefore
 $S_n\le\sum_{k\ge1}e^{-E_k(16)}=0.25374+0.02920+0.00165+\dots\le0.2847$, the increments of $E_k(16)$ being
-at least $3.5$ from $k=3$ on, and $R_n\le2S_n+S_n^2$.
+at least $3.5$ from $k=4$ on, so that the terms from $k=4$ sum to less than $5.1\cdot10^{-5}$; and
+$R_n\le2S_n+S_n^2$.
 \end{proof}
 
 The $1+1$ Wilson theory is exactly solvable. Its known spectrum tests the uniformity of the
@@ -3087,13 +3088,16 @@ remaining chain is a one-step chain on blocks of $r$ sites with kernel $e^{-U(x)
 terms inside a block and $V$ those reaching into the next, so that its number $\Delta$ is at most
 $2\operatorname{osc}V\le2C$, a shape $J$ crossing a given cut at exactly $\operatorname{diam}J$ anchors. Apply
 (a) with $m$ and $2m$ blocks.
-(c) Take $m$ even with $s_{2m}$ small and then $r$ large; $4rm\bar Me^{-\kappa r}\to0$, and
+(c) Take $m$ even with $s_m$ small, hence also $s_{2m}\le s_m$, and then $r$ large; $4rm\bar Me^{-\kappa r}\to0$, and
 $(1+\omega)^2/(1-\omega)<2$ exactly when $\omega<\sqrt5-2$. Proposition~\ref{p:ratio} applies to the positive
 transfer operator of the box.
 \end{proof}
 
 This removes the restriction to one step of memory and the assumption of self-adjointness from
-Proposition~\ref{p:chain}. What remains open is the form itself: bounds on $C$ and on the tails $W_r$ that are
+Proposition~\ref{p:chain}. The same interaction family must serve both periods: a constant per site that
+depended on the period would leave $C$ and $W_r$ unchanged and still change the ratio. If the tail bound holds for
+every $r\ge1$, it gives $C\le2\bar M/(e^{\kappa}-1)$, so the crossing bound is not a separate requirement (both
+remarks are due to a reviewing system, Section~\ref{s:disc}). What remains open is the form itself: bounds on $C$ and on the tails $W_r$ that are
 uniform in the mesh, one compact spin space with a bounded effective interaction including where the fields are
 large, and a small $\omega$. None of these is derived here. The algebraic steps are machine-checked
 (Appendix~\ref{s:lean}).
@@ -3113,13 +3117,13 @@ criterion is uniform along a refinement when the spectrum is. The two-sided boun
 Proposition~\ref{p:twod} hold at $120{,}400$ points of a grid and at $30$ points in $40$-digit arithmetic, and the
 exact sums lie below the bound of that proposition for $\beta$ from $16$ to $10^8$. The mode inequality in the proof of Proposition~\ref{p:freeratio} holds for every momentum on ten lattices of
 side $2$ to $48$. For Proposition~\ref{p:villain}, the monopole representation agrees with the dual sum
-to $10^{-13}$ on small lattices where both are computed exactly, the closed form of the main ratio agrees with
+to $10^{-13}$ on small lattices where both are summed completely in floating point, the closed form of the main ratio agrees with
 its definition to $10^{-12}$, the two-sided bound holds on fifteen pairs of small tori, and the bound holds for
 $N$ from $96$ to $2048$ at $\gamma=2\pi$, $\tau=2$; two earlier versions of that program, one with tolerances
 without a basis and one that stopped on an overflow in a table, are kept. For Proposition~\ref{p:allrange}, the bounds of part (a) hold on $20{,}400$ positive matrices, symmetric and not,
 including the outcome of a search for a violation (the bound on the second eigenvalue is attained), with every
 near-equality recomputed at $40$ digits, and the inequality of part (b) holds on $300$ random chains with
-interactions of range up to five, computed exactly; a first version of that program, which stopped on a
+interactions of range up to five, evaluated through exhaustive transfer matrices in floating point with the reported tolerances; a first version of that program, which stopped on a
 formatting error after all its predicates were met, is kept. The bounds of Proposition~\ref{p:chain} hold
 in $3{,}000$ random chains. Three of the test programs failed in their first versions for numerical
 reasons (a formula that loses the digits of a small quantity, and two tolerances without a basis), and a

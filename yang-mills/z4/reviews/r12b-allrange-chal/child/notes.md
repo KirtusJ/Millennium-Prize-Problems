@@ -1,0 +1,3 @@
+- control: -ln tanh(1)=0.272341 (control.txt); control2 asserted in search.py
+- search v1: instances=63000, float best R1=1 R2=0.0716387137837, float viol=0, confirmed=2
+- 2 'confirmed' at dps40 were precision artifacts (D~400, entries span e^190); recheck.py at dps100/300 gives 0.99999999999999995 <1. No genuine counterexample.
