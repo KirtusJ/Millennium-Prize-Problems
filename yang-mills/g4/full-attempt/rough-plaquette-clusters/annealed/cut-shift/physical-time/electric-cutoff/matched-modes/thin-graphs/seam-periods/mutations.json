@@ -1,0 +1,17 @@
+[
+  {
+    "label": "negative_odds",
+    "find": "s ≤ u / (1-u) := by",
+    "replace": "s ≤ u / (2-u) := by"
+  },
+  {
+    "label": "negative_bound",
+    "find": "(x^2+y^2) ≤ 1 := by",
+    "replace": "(x^2+y^2) ≤ 1/2 := by"
+  },
+  {
+    "label": "negative_mean",
+    "find": "(x^2+y^2)) = x*y := by",
+    "replace": "(x^2+y^2)) = 2*x*y := by"
+  }
+]

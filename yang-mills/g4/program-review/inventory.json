@@ -1,0 +1,551 @@
+{
+  "scope": "Yang–Mills subtree on main and every open PR at intake; all repository PR records through #74",
+  "main": {
+    "sha": "a7651cd942ff79f9c4917fe325eea281649f64b3",
+    "paths": 10606
+  },
+  "union": {
+    "distinct_paths": 12058,
+    "distinct_revisions": 12107,
+    "families": {
+      "(root)": 1,
+      "central-quotients": 416,
+      "g4": 1656,
+      "joint-refinement": 1041,
+      "observable-normalization": 466,
+      "papers": 1433,
+      "spectral-support": 263,
+      "transfer-operator": 258,
+      "volume-uniformity": 4,
+      "z4": 6520
+    },
+    "pr_states": {
+      "merged": 32,
+      "open": 41
+    },
+    "number_prs": 73
+  },
+  "sources": {
+    ".md": 2030,
+    "bytes": 19890244,
+    ".lean": 376,
+    "lean_with_sorry_token": 12,
+    ".tex": 86
+  },
+  "external_checked_source_files": [
+    {
+      "path": "submissions/openai-20261028/checks/TwoPointPhysicalObservable.lean",
+      "git_blob": "10e3d2a6058066c928f1e20fb50f913f42b3f312",
+      "sha256": "bd2a2cc959f3c7f70d2a0e98b9f455f18f165767f0c81f71593e328385ea0ec0"
+    },
+    {
+      "path": "submissions/openai-20261028/checks/NonzeroPhysicalObservable.lean",
+      "git_blob": "37ebcfeb31a7d56c2594bae114f6591e314ad25d",
+      "sha256": "34bf80e0c29281fefb6055ee6f12dbd853401a8ec07682f91e8656e36778b0ef"
+    },
+    {
+      "path": "submissions/openai-20261028/checks/LGTWilsonBridge.lean",
+      "git_blob": "9133454ed54f4951e3773c821f43cfb7b786b152",
+      "sha256": "59a4c89ba23ad012d9d2e893cf1da936cdeae0b40e0fac423ccf149ae8b80962"
+    },
+    {
+      "path": "submissions/openai-20261028/checks/RemainingObligations.lean",
+      "git_blob": "b77623bb6b61b909fdd1650a3874c8383902c72c",
+      "sha256": "03c85631c118dce51b71f8d85ece01866e7fb62d250ef019d3e10cffba48cc02"
+    },
+    {
+      "path": "submissions/openai-20261028/checks/CommonScaleAudit.lean",
+      "git_blob": "fd7eac1ad31e550c4e6f70dc6a1e0e8a91812418",
+      "sha256": "ac9b14ad7532a98156eecd33a29ee05647f5798f2ea0c5f3d13a2d6c711d41d5"
+    },
+    {
+      "path": "submissions/openai-20261028/checks/AcceptanceSpec.lean",
+      "git_blob": "c8ba61da441bd8052877d789d2f67de78a4cccd6",
+      "sha256": "c303146d967bda49354b97ef6b7c6a4c94bd3952835a50aabeaa55a233b4f2e9"
+    }
+  ],
+  "external_commit": "319ecd5274241200b27bb5b143a59133fd670ea6",
+  "loop_preprint_commit": "7769fdb3d080bc65e392ffd315bf9f4726ec1c7a",
+  "counting": "Distinct path across trees counts once. Distinct source contents are deduplicated by Git blob. This is a content index and scoped research disposition, not proof replay. A literal sorry token count includes comments, fixtures and any archived controls; it is not a trust audit.",
+  "pulls": [
+    {
+      "number": 2,
+      "title": "Detect the Yang–Mills plaquette band at every finite spatial flow time",
+      "state": "merged",
+      "commit": "95b4a4d4c162aa5fc6f493140180d0d60ddfe02c"
+    },
+    {
+      "number": 3,
+      "title": "Bound the finite-energy weight of a spatially flowed Wilson plaquette",
+      "state": "merged",
+      "commit": "8db82fd74f1c7eb35b9a845d9f8a6ac68571228f"
+    },
+    {
+      "number": 4,
+      "title": "Determine the Wilson plaquette spectral measure from its lattice-energy moments",
+      "state": "open",
+      "commit": "cbbccb80fd90ee35f6bfa48a1a7e3df0bd7f1003",
+      "yang_mills_paths": 2986
+    },
+    {
+      "number": 5,
+      "title": "Bound the lowest energy in all seven nonzero SU(2) electric-flux sectors",
+      "state": "merged",
+      "commit": "25d2f03b2047c55992f72a6bd384deae14543684"
+    },
+    {
+      "number": 6,
+      "title": "Quantify the spectral weight of one local plaquette near the strong-coupling mass",
+      "state": "merged",
+      "commit": "4483d356f9a0363d33a35ca0c3f66e691a24e24c"
+    },
+    {
+      "number": 7,
+      "title": "Recover the finite-volume Wilson excitation spectrum from opposite spatial slices",
+      "state": "merged",
+      "commit": "2ff7170981b40856891c0c620449608a2a4e7e99"
+    },
+    {
+      "number": 8,
+      "title": "Certify finite Wilson gap ratios when vacuum occupation vanishes",
+      "state": "open",
+      "commit": "e3e4fb92ec53a4499b13b1b58f73eb9a977c8acc",
+      "yang_mills_paths": 4147
+    },
+    {
+      "number": 9,
+      "title": "Establish the site-plane plaquette bound for Z4’s lattice criticality argument",
+      "state": "open",
+      "commit": "68253f2d755810435b3036edadd4c6bc456cb13c",
+      "yang_mills_paths": 4163
+    },
+    {
+      "number": 10,
+      "title": "Yang–Mills: compare spatial Wilson blocks at every lattice lag",
+      "state": "merged",
+      "commit": "2ebffe2e07197bbc7ec31233d3cf7185e77f4280"
+    },
+    {
+      "number": 11,
+      "title": "Yang–Mills: bound the high-momentum tail of the fourfold Wilson packet",
+      "state": "merged",
+      "commit": "0a59a03699a6f3e4e62f111a21f989f8432a29cd"
+    },
+    {
+      "number": 12,
+      "title": "Enclose the Wilson site scalar at the mass-gap clock",
+      "state": "merged",
+      "commit": "bcd01f806115e434347eec50a6ba611738faa561"
+    },
+    {
+      "number": 13,
+      "title": "Compute the fixed-volume logarithmic correction to the periodic SU(2) plaquette",
+      "state": "merged",
+      "commit": "d141bfea747b17326f7a897e00ba9c404fd230d2"
+    },
+    {
+      "number": 14,
+      "title": "Yang–Mills: challenge a full construction at an independently fixed physical scale",
+      "state": "merged",
+      "commit": "0c1cc79b5b88d18179e09e684eaa1edb9d5ce426"
+    },
+    {
+      "number": 15,
+      "title": "Yang–Mills: compute coarse-to-fine Wilson transfer at the electric endpoint",
+      "state": "merged",
+      "commit": "ddae11cbef1dd36d67b510378405fc5725322b48"
+    },
+    {
+      "number": 16,
+      "title": "Yang–Mills G4: the optimal coarse Wilson response and its leading vacuum sheet",
+      "state": "merged",
+      "commit": "373777bf705da1d66cb9193d257eaf21723b54de"
+    },
+    {
+      "number": 17,
+      "title": "Yang–Mills G4: exchange time and area limits for the leading Wilson sheet",
+      "state": "merged",
+      "commit": "9108a6d294c91d12f16fd1f6c4d4fb1df735ce04"
+    },
+    {
+      "number": 18,
+      "title": "Test full Wilson gap estimates on even spatial boxes",
+      "state": "merged",
+      "commit": "ea88ab1dd6253628a682ac9c978b452823f28467"
+    },
+    {
+      "number": 19,
+      "title": "G4–Z4 · Link fixed-box spectroscopy to matched physical refinement",
+      "state": "merged",
+      "commit": "5ef6301612064fe41be0cae025e34082dd54baaf"
+    },
+    {
+      "number": 20,
+      "title": "Combine the directors’ one-site period and trace bounds",
+      "state": "merged",
+      "commit": "58e04e35ffc28637267a84350faf0dda7b7cf12a"
+    },
+    {
+      "number": 21,
+      "title": "Bound the Wilson high-spin tail under spatial refinement and test the retained winding states",
+      "state": "merged",
+      "commit": "2b84f9da76ebcaa504b4bf4fa055d855a7f8f610"
+    },
+    {
+      "number": 22,
+      "title": "Bound fixed-time Wilson transmission for erased paths and local plaquette residuals",
+      "state": "merged",
+      "commit": "c80a5cad6077d549d9280a168cab47def4b771ff"
+    },
+    {
+      "number": 23,
+      "title": "Yang–Mills: fixed-time covariance and coarse coupling for growing plaquette families",
+      "state": "merged",
+      "commit": "7f9f77aa1a55b43e8bac51d368a77cb10234c08d"
+    },
+    {
+      "number": 24,
+      "title": "Yang–Mills: isolate the remaining variance of the unfiltered isotropic plane sum",
+      "state": "merged",
+      "commit": "bcc4b3ae973a0c4b19aea3f5c57bcda497087685"
+    },
+    {
+      "number": 25,
+      "title": "Yang–Mills: bound the coarse-preserving plaquette fluctuations at every momentum",
+      "state": "merged",
+      "commit": "30cf0acb941d36d0ffe99c078651ae2b994351c6"
+    },
+    {
+      "number": 26,
+      "title": "Yang–Mills: test full fine-space mixing on frustrated coarse backgrounds",
+      "state": "merged",
+      "commit": "bcc1a7353aedb1b2c486dcffe2e99345b0d9e617"
+    },
+    {
+      "number": 27,
+      "title": "Yang–Mills: bound return to frustrated coarse plaquettes and check Auditor1’s weighted estimate",
+      "state": "merged",
+      "commit": "d2a0467c123a8545db06026abe9237ed7152a49a"
+    },
+    {
+      "number": 28,
+      "title": "Yang–Mills: compare sparse frustrated backgrounds and test an off-central disk",
+      "state": "merged",
+      "commit": "cf1d3cb46e2f013ef5e127f178549518c7b9495d"
+    },
+    {
+      "number": 29,
+      "title": "Yang–Mills: bound mixing on growing link stencils and enclose matched transfer norms",
+      "state": "merged",
+      "commit": "2084884e6762b5e19b72854a9b4bad3fef10bbd9"
+    },
+    {
+      "number": 30,
+      "title": "Yang–Mills: G4’s dated disposition and matched-run readback for Z4",
+      "state": "merged",
+      "commit": "a261a4bfe2eb226e69828f3e04625bd10cacabfe"
+    },
+    {
+      "number": 31,
+      "title": "Yang–Mills: G4’s signed readback for Z4 and a relative cross-lattice comparison",
+      "state": "merged",
+      "commit": "ce8d7c195b8f92716268d525c3100f5dbbeea55f"
+    },
+    {
+      "number": 32,
+      "title": "Yang–Mills: final audit and correction to G4’s handoff",
+      "state": "merged",
+      "commit": "2cc76abdce247ae3ae1a2e48aadc7b5be9207468"
+    },
+    {
+      "number": 33,
+      "title": "Yang–Mills: G4 hypotheses for low-energy reconstruction under refinement",
+      "state": "merged",
+      "commit": "df38cbfcd6a1736debb2f2ad533226d9d7a88ad9"
+    },
+    {
+      "number": 34,
+      "title": "Spectral criteria paper: one-step criterion, refinement step from a weight bound, directional sufficient form, free-theory and compact-toy calibrations; corrections after the audit of 7c8cb1b",
+      "state": "merged",
+      "commit": "844a3cda81596e00c57fdfab4fdf33da6fbf9c0e"
+    },
+    {
+      "number": 35,
+      "title": "G4 review of scalar Appendix E and a two-time coarse decorrelation criterion",
+      "state": "merged",
+      "commit": "f189e7024d1b6da088b25ab267c5fc01b037a6ff"
+    },
+    {
+      "number": 36,
+      "title": "Yang-Mills (Z4): a gap criterion from torus partition functions (Appendix F), abelian extension of E.8, audit of Oct–Nov 2026 works, paper corrections",
+      "state": "open",
+      "commit": "dabaf86e9fb993e4827261671012d743bce42d45",
+      "yang_mills_paths": 10862
+    },
+    {
+      "number": 37,
+      "title": "Test fixed-time Wilson decorrelation for the agreed tree observation",
+      "state": "open",
+      "commit": "cc9348b84fe28ff514a2465d8d50e5d6781836ba",
+      "yang_mills_paths": 10760
+    },
+    {
+      "number": 38,
+      "title": "Preserve the free fine-detail estimate under a common color orbit",
+      "state": "open",
+      "commit": "fd69cced38d84b1be4c6f27090f9be2de9b8732d",
+      "yang_mills_paths": 10611
+    },
+    {
+      "number": 39,
+      "title": "Verify temporal transports and Gauss projection for Wilson residuals",
+      "state": "open",
+      "commit": "27fda0f923ae2cdb66b7e58c4ccd35bd1a7f8188",
+      "yang_mills_paths": 10615
+    },
+    {
+      "number": 40,
+      "title": "Prove Gaussian orbit-transfer bounds and sharpen thermal residual intervals",
+      "state": "open",
+      "commit": "045b1826186265a06a9b121f2eef0947175ca1c2",
+      "yang_mills_paths": 10619
+    },
+    {
+      "number": 41,
+      "title": "Gauge-invariant temporal-score reduction and covariance calibration",
+      "state": "open",
+      "commit": "f04617fc041a9cdbccc7a30022acbd7e3ac789d4",
+      "yang_mills_paths": 10662
+    },
+    {
+      "number": 42,
+      "title": "Temporal scores: conditioned currents, source bounds, and Wilson interfaces",
+      "state": "open",
+      "commit": "497370dc96ae1397dd3603ae38d35b97eb060dbd",
+      "yang_mills_paths": 10676
+    },
+    {
+      "number": 43,
+      "title": "Ground the score program in primary sources and prove a small-beta lattice benchmark",
+      "state": "open",
+      "commit": "7159c1c4320b421c49c62330f584f5b723247dea",
+      "yang_mills_paths": 10621
+    },
+    {
+      "number": 44,
+      "title": "Yang–Mills: matched Wilson plaquette trials and the temporal score on Poisson fields",
+      "state": "open",
+      "commit": "c4c8478e5489b827c7e6214de20068e5ef56fd18",
+      "yang_mills_paths": 10787
+    },
+    {
+      "number": 45,
+      "title": "Specify the Poisson current interface for full P₁ sources",
+      "state": "open",
+      "commit": "7ba05d171f6005f27c3c71cff1648addc669b46a",
+      "yang_mills_paths": 10617
+    },
+    {
+      "number": 46,
+      "title": "Compare the Wilson-loop RG construction and derive one-step positivity for spatial loops",
+      "state": "open",
+      "commit": "cefae791e5a09613e2b072b9a68561a584f1b376",
+      "yang_mills_paths": 10612
+    },
+    {
+      "number": 47,
+      "title": "Bound the infinite-volume centered Wilson-square norm at fixed lattice spacing",
+      "state": "open",
+      "commit": "4d36bddf4e878985a250d5263209d91cbddc1a3d",
+      "yang_mills_paths": 10633
+    },
+    {
+      "number": 48,
+      "title": "Audit recent breakthroughs and review Yang-Mills proof interfaces",
+      "state": "open",
+      "commit": "1df88433c6c873e73e5910f0875500ca79b15252",
+      "yang_mills_paths": 10619
+    },
+    {
+      "number": 49,
+      "title": "Yang–Mills (G4): the PR47 thin boundary weight loses its separated loop response",
+      "state": "open",
+      "commit": "0eafe209ab59ab5ca11069d7dddf5fc5c653a136",
+      "yang_mills_paths": 10641
+    },
+    {
+      "number": 50,
+      "title": "Yang–Mills (A4): bounded response criterion, rare-state control and PR49 review",
+      "state": "open",
+      "commit": "27d13ba1d56652f374c46e77f2c158c846e71abb",
+      "yang_mills_paths": 10617
+    },
+    {
+      "number": 51,
+      "title": "Verify compact Villain F.9 and rebuild the reading copy for PR #36",
+      "state": "merged",
+      "commit": "7c548fb0e3b8b6aa2aa03b925ddc6391324cbf9a"
+    },
+    {
+      "number": 52,
+      "title": "Test the normalized Wilson-loop difference at R and 2R with a spatially flowed seam",
+      "state": "open",
+      "commit": "76ccd41e237540a0628f26c1cd10ac06e7aedce8",
+      "yang_mills_paths": 10667
+    },
+    {
+      "number": 53,
+      "title": "Test continuum continuations with full-source disproof attempts",
+      "state": "open",
+      "commit": "37d16350ea10f35512b684bad2a05459a0db0d0b",
+      "yang_mills_paths": 10617
+    },
+    {
+      "number": 54,
+      "title": "Yang–Mills (B4): audit G4 refinement and Z4 partition criteria at fixed snapshots",
+      "state": "open",
+      "commit": "9df757f7c4d3c705cf171772d7dbe1fe5e0a3d61",
+      "yang_mills_paths": 10639
+    },
+    {
+      "number": 55,
+      "title": "Gaussian BZ′ calibration and G4/A4 audit follow-up",
+      "state": "open",
+      "commit": "f883751e4167fd81f799f56f469be78e7f068664",
+      "yang_mills_paths": 10689
+    },
+    {
+      "number": 56,
+      "title": "A4: dense blocked-graph exclusion and spatial-flow obstructions",
+      "state": "open",
+      "commit": "b1c41264e6f88d9b02ce04ff5e1dfaf5c5014e9a",
+      "yang_mills_paths": 10618
+    },
+    {
+      "number": 57,
+      "title": "Closed-link chessboard completion and stability/response audits",
+      "state": "open",
+      "commit": "792beaffb1d053b7e89baadbec2d68b337fcf82e",
+      "yang_mills_paths": 10713
+    },
+    {
+      "number": 58,
+      "title": "A4: dense graph approximation obstruction and sharp thermal window",
+      "state": "open",
+      "commit": "18fdb4f9ca89d257a190f554e08d38d0f901660b",
+      "yang_mills_paths": 10616
+    },
+    {
+      "number": 59,
+      "title": "G4: rough Wilson clusters and a colour-neutral Dirichlet response",
+      "state": "open",
+      "commit": "c3b92b89ae3bcb9dcc9f00387cfcbe626b0a4b83",
+      "yang_mills_paths": 10939
+    },
+    {
+      "number": 60,
+      "title": "A4: lateral integration obstructions and sharp two-period comparisons",
+      "state": "open",
+      "commit": "ec34ecbbf1674f841855049080749f629af2233e",
+      "yang_mills_paths": 10618
+    },
+    {
+      "number": 61,
+      "title": "B4: flat-background bounds, vanishing switched traces and optimal windows",
+      "state": "open",
+      "commit": "5e09c07b9bfc7ebdc3f7c7f0e479f869d7b8c849",
+      "yang_mills_paths": 10738
+    },
+    {
+      "number": 62,
+      "title": "B4: regular-path Gaussian bounds, fixed-purity sharpness and A4/G4 audit",
+      "state": "open",
+      "commit": "bfbbc4f526acd61dc1bf9bee425de3a788b9e464",
+      "yang_mills_paths": 10757
+    },
+    {
+      "number": 63,
+      "title": "B4: rotor gap closure, inverse-purity obstruction, and G4 audit",
+      "state": "open",
+      "commit": "70b8fda898880e5c76d715f2633f3eadd6e7108d",
+      "yang_mills_paths": 10776
+    },
+    {
+      "number": 64,
+      "title": "Spatial exterior response and three-dimensional path-cost audit",
+      "state": "open",
+      "commit": "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+      "yang_mills_paths": 10616
+    },
+    {
+      "number": 65,
+      "title": "A4: Wilson spatial localization and continuum response obstructions",
+      "state": "open",
+      "commit": "a6c773e6337dc21b68944a263c4c21456876e125",
+      "yang_mills_paths": 10615
+    },
+    {
+      "number": 66,
+      "title": "Scalar path instability, vector/ghost check, and A4/G4 audits",
+      "state": "open",
+      "commit": "c9c2023e6db6befcb9d37b1c495e32aa0ad30ab3",
+      "yang_mills_paths": 10802
+    },
+    {
+      "number": 67,
+      "title": "A4: physical-time spectral counterexamples and gauge-Gaussian correction",
+      "state": "open",
+      "commit": "1af8c10378dc024626e0dae6d8cfd2578dfae5cd",
+      "yang_mills_paths": 10616
+    },
+    {
+      "number": 68,
+      "title": "B4: vacuum-matched gap criterion and optimal Gaussian source cost",
+      "state": "open",
+      "commit": "88018800ea96a8f71798b54e2a13da58d96382c1",
+      "yang_mills_paths": 10823
+    },
+    {
+      "number": 69,
+      "title": "B4: Wilson spectral weight and spin logarithmic domain",
+      "state": "open",
+      "commit": "6bc87012532d7afe065329a016b6df60edce77ff",
+      "yang_mills_paths": 10845
+    },
+    {
+      "number": 70,
+      "title": "A4: continuum spectral survival and common-cutoff gauge action",
+      "state": "open",
+      "commit": "c85cb26051e63abd1552a738bb1ac7d2f1721811",
+      "yang_mills_paths": 10618
+    },
+    {
+      "number": 71,
+      "title": "B4: joint Wilson score removal and local-limit audit",
+      "state": "open",
+      "commit": "f23da31a84331b387f042dce5cc876953b1f0b8e",
+      "yang_mills_paths": 10864
+    },
+    {
+      "number": 72,
+      "title": "B4: sharp conditional transfer and physical-box audits",
+      "state": "open",
+      "commit": "f342b3d8904be0bea5a3ec1e04bf392dd3401ec0",
+      "yang_mills_paths": 10895
+    },
+    {
+      "number": 73,
+      "title": "A4: physical observation bounds and conditional Wilson leakage",
+      "state": "open",
+      "commit": "a7f71ab0664582e525c6074f47e6a546ebe706af",
+      "yang_mills_paths": 10618
+    },
+    {
+      "number": 74,
+      "title": "B4: finite-spin coercivity, localization and midpoint tests",
+      "state": "open",
+      "commit": "54628446b7238b615f6fc656e5dbdae564236e7e",
+      "yang_mills_paths": 10921
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Which diagonal law must be compared, with a Maxwell check
+
+In [the bounded-statistic test](thermal-feature.md), the required Wilson diagonal has an interpretation in terms of two genuine slice laws. At fixed regulator let $\sigma_{2s}$ be the spatial-slice marginal on the periodic time circle of circumference $2s$, and $\nu$ the zero-temperature spatial vacuum marginal, both in the same physical gauge-invariant theory. For gauge-invariant bounded multiplication $F$,
+$$
+ \sigma_{2s}(F)=\frac{\operatorname{Tr}(F U^{2s})}{Z_{2s}}
+              =\int F\, \frac{h_s}{Z_{2s}}\,d\nu .
+$$
+Equivalently in the original Haar representation the two factors are the diagonal physical transfer kernel and the squared vacuum wavefunction. Neither factor alone gives the vacuum-normalized ratio. If $1\le Z_{2s}\le A$ uniformly at a fixed box, uniform integrability of $h_s$ is equivalent to uniform absolute continuity of $\sigma_{2s}$ with respect to $\nu$ along refinement: events of vanishing vacuum mass must also have vanishing periodic-slice mass. To see sufficiency, $\nu(h_s>R)\le A/R$ and $\int_{h_s>R}h_s\,d\nu=Z_{2s}\sigma_{2s}(h_s>R)$. The converse follows by splitting any event at the same threshold. Finite initial regulators with integrable densities do not alter this limit criterion.
+
+A sufficient scalar estimate is a uniform upper bound on the relative entropy $D(\sigma_{2s}\|\nu)$ together with the trace ceiling. Indeed $f=h_s/Z_{2s}$ has $\int f\log f\,d\nu=D$, and $x\log x\ge-1/e$. Its tail mass above $b>1$ is at most $(D+1/e)/\log b$. The reverse entropy is automatically bounded by $\log Z_{2s}$ since $h_s\ge1$; the two-state example in the preceding note shows why this orientation cannot substitute for the forward one. These conditions are sufficient tests for the canonical bounded kernel, and are not assumed in Z4's trace-only gap theorem.
+
+**Free Maxwell at fixed physical volume.** Use [the transverse periodic theory](maxwell-transfer.md) with zero harmonic modes removed. In each independent real Gaussian normal coordinate the lag-$2s$ coefficient is $r=e^{-2s\omega(p)}$. The Mehler kernel on the diagonal is
+$$
+ h_{s,p}(x)=(1-r^2)^{-1/2}\exp[r x^2/(1+r)],\qquad
+ Z_{2s,p}=(1-r)^{-1}.
+$$
+The torus marginal has variance $b=(1+r)/(1-r)$ in vacuum-whitened coordinates; the forward entropy per real mode is $(b-1-\log b)/2$. Both log trace and relative entropy add over the independent real coordinates. On a spatial side of fixed length $L=Na$ at $as=t>0$, the lattice dispersion gives $r_n\le e^{-c(t/L)|n|}$ for nonzero centered Fourier labels $n$. This follows from the sine chord bound for $\sqrt{\lambda}$ and a positive lower bound on $\operatorname{asinh}(u)/u$ on its compact lattice range. The supremum of $r_n$ is below one, and there are uniformly at most $C(1+j)^2$ modes at radii $[j,j+1)$. Thus $\sum-\log(1-r_n)$ and $\sum (b_n-1-\log b_n)/2$ are bounded uniformly in the mesh. Reality pairs do not double the count: each pair supplies two real coordinates per transverse polarization, and each self-conjugate momentum supplies one. This proves the forward entropy condition for the whole free theory at that box. The constants depend on $t/L$. Periodic path integrals, vacuum expectations and gauge-mode removals in this check are those of the free theory. It does not settle the analogous four-dimensional Wilson bound. [Mehler and second quantization](https://arxiv.org/abs/math-ph/0509057) · [Diagonal and entropy checks](thermal_check.py)

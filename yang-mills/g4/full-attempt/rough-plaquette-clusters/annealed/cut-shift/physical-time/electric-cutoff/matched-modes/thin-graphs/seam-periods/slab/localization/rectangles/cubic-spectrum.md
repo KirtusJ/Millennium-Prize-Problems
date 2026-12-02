@@ -1,0 +1,24 @@
+# Exact magnetic observable and its low-energy spectral weight
+
+The three [rescaled bent-loop fields](bent-cube.md) on one spatial cube have a simple expression in the lattice Maxwell limit. Write $B_i^-,B_i^+$ for the colours on the negative and positive sides perpendicular to axis $i$, both oriented by the **same** positive coordinate normal. Set $A_i=(B_i^++B_i^-)/2$, $D_i=B_i^+-B_i^-$. Then for cyclic $i,j,k$,
+$$
+             \lim_{\rm law}\sqrt\beta\,H_i=P_i=B(D_i,[A_j,A_k]).
+$$
+Here $B$ outside the bracket denotes the invariant Lie algebra metric. In particular the leading term contains **one normal difference** of the magnetic field. Ignoring it would give a different soft spectral exponent. The square and six-link contours in this calculation have precedents in improved gauge actions. The power counted here is for a vacuum Wilson observable at fixed lattice separations and follows from the fixed-window theorem. [Lüscher–Weisz](https://doi.org/10.1007/BF01206178) · [Batrouni on the lattice Bianchi identity](https://www.sciencedirect.com/science/article/pii/0550321382902310)
+
+**Finite word identity.** Both sides of the formula for $P_i$ are linear combinations of the alternating trilinear tensor $\phi(x,y,z)=B(x,[y,z])$ applied to the twelve link velocities. Such a universal polynomial is determined by its $\binom{12}{3}=220$ coefficients on ordered triples of distinct positive links. On each triple place the three imaginary quaternion axes in increasing link order and set the other nine velocities to zero. For a loop word accumulate $S\leftarrow S+v$ after adding $S\times v$ to its half-bracket sum. Its cubic coefficient is the dot product of the two final sums. For the opposite-face formula compute the three linear face sums, take the cross product of the two *sums* $2A_j,2A_k$, dot with $D_i$, and divide by two. The integer comparison in the replay checks equality for each of the 660 entries. Since $\phi(\mathbf i,\mathbf j,\mathbf k)=2\ne0$, equality of these rational coefficients proves the polynomial identity for every invariant metric and Lie bracket. The paired face orientations and the factors of two are explicit. [Integer certificate](symbol_check.py) · [Direct group-matrix check for SU(2) and SU(3)](word_check.py)
+
+**Transfer measure.** At the cube center $A_j,A_k$ are different components of an axial vector. Under a coordinate reflection $D_i$ changes sign for *every* reflecting axis. Consequently the three types $A_j,A_k,D_i$ have distinct reflection characters. Their cross covariances at the same cube and any time separation vanish. Their colours have identity covariance in the invariant metric up to the scalar propagators. Gaussianity gives independence of these three sets of time coordinates. Put $C_K=\sum_{abc}B(e_a,[e_b,e_c])^2$ in a $B$-orthonormal basis. For all integer $l\ge0$ the unnormalized limiting vacuum autocorrelation is exactly
+$$
+ C_K\, M(l)^2 J(l),\qquad
+ M(l)=\int (1-\ell_i/4)\,w_i(p)e^{-l\omega(p)}\,dm(p),\quad
+ J(l)=\int \ell_i\,w_i(p)e^{-l\omega(p)}\,dm(p).
+$$
+Here $dm=d^3p/(2\pi)^3$, $\ell_i=4\sin^2(p_i/2)$, $\ell=\sum_i\ell_i$, $w_i=(\ell-\ell_i)/\sqrt{\ell(\ell+4)}$, and $\omega=2\operatorname{arsinh}(\sqrt\ell/2)$. Isotropy permits a common integration axis in both factors. In energy variables the measure is the convolution of the two $M$-measures and one $J$-measure times $C_K$. Its contact value is positive. The three different $P_i$ have zero cross correlation at every time by reflection, and identical diagonal correlations by rotation. The corresponding finite-regulator Wilson correlations converge at each fixed $l$ as in the bent-cube proof. These are physical-transfer moments after the vacuum limit.
+
+**Soft lattice energies.** Near $p=rn$ with $|n|=1$, $w_i=r(1-n_i^2)/2+O(r^3)$, $\ell_i=r^2 n_i^2+O(r^4)$, and $\omega=r+O(r^3)$, uniformly in direction. The spherical means of $1-n_i^2$ and $n_i^2(1-n_i^2)$ are $2/3$ and $2/15$. Scaling the radial integrals gives $M(l)\sim 1/(\pi^2 l^4)$, $J(l)\sim4/(\pi^2 l^6)$. The integrals away from zero decay exponentially, and the rescaled tails are dominated by a polynomial times $e^{-cr}$. Equivalently the two one-particle measures have energy densities asymptotic to $E^3/(6\pi^2)$ and $E^5/(30\pi^2)$ as $E\downarrow0$ by monotone radial change of variables near zero. Convolution on the energy simplex gives, for the unnormalized spectral measure $\nu_i$,
+$$
+ \nu_i([0,h])\sim\frac{4C_K}{14!\,\pi^6}h^{14},\qquad
+ \int e^{-lE}\,d\nu_i(E)\sim\frac{4C_K}{\pi^6 l^{14}} .
+$$
+For the fundamental quaternion normalization $C_{SU(2)}=24$. For a variance-one probe divide both coefficients by $C_K M(0)^2J(0)$. The soft limit follows **after** taking the weak-coupling lattice-unit spectral limit. Using $h=a\Lambda$ in this asymptotic along Wilson refinement would require a quantitative comparison at that shrinking threshold. [Brillouin integral checks](symbol_check.py)

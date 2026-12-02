@@ -1,0 +1,12 @@
+[
+  {
+    "label": "negative_center",
+    "find": "= ‖v‖^2 - c^2 * ‖w‖^2 := by",
+    "replace": "= ‖v‖^2 + c^2 * ‖w‖^2 := by"
+  },
+  {
+    "label": "negative_flux",
+    "find": "= (n+f)^2 + f*(1-f) := by ring",
+    "replace": "= (n+f)^2 - f*(1-f) := by ring"
+  }
+]

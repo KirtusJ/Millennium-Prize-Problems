@@ -1,0 +1,92 @@
+{
+  "source_review": "Manuscript-level proofs. G4 checked the linked original statements and source against pinned copies. Four bounded PCP reviews tested the supplied arguments. They were not independent parties or external-source verifications.",
+  "method_release": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+  "supplied_files": {
+    "123123123.pdf": "838056b5c578f81d058deb3d394c66d934690e3b94c6cf2956534ec6d211b541",
+    "1104114382.pdf": "b10a444f8122d5e1b2999c54f120c647e33e5ad834943b00285b15bcf8d719f4",
+    "2602.0069v1.pdf": "aab10c7e366e17e62932de00ece0affa32baa87dbb9f4d54224fc775c67cb5ee",
+    "assessment-1.pdf": "8e658c00900bf723cbe90436eb1f78fca4f287e008a85c21fdceaf59e61db219",
+    "4Y-M-v5.3.0.zip": "b318f23938a0d865b951eb0eaa23a31adb440936155ce351a5285d4ae9fb8403"
+  },
+  "public_assessment_bytes": 657626,
+  "public_assessment_exact_copy": true,
+  "source_archive": {
+    "repository": "creelie/4Y-M",
+    "revision": "5e250664401b35b82f8cfbb1d31d8bb74690affe",
+    "verified_git_blobs": 36,
+    "lean_files": 24,
+    "rebuilt": false
+  },
+  "construction_source": {
+    "repository": "yang-mills-group/YM",
+    "revision": "319ecd5274241200b27bb5b143a59133fd670ea6",
+    "verification": "Inspected source files matched the pinned Git tree. Used the published assessment. No external project rebuild in this check."
+  },
+  "pcp_reviews": {
+    "straight-block.md": {
+      "published_sha256": "20812558c61f5bae46bd5b2e1cd9f1a26ce0a68e643fc83a8c97ecff1d23fedd",
+      "reviewed_sha256": "4cf0db542cb8a7282669b687f38b9099841965abfdabf247619caedc67d65670",
+      "difference": "Trailing blank line removed",
+      "register": "ec15bdcbb1848a4a63b03e64d3aed6f922de5a7fec8e5a813cdc17955306af43",
+      "receipt_sha256": "f0e77286e2f813e8cd6555c166a8e2dfbb809c20f6da4910c6add70054ef794c",
+      "model_output_sha256": "493c87409ba26c2e987804c7c4918510c6b3ca4c06d60b7ab9ce612ef5fe67c1"
+    },
+    "recovered-sources.md": {
+      "published_sha256": "47e2d74d2fc76b0b7a75e3905624b94e63fe90f4616f45bc842368a0804c9f5c",
+      "reviewed_sha256": "84156b2e29dc803b116227a382966b25f6f90a604b35c6bd0a26326a647eb807",
+      "difference": "Trailing blank line removed",
+      "register": "ac2b748a18d92b54ded9f7f9f0a259d746ba0246aa74fb36a21cf6d017f8ad18",
+      "receipt_sha256": "101e2ed9be0e0c43cbd7ecd7eb306952d5f92a6fe19eb113fd5f4268277b9731",
+      "model_output_sha256": "f81f4148fc9703915f95f2cadfd1c09fdb0cfaedd1b5db0ce19ca9aaba972fd9"
+    },
+    "all-phase-spectrum.md": {
+      "published_sha256": "60099f3edd477ec134f13645d93d6cdc84c7026019506ecb6a3c28f68052cd75",
+      "reviewed_sha256": "6a38da7cd39c51e9de0ec8e07cca91f0c49db20d07b7be199b3144b12a1763a2",
+      "difference": "Trailing blank line removed",
+      "register": "4f6458ac855fb3977707d7a5c357d85bf4363fb8194611cce35a5a924b45dc59",
+      "receipt_sha256": "228cfca71f15e0141aaa588dc21de92688526ba84196739b436cae2076d293fa",
+      "model_output_sha256": "52dac447ffc9165010c394e4c110ef8aedc03f349db52578b4f0e102f0abf28d"
+    },
+    "thermal-transitions.md": {
+      "published_sha256": "1ca1d840ac4c01082a9a126d00777fad49238082ea13cbb4826e6a2e0d80cfcb",
+      "reviewed_sha256": "67fc4747e6a6de3505e6258c1a0feaaa33077bf09ccc96d272a8a0d363804920",
+      "difference": "Trailing blank line removed",
+      "register": "6a250ab6e18eb1f53863037f7ba6f9d8bdbfc5330de79693fbdbc99b7ba097a0",
+      "receipt_sha256": "973f62a58ee39102e6e7bfcfcf7fbbe682195371716a0065c85551dc8c2a700e",
+      "model_output_sha256": "9d86261a28e1ad53793eb670643926b329a5ffd958df1aa6ecca1ddbab49b4a0"
+    }
+  },
+  "lean": {
+    "version": "4.19.0",
+    "source_sha256": "f7d9971577fb8394457b3025a7cb68af8fd221349cb1ccda3086094fb124bb08",
+    "parent_sha256": "5b1bc0654e1393c4ab2e3e29e68b410c1c67041f8a2144c5a8ddf15886844bbd",
+    "child_sha256": "7d0fd31ebe8bd61e369e109978c002d045ca38412dcd7e2796a5379da89c870b",
+    "theorems": [
+      "mixed_zero_iff",
+      "open_band",
+      "block_constants"
+    ],
+    "controls": {
+      "positive": 0,
+      "negative_phase": 1,
+      "negative_schur": 1
+    },
+    "scope": "Full-support integral and open-band lemmas, and rational coercivity constants conditional on the Schur inequalities. The integer cochain identity is checked separately in Python. The operator reconstruction and spectrum equality are manuscript-level.",
+    "retry": "First cache lacked the aggregate tactic import. The first scalar Schur test shared variables across two dimensions and admitted the strengthened coefficient. The released test separates the two dimensions and rejects both mutations."
+  },
+  "exact_controls": {
+    "bloch_certificate.py": {
+      "source_sha256": "9ff205cf05e86f7d6624d06f14b20ed2d959dbde5282051fe9dfe02c1ac992ff",
+      "stdout": [
+        "d=3  links=24  max_row=5  max_column=21/2  lower_bound=2/105",
+        "d=4  links=64  max_row=91/8  max_column=57/2  lower_bound=16/5187"
+      ]
+    },
+    "thermal_check.py": {
+      "source_sha256": "ed0558341465bf512c1c5622035afcbe82fcf7c0aa37cc19235fe33d4e5214f4",
+      "stdout": [
+        "66 exact lag checks on nine finite traces"
+      ]
+    }
+  }
+}

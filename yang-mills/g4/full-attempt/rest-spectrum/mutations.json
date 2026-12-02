@@ -1,0 +1,17 @@
+[
+  {
+    "label": "negative_prediction",
+    "find": "(1-r^2)+2*",
+    "replace": "(1+r^2)+2*"
+  },
+  {
+    "label": "negative_enclosure",
+    "find": "∧ r ≤ m+e^2 := by",
+    "replace": "∧ r ≤ m := by"
+  },
+  {
+    "label": "negative_moving",
+    "find": "E^2-p^2 ≤ m^2 := by",
+    "replace": "E^2-p^2 < m^2 := by"
+  }
+]

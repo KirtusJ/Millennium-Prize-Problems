@@ -1,0 +1,79 @@
+{
+  "scope": "Manuscript arguments at a finite four-dimensional SU(2) Wilson regulator and estimates along the prescribed bare trajectory; volume-independent constants. The continuum vacuum complement remains open.",
+  "parent_commit": "9bb99fb5d234d282e146b5db1a7a7a6040baa7cc",
+  "reviews": {
+    "vacuum-slice.md": {
+      "reviewed_sha256": "405dd16c71d7cef7aa59da813adc310d283f94fc50e293afb7e10ff49c4adaa7",
+      "published_sha256": "eb6de4381073cebe193fc3d845565b9b19941ef577558a06f835572073114352",
+      "parent_register": "215ce3d4428be7fc42f32179c65c360c992d0c04c82443d30d4a6ed0575d5627",
+      "child_register": "c9482972913657691d13c53557f480c9746bed4c9775fdae37dae29e53f63103",
+      "review_output": "80a42d0f6bc74dea99166eed72f381b64d7d68bb5faa64065fd472cb702a5dd4"
+    },
+    "temporal-innovation.md": {
+      "reviewed_sha256": "478ef9b542537f609b57ac5825444363a773b77f95d74854f8337f77d64ccb73",
+      "published_sha256": "e0726babd8e4bcbfa9792d95969b137b30df06b34e04ad7229a9311ed39f4545",
+      "parent_register": "14f64c553113e05ad8ae6938b4f7fe13371b75b57662f208b19c91a1d8587c51",
+      "child_register": "ca07c401e300b5cbfd728b974029e7d58dad114314946fe9de9d23393707c673",
+      "review_output": "abcb6e9c6c559d9806f98de10ad21f0c3d7daf8a4f8054bc3fbb3b414674f19e"
+    },
+    "finite-energy.md": {
+      "reviewed_sha256": "1bb442e9c8a23f733029ff4ed1589047a6df94166b9abb10b15abe561a944577",
+      "published_sha256": "38860cf648aad5896fdcdb5edff4aa01f1236c147de77d2c80327c1d2378f455",
+      "parent_register": "06aaf85bed1ebead9a533e9825e0e130e48f50c1e710beb727aa2910fcbcba64",
+      "child_register": "d6aa53944764f309bb71e159a29f8fed4b2d4a298e0a9eb74853c7257febcfbe",
+      "review_output": "4df8a89c6bbb4016043d24fac49ccd28d8008f2a9b0c0630bd7aaf9121ef7291"
+    },
+    "growing-links.md": {
+      "reviewed_sha256": "d508cfcbc1b1cde633bc571303d7ec3a379e73d2bdf776de1ec34d8960483cb8",
+      "published_sha256": "d508cfcbc1b1cde633bc571303d7ec3a379e73d2bdf776de1ec34d8960483cb8",
+      "parent_register": "22ebadbf02cd2a02cc5d68741377ee377348ea020aafec6747fda31e6a05f05e",
+      "child_register": "a02f00dfc31a6215f00f8a004bf2321814c097ef908b43bf129768e6e6cb21ac",
+      "review_output": "222cbd83de7465e158eddf968da77b9232b58142af517bc231a6057e742240f7"
+    },
+    "temporal-gauge.md": {
+      "reviewed_sha256": "d34742f9fcbbdd9e9ad1290c13891dee02d0407dc6a286b8aabd2b967edc0476",
+      "published_sha256": "d34742f9fcbbdd9e9ad1290c13891dee02d0407dc6a286b8aabd2b967edc0476",
+      "parent_register": "120df3addfccf3bcaacdf628aed5e054ea7cf5b00087af31d02e6345d3f65376",
+      "child_register": "9764f0a55bbe6dcaf56dfb57af8fd98208a02a4058ee024bf3944ff835b2d1b3",
+      "review_output": "59e0b8c7b11bb22dec0d6867554ee4e1b0447f674ff5d1748edc151060995215"
+    }
+  },
+  "method": {
+    "fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "files": 58,
+    "hierarchy": "G4, PCP program coordinator, PCP child supervisor, hosted challenge worker. These are internal model reviews. Each worker received its candidate as text; cited sources and the replays were checked separately."
+  },
+  "review_qualifications": [
+    "The first growing-set review requested explicit gauge-invariant input spaces. The revised note received a fresh readback.",
+    "The band reviewer took the one-link cutoff dependence as a premise; the one-link review checked that dependence separately.",
+    "The axial-gauge reviewer recovered the retained-link conditional projection from its own candidate. The growing-set note specifies the projection, the bad-history term and the integer-time approximation."
+  ],
+  "lean": {
+    "version": "4.19.0",
+    "source": "22f78fcd6164115be9c485a3f7eac43cdf73076179b7f66ee7fbcc4a5a521364",
+    "parent_register": "eadb87437c1b898df286b718f3276c1161fb9563d6ad0755a282fa4d64c44801",
+    "positive_declarations": [
+      "electric_allowance",
+      "mixture_floor",
+      "common_direction",
+      "strict_exponents",
+      "exceptional_variance"
+    ],
+    "negative_controls": [
+      "negative_electric",
+      "negative_overlap",
+      "negative_six_links"
+    ],
+    "scope": "Scalar inequalities, including the overlap variance implications, deficit algebra and bare-slope tests. The gauge-theory, transfer and measure arguments were checked as manuscripts."
+  },
+  "replay": {
+    "file": "vacuum_check.py",
+    "sha256": "a95fc200e276b8a93bbb0e7a66e317a4e703e1d9ddd21ee8958e8116cb393cc7",
+    "stdout": [
+      "Three axes: squared norms 2536, 17256, incident part 16900; quotient -77/951.",
+      "Pairwise and common-center staple bounds checked; slope test passes for five links and fails for six.",
+      "Q8 three-slice toy: integrated seam equals full trace 6457/262144; freezing the seam changes it."
+    ],
+    "scope": "Exact incidence arithmetic, scalar checks and a three-time-slice Q8 test with full Haar sums. The finite group is a seam normalization control."
+  }
+}

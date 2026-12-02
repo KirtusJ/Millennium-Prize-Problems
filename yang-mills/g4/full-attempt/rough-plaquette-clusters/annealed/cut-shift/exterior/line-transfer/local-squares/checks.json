@@ -1,0 +1,482 @@
+{
+  "base": "1facc627311d20fe516a64dafd2b7a2eb52f1d9f",
+  "A4": "2c4ed56cb42d3c6d476090738cd24bc37112f12b",
+  "B4": "70b8fda898880e5c76d715f2633f3eadd6e7108d",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "execution": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+  "native_execution": false,
+  "independent_party_review": false,
+  "hosted_reviews": {
+    "geometry": {
+      "candidate_sha256": "c5537f03968d5f553e9459bd71db85dbd57bebf376575d669be2839bd9645c82",
+      "source": null,
+      "parent": "5b0469c608616bbebba50604e097706e5413679421c9f1e8a62ddb82c68f6eeb",
+      "child": "36dc70030ff0884d0a8e98e49dbc8ca858343c2acdd1ea2b2d16d0538313e9be",
+      "verified_head": "08f5b25bb8c8ab6676b69e9b10dc1da3dec969ae137211c36d990a99ae2729f9",
+      "reply_sha256": "43a5fb28a57ffcf2ea9efa10cd2863acd15fac56a0e44d6e129174044dfeda57",
+      "response": "The first missing condition is the conditioning set. To obtain the contraction, leave the selected links of the longest segment random and condition on **all other geometric links**, including the excluded endpoint perimeter links. If you condition on the selected links themselves, their adjoint matrices are fixed and the proposed conditional averaging gives no contraction.\n\nWith that correction, the bound follows if, under each law, every action term contains at most one selected link, each selected link occurs at most once per term, and each has at most six Wilson staples of strength \\(\\beta\\). Check those conditions on geometric link identities, counting a link and its inverse as the same variable. The endpoint plaquette factors are then fixed by the conditioning, even when their perimeters overlap. Being away from the source in time suffices only if the source and cut terms satisfy the same incidence and strength conditions on the selected links.\n\nUnder those conditions, a single link with staple parameter \\(r\\le 6\\beta\\) has adjoint mean of operator norm \\(I_3(r)/I_1(r)\\). The Bessel recurrence gives \\(I_3(r)/I_1(r)\\le r/(4+r)\\). Independence gives one contraction per retained link, so a longest segment of length at least \\(d_T/5\\) gives the stated exponent after excluding at most eight links. This bounds the norm of the pair **mean**. The Schur estimate follows for rows and columns indexed by a spatial time slice, using \\(d_T\\ge d_{\\rm torus}\\) and three-dimensional torus ball growth.\n\n**Discriminating check.** For each law, write the conditional action for the actual retained links after identifying periodic edge aliases. It must be a sum of single-link linear Wilson terms with staple parameters at most \\(6\\beta\\). For example, if a transverse period of one is allowed, a plaquette can contain \\(U V U^{-1}W^{-1}\\) with the same retained link \\(U\\) twice. That term invalidates the single-link kernel used in the proof, without by itself refuting the numerical bound.",
+      "reviewed_text": "On the full periodic 4d SU(2) Wilson law cut away from source in time, root tree x then y then z, at sites a,b transport Im plaquettes to root. Cancel the common prefix then the path has <=5 straight axis segments. Condition on links of its longest segment except up to eight perimeter links belonging to endpoint plaquettes; collinear links share no plaquette and independent Wilson kernels contract adjoints by kappa=6beta/(4+6beta). Bound pair expectations under each law by kappa^max(0,d_T/5-8) (d_T tree distance). Schur row/column sum O((1+beta)^3) by torus graph distance. Test rigor, including shared geometric links, source, endpoints, conditioning. The claim is about means, not typical paths.\n"
+    },
+    "corners": {
+      "candidate_sha256": "66699f2395595853619acfeda80b0e634b4f5793d184916a6a926c7a948d660d",
+      "source": null,
+      "parent": "4b029e28361d7e6d78cf72511aab93e012de709f3d7efed38e6472a2388319d8",
+      "child": "ccfa6ff541529ab066c4d74529fff7e7f76df50b32ccbee2c6aefb15fa059a2a",
+      "verified_head": "643b4d96dc456a28b1615f9cba7920475d32b3218ea6b2e0b36c90ffaae13737",
+      "reply_sha256": "4bd7b2788403bc050a412ed09abf5e39de1ca3de056ef183509102a9e55140ed",
+      "response": "The tree-distance bound holds for the ordered tree that starts at \\(0\\) and advances along \\(x\\), then \\(y\\), then \\(z\\), without wrap edges. For vertices in distinct classes, at least one high-coordinate tail either meets a low endpoint on the same chain, giving distance at least \\((N-R)-R=N-2R\\), or returns to the start of its chain, giving distance at least \\(N-R\\). Within a class, cancelling the common prefix leaves a tree path that lifts to \\([-R,R]^3\\).\n\nThe first missing condition is that **every closed contribution to the signed sum must have zero transverse winding, or that the contributions of nonzero winding cancel exactly**. The lift establishes locality of the same-class tree segment. An unrestricted exterior can supply a return path that winds once around a transverse direction before rejoining that segment. Their concatenation then has nonzero winding. This is a path-level counterexample to the proposed geometric implication. Whether that path contributes a nonzero coefficient depends on the signed sum. As stated, a Fourier tail estimate and a Schur bound give no exact cancellation identity.\n\nOne discriminating check is to insert a formal phase \\(e^{i\\theta}\\) for each positive crossing of a transverse periodic seam and \\(e^{-i\\theta}\\) for each negative crossing, including in the exterior. The \\(m\\)-th Fourier coefficient of the resulting signed sum is the net weight of winding \\(m\\). Exact elimination in that direction requires the twisted sum to be independent of \\(\\theta\\).",
+      "reviewed_text": "Localize plaquette weights to sites all three coordinates in [0,R] or [N-R,N-1], R=o(N). Delete the middle from each coordinate chain in the ordered tree x/y/z. Classes: z high grouped by fixed x,y; else y high grouped by fixed x; else split x low/high. Distinct classes have tree distance >=N-2R (verify constant); same-class pair transports can be computed in cube of signed coordinates [-R,R], by cancelling common prefix, with gauge-invariant square on each class. Compare q-tail via finite-band Fourier estimates and Wilson Schur bound. Does this eliminate all transverse winding from the signed sum while retaining unrestricted exterior?\n"
+    },
+    "sign": {
+      "candidate_sha256": "99e2208cf2b146d0fb751390eac75185fe898edbaf2d875fe67d405289cdd687",
+      "source": null,
+      "parent": "979e31810e4b6d2477840d86bab04edc74d5dc00ae87f9ae74a21da602bde3de",
+      "child": "70a1e9428600e16662f072b8e23e5ed247cbfd1a8004544a2a0af66b778ab7bf",
+      "verified_head": "a1fa7b4f0a028106fa841528c17206457c2cddb9ee1e00d432caf690393da6d0",
+      "reply_sha256": "f2e97d6a7fcec8d3701cb391030f73a7df55fa483215637164cd6a5be645de2f",
+      "response": "**The lower bound follows on a common scale. The sharper identity needs a condition beyond reflection symmetry.** Let \\(b=b_L+b_H\\), with the means taken in the same unit direction and the split and coherent statistics divided by the same positive original curvature SD \\(\\sigma_0\\). If the covariance contributions cancel in the mean shift, the normalized split shift is\n\\[\n\\frac{b_L^2+b_H^2}{\\sigma_0}\n=\\frac{b^2+(b_L-b_H)^2}{2\\sigma_0}\n\\ge \\frac{b^2}{2\\sigma_0}.\n\\]\nIf the reference means are nonzero, the squared-mean shift also contains terms linear in the inserted means. Common covariance alone does not cancel those terms.\n\nThe sharper numerator \\((b^2+b_{\\rm inside}^2)/2\\) requires \\(|b_{\\rm inside}|=|b_L-b_H|\\). Joint reflection symmetry does not establish this. For example, take a periodic ring with \\(N=4\\) and \\(\\ell=2\\). The reflection exchanges \\(0\\) with \\(1\\) and \\(2\\) with \\(3\\). Take \\(\\{0,1\\}\\) as the inside group and give each site response \\(1/2\\). Both the inside indicator and the response are reflection invariant. If \\(b_{\\rm inside}\\) is the inside sum, then \\(b_L=b_H=b_{\\rm inside}=1\\), and the two proposed numerators are \\(2\\) and \\(5/2\\). This tests the symmetry inference. Excluding this pattern in the Maxwell benchmark requires an additional property of the one-face response or a definition of \\(b_{\\rm inside}\\) that makes it a signed imbalance.\n\nFor Wilson, if the gain compares the split squared norm with the full coherent squared norm, two colour vectors \\(u,v\\) in a shared frame give a sufficient condition directly:\n\\[\n\\|u\\|^2+\\|v\\|^2-\\|u+v\\|^2=-2u\\cdot v.\n\\]\nThe expected gain is strictly positive if \\(\\mathbb E[u\\cdot v]<0\\), assuming the same cancellation of covariance and reference-mean terms. Dephasing can give a zero expected dot product, and mixing on long paths alone leaves the sign on short paths undetermined.\n\n**One discriminating check:** Using the original one-face response and the actual group weights, compute \\(b_L-b_H\\) by summing over reflection orbits and compare its magnitude with \\(|b_{\\rm inside}|\\). A mismatch defeats the sharper identity in that benchmark while preserving the lower bound.",
+      "reviewed_text": "We want signed mean shift in sum of two group squares, denominator original coherent curvature SD. In three-colour periodic Maxwell benchmark under original one-face insertion common covariance and per-colour unit-direction mean b split b_L,b_H, so split gain >=b^2/2. Both longitudinal indicator and response symmetric under x->ell-1-x mod N. In fact split gain = (b^2+b_inside^2)/2. For Wilson derive a useful sufficient condition using two colour vectors in a shared frame, or falsify extension to dephased localized classes. Seek sharper actual sign argument consistent with mixing only on long paths.\n"
+    },
+    "gaussian": {
+      "candidate_sha256": "3351e474349f63372f5766cc3fbcb6ec140292220755f268ed7097763b796c0c",
+      "source": null,
+      "parent": "8566ae73fb7518cae9ca74864cc032302d31d6845e70e4c138f821383d43b0b9",
+      "child": "7aa6deceb14d8cb53a52804d6c88c9bca5cb61bf1bb9c6a037c684d7439c8f41",
+      "verified_head": "ff465d5af04380c3cd44e1a080f5a60251294f99671f4a195dd8e395443e705c",
+      "reply_sha256": "ed1ac5edd7ff8847b9d271fb3f770979b6a52e3a3f3b30e1b552321f74cec7b3",
+      "response": "The first missing condition is the normalization of \\(p\\) in the band. With \\(p=m/N\\) in cycles per lattice site and \\(D\\) the sharp Fourier projector, the asserted nondifferentiated surplus can be negative. This counterexample concerns a step in the argument. The final asymptotic \\(b^2/32\\) bound remains unestablished.\n\nTake \\(N=8\\) and \\(\\ell=2\\). Then \\(a=\\delta_1\\), \\(s=5\\), and the band retains modes \\(2,3,4,5,6\\) modulo 8. The inverse Fourier sum gives\n\\[\nDa(1)=5/8,\\qquad Da(0)=Da(2)=-(1+\\sqrt2)/8,\\qquad Da(5)=1/8.\n\\]\nAs \\(\\tau\\to\\infty\\), \\(H_\\tau a\\to1/8\\), so the claimed surplus tends to\n\\[\n\\frac18\\bigl(Da(0)+Da(1)+Da(2)-Da(5)\\bigr)\n=\\frac{1-\\sqrt2}{32}<0.\n\\]\nIt is therefore negative at sufficiently large finite heat times. The endpoint term \\(-h(s)\\) in the supplied reflection identity is correct and contributes to the failure.\n\n- **Differentiation.** With a forward difference indexed by its starting site, the reflection is \\(y\\mapsto\\ell-1-y\\), and the overlap is exactly \\(0,\\ldots,\\ell-1\\). For a Fourier projector, \\(dD=Dd\\). Restriction to \\(J\\) does not commute with \\(d\\). The one-face calculation needs to specify where the difference acts relative to restriction and retain the boundary terms if it moves across it.\n- **Inverse heat integral.** The heat representation of the inverse Laplacian requires removal or annihilation of the constant mode. The face orientation and slice offset must also give the stated order \\(K_\\tau(k)-K_\\tau(k+1)\\). For example, on a cycle the difference at \\(k=-1\\) is \\(K_\\tau(1)-K_\\tau(0)<0\\) at finite positive heat times. A positive scalar weight therefore needs a geometric sign check.\n\n**One discriminating check.** Use the intended Fourier multiplier and its endpoint convention to evaluate \\(\\sum_{y=0}^{\\ell}Da(y)-Da(s)\\) in the intended asymptotic regime. This expression is the exact large-heat-time surplus divided by the positive mean of \\(a\\). A negative value falsifies the pointwise heat-time inequality used to obtain the quarter-overlap bound.",
+      "reviewed_text": "Proposed positive Gaussian floor for local classes: even N,ell, s=(N+ell)/2, low J={0,...,s-1}. For sine a=sin(pi y/ell) on 0..ell and zero elsewhere center c=ell/2, D band 1/2<=ell|p|<=1, H_tau nearest-neighbour cycle heat. Nondifferentiated pair h=(Da)(Ha) is symmetric about c and 2 sum_J h - sum_all h=sum_0^ell h-h(s). On [0,ell] Da positive and >= const for sufficiently many frequencies, |Da(s)|<=C ell/N. Ha>=0 and unimodal about c. So surplus >=0. Difference pair h=(d Da)(d Ha) reflects about c-1/2 (forward difference). 2 sum_J h - sum_all h=sum_0^{ell-1}h >=0, since central derivative signs agree. Both full products nonnegative spectral sums. Write the one-face -> spatial middle-slice Gaussian mean curl as d_s times a heat-time mixture of H_tau^tensor3 S with positive scalar weight time heat K_tau(k)-K_tau(k+1). Then total response amplitude after y,z restricted to J is >=1/4 of coherent overlap b. Splitting x pays at most 1/2 in the sum of squares, so localized-class squared mean gain >= b^2/32 asymptotic with R>>ell^3, R<<N, truncated q tail norm O(R^-1/2), norm of exact outgoing projected sheet <=sqrt(ell). Audit this with particular attention to differentiation of band/one-face, half-interval endpoint and inverse heat integral.\n"
+    },
+    "squarebudget": {
+      "candidate_sha256": "361c5deb42cdc00185e74a275d370996f6ba6c229aa15c42c9ff37a4eea85c2f",
+      "source": null,
+      "parent": "2a16866d0961a6b5331689f97fc69eb1963fe17cbd36323994a2cb2164c20fe2",
+      "child": "c579d06e1af2a36db7b7c9ea5a84d960f4022acc5a4d2bdbcf9f90086b50917f",
+      "verified_head": "dc73a72b6e8d4d01ee3429453ddc0c6be45e5305d304e2761946eec352dfb0c1",
+      "reply_sha256": "8b8fcc09c372e90ec843707f095cbc0ed38ea79156756cde6ea3a7c72093ca17",
+      "response": "**The estimates do not establish a local sum of contractible group squares.** The first missing condition is an identity showing that the retained cut terms can be written as squares of local, contractible loop holonomies. Tail and pair-correlation bounds control errors in a quadratic form. They do not establish the topology of the retained paths or the sign of individual cross terms. Even a positive semidefinite quadratic form can have negative cross terms, and a square decomposition obtained by diagonalizing it can mix distant supports.\n\nThe tail powers are consistent with the stated bounds. The mixed term before normalization is \\(O((1+\\beta)^3/\\sqrt{\\ell R})\\). Dividing by the stated lower bound on \\(\\Sigma\\) gives \\(O(\\beta^{-1}(1+\\beta)^{19}\\ell^{7/2}/\\sqrt R)\\), with the same \\(\\beta^{-1}\\) in the tail-square term. Dropping that factor is valid for \\(\\beta\\ge1\\). The corner estimate still needs its distance bound in the actual metric used for decay. Coordinate separation across a periodic seam does not establish separation by \\(N-2R\\). Even with that metric bound, negligibility requires a relation between \\(N\\), \\(R\\), and \\(\\beta\\) that makes the displayed error small at the claimed scale.\n\n**One discriminating check.** Evaluate the retained cut expression on flat periodic gauge fields while varying the holonomy around the cut direction. Every contractible loop has identity holonomy on these fields, so a sum built solely from squares of contractible loop holonomies must be constant under this variation. Any dependence on the winding holonomy refutes the exact representation. For an approximate representation, compare that dependence with the claimed error in the same normalization. Constancy alone leaves locality and the square identity unresolved.",
+      "reviewed_text": "Full Wilson periodic cut, tree distance pair estimate |E Yi.Yj|<=C exp(-ctree/(1+beta)), row Schur O((1+beta)^3). Projection q=(2/ell) Dx indicator * Ddelta sine * D sine, union cube tail norm squared O(1/R), full norm squared O(1/ell) by convolution size min(1/ell,1/dist) with raw masses O(ell),O(1). Sigma>=c beta(1+beta)^-16 ell^-4. Dropped tail energy normalized O((1+beta)^19(ell^3.5/sqrt(R)+ell^4/R)), R=ceil((1+beta)^40), ell<=beta^1/64. Distinct corner components distance at least N-2R, total O(beta ell^2 log^6 N exp(-c(N-2R)/(1+beta))). Are the cut contributions now a local sum of contractible group squares? Attack any missing factor/physical scale or incorrect sign inference.\n"
+    },
+    "proof-tree": {
+      "candidate_sha256": "390c5fd7b82f9d181b6db8b7d0dbe3350d6744e9280ac337ff76a2d9e1713e0d",
+      "source": null,
+      "parent": "cb30bb7069aa6a067204d8e95c3171e32d5f73984dd0ac98d3f7ba552f18bda0",
+      "child": "94fc3b4d65684ef319163c9ba363091892b6c4ac246ac7ed5d493c9750faa079",
+      "verified_head": "87bfa78990489fcdbe36ce74505a988fa97ed514a131fef6e316e78c224a3741",
+      "reply_sha256": "c34bef2d9546b27339f7c5f9d74d5df17368d54418bab272374c0b512d59147a",
+      "response": "**First missing condition.** The supplied calculation bounds the absolute mean errors, but its conclusion on the original scale depends on a uniform lower bound for \\(\\sigma=\\sqrt{\\operatorname{Var}_\\mu F}\\). The text invokes\n\\[\n\\sigma\\ge c\\,\\beta(1+\\beta)^{-16}\\ell^{-4}\n\\]\nfrom a linked calculation. That calculation was not inspected. The bound needs to hold for the original coherent square \\(F\\) in the unrestricted periodic Wilson measure, with \\(c>0\\) uniform over the commissioned regime at fixed \\(j\\).\n\nThe localization argument survives the direct challenge that changing the winding of a transport might change a retained square. Within each listed group, the change is a common left factor, whose adjoint preserves the squared norm. Cross-group terms are controlled in expectation by the tree-distance bound. If the stated variance floor applies, the leading normalized tail error is \\(O(\\ell^{7/2}/(1+\\beta))=o(1)\\), and the cross-group error is exponentially small after normalization.\n\n**One discriminating check.** Trace the variance-floor derivation through the exact definition of \\(F\\) and verify that it gives\n\\[\n\\operatorname{Var}_\\mu F\\ge c^2\\beta^2(1+\\beta)^{-32}\\ell^{-8}\n\\]\nuniformly along the allowed sequences. In particular, a lower bound for the variance of an individual group square would need a separate argument to control cancellations in the original coherent square.\n\nThe supplied argument is conditional on that variance floor. I found no counterexample to the proposition.",
+      "reviewed_text": "# The signed two-square response has a local representative in three spatial directions\n\nWork in the unrestricted periodic four-dimensional $SU(2)$ Wilson measure $\\mu$, with the original log-additive source $G$, $\\nu=G\\mu/\\mu G$, and $\\sigma^2=\\operatorname{Var}_\\mu F$ for the original coherent square. Let $S_2$ be the sum of the two original group squares defined in [the first-line calculation](../wilson.md). All colour vectors below include the original $\\sqrt\\beta$ when squared observations are formed. Fix $j>0$, $m=j\\ell$ even, $k=m/2$, even spatial period $N$, even $\\ell$, and $P\\ge 2m+2$. Take $\\beta=\\Theta(\\log N)$, $\\ell\\to\\infty$, $\\ell\\le\\beta^{1/64}$. The observation time is eventually separated from every link used by the source by at least one full time step.\n\n**Proposition.** Set $R=\\lceil(1+\\beta)^{40}\\rceil$. There is an explicit nonnegative observable $S_{\\rm loc}$ using only links of the middle time slice within the signed coordinate cube $[-R-1,R+1]^3$ such that\n$$\n \\max_{\\rho=\\mu,\\nu}\\frac{|\\rho(S_2-S_{\\rm loc})|}{\\sigma}\\longrightarrow0.\n$$\nThe same statement holds with $F$ in place of $S_2$. In particular the signed responses of all three observations differ by $o(1)$ on the **original scale**. The proposition estimates their means. It allows large differences on individual fields. If $aN$ is fixed, the cube has vanishing physical diameter. All exterior links, including their effects on this cube's marginal, retain their Wilson distribution. At fixed $j$ the physical time separation $ak$ also tends to zero.\n\n## Wilson bound for a pair of transported plaquettes\n\nThe ordered positive-coordinate paths form a tree on the representatives $0,\\ldots,N-1$ in each coordinate. For a plaquette $p$ at $v$ write $Y_p=\\operatorname{Ad}(T_v)\\operatorname{Im}U_p$, with the unscaled quaternion vector part. For $p,p'$ based at $v,w$, cancelling the common prefix reduces $Y_p\\cdot Y_{p'}$ to endpoint vectors contracted along the tree path of length $d_T(v,w)$. That simple path has at most five straight segments. For distinct $x$ coordinates its directions, allowing zero lengths, are $-z,-y,\\pm x,+y,+z$. If $x$ agrees the path has at most three segments, and if $x,y$ agree it has at most one. No geometric edge occurs twice.\n\nChoose a longest segment. Leave random its links except those on either endpoint plaquette perimeter, and condition on **every other link**. The exclusions remove at most eight geometric links, counting both traversals of an edge as the same link. All factors except the selected adjoints are now fixed. No Wilson plaquette contains two selected links since opposite parallel edges differ in a transverse coordinate and periods exceed two. Conditional Haar measure factors over them, with staple parameter at most $6\\beta$ for each. The positive source is measurable in the exterior at the separations above, so the same kernels hold under $\\nu$. Inverse links have transposed adjoint means. By the [one-link character calculation](../wilson.md), each mean has operator norm at most $\\kappa=6\\beta/(4+6\\beta)$. Inserting the means in their original order gives\n$$\n |\\rho(Y_p\\cdot Y_{p'})|\\le\\kappa^{\\max(0,d_T(v,w)/5-8)}\n       \\le C\\exp[-c\\,d_T(v,w)/(1+\\beta)] .\n$$\nThe estimate includes coincident sites, overlapping endpoints and both measured orientations. It does not require factorization on the bent path. Sublattice integration exploits the same locality of the Wilson action. The decay here comes from the adjoint factors on a specified open segment. [Lüscher–Weisz](https://arxiv.org/abs/hep-lat/0108014) · [NIST modified Bessel recurrences](https://dlmf.nist.gov/10.29)\n\nTree distance dominates periodic nearest-neighbour distance. The sum of the last exponential over a spatial slice is bounded by $C(1+\\beta)^3$ using three geometric series in signed coordinates and the two possible face orientations. This bound holds for every row and column. Applying $2|a_pa_{p'}|\\le a_p^2+a_{p'}^2$ gives for every real mask $a$\n$$\n \\rho\\left|\\sqrt\\beta\\sum_p a_pY_p\\right|^2\n       \\le C\\beta(1+\\beta)^3\\sum_p a_p^2 .\n$$\n\n## Removing the Fourier tails\n\nUse a cube of base sites $W^3$, $W=\\{0,\\ldots,R\\}\\cup\\{N-R,\\ldots,N-1\\}$. The single-axis projection kernel for $1/2\\le\\ell|p|\\le1$, with $p$ in radians per lattice site, has modulus at most $C\\min(1/\\ell,1/(1+d))$ at circular distance $d$ from zero. This follows from the number of retained modes and the geometric-series bound for the two frequency intervals. The indicator and sine profiles have mass $O(\\ell)$, and the forward difference of the unfiltered sine has absolute mass $O(1)$. All are supported within one site of $[0,\\ell]$. Convolution puts each undifferentiated filtered profile below $C\\min(1,\\ell/(1+d))$ and its filtered difference below $C\\min(1/\\ell,1/(1+d))$, now with distance to the support. For $R\\gg\\ell$ their full squared norms are $O(\\ell)$ and $O(1/\\ell)$, and their squared tails outside $W$ are $O(\\ell^2/R)$ and $O(1/R)$. Each coefficient of the spatial curl $q$ is $2/\\ell$ times the product of two ordinary factors and one differentiated factor. Squaring, summing and taking the union over the three coordinates gives\n$$\n \\sum_p q_p^2\\le C/\\ell,\\qquad\n \\sum_{\\operatorname{base}(p)\\notin W^3}q_p^2\\le C/R .\n$$\nInside each of the two original squares discard the tail. Cauchy–Schwarz on its cross with the retained vector, followed by the row estimate and [original Wilson variance floor](../../../wilson.md), bounds the change of mean divided by $\\sigma$ by\n$$\n C(1+\\beta)^{19}\\big(\\ell^{7/2}R^{-1/2}+\\ell^4/R\\big)=o(1).\n$$\nThe same argument works for a single coherent square. There are only two original squares at this stage.\n\n## Which transports survive?\n\nPartition the retained base sites in the following order. The two plaquette orientations at a site always belong to the same group.\n\n| First applicable condition | Sites sharing a square | Short path from the group's root |\n| --- | --- | --- |\n| $z\\ge N-R$ | Fixed $(x,y)$ | From $(x,y,0)$ go backwards to $z$. |\n| $z\\le R,\\ y\\ge N-R$ | Fixed $x$ | From $(x,0,0)$ go backwards to $y$, then forwards to $z$. |\n| $z,y\\le R$ | Two groups, one for each side of $x$ | From $(0,0,0)$ go by the short first segment to $x$, then forwards to $y,z$. |\n\nWithin each group the original transport differs from the displayed one by a **single common left factor**. For a high last coordinate the forward transport equals the full cycle based at zero in that coordinate times the reverse segment. The preceding tree prefix is shared, and the following short segments are identical. The common adjoint cancels pointwise in the norm. In particular there is no need to align fields at different $(x,y)$ in the first row, which could introduce another winding. Define $S_{\\rm loc}$ by summing these group norms squared with the original $\\sqrt\\beta q_p$. Each is gauge invariant. Each path and endpoint plaquette fits in the stated signed cube, which embeds without identifying opposite faces for large $N$.\n\nDistinct groups have tree distance at least $N-2R$. For a high $z$ endpoint, a path to another $(x,y)$ has to return to $z=0$, or a path to low $z$ on the same branch traverses the intervening interval. With both $z$ low the same argument applies to high $y$ on a fixed $x$. With $y,z$ low only the two opposite $x$ groups remain. Each group lies in a single original $x$ square. The sum of the discarded pair means is at most $C\\beta(\\sum|q_p|)^2\\exp[-c(N-2R)/(1+\\beta)]$; even the crude $\\sum|q_p|\\le C N^{3/2}/\\sqrt\\ell$ suffices after division by $\\sigma\\ge c\\beta(1+\\beta)^{-16}\\ell^{-4}$. This proves the proposition for both $F$ and $S_2$.\n\nThe number of local squares can grow with $R$. Their positivity on each configuration gives no sign to the difference of two expectations. The next estimate concerns the change of their local mean under the normalized source. [Positive Gaussian calibration](maxwell.md) · [Signed Wilson test](response.md) · [Noncommuting transport and incidence checks](groups.py)\n\n"
+    },
+    "proof-heat": {
+      "candidate_sha256": "b5e6e8c7a362ed9f3f23835c9d6314365d2f1fe3b249f006b9ea19de97e8366a",
+      "source": null,
+      "parent": "58ffe6cc328a1559647f86b39ecfd3100ebe83b043bcf9c9bd9c6317fd3501c2",
+      "child": "66d9b703d25663f54d9a678c1e1f73a5d08067b41fe2d4b88fd817c4c722c14d",
+      "verified_head": "5bf2c4bbf83d5c6f993347c0bd84256f48f1b2a4edbe424940d49aba2d221f1a",
+      "reply_sha256": "2a8318c014b82a23c1b6df4c94b6c02b628859358702381c1fb656b0664f4b52",
+      "response": "The first missing condition in the proof is that the transverse reflection argument needs a lattice endpoint convention. Even \\(m=j\\ell\\) does not force \\(N+\\ell\\) to be even. For example, take \\(j=2\\), odd \\(\\ell\\), and even \\(N\\) growing faster than \\(R\\). This is allowed by the stated limits, but \\(s=(N+\\ell)/2\\) is a half-integer, so the displayed identity uses an undefined site value \\(h(s)\\).\n\nThere is a second parity detail when \\(N\\) and \\(\\ell\\) are both odd. Then \\(s\\) is a lattice site, but \\(c=\\ell/2\\) lies between sites. The assertion that the central term covers the antipodal loss therefore needs a bound using the two sites nearest \\(c\\).\n\n**Discriminating check.** Evaluate the two finite reflection sums for each allowed parity of \\(N\\) and \\(\\ell\\), using the integer endpoints of the actual localized groups. Check whether each restricted sum is at least half its full-cycle sum at every heat time. That would settle the gap in the \\(b/4\\) step. The parity gap leaves the \\(1/32\\) bound unestablished by the supplied proof in its full stated scope.",
+      "reviewed_text": "# The local squares keep a positive response in periodic Maxwell theory\n\nUse the real three-colour, zero-harmonic-flux periodic model and original one-face shift in [the Gaussian reference](../../../../witness.md). Let $b>0$ be the original signed cut-vector amplitude for a unit colour source in that direction and $v$ the original one-colour variance. The unperturbed mean is zero, the fixed-direction source changes only the mean, and the original coherent square has standard deviation $\\sqrt6\\,v$. For a partition of the cut into groups $C$, with identity transports in this linear theory, the gain of the sum of group squares is $\\sum_C b_C^2$. Here $b_C$ sums the *signed* response density over that group. This formula also holds after integrating over the common source direction.\n\nFor the two original $x$ groups the gain is at least $b^2/2$ since $b_L+b_H=b$. In fact it equals $(b^2+b_{\\rm in}^2)/2$, with $b_{\\rm in}$ the amplitude from $0\\le x<\\ell$. Reflection $x\\mapsto\\ell-1-x$ preserves the longitudinal step, the projected step and the spatial response kernel. It pairs the whole high group with $x=\\ell,\\ldots,s-1$ in the low group, for $s=(N+\\ell)/2$. Thus $b_L-b_H=b_{\\rm in}$. The original denominator is used throughout.\n\n**Proposition.** Keep the localized groups of [the Wilson reduction](wilson.md), with $\\ell^3=o(R)$, $R=o(N)$. For even $m=j\\ell$, fixed $j>0$, $k=m/2$, and $N/\\ell,P/\\ell\\to\\infty$, their Gaussian gain satisfies\n$$\n \\liminf\\frac{\\sum_C b_C^2}{b^2}\\ \\ge\\ \\frac1{32}.\n$$\nBecause $b\\asymp_j\\ell^{-1}$ and $v\\asymp_j\\ell^{-2}$, this gives a positive standardized shift with the **original** standard deviation. It suffices to retain the two groups with low transverse coordinates in the estimate. This lower bound is a fresh Gaussian calculation. Replacing the full compact measure by a Gaussian at its fluctuating exterior would be an additional hypothesis.\n\n## Response density before taking group squares\n\nWrite $S=(2/\\ell)u\\otimes f\\otimes f$, where $u$ is the indicator of $[0,\\ell-1]$ and $f(y)=\\sin(\\pi y/\\ell)$ on $[0,\\ell]$ and zero elsewhere. Let $D$ retain $1/2\\le\\ell|p|\\le1$ on one spatial cycle, with $p=2\\pi n/N$ in principal radians. Write $\\delta_j h(v)=h(v)-h(v+e_j)$ and $q_j=\\delta_jD^{\\otimes3}S$ for $j=2,3$. The measured plaquette weight is restricted to a group *after* the difference is taken.\n\nThe exact sheet $d(S\\,\\mathbf1_{t=0})$ pairs to zero with the spatial test at $k>0$. The omitted outward temporal plaquette leaves the time difference $A_1(0)-A_1(-1)$. Its spatial curl mean on the cut has components $\\delta_j M$, with\n$$\n M=\\int_0^\\infty [K_\\tau(k)-K_\\tau(k+1)]\\,H_\\tau^{\\otimes3}S\\,d\\tau .\n$$\nHere $H_\\tau=e^{-\\tau L_N}$ and $K_\\tau(t)=(e^{-\\tau L_P})_{t,0}$ for the positive cycle graph Laplacian $L$. This follows by the heat integral for the inverse four-dimensional Laplacian on the orthogonal complement of constants. The time difference kills the constant mode. Equivalently the multiplier is $g_p(k)-g_p(k+1)$ from the original one-face calculation. Consequently the site contribution is $\\sum_{j=2,3} q_j\\,\\delta_j M$. For the smallest test grid the independent four-dimensional Poisson inversion checks both this sign and the time offset. [Periodic heat kernels and their product on discrete tori](https://arxiv.org/abs/0806.2014) · [Direct checks](maxwell_check.py)\n\nFor $0\\le k<P/2$ the time kernel difference is nonnegative. More generally the heat semigroup preserves functions even and nonincreasing with distance from a central site on an even cycle. On the half-cycle the first differences $h(i)-h(i+1)$ satisfy the ordinary heat equations on the interior; at an endpoint the missing neighbouring difference is the negative of the endpoint difference. The resulting matrix has nonnegative off-diagonal entries, so its exponential preserves nonnegativity. Apply this first to a point mass in time, then to the initially unimodal $f$ on the spatial cycle. In particular $H_\\tau f$ is nonnegative and unimodal about $c=\\ell/2$.\n\n## At least a quarter of the signed amplitude survives in the forward transverse quadrant\n\nLet $J=\\{0,\\ldots,s-1\\}$. At any heat time, every full one-dimensional inner product of the form $\\langle Da,H_\\tau a\\rangle$ is nonnegative by Fourier diagonalization. This holds also for $a=\\delta f$ since all three operators commute. For a transverse undifferentiated factor put $h=(Df)(H_\\tau f)$. Reflection about $c$ gives exactly\n$$\n 2\\sum_J h-\\sum_{\\rm cycle}h=\\sum_{y=0}^{\\ell}h(y)-h(s).\n$$\nThe antipodal node occurs once on the right with a minus sign. The centered Fourier coefficients of $f$ on the retained band are positive: each is a sum of $f(y)\\cos(p(y-c))$ and $|p(y-c)|\\le 1/2$ on the support. The reconstructed $Df$ is nonnegative on that support and $|Df(s)|\\le Df(c)$ by its cosine expansion. Also $0\\le H_\\tau f(s)\\le H_\\tau f(c)$. The central term therefore covers the entire possible antipodal loss.\n\nFor the differentiated factor put $h=(\\delta Df)(\\delta H_\\tau f)$. Both differences change sign on reflection $y\\mapsto\\ell-1-y$, so their product is invariant. Now\n$$\n 2\\sum_J h-\\sum_{\\rm cycle}h=\\sum_{y=0}^{\\ell-1}h(y)\\ge0.\n$$\nIndeed $\\delta Df$ has the sign of $y+1/2-c$ on these cells by the positive-coefficient expansion and the identity $\\cos u-\\cos(u+p)=2\\sin(p/2)\\sin(u+p/2)$ for $p>0$. Unimodality gives the same weak sign for $\\delta H_\\tau f$. This accounts for the staggered reflection centers of sites and cells.\n\nIn each curl orientation the product heat kernel separates the full $x$ inner product from one ordinary transverse inner product and one differentiated inner product. Each transverse sum restricted to $J$ is at least half its full nonnegative value, and the time heat weight is nonnegative. After integrating, the amplitude on all $x$ and on $y,z\\in J$ is at least $b/4$. This step permits both spectral oscillation outside the source and a spatially spread induced mean.\n\nRetain only $x\\in W$, $0\\le y,z\\le R$ in that quadrant. For large $N$ the removed sites lie outside $W^3$. Their signed overlap in absolute value is $O(\\sqrt{\\ell/R})$ by Cauchy–Schwarz. Indeed $\\|q_{\\rm tail}\\|_2=O(R^{-1/2})$ and the full induced cut curl has norm at most $\\|S\\|_2=\\sqrt\\ell$, since it is a slice of the orthogonal exact-curl projection of the outward sheet, up to the exact sheet which vanishes on the cut. The removed overlap is $o(b)$ by the radius assumption. The two bulk-group amplitudes now sum to at least $b/4-o(b)$. Their sum of squares is at least half their squared sum. Every other group's squared amplitude is nonnegative. This proves the claim with the indicated order of limits.\n\n"
+    },
+    "proof-response": {
+      "candidate_sha256": "59196d3cd69ccbf93a656c9b35d1b9aa2b54ec575a2306aac1923aa89ddc510c",
+      "source": null,
+      "parent": "24bd1d85f5a3ab93e466716078a6db07ea66a792e23b91cccf799a6808dfa3ab",
+      "child": "fdb63bbeeeeced8b70809c3a38d0b5dc529caa8c37f41fd2784d5fc87789883e",
+      "verified_head": "7f25d159dd44e19fe6ea3508bf1984409c7eda2f75b7bbd5b153de76b2d50a98",
+      "reply_sha256": "4882289f5f092ddab1bfc5c3e3945bd8bfa2a82f28e2a33f333dc5f5a8fd57d7",
+      "response": "The population decomposition is exact for \\(B>0\\) and \\(\\sigma>0\\), and the two stated bounds are sufficient. The missing condition for a positive Wilson lower bound is control of the residual energy drop relative to the aligned contribution on the stated refinement sequence. A positive aligned contribution alone allows exact cancellation.\n\nFor example, take \\(b_L=b_H=1\\) and \\(V_L=V_H=Xe\\), where \\(e\\) is a fixed unit vector and \\(X\\) is equally likely to be 1 or 2. Set all other vectors to zero. Start with independent uniform \\(u\\) on the unit sphere in three dimensions and tilt by \\(G(u)=1+a\\,u\\cdot e\\), with \\(0<a<1\\). This leaves the link marginal unchanged and gives \\(\\nu P=a\\). The energy \\(S_{\\rm loc}=2X^2\\) has positive variance and zero shift. Thus the aligned term is \\(a^2/(2\\sigma)>0\\), and the residual term is exactly \\(-a^2/(2\\sigma)\\). This example tests what follows from the joint-law algebra. The Wilson-specific lower bound remains unresolved.\n\n**One discriminating check.** On the stated refinement sequence and with the original \\(\\sigma\\), establish whether the population residual drop \\((\\mu S_{\\rm loc}-\\nu J_{t_*})/\\sigma\\) stays below the aligned contribution \\((\\nu P)^2/(B\\sigma)\\) by a fixed positive margin eventually. The finite-radius histories do not establish that margin.",
+      "reviewed_text": "# Signed response and the loss of residual curvature variance\n\nUse the [local group vectors](wilson.md) and let $S_{\\rm loc}=\\sum_g |V_g|^2$. To compare with one common source colour, work in the joint law of a unit direction $u$ and the links. Initially $u$ is independent and uniform in the frame of the local source tree. The changed joint law has density $G(u)/c$, where $c$ averages over the links and over $u$. Its link marginal is the original $\\nu$. For the two bulk groups $g=L,H$ with low $y,z$, use the short $x$ segments and carry their two vectors from the cut root to the source root by the straight temporal line. At the source root $u$ and the two vectors are in the same frame. The remaining groups enter only through their norms.\n\nFix the two scalar Gaussian one-face amplitudes $b_L,b_H$ for these same **truncated bulk groups**. Put $B=b_L^2+b_H^2$, $P=u\\cdot(b_L V_L+b_H V_H)$ and\n$$\n J_t=|V_L-tb_Lu|^2+|V_H-tb_Hu|^2+\\sum_{g\\ne L,H}|V_g|^2 .\n$$\nThe quadratic identity $J_t=S_{\\rm loc}-2tP+t^2B$ holds on every field and colour. Hence, when $B>0$, choosing $t_*=\\nu P/B$ gives the exact population decomposition\n$$\n \\frac{(\\nu-\\mu)S_{\\rm loc}}{\\sigma}\n   = \\frac{(\\nu P)^2}{B\\sigma}\n       + \\frac{\\nu J_{t_*}-\\mu S_{\\rm loc}}{\\sigma}.\n$$\nHere $\\nu P,\\nu J$ denote expectations in the changed **joint** law. The independent-direction baseline has $\\mu P=0$. The second term includes both the residual squared bulk fields and the energy change of all the other groups. The equality uses the original $\\sigma$ even though the readout and trial fields are local. By the preceding Wilson reduction the target for the two original squares has the same right-hand side up to $o(1)$ in the stated refinement regime.\n\nThis gives two individually testable sufficient inputs for an interacting lower bound. For some $\\epsilon>0$, it suffices that the aligned term be at least $2\\epsilon$ and that the residual energy drop be at most $\\epsilon$ in the original standardized units eventually. A variant uses the unfitted $t=1$, with signed contribution $(2\\nu P-B)/\\sigma$. In the periodic Maxwell comparison $\\nu P=B$, and the residual term is the nonnegative squared mean of the other groups over the original standard deviation. In Wilson theory neither that alignment nor the residual sign has been proved. In particular [the Gaussian amplitude floor](maxwell.md) controls $B$ and leaves the interacting ratio $B/\\sigma$ undetermined.\n\n## Four paired histories\n\nThe first two columns below refer to the radius sequence $R=\\ell$ and $R=2\\ell$ of the local observable. The last quantity uses the **untruncated** two-square estimator that integrates the full first-direction line of the original observable. All entries use the empirical standard deviation of the same unintegrated original coherent square on that history.\n\n| Spatial side and start | Local shift at $\\ell$ | Local shift at $2\\ell$ | Two original squares |\n| --- | ---: | ---: | ---: |\n| 14 cold | −0.000284 | +0.001180 | +0.006614 |\n| 14 hot  | +0.000365 | +0.001785 | +0.014511 |\n| 28 cold | +0.001442 | −0.002506 | −0.033453 |\n| 28 hot  | +0.000644 | −0.002460 | +0.039718 |\n\nOn both fine histories the local estimate changes sign as the radius doubles. At $R=8$ the fitted aligned contributions are $+0.000502$ cold and $+0.000315$ hot. The corresponding residuals are $-0.003008$ and $-0.002775$. At $R=4$ the fine residuals are positive. Thus the residual energy can dominate the aligned component on these samples in either direction. Squaring a fitted sample mean can itself upward-bias the aligned estimate. The unfitted decomposition and signed score are also deposited.\n\nDeleting each complete reading in turn gives ranges $[-0.04988,+0.01786]$ cold and $[-0.01727,+0.06556]$ hot for the fine untruncated two-square shift. For the radius-eight local shift the ranges are $[-0.00645,+0.00051]$ and $[-0.00403,-0.00099]$. These are sensitivity checks on ten serial readings, each with sixteen translated origins. They do not supply confidence intervals. The proof takes $R\\gg\\ell^3$ and ultimately $R=\\lceil(1+\\beta)^{40}\\rceil$ on logarithmic refinement. Neither finite radius is in that asymptotic hierarchy, and the two matched tori have $P=2\\ell$. The observed sign reversals do not disprove a uniform Wilson response in the target sequence.\n\nEach of the four previously deposited histories was replayed with its old seed, burn-in, sampling stride, anchor order and source directions. At every one of the 640 origins the raw coherent square and angular-averaged face insertion reproduced the earlier deposit to absolute tolerance $2\\times10^{-14}$. The per-direction face integration leaves the two cut vectors and the temporal connector fixed, so their product with the conditional source estimate is admissible. The five antipodal direction pairs and the radial quadrature are the original numerical approximation; there are no new independent chains. The per-origin square residual was computed directly from shifted vectors and checked against the quadratic identity. [Replay](replay.py) · [Inputs and outputs](measurements.json) · [Local signed decomposition](response.py) · [Two-square estimates](paired.py)\n\n"
+    },
+    "proof-spectrum": {
+      "candidate_sha256": "0b08f700d4adfc5d81954f59b5e76008cc27d7ae5804a68b11b4e2847007a4f7",
+      "source": null,
+      "parent": "fca51f4a7a43f5b9551fc3095e01ba5326890fd5463941f48db0bf210c7bfc70",
+      "child": "79270a185f3e887ccce77b48fe7ca201494ac99e44552f2f5a35bb6807c56231",
+      "verified_head": "6c7048261d3fa120b91d45fdcdd808e0da34b6253f1feb3dd8d7308b86a7b980",
+      "reply_sha256": "b96bec4343558b10b7e9e2ecf73de874cd180ad10d47735c439866db390e9289",
+      "response": "**First missing condition in the supplied excerpt:** The exact heat-trace limit must hold separately in the full space and in the shared charge-zero space, with the respective frozen-sector traces on the right. The closing doublet and the above-two lower bound do not establish that equality. The excerpt invokes the exact-limit theorem but does not derive it, and the linked proof was not inspected.\n\n**Finding: CONDITIONAL.** Given the stated heat-trace limit, the ground-energy relation \\(E_{0,N}=e_N+o(1)\\), and the stated oscillator and charge data, the corollary follows on bounded windows whose endpoints avoid limiting levels, with zero included when appropriate. The moment argument gives weak convergence of the weighted measures, and multiplying by \\(1/x\\) on a bounded energy window recovers the counts. The shifted-well reality pair gives four states at \\(3\\pi/L\\) in the full space. In the charge-zero space, the charged one-quantum states are removed, and the eight neutral modes per well give sixteen states at \\(4\\pi/L\\).\n\n**One discriminating check.** Set \\(F_N(t)=\\sum_j e^{-t(E_{j,N}-E_{0,N})}\\) in each space. Take the cutoff limit first, then test\n\\[\n\\lim_{t\\to\\infty}e^{at}\\left(\\lim_{N\\to\\infty}F_N(t)-2\\right)\n\\]\nwith \\(a=3\\pi/L\\) in the full space and \\(a=4\\pi/L\\) in the charge-zero space. The claimed first clusters require results of \\(4\\) and \\(16\\), respectively. An extra surviving level below the claimed first cluster would make the corresponding expression diverge.",
+      "reviewed_text": "# Rotor review and the first level above the closing doublet\n\nB4's [PR #63 proof at 70b8fda8](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/70b8fda898880e5c76d715f2633f3eadd6e7108d/yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/rotor-spectrum/rotor-gap.md) independently establishes the closing charged doublet and an above-two lower bound after restoring the neutral oscillators. Its source explicitly reserves the exact trace limit for separate review. A4's [late audit at 2c4ed56c](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/2c4ed56cb42d3c6d476090738cd24bc37112f12b/yang-mills/joint-refinement/spatial-exterior-path-cost/LATE_COORDINATION_AUDIT.md) checks the additive energy comparison, complementary trace ceiling and localized occupation trials of [the exact-limit proof](../rotor.md). A4 reports no required correction at manuscript scope. The request to B4 for a review of the exact limit is on [PR #63](https://github.com/KirtusJ/Millennium-Prize-Problems/pull/63#issuecomment-7254655105).\n\n**Check against the neutral factor.** In either sector write $z_\\alpha(t)=z^\\nu(t)c_\\alpha(t)$ with $\\nu$ the neutral oscillator bath, independent of the angle and unconstrained by the shared charge projection. The limit factors as\n$$\n \\Gamma_\\infty(T)=\\Gamma^\\nu(T)\\,\n \\frac{(c_0(T)+c_{1/2}(T))^2}{c_0(2T)+c_{1/2}(2T)}\n > 2\\Gamma^\\nu(T)\\ge2\\coth(2\\pi T/L)^8 .\n$$\nEach charged well has unit ground weight and positive excited weights, including net-charge-zero radial excitations. The sum at $2T$ is at most the sum at $T$, which exceeds two. The last inequality counts eight real neutral coordinates at frequency $4\\pi/L$, as in B4's proof. This checks the compatibility of the exact limit and B4's lower estimate after projection.\n\n**Spectral corollary.** In this comparison model with fixed $I,L>0$, the excitation energies above the actual cutoff ground energy converge on bounded energy windows with multiplicities to the union of the two frozen oscillator spectra, with their respective sector projections. In particular, in units of $\\pi/L$ the first cluster above the two levels tending to zero is at 3 with multiplicity 4 in the full space and at 4 with multiplicity 16 in the shared charge-zero space.\n\nTo see the counting statement write $\\lambda_{j,N}=E_{j,N}-E_{0,N}\\ge0$ in the sector under consideration. From $E_{0,N}=e_N+o(1)$ and the normalized heat-trace theorem, $\\sum_j e^{-t\\lambda_{j,N}}\\to z_0(t)+z_{1/2}(t)$ for each fixed $t>0$. Fix $t_*>0$ and form the finite measures on $[0,1]$\n$$\n \\eta_N=\\sum_j e^{-t_*\\lambda_{j,N}}\\,\\delta_{\\exp(-t_*\\lambda_{j,N})}.\n$$\nEvery moment, including the total mass, converges to that of the measure defined in the same way by the two frozen spectra. The heat-trace bound and uniform polynomial approximation give weak convergence. On a bounded excitation window recover the counting measure by multiplying by $1/x$ in the $x$ variable. This multiplier is bounded on the window; weak convergence gives convergence of counts when the endpoints have no limiting mass. For a window starting at energy zero use the relative interval including $x=1$, requiring only its other endpoint to be free of mass. Integer counts eventually agree on each such fixed window. Shrinking windows around isolated limiting levels gives eigenvalue convergence with the stated multiplicities.\n\nAt the shifted well $\\alpha=1/2$, the least charged frequency is $3\\pi/L$. In the plus branch it occurs only at $n=(-2,0)$ and in the minus branch only at $n=(2,0)$. This reality pair has two real coordinates in each of the two spatial-component copies. A single quantum carries nonzero Cartan charge. At $\\alpha=0$ the lowest hard frequency is $4\\pi/L$, which is also the lowest neutral frequency at either well. Every excitation with at least two quanta costs at least $6\\pi/L$. The projection therefore leaves exactly the eight lowest neutral one-quantum states per well at the first positive level of the projected limit. All counts concern this two-spatial-dimensional comparison, whose two lowest levels coalesce. The heat traces alone give no convergence of Wilson observables or eigenvectors. [Canonical real-coordinate counting](https://github.com/KirtusJ/Millennium-Prize-Problems/blob/70b8fda898880e5c76d715f2633f3eadd6e7108d/yang-mills/joint-refinement/temporal-score-covariance/thermal-comparison/rotor-spectrum/gaussian-metric-and-trials.md) · [Exact integer count](rotor_levels.py)\n\n"
+    },
+    "proof-parity": {
+      "candidate_sha256": "cd05513584b084ff359c36de6da1af832d1913213db65afe15940a1e1461ca6e",
+      "source": null,
+      "parent": "e619a9f5d70a362a3c90aa56caa38bf831c5ab1a128c90f329da91e5810b64c3",
+      "child": "f07472163a8f62eb2eef8251c222fc29e0af12714ee3048a4005f91ffb6429f4",
+      "verified_head": "86c4f5f5fb7dfadc93fd6ca2f820ca1c9d86bd21836eb0b35cb0cb01ea7ab1de",
+      "reply_sha256": "a9b136491781ef4c911c66fa774390653437215cc501494ff21b8de22c95775d",
+      "response": "The first missing condition is at the localization step. The reflection argument gives at least \\(b/4\\) on the full forward quadrant. To transfer that bound to the two retained groups, the proof needs the band-projected test on the **actual discarded sites** to satisfy \\(\\|q_{\\rm discarded}\\|_2=O(R^{-1/2})\\).\n\nThe supplied text invokes that estimate for the tail outside \\(W^3\\), but it does not define \\(W\\) or give the group boundaries from the Wilson reduction. For example, a site in the forward quadrant with \\(y=R+1\\) is discarded even if all three of its coordinates belong to \\(W\\). If such sites exist, the stated tail estimate does not cover them. Their signed contribution cannot be dropped by monotonicity because the projected test can change sign.\n\n**One discriminating check.** Form the mask of the full forward quadrant minus the union of the two actual retained groups, and bound the \\(\\ell^2\\) norm of \\(q\\) on that mask uniformly in the stated limit. An \\(O(R^{-1/2})\\) bound gives a discarded overlap of \\(O(\\sqrt{\\ell/R})=o(b)\\) using the supplied induced-curl norm bound, and the \\(1/32\\) then follows.\n\n**UNRESOLVED.** The supplied text leaves that localization step unverified. It does not establish a counterexample to the proposition.",
+      "reviewed_text": "# The local squares keep a positive response in periodic Maxwell theory\n\nUse the real three-colour, zero-harmonic-flux periodic model and original one-face shift in [the Gaussian reference](../../../../witness.md). Let $b>0$ be the original signed cut-vector amplitude for a unit colour source in that direction and $v$ the original one-colour variance. The unperturbed mean is zero, the fixed-direction source changes only the mean, and the original coherent square has standard deviation $\\sqrt6\\,v$. For a partition of the cut into groups $C$, with identity transports in this linear theory, the gain of the sum of group squares is $\\sum_C b_C^2$. Here $b_C$ sums the *signed* response density over that group. This formula also holds after integrating over the common source direction.\n\nFor the two original $x$ groups the gain is at least $b^2/2$ since $b_L+b_H=b$. In fact it equals $(b^2+b_{\\rm in}^2)/2$, with $b_{\\rm in}$ the amplitude from $0\\le x<\\ell$. Reflection $x\\mapsto\\ell-1-x$ preserves the longitudinal step, the projected step and the spatial response kernel. It pairs the whole high group with $x=\\ell,\\ldots,s-1$ in the low group, for $s=(N+\\ell)/2$. Thus $b_L-b_H=b_{\\rm in}$. The original denominator is used throughout.\n\n**Proposition.** Keep the localized groups of [the Wilson reduction](wilson.md), with even $N,P,\\ell$, $\\ell^3=o(R)$ and $R=o(N)$. For even $m=j\\ell$, fixed $j>0$, $k=m/2$, and $N/\\ell,P/\\ell\\to\\infty$, their Gaussian gain satisfies\n$$\n \\liminf\\frac{\\sum_C b_C^2}{b^2}\\ \\ge\\ \\frac1{32}.\n$$\nBecause $b\\asymp_j\\ell^{-1}$ and $v\\asymp_j\\ell^{-2}$, this gives a positive standardized shift with the **original** standard deviation. It suffices to retain the two groups with low transverse coordinates in the estimate. This lower bound is a fresh Gaussian calculation. Replacing the full compact measure by a Gaussian at its fluctuating exterior would be an additional hypothesis.\n\n## Response density before taking group squares\n\nWrite $S=(2/\\ell)u\\otimes f\\otimes f$, where $u$ is the indicator of $[0,\\ell-1]$ and $f(y)=\\sin(\\pi y/\\ell)$ on $[0,\\ell]$ and zero elsewhere. Let $D$ retain $1/2\\le\\ell|p|\\le1$ on one spatial cycle, with $p=2\\pi n/N$ in principal radians. Write $\\delta_j h(v)=h(v)-h(v+e_j)$ and $q_j=\\delta_jD^{\\otimes3}S$ for $j=2,3$. The measured plaquette weight is restricted to a group *after* the difference is taken.\n\nThe exact sheet $d(S\\,\\mathbf1_{t=0})$ pairs to zero with the spatial test at $k>0$. The omitted outward temporal plaquette leaves the time difference $A_1(0)-A_1(-1)$. Its spatial curl mean on the cut has components $\\delta_j M$, with\n$$\n M=\\int_0^\\infty [K_\\tau(k)-K_\\tau(k+1)]\\,H_\\tau^{\\otimes3}S\\,d\\tau .\n$$\nHere $H_\\tau=e^{-\\tau L_N}$ and $K_\\tau(t)=(e^{-\\tau L_P})_{t,0}$ for the positive cycle graph Laplacian $L$. This follows by the heat integral for the inverse four-dimensional Laplacian on the orthogonal complement of constants. The time difference kills the constant mode. Equivalently the multiplier is $g_p(k)-g_p(k+1)$ from the original one-face calculation. Consequently the site contribution is $\\sum_{j=2,3} q_j\\,\\delta_j M$. For the smallest test grid the independent four-dimensional Poisson inversion checks both this sign and the time offset. [Periodic heat kernels and their product on discrete tori](https://arxiv.org/abs/0806.2014) · [Direct checks](maxwell_check.py)\n\nFor $0\\le k<P/2$ the time kernel difference is nonnegative. More generally the heat semigroup preserves functions even and nonincreasing with distance from a central site on an even cycle. On the half-cycle the first differences $h(i)-h(i+1)$ satisfy the ordinary heat equations on the interior; at an endpoint the missing neighbouring difference is the negative of the endpoint difference. The resulting matrix has nonnegative off-diagonal entries, so its exponential preserves nonnegativity. Apply this first to a point mass in time, then to the initially unimodal $f$ on the spatial cycle. In particular $H_\\tau f$ is nonnegative and unimodal about $c=\\ell/2$.\n\n## At least a quarter of the signed amplitude survives in the forward transverse quadrant\n\nLet $J=\\{0,\\ldots,s-1\\}$. At any heat time, every full one-dimensional inner product of the form $\\langle Da,H_\\tau a\\rangle$ is nonnegative by Fourier diagonalization. This holds also for $a=\\delta f$ since all three operators commute. For a transverse undifferentiated factor put $h=(Df)(H_\\tau f)$. Reflection about $c$ gives exactly\n$$\n 2\\sum_J h-\\sum_{\\rm cycle}h=\\sum_{y=0}^{\\ell}h(y)-h(s).\n$$\nThe antipodal node occurs once on the right with a minus sign. The centered Fourier coefficients of $f$ on the retained band are positive: each is a sum of $f(y)\\cos(p(y-c))$ and $|p(y-c)|\\le 1/2$ on the support. The reconstructed $Df$ is nonnegative on that support and $|Df(s)|\\le Df(c)$ by its cosine expansion. Also $0\\le H_\\tau f(s)\\le H_\\tau f(c)$. The central term therefore covers the entire possible antipodal loss.\n\nFor the differentiated factor put $h=(\\delta Df)(\\delta H_\\tau f)$. Both differences change sign on reflection $y\\mapsto\\ell-1-y$, so their product is invariant. Now\n$$\n 2\\sum_J h-\\sum_{\\rm cycle}h=\\sum_{y=0}^{\\ell-1}h(y)\\ge0.\n$$\nIndeed $\\delta Df$ has the sign of $y+1/2-c$ on these cells by the positive-coefficient expansion and the identity $\\cos u-\\cos(u+p)=2\\sin(p/2)\\sin(u+p/2)$ for $p>0$. Unimodality gives the same weak sign for $\\delta H_\\tau f$. This accounts for the staggered reflection centers of sites and cells.\n\nIn each curl orientation the product heat kernel separates the full $x$ inner product from one ordinary transverse inner product and one differentiated inner product. Each transverse sum restricted to $J$ is at least half its full nonnegative value, and the time heat weight is nonnegative. After integrating, the amplitude on all $x$ and on $y,z\\in J$ is at least $b/4$. This step permits both spectral oscillation outside the source and a spatially spread induced mean.\n\nRetain only $x\\in W$, $0\\le y,z\\le R$ in that quadrant. For large $N$ the removed sites lie outside $W^3$. Their signed overlap in absolute value is $O(\\sqrt{\\ell/R})$ by Cauchy–Schwarz. Indeed $\\|q_{\\rm tail}\\|_2=O(R^{-1/2})$ and the full induced cut curl has norm at most $\\|S\\|_2=\\sqrt\\ell$, since it is a slice of the orthogonal exact-curl projection of the outward sheet, up to the exact sheet which vanishes on the cut. The removed overlap is $o(b)$ by the radius assumption. The two bulk-group amplitudes now sum to at least $b/4-o(b)$. Their sum of squares is at least half their squared sum. Every other group's squared amplitude is nonnegative. This proves the claim with the indicated order of limits.\n\n"
+    }
+  },
+  "lean": {
+    "source": "b32464793e878cd9e6a8f46a8e768da1e7d744f076cd7a4f9f8b7ff253d26f73",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "version": "4.19.0",
+    "parent": "1dc6818a1e4d68bf924d3f3b17d4f60df5cf0a1fb943bd1d8065ebea07c8fd8d",
+    "child": "165811a0e660e1a181278e94d9ec64b53ef4c68a1a94229be8aacabe4a904b62",
+    "initial_failed_parent": "24739487a3de5e13cc27eefae3f1462c6956f15a011f912967ded81c5840e459",
+    "observed": [
+      [
+        "positive",
+        0,
+        "18831dc9564603c8be690b80de8d15766877acf1819d7f8b7adf29bb06decd5f"
+      ],
+      [
+        "negative_budget",
+        1,
+        "99b10fc5c8ea44e3c556101e75cb46d3f8f9dc97850cf786cc9d4309bd7ea022"
+      ],
+      [
+        "negative_signal",
+        1,
+        "160ca8799a9997d56fa3dd080c29f8669719714571e8700bd402c80ad6457e1c"
+      ]
+    ],
+    "stdout": [
+      "'LocalSquares.pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LocalSquares.quarter_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "controls": {
+    "groups": {
+      "N": 12,
+      "radius": 2,
+      "sites": 125,
+      "groups": 32,
+      "same": 604,
+      "different": 7146,
+      "min_cross_distance": 8,
+      "orientation_tests": 31000,
+      "noncommuting_square_error": 7.105427357601002e-14
+    },
+    "paired": [
+      {
+        "n": 14,
+        "start": "cold",
+        "shift": 0.006613991415964415,
+        "delete_one": [
+          0.00324444338216734,
+          0.009881821625223263
+        ]
+      },
+      {
+        "n": 14,
+        "start": "hot",
+        "shift": 0.014511027892551032,
+        "delete_one": [
+          0.0014407019062603937,
+          0.019003765056697396
+        ]
+      },
+      {
+        "n": 28,
+        "start": "cold",
+        "shift": -0.03345313008178031,
+        "delete_one": [
+          -0.049878070036761354,
+          0.017855224720311327
+        ]
+      },
+      {
+        "n": 28,
+        "start": "hot",
+        "shift": 0.039718247258869833,
+        "delete_one": [
+          -0.017265135412502436,
+          0.06556357479967165
+        ]
+      }
+    ],
+    "response": [
+      {
+        "n": 14,
+        "start": "cold",
+        "radius": 2,
+        "shift": -0.00028422548149042005,
+        "components": [
+          -0.00020686982753840614,
+          -4.1210978625449835e-05,
+          2.388925876225184e-05,
+          -6.0033934088815946e-05
+        ],
+        "original_sd": 0.004889951817444803,
+        "trial_norm_over_sd": 5.603085092448128e-06,
+        "score_over_norm": 0.9870495527819193,
+        "fixed_linear": 5.4579601769517995e-06,
+        "fixed_residual": -0.00028968344166736777,
+        "fitted_alignment": 5.4588998932308816e-06,
+        "fitted_residual": -0.0002896843813836468,
+        "delete_one": [
+          -0.00037909682485756386,
+          -0.00015673963461291176
+        ]
+      },
+      {
+        "n": 14,
+        "start": "cold",
+        "radius": 4,
+        "shift": 0.001180028406285398,
+        "components": [
+          0.00047742391059476435,
+          9.357440209973877e-05,
+          0.000758980419405363,
+          -0.00014995032581446816
+        ],
+        "original_sd": 0.004889951817444803,
+        "trial_norm_over_sd": 8.964184058485532e-06,
+        "score_over_norm": 3.1124162394841437,
+        "fixed_linear": 4.6836360016224965e-05,
+        "fixed_residual": 0.0011331920462691939,
+        "fitted_alignment": 8.683725977508984e-05,
+        "fitted_residual": 0.0010931911465103291,
+        "delete_one": [
+          0.0007687685104177293,
+          0.0016398954451938977
+        ]
+      },
+      {
+        "n": 14,
+        "start": "hot",
+        "radius": 2,
+        "shift": 0.0003645657965757673,
+        "components": [
+          6.23143040436061e-05,
+          -7.643009210601928e-05,
+          0.0003695955175121694,
+          9.08606712601101e-06
+        ],
+        "original_sd": 0.003973739939430788,
+        "trial_norm_over_sd": 6.894969612691692e-06,
+        "score_over_norm": -0.514367450790201,
+        "fixed_linear": -1.3988065498603939e-05,
+        "fixed_residual": 0.0003785538620743749,
+        "fitted_alignment": 1.8242288245235724e-06,
+        "fitted_residual": 0.00036274156775124725,
+        "delete_one": [
+          0.00017731096218794536,
+          0.0005413120151442106
+        ]
+      },
+      {
+        "n": 14,
+        "start": "hot",
+        "radius": 4,
+        "shift": 0.0017848438997486017,
+        "components": [
+          0.0011658675489925883,
+          -0.00013036189256158818,
+          0.0007859194773038083,
+          -3.6581233986206584e-05
+        ],
+        "original_sd": 0.003973739939430788,
+        "trial_norm_over_sd": 1.1031025884139778e-05,
+        "score_over_norm": 2.059422485896008,
+        "fixed_linear": 3.440405961245693e-05,
+        "fixed_residual": 0.0017504398401361717,
+        "fitted_alignment": 4.6785018360149427e-05,
+        "fitted_residual": 0.001738058881388479,
+        "delete_one": [
+          0.0010649325138224982,
+          0.002399241291320146
+        ]
+      },
+      {
+        "n": 28,
+        "start": "cold",
+        "radius": 4,
+        "shift": 0.0014419942346061213,
+        "components": [
+          0.0006429391877698467,
+          0.0004137301906144545,
+          0.0001587602306418279,
+          0.00022656462557999206
+        ],
+        "original_sd": 0.004478018002725293,
+        "trial_norm_over_sd": 7.115376692497604e-06,
+        "score_over_norm": -2.6450651626879167,
+        "fixed_linear": -4.475664670995158e-05,
+        "fixed_residual": 0.001486750881316078,
+        "fitted_alignment": 4.978180600124835e-05,
+        "fitted_residual": 0.001392212428604879,
+        "delete_one": [
+          0.0008138224518449178,
+          0.0016626660869828978
+        ]
+      },
+      {
+        "n": 28,
+        "start": "cold",
+        "radius": 8,
+        "shift": -0.0025060422780313657,
+        "components": [
+          -0.004508813502803822,
+          -0.002445119410914947,
+          0.0042325050656012875,
+          0.00021538557008611624
+        ],
+        "original_sd": 0.004478018002725293,
+        "trial_norm_over_sd": 1.9981908028866898e-05,
+        "score_over_norm": -5.013289457047718,
+        "fixed_linear": -0.00022033208573449806,
+        "fixed_residual": -0.0022857101922968376,
+        "fitted_alignment": 0.0005022067168046387,
+        "fitted_residual": -0.0030082489948359773,
+        "delete_one": [
+          -0.006445938166474327,
+          0.0005129897967188744
+        ]
+      },
+      {
+        "n": 28,
+        "start": "hot",
+        "radius": 4,
+        "shift": 0.0006436831822711682,
+        "components": [
+          0.0008795464561808595,
+          6.28970584280945e-05,
+          -0.000886288216321418,
+          0.0005875278839836322
+        ],
+        "original_sd": 0.005624853058149466,
+        "trial_norm_over_sd": 5.664643075255523e-06,
+        "score_over_norm": -4.6012841388786345,
+        "fixed_linear": -5.7793907744419386e-05,
+        "fixed_residual": 0.0007014770900155905,
+        "fitted_alignment": 0.00011993077934681504,
+        "fitted_residual": 0.0005237524029243564,
+        "delete_one": [
+          0.00024638720407770085,
+          0.0009223819238784849
+        ]
+      },
+      {
+        "n": 28,
+        "start": "hot",
+        "radius": 8,
+        "shift": -0.0024604366803738565,
+        "components": [
+          -0.0020435310916817446,
+          0.000896666086188404,
+          -0.0004880387188611175,
+          -0.0008255329560193983
+        ],
+        "original_sd": 0.005624853058149466,
+        "trial_norm_over_sd": 1.5907854473180687e-05,
+        "score_over_norm": 4.448239448446499,
+        "fixed_linear": 0.00012561603714231616,
+        "fixed_residual": -0.002586052717516138,
+        "fitted_alignment": 0.0003147660787908598,
+        "fitted_residual": -0.0027752027591646826,
+        "delete_one": [
+          -0.004029074933683754,
+          -0.000988492894098095
+        ]
+      }
+    ],
+    "maxwell_check": [
+      {
+        "ell": 2,
+        "n": 16,
+        "period": 12,
+        "k": 1,
+        "radius": 5,
+        "coherent_overlap": 0.0003997206475753455,
+        "two_square_gain_over_b2": 0.7193965873129972,
+        "quadrant_over_b": 0.5682015702972961,
+        "truncated_bulk_over_b": 0.5661594815631333,
+        "local_gain_over_b2": 0.24858048491165352,
+        "direct_curl_error": 1.0408340855860843e-17,
+        "reflection_error": 6.938893903907228e-18
+      },
+      {
+        "ell": 4,
+        "n": 32,
+        "period": 24,
+        "k": 2,
+        "radius": 10,
+        "coherent_overlap": 0.0004910288163301679,
+        "two_square_gain_over_b2": 0.713243091230418,
+        "quadrant_over_b": 0.5361744939886212,
+        "truncated_bulk_over_b": 0.5289646376841224,
+        "local_gain_over_b2": 0.20996873821876777,
+        "direct_curl_error": null,
+        "reflection_error": 8.326672684688674e-17
+      },
+      {
+        "ell": 6,
+        "n": 48,
+        "period": 36,
+        "k": 3,
+        "radius": 15,
+        "coherent_overlap": 0.0003897935611624103,
+        "two_square_gain_over_b2": 0.7153541087524603,
+        "quadrant_over_b": 0.5303423621378599,
+        "truncated_bulk_over_b": 0.5216389930061203,
+        "local_gain_over_b2": 0.2027083195369225,
+        "direct_curl_error": null,
+        "reflection_error": 1.1102230246251565e-16
+      },
+      {
+        "ell": 8,
+        "n": 64,
+        "period": 48,
+        "k": 4,
+        "radius": 20,
+        "coherent_overlap": 0.0003131122153448121,
+        "two_square_gain_over_b2": 0.717357680652104,
+        "quadrant_over_b": 0.5285847646841125,
+        "truncated_bulk_over_b": 0.5191733445353145,
+        "local_gain_over_b2": 0.20035724978815386,
+        "direct_curl_error": null,
+        "reflection_error": 1.1102230246251565e-16
+      },
+      {
+        "ell": 4,
+        "n": 64,
+        "period": 40,
+        "k": 4,
+        "radius": 20,
+        "coherent_overlap": 3.12650430936752e-05,
+        "two_square_gain_over_b2": 0.6636605461099659,
+        "quadrant_over_b": 0.4619693852827187,
+        "truncated_bulk_over_b": 0.46327224400057476,
+        "local_gain_over_b2": 0.1506979630529163,
+        "direct_curl_error": null,
+        "reflection_error": 5.551115123125783e-17
+      }
+    ],
+    "rotor_levels": {
+      "full": [
+        9,
+        4
+      ],
+      "neutral": [
+        16,
+        16
+      ]
+    }
+  },
+  "paired_origins": 640,
+  "independent_new_histories": 0,
+  "artifact_sha256": {
+    "groups.py": "53696bb6aad65019482c8c82d395d364d6611d20f6a7acde871db15363584dd8",
+    "maxwell.md": "138841dfa7c2520c9e6b017ec6025cd0b012043941bc3086cf4c7b57971ad10d",
+    "maxwell_check.py": "31bdf5fb87bb41fb4ec9956347281428e2e23310c179870cc8eb8e814fb00eb6",
+    "measurements.json": "372677f3e1f7f0fc6306c70af016eea21ae8a5e532f2fc94649ea3d96835f515",
+    "mutations.json": "50eda8f326eaed85c8d5aade1db011b22916f5d4a7f2058020a6d108a09e9a60",
+    "paired.py": "071f2e1bca0999bea104aebcfaf7994bfe5d2bf857f0fc40120afc225ee4c4e2",
+    "README.md": "d4d73cb07cb33962dcb686f5c6a210a9c45fb0a68aa1b580649b306121df20bf",
+    "replay.py": "445ce57d5f5788cc7f349886aeb9b45f912f0c2c8b9a79092a7dc2537a53a083",
+    "response.md": "937e760c6a564a68bacb566fe65eceaddd32676a1d5d730fa647fd056d3e3bbe",
+    "response.py": "cc5c3f45842b778d6bd4591c90518ef8c308099eb063a9bfc15981f5e7807842",
+    "rotor-review.md": "278c2ea8a79e344c6c289855cb4b3ffc29faf1265349252f4ff1d7c281c5c961",
+    "rotor_levels.py": "013208430c2290ff8e48cfe4dbd450fe0f6020d3eae574d626c7d6ebbb4507a8",
+    "Squares.lean": "b32464793e878cd9e6a8f46a8e768da1e7d744f076cd7a4f9f8b7ff253d26f73",
+    "wilson.md": "c435ae232320ab4e7be231e15675c72677ab3dca6a00bd97492928a22d7549cc"
+  }
+}

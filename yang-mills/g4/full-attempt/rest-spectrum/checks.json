@@ -1,0 +1,907 @@
+{
+  "base": "8a46ef96ad655247298ab70326f950236fda0aca",
+  "Z4": "3d79c479526dd9482afb1179537e9a0b6d67f38f",
+  "B4_midpoint": "54628446b7238b615f6fc656e5dbdae564236e7e",
+  "A4": "c85cb26051e63abd1552a738bb1ac7d2f1721811",
+  "B4": "f342b3d8904be0bea5a3ec1e04bf392dd3401ec0",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "hierarchy": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+  "native_worker_execution": false,
+  "external_referee_review": false,
+  "hosted_reviews": {
+    "odd-reflection-probe": {
+      "candidate_sha256": "69a82209e97c6965d23915c68ed6c3ceaccbae4f2435c6b2912628cea2c07665",
+      "coordinator_receipt": "1cbca214ac47938778bd53c1a7ac09953c0c0354564a7040e1aad9b883a4ab25",
+      "supervisor_receipt": "296be38dae63fbbc5161cfae125011c8e4b5c099871d0319fbf27139cb80088e",
+      "register_head": "61fb84232c3711b0c00c21e2ad45d3ed49c3af84fcae89d338fee5530454a85b",
+      "model_reply_sha256": "67fce40ed4813268f283729ba99033b16a6075d736f11664cc6168dc9783820c",
+      "response": "**The reflection argument gives the upper bound under a fixed support assumption. The lower bound remains unresolved.** The critical step is the large sampler-time limit in the spatial zero-momentum sector. A vanishing sampler tail for a local Maxwell observable does not, by itself, give that limit.\n\n### Reflection and the upper bound\n\nWrite \\(C_i(n)=\\operatorname{Cov}(F_0,F_{n\\hat i})\\), where \\(F\\) is \\(O\\) or a real weighted sum of its translates transverse to axis \\(i\\). Center \\(F\\) by subtracting its mean. For a separation at which both supports lie strictly on opposite sides of the midpoint reflection, reflection maps \\(F_0\\) to \\(-F_{n\\hat i}\\). Wilson reflection positivity then gives\n\\[\n0\\le \\langle F_0\\,\\Theta_i F_0\\rangle=-C_i(n).\n\\]\nZero-sum weights are unnecessary. The weights must be carried to the reflected copy unchanged, and each summand must have the same longitudinal center. Both site- and link-centered midpoint reflections are needed if the argument uses both separation parities.\n\nOn a periodic lattice, use the reflection with a second cut on the far side of the torus. The two supports must fit inside the corresponding halves without touching either cut. In particular, negative tails are controlled using **cyclic** separation, with contact neighborhoods at both \\(0\\) and its periodic images. The contact radius \\(b_i\\) should come from the support of the actual gauge-link observable and the cut convention. Transverse blocking and adding a time translate do not enlarge that spatial radius.\n\nFor a window of \\(L\\) sites, the Fejér quantity is\n\\[\nS_{i,L}\n=\\operatorname{Var}\\!\\left(L^{-1/2}\\sum_{j=0}^{L-1}F_{j\\hat i}\\right)\n=\\sum_n (1-|n|/L)_+\\,C_i(n).\n\\]\nOn a torus of circumference \\(N_i\\ge 2L\\), use the periodic version of the triangular weight. The full character variance is \\(\\sum_{n\\bmod N_i}C_i(n)\\), with normalization \\(N_i^{-1/2}\\) on the sum of observables. For \\(L>b_i\\), the difference is bounded above by \\(b_i(b_i+1)\\operatorname{Var}(F)/L\\). Indeed, the omitted or downweighted noncontact terms contribute nonpositively, and \\(|C_i(n)|\\le \\operatorname{Var}(F)\\) handles the contact terms.\n\nThe iteration needs one additional estimate. The variance of any intermediate normalized block along axis \\(i\\) is at most \\((2b_i+1)\\) times its input variance, by the same sign argument and the fact that the covariance weights are between zero and one. This applies to full torus blocks as well as Fejér blocks. Consequently, the three replacement errors are bounded by \\(O_b(L^{-1})\\operatorname{Var}(O)\\). A Gaussian limsup then requires fixed-window **second-moment** convergence and a uniform bound on \\(\\operatorname{Var}(O)\\) in the normalization used for that convergence. Keep \\(L\\) fixed during the Wilson-to-Maxwell limit, with the torus eventually large enough for the window, and send \\(L\\) to infinity afterward.\n\n### A failure mode for the sampler inference\n\nLet \\(F_N\\) be the centered, volume-normalized spatial sum and \\(P_t\\) a stationary reversible sampler semigroup. The useful defect is\n\\[\nD_N(t)=\\langle F_N,(I-P_t)F_N\\rangle\n       \\le \\operatorname{Var}(F_N).\n\\]\nA lower bound follows if, for each fixed \\(t\\), \\(D_N(t)\\) converges to the corresponding **Maxwell rest-sector** defect and the Maxwell rest-sector residual \\(\\langle F^{\\rm M},P_t^{\\rm M} F^{\\rm M}\\rangle\\) tends to zero. Those are two distinct requirements.\n\nA concrete Gaussian second-chaos example shows why the sector matters. Put independent pairs of standard Gaussians \\((a_x,b_x)\\) at sites of a spatial torus, and let each nearest-neighbor bond swap the entire pairs at rate one. For \\(q_x=a_xb_x\\), the local sampler autocovariance is the return probability of the tagged pair. It vanishes at large time after the infinite-volume limit. Yet the sampler conserves \\(N^{-1/2}\\sum_x q_x\\) exactly, where \\(N\\) is the number of sites. That sum has variance one and defect zero for every \\(t\\). The example isolates the failed inference from local relaxation to zero-momentum relaxation. The Maxwell heat-bath calculation would need to rule out residual mass at zero sampler rate in the spatial rest sector itself.\n\nLikewise, a uniform bound on \\(\\mathbb E F_N^2\\) does not make rare configurations negligible. On an event of probability \\(\\epsilon_N\\), a contribution of size \\(\\epsilon_N^{-1/2}\\) can carry order-one second moment. A fixed-time defect proof based on excluding bad configurations needs control weighted by the normalized observable or its sampler increment, uniform along the joint limit being claimed. A probability estimate for a fixed local window does not establish that control.\n\n### Which transfer moments follow\n\nAt fixed physical transfer separation \\(\\ell\\), \\(O_0+O_\\ell\\) retains the same spatial reflection signs. If rest variances converge for both \\(O\\) and \\(O_0+O_\\ell\\), stationarity gives\n\\[\n\\operatorname{Cov}(F_0,F_\\ell)\n=\\tfrac12\\operatorname{Var}(F_0+F_\\ell)-\\operatorname{Var}(F_0).\n\\]\nIn the vacuum physical transfer construction this covariance is \\(\\langle\\psi,T_{\\rm phys}^{\\ell}\\psi\\rangle\\) for the centered zero-spatial-momentum state created by \\(O\\). That identification requires the time-slice observable in the physical transfer Hilbert space and the vacuum limit in the Euclidean time direction. At finite periodic time extent the covariance is generally a trace correlation. If “fixed physical separation” means \\(\\ell\\) grows in lattice units as the cutoff is removed, fixed-lattice-window convergence alone also leaves that scaling step open. These moments probe the spectral measure of the state created by \\(O\\). Its three reflection signs select that symmetry sector at rest, and a continuum spin assignment requires further rotational information.\n\nThe supplied claim therefore supports the Fejér upper-bound mechanism. The missing evidence for the full Wilson claim is fixed-time defect control in the volume-normalized rest sector and decay of the Maxwell residual in that same sector. Polarization then transfers the variance result to the physical moments once the vacuum and time-separation limits are justified.",
+      "probe": "Challenge a new 4D isotropic Wilson vacuum claim. For a fixed local gauge invariant real spatial pseudoscalar O, odd about its center along EACH of the three spatial axes, RP gives negative longitudinal covariances outside contact for ANY transverse real zero-sum or box-weighted spatial sum. Use one-dimensional Fejer average at momentum zero: S(0)<=S_Fejer,L(0)+O(b^2 Var_local/L), because omitted non-contact tails are nonpositive. Iterate the inequality in all three directions (still using positive variances and transverse oddness) to bound full rest-character variance above by a finite-box Fejer average plus O_b(1/L) Var O. This gives Gaussian limsup via fixed-window convergence. For lower bound use the uniform fixed sampler-time variance defect and its Maxwell large-time limit for local second-chaos field (variance <=C and Gaussian heat-bath resolvent tail vanishes). Apply also to O0+Ol to recover every physical-transfer moment at precisely zero momentum. Try to break it. Check transfer reflection construction, contact lengths, tori, rare-state quantifiers and symmetries.\n"
+    },
+    "odd-helicity-probe": {
+      "candidate_sha256": "036dd6a5f07ca9a4acc5a1fdbb17ddc6061b9946b50f669274b45bade92dbfb4",
+      "coordinator_receipt": "9d77917fab9be1066dc5c14a3ab25e982fac870c85749b4d106f355ba6632810",
+      "supervisor_receipt": "d7da752b0ad387225a2af85b0102ddb41ca0668fccbe5605ad6ca41b12e1ce63",
+      "register_head": "b45b485dd5b45e15e345fbc839eae108b705edce78594f18c237cbe0c4e1075b",
+      "model_reply_sha256": "bf0606b8cede707349de069fdc0262ddc8cd23d8c97a7528f07630591d4e520a",
+      "response": "With the supplied magnetic covariance and \\(H\\) normalization, the rest spectral measure per colour has low-energy cumulative weight\n\\[\n\\boxed{\\displaystyle \\mu([0,\\omega])=\\frac{\\omega^7}{1792\\pi^2}+O(\\omega^9).}\n\\]\nIt is a two-photon measure with two same-helicity channels in the continuum limit. Its mass at \\(\\omega=0\\) is zero, while its integrated weight gives a nonzero equal-time contact.\n\n### Exact measure and contact\n\nUse lattice units and normalize the zero-momentum connected correlator as \\(\\sum_x\\langle H(t,x)H(0,0)\\rangle_c\\), or equivalently divide the covariance of the spatial sum by the spatial volume. Take the colour metric orthonormal in the supplied covariance. Write \\(c_i=\\cos(p_i/2)\\), \\(C=c_1c_2c_3\\), and \\(\\ell=d^Td\\). The one-photon energy from the Wilson time propagator is\n\\[\nE(p)=2\\,\\operatorname{arsinh}(\\sqrt{\\ell}/2).\n\\]\nIndeed, \\(2\\cosh E=2+\\ell\\), and the time Fourier transform of \\((\\ell+2-2\\cos p_0)^{-1}\\) is \\(e^{-E|t|}/\\sqrt{\\ell(\\ell+4)}\\).\n\nThe clover-dressed quadratic matrix is \\(A=m\\,i[s]_\\times m=i[v]_\\times\\), with\n\\[\nv_i=m_jm_k s_i=Cc_i^2d_i \\qquad (\\{i,j,k\\}=\\{1,2,3\\}).\n\\]\nOn the transverse plane \\(d^\\perp\\), the compression of \\(A\\) has eigenvalues \\(\\pm v\\cdot\\hat d\\). The magnetic covariance on that plane is scalar, with equal-time eigenvalue \\(\\ell/\\sqrt{\\ell(\\ell+4)}\\). Thus the polarization trace gives \\(2(v\\cdot\\hat d)^2\\), and the two connected Wick contractions supply a further factor of two. The exact per-colour measure is\n\\[\n\\begin{aligned}\n\\mu(d\\omega)\n &=\\int_{[-\\pi,\\pi]^3}\\frac{d^3p}{(2\\pi)^3}\\,\n W(p)\\,\\delta_{2E(p)}(d\\omega),\\\\\nW(p)\n &=\\frac{4(v\\cdot d)^2}{\\ell+4}\n =\\frac{4C^2\\bigl(\\sum_i\\sin^2p_i\\bigr)^2}{\\ell+4}.\n\\end{aligned}\n\\]\nThe equal-time contact is exactly \\(\\int_{[-\\pi,\\pi]^3}W(p)\\,d^3p/(2\\pi)^3\\) per colour. The Gaussian correlator is \\(\\int e^{-\\omega|t|}\\mu(d\\omega)\\), including at \\(t=0\\), with no separate term supported only at \\(t=0\\). For \\(n\\) independent colours with that metric, multiply by \\(n\\). An overall coefficient in the original Wilson trace multiplies the measure by its square. The source specifies the limiting \\(H\\) but gives no separate trace-to-\\(H\\) coefficient.\n\n### Sign, angular factor, and physical sector\n\nThe rest quadratic form survives because \\(A(-p)=A(p)^T\\). Exchanging the two fields sends \\(p\\) to \\(-p\\) and transposes \\(A\\), so the two signs cancel. For example, at \\(p=(q,0,0)\\), \\(0<q<\\pi\\), the transverse eigenvalues are \\(\\pm\\cos(q/2)\\sin q\\), giving strictly positive weight. This also supplies a concrete check against treating \\(H\\) as a spatial divergence. Either reversing the cross-product convention or reversing the Fourier convention reverses the displayed helicity signs consistently and leaves \\(W\\) unchanged.\n\nNear the origin \\(W(p)=|p|^4+O(|p|^6)\\) and \\(2E(p)=2|p|+O(|p|^3)\\). The leading angular factor, including the momentum normalization, is \\(4\\pi/(2\\pi)^3=1/(2\\pi^2)\\). Integrating the radial weight \\(r^6\\,dr\\) up to \\(r=\\omega/2+O(\\omega^3)\\) gives the coefficient above.\n\nThe lattice magnetic curl kills a pure-gauge potential, and the null direction \\(d\\) of the magnetic covariance removes a longitudinal magnetic mode. The clover factors dress the two physical modes and are already included in \\(A\\). The two circular polarizations contribute with opposite amplitudes and equal squared weights. At opposite momenta the polarization vectors are conjugate and the helicity axis reverses, so the continuum pairs have helicities \\(++\\) and \\(--\\). The pseudoscalar couples to their parity-odd combination. The factor from Wick contractions counts pairings, not extra polarizations.\n\n### Order of limits\n\nThe calculation uses the Gaussian covariance as the fixed-window weak-coupling input and the infinite-volume, zero-temperature Maxwell propagator for the spectral formula. With finite spatial volume the momentum integral is a discrete sum. Its zero mode carries zero weight, and its lowest contributing energy is positive, so taking \\(\\omega\\downarrow0\\) there gives zero below the first level rather than the seventh-power law. The spatial thermodynamic limit must precede the low-energy limit. The fixed-window input alone establishes no exchange with a large-time or low-energy limit of the interacting finite-coupling theory.",
+      "probe": "Compute the exact rest-character limiting Maxwell spectral measure of a 4D Wilson trace probe built on a spatial time slice. Use site-centered clover magnetic B_i (average of four positive-normal plaquettes at site, rooted there), centered differences D_j of parallel transported neighbouring species using nearest links. H=sum_ijk eps_ijk B(B_i,D_j B_k), invariant metric B. In the weak-coupling fixed-window limit each B_i=sqrt(beta) xi(U) clover limit and D is ordinary centered difference. H is pseudoscalar, not an exact derivative at total momentum zero. In face-midpoint Fourier convention clover has m_i=cos(p_j/2)cos(p_k/2); magnetic covariance in that convention is (ell I-dd^t)/sqrt(ell(ell+4)) with real d_j=2sin(p_j/2); D_j symbol i sin p_j. At rest Gaussian Wick trace quadratic with matrix L=i[s]_cross, s_j=sin p_j, m diagonal. Compute correct contact, angular constant, low-energy cumulative exponent and multiplicity per colour, detect missing signs or factors. Address independent polarization and pure gauge constraints.\n"
+    },
+    "odd-gap-probe": {
+      "candidate_sha256": "d73f561e3bad691135aa4098f0db11176f6e3761b21e4759d9d9c3b65ca8bd7f",
+      "coordinator_receipt": "3b1d5251f6f1bc4b572653d5dbef421c7b9b380a45465258e0ff1a1514ca4343",
+      "supervisor_receipt": "e78b2afde326e33ed44efbbd656a6c437a78f0d66ebaa44ca08c24c2c2eefea0",
+      "register_head": "3bde464cb89fd10e97da3021e0186b59bc47ac264dfaab3e08e4ccae8215eee2",
+      "model_reply_sha256": "94b0a77e03c1814525c9b43088aed0a2deebe027f0a0e1f626b369f33f8d2ed4",
+      "response": "**The Wilson mass-gap inference is unresolved.** The proposed Gaussian checks do not establish a physical-scale lower bound in the Wilson theory. A concrete failure mode is a reflection-odd observable whose correlations have the expected sign and converge at every fixed lattice separation, while its physical decay rate tends to zero.\n\n### A failure mode for the static test\n\nLet \\(X_n\\) be a stationary Gaussian sequence with covariance \\(r^{|n-m|}\\), where \\(r=e^{-a\\mu}\\). For the centered difference \\(Y_n=X_{n+1}-X_n\\), reflection about the midpoint of the difference reverses its sign. At integer separation \\(k\\ge 1\\),\n\\[\n\\operatorname{Cov}(Y_0,Y_k)=-(1-r)^2r^{k-1},\n\\qquad\n\\operatorname{Var}(Y_0)=2(1-r).\n\\]\nAfter unit-variance normalization, the tail is \\(-\\tfrac12(1-r)r^{k-1}\\). Its sign is strictly negative for every \\(k\\ge1\\), while its physical decay rate is \\(\\mu\\).\n\nNow combine independent normalized differences with weights \\(\\sqrt{1-\\varepsilon_a}\\) and \\(\\sqrt{\\varepsilon_a}\\). Give the first a fixed positive physical rate \\(M\\) and the second a rate \\(\\mu_a\\downarrow0\\), with \\(0<\\varepsilon_a\\to0\\). The mixture retains strictly negative tails. Its fixed-lattice-separation Gaussian moments have the same limits as those of the first component alone. Yet at every \\(a\\) its large-distance decay rate is \\(\\mu_a\\), because the slower exponential has nonzero weight. The sign test can hold along all four axes in a Gaussian example by taking a separable covariance and applying one centered difference in each coordinate. This is a counterexample to the inference from sign and fixed-lattice moments. The Wilson measure itself remains untested by this example.\n\n### Normalization, limits, and sector\n\n- **Heat-bath time and Euclidean time.** With rate one **per updated link**, the continuous-time generator is \\(L_a=\\sum_\\ell(P_\\ell-I)\\), where \\(P_\\ell\\) is conditional expectation given the other links. At \\(t=\\tau/a^2\\), a heat-bath eigenvalue \\(\\lambda_a\\) of \\(-L_a\\) gives the factor \\(e^{-\\tau\\lambda_a/a^2}\\). A one-step Euclidean transfer eigenvalue \\(q_a\\), normalized by the vacuum eigenvalue, gives the physical energy \\(-\\log(q_a)/a\\). The two scalings concern different operators. An inequality connecting them in the specified sector is an additional premise. Choosing one link uniformly at total rate one instead would also divide the heat-bath generator by the number of links.\n- **Full-slice prediction.** For a stationary slice law, let \\(K_{a,n}f\\) be the conditional expectation of a centered, unit-variance observable on slice \\(n\\) given the entire slice at zero. Its mean-square prediction deficit is \\(1-\\|K_{a,n}f\\|_2^2\\). A lower bound on this deficit for one observable leaves open slower directions with small or zero overlap. If \\(K_{a,n}=T_a^n\\) for the vacuum-normalized, positive self-adjoint transfer operator on the relevant slice space, a bound \\(1-\\|K_{a,n}f\\|_2^2\\ge\\delta>0\\) **uniformly over all unit vectors in the sector** implies a sector mass bound of \\(-\\log(1-\\delta)/(2an)\\). Taking \\(n=\\lfloor R/a\\rfloor\\) with fixed \\(R>0\\) gives a physical-scale test. A regularized Gaussian bound needs a comparison that preserves this estimate for the Wilson slice law through regulator removal and the required volume and spacing limits.\n- **Physical sector.** Oddness under Euclidean time reflection can account for the sign of a reflected correlator. Spatial parity is a separate classification of reconstructed physical states. A zero-momentum pseudoscalar correlator can probe states with its spatial quantum numbers and nonzero overlap. A curvature spectrum in a calculated rest character does not establish that overlap or identify the Wilson transfer spectrum. Likewise, a topological slow mode of the heat bath enters a heat-bath gap estimate, while any inference about a physical parity sector requires a bridge for that mode or a bound directly in the physical sector.\n\nThe decisive missing estimate is a physical-separation contraction for the **actual Wilson** full-slice predictor in the claimed sector, or a Wilson heat-bath comparison that implies one with constants controlled as \\(a\\to0\\). A result confined to the pseudoscalar sector would still leave the full mass claim unresolved.",
+      "probe": "Pursue full 4D physical Wilson mass goal through relation between genuine local rate-one Wilson heat-bath time t=tau/a^2 and physical Euclidean time. Look for risky inferences, possible genuine Wilson lower bound on the full-slice prediction deficit, or a strengthening via actual Wilson physical bridge/spectral tests. Distinguish topological slow modes and physical parity sectors. In particular challenge a static reflection-odd approach: local centered slice pseudoscalar negative correlation tails in each individual coordinate, all-configuration heat bath regularized lower bound in Gaussian limit, rest-character curvature spectrum. Seek physical-scale implication beyond merely fixed lattice-unit moment convergence. Keep claims scoped.\n"
+    },
+    "odd-reflection-joint": {
+      "candidate_sha256": "e524bd6d72914bc927f1bb68f47ebab28dc86358c21ccfeb474197fa3325ec16",
+      "coordinator_receipt": "741925830cf49e6b1ee6ed494053cdb18b7801483ef2a1f8530cc09e98cc42cc",
+      "supervisor_receipt": "6dbc6f4cb77b495e255bea79353d12f9c99335344f572ec0db8d9b5937101e69",
+      "register_head": "b9e89b8669764717007e31b0a9bd55a794cd52bd73d76e956b46146541019ece",
+      "model_reply_sha256": "95c5e39fe9400d80f844b08531e40b4e7e96581321dd2479c137d419a69bf141",
+      "response": "The sharp-character convergence argument works for the stated reflection-odd fields, given the local refresh convergence and reflected-slab transfer representation. The physical transfer calculation also works for the reflection-even plaquette and rectangle at characters whose limiting components are all nonzero. These results concern different observables. The odd-field result at exact zero does not determine the even scalar’s physical transfer measure there.\n\n### Normalization and order of limits\n\nWith \\(V_s^{-1/2}\\) in the spatial sum, the average structure factor over the spatial grid equals the one-site variance. The Maxwell same-face covariance at physical transfer lag \\(l\\) is\n\\[\n|\\varphi_C(p)|^2(\\ell_i+\\ell_j)\n\\int_{-\\pi}^{\\pi}\\frac{e^{ilq}}{\\ell+2-2\\cos q}\\,\\frac{dq}{2\\pi}\n=w_C(p)e^{-|l|\\omega(p)}.\n\\]\nThe action metric gives the centered trace energy the Gaussian form \\(\\tfrac12\\sum_{a=1}^{d_K}:F_{C,a}^2:\\). Wick contraction therefore gives \\(d_K/2\\) multiplying the convolution with \\(dp/(2\\pi)^3\\). Dividing by the contact variance cancels both the colour factor and the momentum-measure normalization, yielding the stated probability measure.\n\nFor the sampler comparison, the unitary Fourier transform leaves a factor \\(V^{-1/2}\\widehat b(p+q)\\) in the quadratic kernel. Squaring it and summing first at fixed total momentum leaves a \\(V^{-1}\\) average over relative momentum, even for a single exact character. The Gaussian remainder bound therefore applies at the unfiltered character. The order is essential: compare Wilson and Maxwell at fixed **update** time \\(t\\), refine, then let \\(t\\to\\infty\\). This yields a lower bound on the static Wilson variance. The Wilson sampler autocovariance is the term still needed for an upper bound from this method.\n\nIn the vacuum argument, the temporal circumference goes to infinity at each fixed spatial regulator and coupling. The spatial reflection bounds are independent of that circumference. One can thus take the vacuum limit first, or approximate each vacuum covariance under consideration by a sufficiently long finite torus. Physical transfer moments then use fixed integer lags \\(l\\) as the spatial regulator is refined. The sampler time \\(t\\) plays no role in those moments.\n\n### Why the odd-field upper bound reaches exact zero\n\nThe odd sign makes every covariance outside the contacts nonpositive. Positivity of the zero-frequency structure then bounds the entire longitudinal absolute covariance sum by \\(2(2b-1)c_0\\), after the transverse weighting. For the positive transfer mixtures, this bound forces every weak limiting mixing measure to satisfy \\(\\int(1-r)^{-1}\\,d\\sigma(r)<\\infty\\). In particular it has zero mass at \\(r=1\\).\n\nThat integrability alone would leave open the effect of a vanishing mass multiplied by a growing geometric sum. The decisive extra check is the uniform lower bound on \\(\\operatorname{Re}R_N\\). With the odd sign, the contribution from \\(r>1-\\eta\\) to an **upper** bound is at most a constant times the mixing mass there, uniformly in the grid character. On \\(r\\le 1-\\eta\\), the geometric sums converge uniformly. The upper bound thus holds even when a component is exactly zero or approaches zero at an arbitrary rate. The sampler lower bound closes the argument.\n\n### The physical sector and a concrete rest failure mode\n\nFor the scalar trace energy, consider an additional centered spatially constant mode with covariance\n\\[\n\\Delta C_N(x,l)=\\frac{A}{V_s}\\,r^{|l|},\n\\qquad A>0,\\quad 0<r<1.\n\\]\nEvery fixed-window covariance correction vanishes. The normalized full spatial sum nevertheless acquires \\(A r^{|l|}\\) at the exact zero character and zero at every other character. Its unnormalized zero-character transfer measure acquires \\(A\\delta_r\\). This is a positive, reflection-even covariance with a positive transfer representation. It illustrates a failure of inference from local limits and the even-sector bounds. It does not establish that Wilson theory has such a mode.\n\nThe scalar transfer result therefore identifies the dimensionless spectral limit at the specified nonzero-component characters. Its lower support endpoint \\(\\omega(k)\\) gives an upper energy witness at those characters. A fixed nonzero lattice character does not approach physical rest as the lattice spacing goes to zero, and weak convergence allows states whose spectral weights vanish. The supplied argument resolves neither the even scalar measure at exact rest nor a physical rest mass.\n\nI checked the derivations in the supplied text. The linked pressure estimates and proofs that the named probes satisfy the hypotheses were not inspected.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/reflection.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/thin-graphs/seam-periods/slab/localization/rectangles/susceptibility.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/thin-graphs/seam-periods/slab/localization/rectangles/sharp-momentum.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/thin-graphs/seam-periods/slab/localization/rectangles/compact-groups.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "e524bd6d72914bc927f1bb68f47ebab28dc86358c21ccfeb474197fa3325ec16"
+    },
+    "odd-helicity-joint": {
+      "candidate_sha256": "6f82f229c21fe3989b408d60284755c50f05f934730f569463d038fb829e6890",
+      "coordinator_receipt": "1e1dd0864993bba5614e974cd1ab131e38143218d41674f58f35eb6b802d0f57",
+      "supervisor_receipt": "df53147239cef8a0ccbdf12e1baa4d186db7ad572b2d490a0682846b63443bc5",
+      "register_head": "3239e4ff689c248b3cf9b8f9b80581d0c32930968beef59061a7f38ea6a88b8f",
+      "model_reply_sha256": "ef07ba7fae97b6b74f546fc5a84d9982420d9c7255de8821d99364ef0b3471ee",
+      "response": "The rest-character formula and the physical-time memory bounds follow from the stated fixed-window and finite-refresh limits. The factor in \\(W\\) is correct. The transfer measure is for gauge-invariant, center-even, spatially reflection-odd source states at **exactly zero spatial momentum**. The low-energy count is at a fixed lattice-unit threshold, while the memory bound concerns the overlap of those source states with a shrinking lattice-unit energy interval.\n\n### Why the exact grid character is controlled\n\nFixed-window convergence alone leaves open the failure mode in the question. For example, on a spatial torus of volume \\(V_s\\), adding the same centered random variable \\(Z/\\sqrt{V_s}\\) at every site adds \\(\\operatorname{Var}(Z)/V_s\\) to each fixed-lag covariance and \\(\\operatorname{Var}(Z)\\) to the normalized rest variance. The covariance change vanishes in every fixed window. This example illustrates the missing estimate and has a positive long-range covariance, which the odd-sector sign constraint excludes.\n\nThe lower bound uses a separate estimate. For a centered Fourier sum \\(F\\), the heat-bath form \\(\\langle F,(1-e^{-tG})F\\rangle\\) is bounded by its equilibrium variance. The local moment comparison applies to the generator measure weighted by \\(\\lambda\\). Testing this measure with \\((1-e^{-t\\lambda})/\\lambda\\), continuously extended at zero, gives the comparison at fixed update time \\(t\\). On Gaussian second chaos, a link refresh acts by \\((I-Q_e)\\otimes(I-Q_e)\\), where \\(Q_e\\) is the one-particle projection onto the refreshed direction. Thus its generator contribution dominates \\((Q_e\\otimes I+I\\otimes Q_e)/2\\). The one-particle sum has symbol \\(\\ell/6\\) on the curvature space. Resolvent comparison gives the stated bound by the relative-momentum average of \\((1+t\\ell/12)^{-1}\\). Fixing the total grid momentum still leaves that average. Taking refinement first and \\(t\\to\\infty\\) second makes the bound vanish.\n\nFor the upper bound, the supplied odd-reflection transfer representation gives a positive measure for \\(-c_j\\) outside the contact range. The absolute-sum bound on the longitudinal coefficients implies that any weak limit \\(\\sigma\\) of these measures satisfies \\(\\int (1-r)^{-1}\\,d\\sigma(r)<\\infty\\). At a grid frequency, \\(e^{iNp}=1\\) gives the stated \\(R_N\\). The real part of its phase-free term is nonnegative, and the two phase errors give \\(\\operatorname{Re}R_N\\ge-2(2b-1)\\), including the removable case. Consequently the contribution from \\(r\\) near \\(1\\) to the **upper** variance bound is controlled by the mass of that neighborhood, even for frequencies approaching zero at an arbitrary rate. Away from \\(1\\), the geometric sums converge uniformly. Fixed longitudinal coefficients are identified by polarization after the earlier transforms, so the argument iterates. The combination of these two bounds controls the exact rest character as well as nearby grid characters.\n\n### Normalization and physical sector\n\nWith the Wilson metric \\(B\\), the quadratic action is \\(\\tfrac12\\sum_p |F_p|_B^2\\). In a \\(B\\)-orthonormal color basis, the face-midpoint magnetic covariance for one color is\n\\[\n\\ell P\\int_{-\\pi}^{\\pi}\n\\frac{e^{ip_0 l}}{\\ell+4\\sin^2(p_0/2)}\\,\\frac{dp_0}{2\\pi}\n=\\sqrt{\\frac{\\ell}{\\ell+4}}\\,P e^{-|l|\\omega}.\n\\]\nFor real derivative weights \\(u_j\\), clover averaging gives the cross-product vector \\(v_j=(\\prod_i c_i)u_jd_jc_j^2\\), so\n\\[\nv\\cdot d=(\\prod_i c_i)\\sum_j u_j\\sin^2p_j.\n\\]\nThe transverse Hermitian compression has eigenvalues \\(\\pm(v\\cdot d)/\\sqrt{\\ell}\\). Its squared trace gives a factor of two, and the two Wick contractions give another factor of two. The two covariances supply \\(\\ell/(\\ell+4)\\), canceling the \\(\\ell^{-1}\\) from the compression. With the \\(V_s^{-1/2}\\) normalization, one normalized momentum sum remains. Including color, the resulting weight is\n\\[\nd_K\\,\\frac{4\\prod_i c_i^2}{\\ell+4}\n\\left|\\sum_j u_j\\sin^2p_j\\right|^2\\frac{d^3p}{(2\\pi)^3}.\n\\]\nThe complex-weight formula follows by polarization. This is the contact variance at \\(l=0\\), and the lag multiplier is \\(e^{-2|l|\\omega}\\). Since \\(W(p)=|p|^4+O(|p|^6)\\) and \\(E=2|p|+O(|p|^3)\\), the integrated weight is \\(d_K h^7/(1792\\pi^2)+O(h^9)\\). Multiplying the leading coefficient by \\(7!\\) gives the stated Laplace coefficient \\(45d_K/(16\\pi^2)\\).\n\nThe physical transfer identification uses the vacuum limit at each spatial regulator. There the lag-\\(l\\) correlations are matrix elements of \\(U_a^l\\) between the gauge-invariant slice states. The full spatial sum fixes the zero-momentum character before refinement. Positivity and self-adjointness of \\(U_a\\), together with polynomial density on \\([0,1]\\), turn fixed-lag convergence into weak convergence of the source spectral measures. A continuous nonnegative spectral weight supported inside any fixed positive lattice-energy cutoff gives a positive definite limiting Gram matrix for the three probes. This proves the claimed three-dimensional lower bound on the projected source span in that sector.\n\nFor the physical-time claim, take refinement at a fixed lattice lag \\(l\\). The contact Gram lower bound controls the coefficients of every variance-one source uniformly over the admitted momenta. Once \\(2\\lfloor s/a\\rfloor\\ge l\\), positivity gives \\(U_a^{2\\lfloor s/a\\rfloor}\\le U_a^l\\). The uniform Gaussian lag bound then tends to zero as \\(l\\to\\infty\\). On the physical energy interval \\([0,\\Lambda]\\), the former power is at least \\(e^{-2s\\Lambda}\\), which yields the projection bound. The two conclusions are compatible because a fixed lattice threshold \\(h\\) translates to physical energy \\(h/a\\), whereas a fixed physical threshold \\(\\Lambda\\) corresponds to lattice energy \\(a\\Lambda\\). The projection estimate controls overlaps of the specified source states and leaves the bottom of the full physical spectrum unresolved.\n\nThis audit used the supplied text and analytic checks only. The Wilson conclusions depend on the fixed-window and genuine-refresh limits, the pressure bounds used to obtain them, and the odd slab transfer representation stated in the source. I did not independently inspect the linked proofs.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/reflection.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/magnetic.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/thin-graphs/seam-periods/slab/localization/rectangles/compact-groups.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "6f82f229c21fe3989b408d60284755c50f05f934730f569463d038fb829e6890"
+    },
+    "odd-clover-joint": {
+      "candidate_sha256": "8f2fab177dd7c26a72964695cfa2809da2e8365e94d9b237af0f757d16b8835d",
+      "coordinator_receipt": "f79ee46728add9482a6e69ed2dd2a8f71c06213adf01f6de9ce9d155b2af1873",
+      "supervisor_receipt": "0e56d3b9f77a3ceb03897f0bffe911f6337a88b03fccc59d6023c96a8826fd20",
+      "register_head": "88fa59f872cc1729ee491f4bd35697deb756df79dfe0a0b6c0ae6d99e8eafa92",
+      "model_reply_sha256": "30402a84ac839014e9b4efbaa4e50f07ddb6fa2d45636d42d2e06e6e785ab7ab",
+      "response": "The Gaussian normalization checks out, and the low-energy bound follows for the **bare clover insertion in the finite-regulator, gauge-invariant, zero-spatial-momentum sector**, conditional on the Wilson comparison estimates stated in the source. The bound controls the spectral weight of that insertion. It leaves the bottom of the physical spectrum undetermined.\n\nThis is a reasoned audit of the supplied text. I did not inspect the linked proofs or the original definition of \\(B\\). The numerical normalization below uses the explicit convention in the source, with one-colour Maxwell covariance \\(1/(\\ell+\\ell_0)\\) and spatial symbol \\(iC[d]_\\times\\).\n\n### Normalization and the transfer measure\n\nThe slab width is \\(b=2\\), so the first transfer moment is \\(-c_2=\\|v\\|^2\\). The contacts \\(c_0\\) and \\(c_1\\) enter the susceptibility separately. Vacuum normalization of the transfer operator gives \\(U=e^{-aH}\\), with \\(H\\) measured relative to the vacuum. Spatial translation invariance of the summed insertion places \\(v\\) at zero spatial momentum. Gauge invariance places it in the gauge-projected Hilbert space, and spatial reflection oddness removes its vacuum component. The minus sign in the separated correlator comes from time reflection of the insertion. The spectral measure of \\(v\\) is positive.\n\nFor the Gaussian calculation, the one-particle time kernel at fixed spatial momentum is \\(e^{-|j|\\omega}/(2\\sinh\\omega)\\), where \\(\\cosh\\omega=1+\\ell/2\\). The two Wick pairings, the trace \\(2C^2\\ell\\), and \\(4\\sinh^2\\omega=\\ell(\\ell+4)\\) give the stated half-step covariance. Taking the two centered differences multiplies its separated-time exponential by \\(-\\sinh^2\\omega\\). Hence\n\\[\n-c_j^G=d_K\\int C^2\\ell\\,e^{-2j\\omega}\\,\\frac{d^3p}{(2\\pi)^3},\n\\qquad j\\ge2.\n\\]\nThe measure therefore carries the slab factor \\(e^{-4\\omega}\\) at \\(x=e^{-2\\omega}\\). Since \\(\\omega\\sim |p|\\), its mass above \\(e^{-h}\\) is asymptotic to\n\\[\n\\frac{d_K}{2\\pi^2}\\int_0^{h/2}r^4\\,dr\n=\\frac{d_K h^5}{320\\pi^2}.\n\\]\nThe same radial integral with \\(e^{-2jr}\\) gives \\(3d_K/(8\\pi^2j^5)\\) for the leading coefficient of \\(-c_j^G\\).\n\n### Order of limits and the decisive tail check\n\nTake the time circumference to infinity at **each fixed spatial regulator**. The fixed-regulator transfer expansion then permits the time sum and gives\n\\[\n2\\int\\frac{d\\mu_a(x)}{1-x}=c_0+2c_1-\\chi_a.\n\\]\nThe gap used to justify this step can depend on the regulator. The subsequent refinement argument uses the asserted convergence at the exact spatial rest character and the four-coordinate upper comparison for \\(\\chi_a\\). Those inputs matter because convergence of fixed local windows alone does not establish either statement.\n\nGiven those comparisons, the fixed-lag moments converge and determine the weak limit on \\([0,1]\\). The contact identity gives convergence of the inverse moments because \\(\\chi_a\\to0\\) and the Gaussian susceptibility vanishes. Subtracting the integrals of the bounded continuous truncations \\(\\min\\{(1-x)^{-1},R\\}\\) then proves uniform integrability along refinement. On \\([e^{-h},1)\\), one has \\(1-x\\le1-e^{-h}\\). It follows that the mass of this interval is \\(o(h)\\) for every \\(h=h_a\\downarrow0\\).\n\nA concrete failure mode shows why the inverse-moment step is essential. Adding \\(\\varepsilon_a\\delta_{1-\\varepsilon_a}\\), with \\(\\varepsilon_a\\downarrow0\\), changes every fixed transfer moment by at most \\(\\varepsilon_a\\), but adds exactly one to the inverse moment. At \\(h_a=-\\log(1-\\varepsilon_a)\\), the added mass is asymptotic to \\(h_a\\). The contact and susceptibility identity, together with their asserted limits, rules out this defect.\n\nThe finite-cutoff exponent also checks. The sine-window contact error is \\(O(L^{-2})\\), and the stated fourth-moment comparison gives \\(O(L^4M^{-1/18})\\) for the compact variance error. Both are \\(O(M^{-1/54})\\) at \\(L=\\lfloor M^{1/108}\\rfloor\\). On the cutoff interval the geometric tail weight is at least \\(e^{-h(L-b)}/(1-e^{-h})\\), giving the claimed bound. On the stated logarithmic trajectory \\(aL\\to0\\), so substituting \\(h=a\\Lambda\\) yields \\(O(a\\Lambda M^{-1/54})\\).\n\n### Physical scope\n\nThe energy cutoff uses **Wilson transfer time**, through \\(x=e^{-aE}\\). The heat bath enters the structure-factor argument as a lower comparison for equilibrium variances. Its diffusive rate \\(1/6\\) and its gauge-invariant gap bound concern stochastic update time. Likewise, the growing-window Maxwell limit concerns an observation region whose original physical diameter tends to zero.\n\nThe supported implication is thus a bound on the low-energy projection of this particular bare, slab-defined vector at the regulator. A lower-energy state orthogonal to \\(v\\) contributes zero to all of its transfer moments. Any claim about a continuum-normalized clover operator or a lower bound on physical energies would require additional evidence.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/clover.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/reflection.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/thin-graphs/seam-periods/slab/ultraviolet.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/local-limit/tangent.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "c83035b8fa5baeb53262d44ea25048a6758b5a6dd22ccb5445662824d71c46f8"
+    },
+    "odd-moving-joint": {
+      "candidate_sha256": "19c3744c95e65d88aeccf4f368dee764bcfd507f1e67dd236fe1bae0e0bb7683",
+      "coordinator_receipt": "37e6533424dc0b83e84fac3aae83afe1111fc51e23e1ab89cf95b4d6dbce76a7",
+      "supervisor_receipt": "fa0e97fe2857448b506dd38455e573d76c04a996f4bf593e2c7dd8ed2120cdea",
+      "register_head": "0a2eadacd7ccef3afb243bd50d65ef8584a9f298eb06d65efdc030dc102abc63",
+      "model_reply_sha256": "2df1decb9c30e3b0c54774c294891cd647a2e61672ae618f8b01e96a6eb048b3",
+      "response": "The moving-window and shifted-boundary tests are **supported in their stated conditional scope**. Each gives a sufficient test for a continuum mass gap, provided the relativistic continuum theory and the required spectral convergence are established. The Wilson bounds that would make either test pass remain **unresolved**. The open-slab claim that a uniform second-eigenvalue margin is *necessary* is correct for a uniform **regulator** gap. As a claim about the **continuum** gap under the stated dense-set convergence, it has a concrete counterexample.\n\n### Normalization and physical sector\n\nLet \\(C=\\langle 1,T^k1\\rangle\\) and \\(U=T/\\|T\\|\\). Haar integration at both boundaries of the uncentered slab gives \\(M=PT^kP/C\\), so \\(M_{00}=1\\) when \\(h_0=1\\). If \\(\\mu_+\\) and \\(\\mu_B\\) are the top eigenvalues of \\(PU^kP\\) in the even and odd moving-band sectors, then \\(m_B/m_+=\\mu_B/\\mu_+\\). The common scalar \\(\\|T\\|^k/C\\) cancels. The even sector contains the finite-regulator vacuum, whose normalized transfer eigenvalue is one.\n\nThe squared cutoff error follows from\n\\[\nU^k-U^{k/2}PU^{k/2}\n=U^{k/2}(I-P)U^{k/2},\n\\qquad\n\\bigl\\|U^{k/2}(I-P)U^{k/2}\\bigr\\|\n=\\|(I-P)U^{k/2}\\|^2\\le\\epsilon^2.\n\\]\nHere \\(k\\ge2\\), and the last step uses \\(\\|(I-P)U\\|\\le\\epsilon\\). The two products of \\(PU^{k/2}\\) and its adjoint have the same nonzero eigenvalues. Min–max then gives \\(1-\\epsilon^2\\le\\mu_+\\le1\\) and \\(\\mu_B\\le e^{-kaE_{B,a}}\\le\\mu_B+\\epsilon^2\\), which yield the stated ratio enclosure. The same argument applies to the ordered full-sector levels. The supplied electric-tail derivation has the required normalization: the continued kernel is dominated by a scalar times the original positive kernel, and dividing by \\(\\|T\\|\\) leaves the inverse character multiplier as the tail suppression. Summing squared single-link bounds gives the stated \\(\\sqrt{3N^3}\\) factor.\n\nThe moving-band sector is complete. The eight reflected momentum subspaces are orthogonal, so the factor \\(8^{-1/2}\\) makes the signed orbit sum an isometry. Its inverse on the odd subspace over the orbit is \\(\\sqrt8\\) times projection back onto \\(B\\). Both maps commute with energy spectral projections. Thus the odd moving-band computation preserves the entire energy spectrum over the allowed characters in \\(aB\\). This conclusion requires the complete gauge-invariant cutoff in that sector.\n\n### Physical scaling and order of limits\n\nAt fixed positive physical time \\(ka\\to s\\), a uniform ratio bound with \\(\\epsilon_a\\to0\\) gives \\(\\liminf E_{B,a}\\ge E_*\\). To pass this to the continuum, use compactly supported joint spectral tests inside \\(B\\times(-\\infty,E_*)\\) and the stipulated convergence of their matrix elements on a dense set. Each test has positive energy separation from \\(E_*\\), so its regulated integrals eventually vanish. Lorentz invariance then gives the exact edge \\(E_B=\\sqrt{p_{\\min}^2+m^2}\\): each positive-energy orbit reaches every momentum in \\(B\\), and the two infima can be approached by support points. The strict comparison is with \\(p_{\\min}\\).\n\nFor the shifted test, \\(da\\to L\\) gives the multiplier \\(|\\sin(Lp_1/2)|\\) with the stated factor of \\(1/2\\). At zero mass the first sine lobe has its maximum at \\(Lp_0/2=\\arctan(L/(2s))\\), and any later lobe reaches the same sine values at higher energy. The threshold and mass bound follow. The trace bound also has the correct vacuum normalization. With \\(n=2kr\\), its quantity inside the \\(1/(2r)\\) power is \\(A_r Z(n,0)/Z(2n,0)\\), and \\(Z(2n,0)\\le\\|T\\|^n Z(n,0)\\). The exact trace bound converges to the norm as \\(r\\to\\infty\\) at fixed regulator. Any use along growing volumes needs control of the actual bound on that sequence. Fixed-regulator convergence alone gives no uniform finite choice of \\(r\\).\n\n### Counterexample to continuum necessity\n\nStart with a sequence whose reconstructed states converge to a gapped continuum theory. At regulator spacing \\(a\\), append an orthogonal, translation-invariant state of physical energy \\(\\delta_a>0\\), with \\(\\delta_a\\to0\\). Its normalized one-step transfer eigenvalue is \\(e^{-a\\delta_a}\\), and the vacuum remains the unique top state. Embed all continuum approximants in the original summand. Their translation and transfer matrix elements are exactly unchanged, while the full second slab eigenvalue is at least \\(e^{-ka\\delta_a}\\to1\\). Even with zero compression error, the uniform second-to-first ratio margin fails. This is a counterexample to the inference from dense-set convergence, not a construction of a spurious state in Wilson theory.\n\nThe precise replacement is that a strict ratio margin is equivalent to a positive uniform lower bound on the **regulated** physical gap along the chosen sequence. It is sufficient for continuum spectral exclusion under the stated convergence. A converse for the continuum would require additional control ensuring that low regulator levels survive reconstruction.\n\nThis was a reasoning-only audit of the supplied text. Linked sources, scripts, and ACR clauses outside the supplied extract were not inspected.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/moving-window.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/shifted-seam.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/open-slab.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/wilson.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "c6cefca846a0721da4af12ced4bf9a33897ea3aaf2a234cd364e6d4b98e592fa"
+    },
+    "odd-open-joint": {
+      "candidate_sha256": "8ddb43149eeab7ca9492191567d125d80d1770c1064c3c29bed211bfa0c6004c",
+      "coordinator_receipt": "4fc20c7a472ddca0377ac0554db45b0bf3fc4d55295dd556a747d93815c99342",
+      "supervisor_receipt": "50c0f8f2afaafb11fa4ca47832ef41fab34358dfe90ac01e862f3e2f566598c8",
+      "register_head": "e6750cb1dcb50aec66ab082e5e9e10863a49daf7cc3275fe4bb70768d446d2e1",
+      "model_reply_sha256": "fddb5897c4ee2eac27e8a4589a4a51f6ee56f2f1cb9363929ceaf9f1a15bf2ef",
+      "response": "**SUPPORTED_IN_SCOPE for the full physical transfer at finite lattice regulator and for the stated uniform-gap equivalence.** The open-slab enclosure follows from the supplied Wilson cutoff estimate. The argument includes every gauge-invariant transfer level, with multiplicity. It leaves the uniform bound on the measured second-to-first ratio to be proved.\n\n### Normalization and spectral enclosure\n\nLet \\(Z_{\\rm open}=\\langle 1,T^k1\\rangle>0\\). Concatenating the symmetric one-step kernels pairs the magnetic half-weights on each interior slice and leaves one half-weight at each outer boundary. With those boundary weights, ordinary Haar integration and the endpoint insertions give\n\\[\nM_{ij}=\\frac{\\langle h_i,T^kh_j\\rangle}{Z_{\\rm open}}.\n\\]\nThe constant-constant entry is one. If \\(b_j\\) are the ordered eigenvalues of \\(PU^kP\\), padded by zeros, then \\(M\\) has eigenvalues \\((\\|T\\|^k/Z_{\\rm open})b_j\\). Thus \\(m_j/m_0=b_j/b_0\\), even if the common scalar grows with volume or the vacuum overlap with the constant tends to zero. This is an exact normalization statement for exact integrals. Estimating the matrix to a certified operator-norm tolerance is a separate requirement.\n\nSet \\(B=PU^{k/2}\\). The positive eigenvalues of \\(BB^*\\) and \\(B^*B\\) coincide, including multiplicities. Moreover,\n\\[\n0\\preceq U^k-B^*B=U^{k/2}(I-P)U^{k/2},\n\\qquad\n\\|U^k-B^*B\\|\n=\\|(I-P)U^{k/2}\\|^2\\le\\epsilon^2 .\n\\]\nThe last inequality follows by factoring off one \\(U\\) and using the contraction \\(U^{k/2-1}\\). It applies to odd \\(k\\ge3\\) by positive spectral calculus. Min–max gives \\(b_j\\le r_j\\le b_j+\\epsilon^2\\), including the levels beyond the cutoff rank. Since \\(1-\\epsilon^2\\le b_0\\le1\\), the displayed ratio enclosure follows. The supplied one-link Wilson argument also gives the required arbitrary-input bound by kernel domination and Parseval, followed by \\(\\|(I-P)v\\|^2\\le\\sum_e\\|Q_{e,n}v\\|^2\\). The finite-matrix error bounds follow from Hermitian eigenvalue perturbation and \\(m_0\\ge1\\).\n\n### Sector and order of limits\n\nThe physical Hilbert space here is the full site-gauge-invariant subspace of spatial Haar \\(L^2\\) on the periodic lattice. The complete cutoff spans every gauge-invariant combination of retained link representations. The temporal-link integration enforces the gauge projections, and the interior slices are unrestricted. The constant boundary entry fixes the open probability normalization while the other entries probe the entire retained space. In particular, the second eigenvalue includes any low state in that physical Hilbert space, even one missed by a selected family of observables.\n\nAt each regulator put \\(x=m_1/m_0\\). The enclosure gives \\(|r_1-x|\\le\\epsilon^2\\). Along any refining and growing-volume sequence satisfying the stated coupling and cutoff assumptions, take \\(k=k(a)\\) with \\(ka\\to s>0\\). For example, \\(k=\\lfloor s/a\\rfloor\\) works once \\(a\\) is small. Then\n\\[\n\\limsup x<1\n\\quad\\Longleftrightarrow\\quad\n\\limsup r_1<1\n\\quad\\Longleftrightarrow\\quad\n\\liminf \\frac{-\\log r_1}{ka}>0 .\n\\]\nThe enclosure holds before taking either spatial limit and requires no thermal limit. This equivalence concerns the regulated physical gaps along the chosen sequence. Establishing a continuum Yang–Mills theory and identifying its Hamiltonian require additional results.\n\n### Concrete failure mode in the neighboring-slice argument\n\nThe additive prediction formula follows by completing the square in the stationary vacuum law. On centered unit functions its infimum is \\(\\tanh(s_n\\Delta_{\\rm phys})\\). The projective-plane example correctly shows that a large additive prediction error can coexist with vanishing joint prediction error, with one correction to the wording. Distinct endpoints determine the midpoint **on the event that both transitions use \\(A/(q+1)\\)**. In the full strictly positive mixture, every midpoint has positive conditional probability for every endpoint pair. The estimator still works because the exceptional event has probability \\(O(q^{-1/2})\\), and bounded tests make its contribution to squared error vanish.\n\nThe separate thermal projection argument uses the long-circle limit at each fixed spatial regulator, with thermal centering for the variance identity. Its \\(O_{a,f}(1/T)\\) bound supplies no uniform estimate for a simultaneous limit. The linked magnetic-field result, sampler gap criterion, and numerical replays were not inspected. The open-slab enclosure and gap equivalence above do not depend on them.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/open-slab.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/prediction.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/wilson.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/thin-graphs/seam-periods/slab/localization/rectangles/finite-slice.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "779548bd5d2f1fb9d08689c928e0ec31310fbc8986759a6e71b2d01ab1653347"
+    },
+    "odd-seam-joint": {
+      "candidate_sha256": "a8f395f8fb22aef0c9c9e7efd6a966af80234eeef4d4e93a9a103affd2cc0868",
+      "coordinator_receipt": "3b377a238ef53de9635175681cba702a11d53bc3dfac86ca1960b0ab94f02673",
+      "supervisor_receipt": "d1fb30e92cf6e1de4ead3ff2d5a12cc18238cae1ca0205c858bbb7d102d60e6f",
+      "register_head": "071fda0c191c457def542e9869b56a7b36c1aed7f16299ccb4fac881c2a61f3b",
+      "model_reply_sha256": "dcb8c63e933ab851c291058fb56f28c2c9ef59e2f3a4ad7cdec8620a3155a09e",
+      "response": "The shifted-boundary threshold and the moving-window implication are correct in the stated relativistic vacuum representation. The open-slab argument gives a two-sided enclosure at each regulator, given the stated electric-tail bound. The main scope issue is the open-slab “necessary and sufficient” statement. It holds for a uniform gap of the **regulated physical transfers**. The dense-state convergence stated in the source gives only sufficiency for a gap in the reconstructed continuum theory.\n\n### Normalization and sector\n\nWith \\(D=(I-e^{iLP_1})/2\\), the joint spectral multiplier of \\(e^{-sH}D\\) has modulus \\(e^{-sE}|\\sin(Lp_1/2)|\\). The forward cone gives the upper bound, and Lorentz invariance lets each positive-energy mass shell in the support reach momentum \\((p,0,0)\\) for any \\(p>0\\). Approaching the infimum of invariant masses proves the claimed equality. For \\(L=2s\\), the massless maximizer has \\(sp_0=\\pi/4\\), giving \\(R_0=e^{-\\pi/4}/\\sqrt2\\). Evaluating the massive multiplier at that massless maximizer, or at the corresponding \\(p_0\\) for general \\(L\\), gives the stated lower bound on \\(m\\) for \\(0<c<R_0\\).\n\nThe odd projection also computes the claimed moving sector. Its eight summands have disjoint momentum supports, so \\(1/\\sqrt8\\) preserves the norm. Each reflection commutes with the Hamiltonian, so the map preserves every energy spectral projection. The inverse on the odd orbit subspace is \\(\\sqrt8\\) times projection onto \\(B\\). Thus the complete odd orbit subspace sees exactly the same energy edge as the full patch. The same argument applies to the allowed finite-lattice characters when their reflection orbits are disjoint.\n\nFor the open slab, the common factor \\(\\langle 1,T^k1\\rangle\\) cancels in the eigenvalue ratios. If \\(q_j\\) are the eigenvalues of \\(PU^kP\\), the squared-tail argument gives \\(0\\le r_j-q_j\\le\\epsilon^2\\) and \\(1-\\epsilon^2\\le q_0\\le1\\). Substituting \\(q_j=q_0m_j/m_0\\) gives both stated bounds. Restricting this argument to translation characters gives the shifted enclosure because the cutoff commutes with translations and each character multiplier has modulus at most one. These conclusions require the complete gauge-invariant endpoint basis within the chosen cutoff and sector. The electric-tail estimate itself is an input to this proof.\n\n### Order of limits and a concrete failure mode\n\nThe trace bound has the correct normalization. For \\(n=2kr\\), the expression inside the root is \\(A_r Z(n,0)/Z(2n,0)\\). The positive trace \\(A_r\\) bounds \\(\\|T^kD\\|^{2r}\\), and \\(Z(2n,0)/Z(n,0)\\le\\|T\\|^n\\). At fixed regulator the \\(2r\\)-th root tends to \\(R_a\\). This convergence need not be uniform in volume. For example, take a transfer with one normalized eigenvalue \\(1\\) and \\(M\\) eigenvalues \\(\\rho\\in(0,1)\\), with the shift acting as \\(+1\\) on the top state and \\(-1\\) on every excited state. Then \\(R_a=\\rho^k\\), whereas the trace bound at fixed \\(k,r\\) is\n\\[\n \\left[\\frac{M\\rho^{2kr}(1+M\\rho^{2kr})}\n {1+M\\rho^{4kr}}\\right]^{1/(2r)}.\n\\]\nIt grows without bound as \\(M\\to\\infty\\). Taking the trace order to infinity at each regulator and taking the volume to infinity at fixed trace order are therefore different operations.\n\nFor the continuum limit, a uniform upper bound on \\(R_a\\) passes to the continuum by testing the squared norm at time \\(2s\\), with shifts \\(0,\\pm L\\), on normalized approximants to a dense set. The converse already fails in an abstract spectral model. Start with approximating transfers for a gapped continuum theory and append one orthogonal regulator state of physical energy \\(\\delta_a>0\\) with \\(\\delta_a\\to0\\). Keep all continuum approximants in the original summand. Their transfer and translation matrix elements are identical to those before the addition, yet \\(r_1\\ge e^{-ka\\delta_a}\\to1\\). With \\(\\epsilon_a\\to0\\), the open-slab enclosure then forces \\(m_1/m_0\\to1\\) as well. This example tests the stated convergence hypothesis. It supplies no evidence that Wilson theory contains such states.\n\nThe precise conclusion is that a uniform open-slab ratio margin is equivalent to a uniform regulated gap along the chosen refinement and volume sequence. With the stated continuum convergence it implies a continuum gap. A converse needs additional spectral control ruling out vanishing-energy regulator states that disappear from the reconstruction.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/shifted-seam.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/moving-window.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/open-slab.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "a7bb035b3b63d9b03fd0678dba0627ecf4cb831b50d0494dde8705852cc81340"
+    },
+    "odd-volume-joint": {
+      "candidate_sha256": "65adbe686f31031b102dba486daf17a8578cd0952a0c0de08a3d83a8eec5736c",
+      "coordinator_receipt": "186ab51ca1a7e4b43e271daa13d5cfbf4fad41cc7832512bbc9cbda55479680b",
+      "supervisor_receipt": "cd7e34ce322cc17c4a754583335a009e75123eb0a48b7dbf2b91ce190b7e1f7d",
+      "register_head": "eb02e93e84f99a4dc66ee65f56424c668339aafec8cb5f5f56c6d95a42aefa44",
+      "model_reply_sha256": "05a4e30e2488e32baba5296e085ef18dbdfe46994bffb933fcea38bd898f5016",
+      "response": "The fixed-order shifted-trace obstruction follows from the stated sharp-momentum Wilson law. At fixed sufficiently fine mesh, the estimator grows at least as \\(N^{3/(2r)}\\) for every fixed \\(r\\), even though the norm it bounds is at most one. The continuum-first obstruction also follows, conditional on the stated physical spectral survival. Neither argument establishes a Yang–Mills mass gap. I checked the supplied derivations without tools. The upstream local Wilson law and the linked open-slab enclosure remain inputs to this audit.\n\n### Normalization and physical sector\n\nLet \\(U=T/\\|T\\|\\), with \\(T\\) the positive physical transfer, and let \\(D=(I-S_d)/2\\). On a character \\(p\\), \\(|D|\\) acts by \\(|\\sin(dp_1/2)|\\). Since \\(U\\) and \\(D\\) commute, the exact estimator identity is\n\\[\nB_r^{2r}\n=\\operatorname{Tr}|U^kD|^{2r}\\,\n  \\frac{\\operatorname{Tr}U^{2kr}}{\\operatorname{Tr}U^{4kr}}.\n\\]\nThe second factor is at least one because the spectrum of \\(U\\) lies in \\([0,1]\\). This verifies the direction of the lower bound on \\(B_r\\), as well as its upper bound on \\(R_a=\\|U^kD\\|\\).\n\nThe sharp-momentum calculation uses a gauge-invariant loop observable applied to the vacuum. The spatial Fourier sum places that vector in a single physical translation character, and division by its standard deviation makes its spectral measure a probability measure. The normalized first moment is therefore a Rayleigh quotient for \\(U\\) in that character. In (1), both the Wick prefactor and the momentum integration convention cancel against the contact value. The resulting measure is the measure of the loop-created vector. Its first moment supplies a lower bound on the character’s top physical transfer eigenvalue, which is all the trace obstruction needs.\n\nThe crucial step from local covariance convergence to individual grid characters is sound given the stated reflected-transfer representation. Away from zero frequency, the geometric-sum interpolation and its derivative are uniformly bounded, including at \\(r=1\\) for the geometric ratio. Iterating the bounds in the transverse directions gives local equicontinuity. Weak convergence to a continuous density then rules out an exceptional grid character, since any fixed discrepancy would persist over a neighborhood with positive grid density. Keeping all three components of the cube away from zero is essential to this proof.\n\n### The two orders of limits\n\n- **Spatial volume first at fixed mesh.** Positivity and continuity of the limiting first moment on the compact cube give a common \\(u_*>0\\). Convergence along every joint sequence implies a common threshold for sufficiently large \\(\\beta\\) and \\(N\\), by contradiction and compactness of the cube. Thus \\(\\beta\\), \\(k\\), and a sufficiently large matched \\(d\\) can all be held fixed while \\(N\\) grows. A positive fraction of the characters satisfy the sine bound, and each supplies a distinct orthogonal state. Hence\n  \\[\n  B_r\\ge (cN^3)^{1/(2r)}u_*^k c_*.\n  \\]\n  The same estimate diverges along refining sequences with \\(\\log N/(kr)\\to\\infty\\). At fixed physical box size, \\(\\log N\\) grows only logarithmically in \\(1/a\\), while \\(k\\) grows as \\(1/a\\) for fixed positive target time. The displayed lower bound supplies no divergence there.\n\n- **Continuum spectral survival first.** A nonzero positive-energy Lorentz orbit meets an open region where \\(e^{-sE}|\\sin(Lp_1/2)|>c>0\\), and supplies arbitrarily many disjoint spectral neighborhoods within that region. For each fixed \\(J\\), their spectral projections give a \\(J\\)-dimensional subspace with a uniform lower norm bound. The regulator comparison requires convergence of the Gram matrices and the **shifted transfer matrix elements at time \\(2s\\)**, with spatial shifts \\(0,\\pm L\\). Indeed\n  \\[\n  |U_a^k D_a|^2=\\tfrac14 U_a^{2k}(2I-S_d-S_d^*).\n  \\]\n  With those matrix elements converging on physical approximants, the min–max bound gives \\(\\liminf B_r^{2r}\\ge J(c/2)^{2r}\\). Here \\(J\\) is fixed while taking the regulator limit and is sent to infinity afterward. Successive limits require the same finite-dimensional comparison in the proposed order.\n\nThe growing-order estimate also checks out. With probability Haar normalization, the kernel bounds give \\(\\operatorname{Tr}U^{2k}\\le e^{24\\beta V}\\), and the estimator has at most two factors of this size before taking the \\(2r\\)-th root. That yields the stated exponent \\(24\\beta V/r\\). This gives a sufficient order for uniform additive accuracy. The massless threshold is likewise correct for the full Lorentz-covariant physical spectrum, with the first-wave maximizer \\(p_0=2\\arctan(L/(2s))/L\\). The fixed-lattice-momentum witnesses can have energies of order \\(1/a\\), so the continuum mass implication still requires a bound that passes to the full physical continuum norm.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/volume-obstruction.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/seam-volume.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/shifted-seam.md",
+        "yang-mills/g4/full-attempt/rough-plaquette-clusters/annealed/cut-shift/physical-time/electric-cutoff/matched-modes/thin-graphs/seam-periods/slab/localization/rectangles/sharp-momentum.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "65adbe686f31031b102dba486daf17a8578cd0952a0c0de08a3d83a8eec5736c"
+    },
+    "odd-controls-joint": {
+      "candidate_sha256": "5c340eaa047b368839e3e8a96682b93e47d49d5b15d05963f6807dcf854f1297",
+      "coordinator_receipt": "95c7b3512164131231373adb666c10ca6ff3448c734bdba5c4b456e0abbd0dc5",
+      "supervisor_receipt": "8978c3c493e232e55adf5c72c76e1bf660b03ed50d46c6d7f08594781a58f743",
+      "register_head": "9bfb1b96a6b8755a611e376fe1f5386ce4e31563fb65fea03a7b0791ab440b20",
+      "model_reply_sha256": "aae149f016b80501846ccf0ddffe7f2912be39f604bc03d60546a0e818ae8809",
+      "response": "The open-slab eigenvalue enclosure is correct under the stated one-step tail bound. The finite \\(Z_2\\) replay checks a translation-odd eigenvalue, and that eigenvalue can differ from the full physical first excitation on the very geometry in the code. The three-slice additive identity is also correct. Its joint-prediction counterexample applies to positive reversible transfers and does not establish the same behavior for Wilson transfers.\n\n### Open-slab normalization and enclosure\n\nWith normalized Haar measure, free integration at the two time boundaries gives the partition function \\(Z_{\\rm open}=\\langle 1,T^k1\\rangle\\). The magnetic half-weights at the boundaries must be included as specified by \\(T\\). In the stated Haar-orthonormal gauge-invariant basis the uncentered matrix is therefore \\(M=PT^kP/Z_{\\rm open}\\). Since the constant vector is in the basis subspace and has unit norm, its diagonal entry is one. The scalar \\(Z_{\\rm open}\\) cancels in \\(m_j/m_0\\). No estimate of vacuum overlap is needed for that cancellation.\n\nFor \\(Q=I-P\\), the difference between \\(U^k\\) and \\(U^{k/2}PU^{k/2}\\) is positive and has norm\n\\[\n\\|U^{k/2}QU^{k/2}\\|\n=\\|QU^{k/2}\\|^2\n\\le \\|QU\\|^2\n\\le \\epsilon^2 .\n\\]\nThe inequality uses \\(k\\ge2\\) and \\(\\|U\\|=1\\). The nonzero eigenvalues of \\(U^{k/2}PU^{k/2}\\) are those of \\(PU^kP\\). If \\(b_j\\) are the latter eigenvalues, zero-padded, min–max gives \\(b_j\\le r_j\\le b_j+\\epsilon^2\\) and \\(1-\\epsilon^2\\le b_0\\le1\\). Substituting \\(b_j=b_0m_j/m_0\\) proves both bounds. The stated matrix-estimation interval follows from Weyl’s inequality and \\(m_0\\ge1\\).\n\nAt each regulator the integer \\(k\\) is fixed for that slab. Along refinement it must vary as \\(k=k(a)\\), with \\(ka\\to s>0\\). The enclosure gives \\(\\lvert r_j-m_j/m_0\\rvert\\le\\epsilon^2\\), so an eventual uniform margin below one for \\(m_1/m_0\\) is equivalent to a positive lower limit for \\(-\\log r_1/(ka)\\) along the specified refining, growing-volume sequence. For fixed \\(u>0\\), the displayed tail estimate has the claimed scaling: \\(n\\) proportional to \\(\\log N\\) makes its exponential decay dominate both the polynomial prefactors and any prescribed inverse power of \\(N\\), provided the coefficient of \\(\\log N\\) is large enough. The linked Wilson estimate and its extension to other groups were not inspected. The enclosure proof is conditional on the tail estimate, and a continuum mass-gap conclusion would also require identifying the continuum theory and its spectrum.\n\n### Concrete sector mismatch in the \\(Z_2\\) replay\n\nSet \\(t=\\tanh\\beta\\). In the cycle basis the transfer is \\(W D W\\), where \\(D_{\\gamma\\gamma}=t^{|\\gamma|}\\) and \\(W=F\\,\\operatorname{diag}(\\texttt{wall})F^\\mathsf{T}\\). The wall bounds give \\(e^{-10\\beta}I\\le W\\le I\\). Both operators preserve translation parity. In each parity subspace the ordered eigenvalues of \\(WDW\\) lie between \\(e^{-20\\beta}\\) and \\(1\\) times the corresponding ordered eigenvalues of \\(D\\). This follows by using the equal spectra of \\(WDW\\) and \\(D^{1/2}W^2D^{1/2}\\) and applying min–max.\n\nEvery length-two cycle consists of the two parallel \\(x\\)-links at a fixed transverse position. Translation exchanges these links and fixes their cycle. The multigraph is bipartite, so the odd subspace starts at length at least four. Thus the second even transfer eigenvalue is at least \\(e^{-20\\beta}t^2\\), while the largest odd eigenvalue is at most \\(t^4\\). For sufficiently small positive \\(\\beta\\), the second even eigenvalue exceeds the entire odd spectrum. Common vacuum normalization and taking the \\(k\\)th power preserve that ordering.\n\nAccordingly, `one_step_target_gap` uses the full gauge-invariant spectrum of the finite cube, whereas `shift_norm`, `cuts`, and `shifted_trace_upper` track the translation-odd target. The complete cutoff only removes truncation error within the ratio computed by `cuts`. The geometry also has open transverse boundaries, so this replay does not test the three-torus or its refining limit.\n\n### Three-slice prediction and the sampler limit\n\nIn the stationary vacuum realization, the endpoint cross-covariance is \\(P^2\\) and the midpoint-to-endpoint covariance is \\(P\\). Completing the square gives the stated additive error operator \\((I-P^2)(I+P^2)^{-1}\\). On the full centered gauge-invariant slice space its infimum is \\(\\tanh(an\\Delta_{\\rm phys})\\). The fixed-physical-spacing equivalence requires \\(an\\to s>0\\), for example with \\(n=\\lfloor s/a\\rfloor\\).\n\nThe projective-plane construction supplies the claimed failure mode. On centered functions the transfer norm is \\(O(q^{-1/2})\\), so the least additive error tends to one. With probability \\(1-O(q^{-1/2})\\), both steps use the incidence kernel and the two endpoints differ. Their unique common neighbor then recovers the midpoint. For uniformly bounded unit-variance tests, the mean-square error of that joint estimator is \\(O(q^{-1/2})\\). This refutes the proposed implication from a transfer gap to a positive joint prediction error in the stated class of discrete positive transfers.\n\nFor the sampler argument, the time average is exactly the projection onto the time-translation-invariant subspace. Its connected thermal variance vanishes as the temporal extent tends to infinity at fixed spatial regulator. With thermal centering this variance is the squared norm of the projection. With vacuum centering one must also include the squared thermal mean, which vanishes by fixed-regulator transfer mixing. This supports removal of exactly invariant sampler modes in the vacuum-first order, with the temporal limit taken before refinement and before allowing the test space to grow. The supplied \\(SU(2)\\) pilot measures selected spatially summed reflection-odd observables. Its \\(E\\cdot B\\) reading also uses temporal links and hence is not itself a function of a single spatial slice. The pilot does not evaluate the variational infimum over the full physical slice space.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/open_check.py",
+        "yang-mills/g4/full-attempt/rest-spectrum/open-slab.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/prediction_check.py",
+        "yang-mills/g4/full-attempt/rest-spectrum/prediction.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/wilson_pilot.py"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "4fe9810ba405a95b50f5acfa0cb3342e49c7e27c0e5cfd68570d35f50c982626"
+    },
+    "odd-electric-joint": {
+      "candidate_sha256": "c3c7ab558ed3b6f0eab4051f3e4b79d8df77fc150da9c657a4f60ea4c5652462",
+      "coordinator_receipt": "cc226daa7c27e64bbab6263c3afa435daf4e7a9cb10319967555fecde07a23fd",
+      "supervisor_receipt": "fd4b79823db2032e17ad7ec2d280a6aec80a4956bcd6412c24a9e1c1282cf948",
+      "register_head": "1f7358767e5ad165803777b553345a65603fca0bf589b02cef276a3e8f311be2",
+      "model_reply_sha256": "7c0eb5b8edf92e9f498aba8e14fce4144aa3c8df1b6d533a99f2511b2fac7ad3",
+      "response": "The shifted norm and the whole-slice total variation obstruction both hold in the stated electric \\(SU(2)\\) theory. The key limit is spatial volume tending to infinity at fixed \\(g,k,d\\). At fixed volume, taking \\(k\\to\\infty\\) first sends both quantities to zero. The electric calculation does not establish a mass gap for isotropic Wilson theory or its continuum limit.\n\n### Electric transfer and physical sector\n\nProbability Haar normalization makes the one-link convolution a Markov operator. Its constant eigenvalue is \\(1\\), and its spin-\\(j/2\\) eigenvalue is \\(q_j=I_{j+1}(g)/I_1(g)\\). The latter follows by integrating the character and dividing by its dimension \\(j+1\\). The product transfer commutes with vertex gauge transformations. On the invariant subspace it still has norm \\(1\\), attained by the constant.\n\nIn a nonconstant gauge-invariant spin network, a vertex incident to just one nontrivial link would require a singlet in a nontrivial irreducible representation. Thus each connected nontrivial support contains a cycle. For the even periodic cubes in scope, every cycle uses at least four links, so every centered eigenvalue is at most \\(q^4\\). Fundamental plaquette characters attain \\(q^4\\). The four-link windings at \\(N=4\\) do not change that bound.\n\nTranslating one transverse plaquette along axis one gives \\(N\\) orthogonal eigenfunctions with eigenvalue \\(q^4\\). Their Fourier sums realize all \\(N\\) translation characters. On character \\(j\\), \\((I-S_d)/2\\) has modulus \\(|\\sin(\\pi jd/N)|\\), and the difference kills the constant. This proves the claimed norm on the full gauge-invariant Hilbert space,\n\\[\n\\left\\|U^k(I-S_d)/2\\right\\|\n=q^{4k}\\max_j|\\sin(\\pi jd/N)|.\n\\]\nFor positive \\(d\\) and \\(2d\\mid N\\), the index \\(j=N/(2d)\\) attains \\(1\\).\n\n### Concrete failure of the absolute row estimate\n\nFor the supplied central-link boundary, a selected \\(yz\\) plaquette has trace \\((-1)^{b(x)}\\). Translation by \\(d\\) reverses it, including across the periodic seam because \\(2d\\mid N\\). The selected \\(m=N^3/4\\) plaquettes use disjoint links. Under product convolution, their signed endpoint traces are independent, with means \\(+q^{4k}\\) and \\(-q^{4k}\\) for the two initial boundaries. Passing to gauge orbits preserves their joint law because the traces themselves are invariant.\n\nFor variables in \\([-1,1]\\), Hoeffding bounds each wrong-sign probability by \\(\\exp(-m q^{8k}/2)\\). With total variation normalized to have maximum \\(1\\), the separating event therefore gives\n\\[\n\\operatorname{TV}\\bigl(K_k(X,\\cdot),K_k(S_dX,\\cdot)\\bigr)\n\\ge 1-2e^{-N^3q^{8k}/8}.\n\\]\nContinuity of the finite-volume row laws in total variation extends the bound, with arbitrarily small loss, to neighborhoods of positive Haar measure. The essential supremum consequently obeys the same bound. The factor \\(1/2\\) in the differenced kernel is exactly the factor converting the integral of the absolute density difference to total variation.\n\nFor example, choose \\(k\\) so that \\(q^{4k}<10^{-6}\\), then take \\(N\\) through multiples of \\(2d\\). The physical norm stays below \\(10^{-6}\\) while the row estimate tends to \\(1\\). The same bound gives separation in a joint limit whenever \\(N^3q^{8k}\\to\\infty\\).\n\n### Stationary cutoff and continuum inference\n\nThe stationary-pair calculation has the stated normalization. A normalized fundamental Haar trace has second moment \\(1/4\\), so the mean of the two-slice product is \\(q^{4n}/4\\). Thresholding halfway between that mean and zero gives the exponent \\(M q^{8n}/128\\). On the upper-bound side, the Hilbert–Schmidt trace is over the gauge-invariant space, and the absence of admissible supports below four edges gives the leading scale \\(Vq^{8n}\\). The contribution of the \\(3V\\) elementary squares and the suppression of larger supports also give the stated chi-square limit \\(e^{3\\theta}-1\\). The exact total variation profile requires the separate likelihood argument in the linked file. The supplied second-moment calculation alone does not establish that profile.\n\nThe relativistic formula holds for a joint energy-momentum support with the stated Lorentz invariance and spectrum condition. Boosts and rotations supply the momentum values used in the supremum, and continuity allows the invariant mass to approach its infimum. The massless maximizer and the resulting strict threshold are correctly normalized. Applying that threshold to Wilson theory requires convergence on a dense set of correctly normalized **physical** states at \\(ka\\to s\\), \\(da\\to L\\), and growing physical volume. The electric spectrum is flat and supplies no such convergence.\n\nThe shifted-seam trace bound is valid on the physical transfer space and becomes exact as \\(r\\to\\infty\\) at fixed regulator. That order matters even in the electric example. For a nonidentity shift and \\(r=1\\), the \\(N^3\\) transverse fundamental plaquettes alone contribute \\(N^3q^{8k}/2\\) to \\(A_1\\), since each plaquette is orthogonal to its translate. The squared trace upper bound is \\(A_1 Z(2k,0)/Z(4k,0)\\ge A_1\\) in the norm-one normalization. It therefore grows without bound at fixed \\(k\\), although the physical norm remains \\(q^{4k}\\) along multiples of \\(2d\\). A continuum inference needs an actual upper bound with a strict margin that survives the regulator limits.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/electric-seam.md",
+        "yang-mills/g4/full-attempt/electric.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/shifted-seam.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "4c4e6f2d19c14055c8e725da5cf0dfea3ed5de57730623585dcc4c7ccb5c380f"
+    },
+    "odd-nonabelian-joint": {
+      "candidate_sha256": "c5594d036eb3415fe2b7f3e6a7fdebd508df3d551ccfbb6f9e156849c1b6895e",
+      "coordinator_receipt": "79e56fcae84f62c5772fff3c634a74e08daec10a65720035b3295047712e7f11",
+      "supervisor_receipt": "013896e96698246d94c7702dc2f7c9b4458137e195992f0f5d676e43fdb3f0b7",
+      "register_head": "1374ca2b91ddebdb775ee3065e93c41d443dd55a53443c586f7c3659d334c084",
+      "model_reply_sha256": "ffea9bdb596cb8127bea60f90b2abb90513d4790350b51f32a94f357c2e381d7",
+      "response": "**SUPPORTED_IN_SCOPE.** The stated diagonal of genuine Wilson measures converges to independent Maxwell curvatures in an orthonormal colour frame. The globally colour-invariant sector reconstructed from this limiting law has no positive spectral gap. The proof selects a weak-coupling diagonal by taking the large-\\(\\beta\\) limit separately on each fixed box. It gives no estimate at the logarithmically matched coupling.\n\n### Normalization and order of limits\n\nAfter tree fixing, the identity is the unique minimum because the filled box is simply connected. The linearized curvature map \\(d\\) is injective on link cochains that vanish on the tree, and its image is the full space of exact face cochains. With the Hessian inner product and \\(U_e=\\exp(X_e/\\sqrt\\beta)\\), the limiting density is proportional to \\(\\exp(-\\|dX\\|^2/2)\\). Pushing it forward by \\(d\\) gives unit covariance on the exact subspace, hence covariance \\(P_{\\rm ex}\\) in the ambient face space. The Hessian normalization fixes the factor of \\(1/2\\) and the unit covariance consistently.\n\nFor a test two-form \\(f\\), let \\(\\bar f\\) denote its cell averages, with zero weight on omitted faces. In the Gaussian reference field, the pairing is \\(a^2\\sum_p(P_{\\rm ex}Z)_p\\bar f_p\\). Its variance is therefore\n\\[\na^4\\|P_{\\rm ex}\\bar f\\|_{\\ell^2}^2\n\\le a^4\\|\\bar f\\|_{\\ell^2}^2\n\\le \\|f\\|_{L^2}^2.\n\\]\nThis verifies the \\(a^{-2}\\) field scaling, with one component per positively oriented coordinate pair. Compactly supported exact and coexact tests are approximated by lattice exact and lattice coexact arrays in the weighted norm. The projection acts as identity on the former and vanishes on the latter. Their continuum span is dense because an \\(L^2\\) two-form orthogonal to both is harmonic and must vanish. This identifies the limiting covariance. The same variance bound gives local tightness by the summability of the Fourier weights in four dimensions for \\(s_0>2\\), followed by compact embedding into \\(H^{-s}\\) for \\(s>s_0\\).\n\nAt each mesh, the box, embedding and finite list of weak-law metrics are fixed before \\(\\beta_n\\) is chosen. The fixed-box Laplace limit thus suffices for the \\(1/n\\) comparison. Convergence at the exponents \\(2+1/j\\) gives convergence at every \\(s>2\\) by continuous inclusion. No exchange of the fixed-box weak-coupling limit with the continuum limit is needed.\n\n### The sector with arbitrarily low energy\n\nThe magnetic components give a direct positive-energy check. Write \\(B_i=\\tfrac12\\epsilon_{ijk}F_{jk}\\). At nonzero spatial momentum \\(\\mathbf k\\), the claimed curvature covariance gives the magnetic covariance\n\\[\n\\widehat C_{B,ij}(p_0,\\mathbf k)\n=\\frac{|\\mathbf k|^2\\delta_{ij}-k_i k_j}{p_0^2+|\\mathbf k|^2}.\n\\]\nFor positive Euclidean times \\(t,u\\) on opposite sides of the reflection pairing, the time kernel is \\(\\tfrac{|\\mathbf k|}{2}e^{-|\\mathbf k|(t+u)}\\) times the transverse projector. The transverse weight is strictly positive at every nonzero \\(\\mathbf k\\), and the one-particle energy is \\(|\\mathbf k|\\).\n\nTake a normalized transverse packet \\(h\\) supported in \\(0<|\\mathbf k|<\\delta\\), and put \\(D=\\dim\\mathfrak g\\). In the resulting Fock space,\n\\[\n\\frac{1}{\\sqrt{2D}}\\sum_{a=1}^{D}\na_a^\\dagger(h)^2\\Omega\n\\]\nhas norm one and is orthogonal to the vacuum. The colour contraction is invariant under the simultaneous adjoint action because that action is orthogonal in the Hessian inner product. Its energy support lies in \\((0,2\\delta]\\). This proves gaplessness in the invariant sector of the **limiting rooted-field law**. The normalization here is in the continuum Fock space. Weak convergence of the lattice field laws alone gives no convergence of finite-regulator norms for unbounded quadratic observables, and the calculation leaves the local physical Yang–Mills sector at the matched coupling unresolved.\n\nThe audit used only the supplied text and analytic checks. The linked materials and additional ACR clauses were not inspected.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/free-wilson-limit.md"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "7fb82739d1e158241e62d93a5afadc914f8d94e39d19871603a06a32a8212d2b"
+    },
+    "odd-villain-joint": {
+      "candidate_sha256": "f8d6e95a38a89ca51c9286292a5f35bc82c616b4fea4bd833a14e5c715a5cc9c",
+      "coordinator_receipt": "14f51b688a39783be3ead35e4d38d895a44840be4dff2fda1ca404ae7cf3d7bc",
+      "supervisor_receipt": "5dbecaee67554b237db89537c2cf1c61092c3ae222ea499ed5ec435f3588c78f",
+      "register_head": "dbff8620a73433f6f69062171edab7129ee13acfae6b23a373846806d874dd01",
+      "model_reply_sha256": "f30002649882d1b77854946356051367a82d7b18a713672675ceabd927906007",
+      "response": "The claimed convergence holds at fixed physical lengths \\(L_i\\) and fixed \\(e^2>0\\) as \\(a\\to0\\) along compatible meshes. The normalization gives the stated Maxwell covariance, and the harmonic sum is over the Euclidean winding sectors of the curvature observable. The proof below uses the supplied Villain action and establishes the charge bound directly. The linked sources and the remaining ACR clauses were not inspected.\n\n**Charge sectors and unfolding.** Use the counting inner product on lattice cochains, and write \\(d_1\\) and \\(d_2\\) for the link-to-face and face-to-cube differentials. For each realizable charge \\(q=d_2n\\), fix one integer representative \\(n_q\\). All other representatives differ from it by a closed integer two-cochain. At fixed period class of this difference, the integer exact translates unfold normalized link Haar measure to a constant multiple of Lebesgue measure on \\(\\operatorname{im}d_1\\). Indeed, the linear map \\(d_1\\) induces a surjective map from the link torus onto \\(\\operatorname{im}d_1/(2\\pi d_1\\mathbb Z^{\\rm links})\\), so the pushforward is normalized Haar measure. The unfolding constant is independent of charge and period.\n\nThe three orthogonal parts of the unfolded curvature are exact, harmonic, and in \\(\\operatorname{im}d_2^*\\). The last part, \\(F_q^\\perp\\), is fixed by \\(d_2 F_q^\\perp=-2\\pi q\\). The cube Laplacian has Fourier symbol \\(4\\sum_i\\sin^2(ap_i/2)\\le12\\), so\n\\[\n\\|F_q^\\perp\\|_{\\ell^2}^2\\ge \\frac{(2\\pi)^2}{12}\\|q\\|_{\\ell^2}^2 .\n\\]\nThe exact Gaussian integral is common to all charges. The harmonic sum at fixed charge is a translate of the zero-charge Gaussian sum. By Poisson summation its Fourier coefficients as a function of the shift are nonnegative, so it is maximized at zero shift. With \\(M=\\prod_i N_i\\), this gives\n\\[\n\\frac{Z}{Z_{q=0}}-1\n\\le\n\\left(\\sum_{m\\in\\mathbb Z}e^{-(\\pi^2/6)\\beta m^2}\\right)^M-1\n=O\\!\\left(a^{-3}e^{-\\pi^2/(6e^2a)}\\right).\n\\]\nThe bound sums over all integer cube arrays, which include every realizable charge. It controls the probability of *any* nonzero charge on the refining mesh.\n\n**Normalization and the principal-angle observable.** At zero charge, harmonic periods give the constant lattice curvature \\(a^2b_h\\), with exponent \\(\\beta M a^4|b_h|^2/2=v|b_h|^2/(2e^2)\\). The independent exact part has covariance \\(\\beta^{-1}P_a\\). Its embedded pairing with \\(f\\) is \\(a\\beta^{-1/2}\\langle P_a Z,f_a\\rangle_{\\ell^2}\\), yielding variance \\(e^2a^3\\|P_a f_a\\|_{\\ell^2}^2\\). At each fixed nonzero physical Fourier mode the lattice projector converges to the exact-form projector, and both projectors vanish at zero. Contraction and Fourier approximation give variance convergence for every \\(L^2\\) test. The same contraction bounds each normalized Fourier coefficient’s second moment for the Gaussian part by \\(e^2\\). Together with the harmonic second moment, this gives a uniform \\(H^{-s_0}\\) second-moment bound for \\(s_0>3/2\\). Compact embedding for \\(s_0<s\\) gives tightness in \\(H^{-s}\\), and the characteristic functional in the claim identifies the limit.\n\nAt zero charge, the probability of any face Gaussian exceeding \\(\\pi/2\\) in absolute value is at most \\(6M e^{-\\beta\\pi^2/8}\\). The harmonic shift exceeds \\(\\pi/2\\) on a face only when a flux integer is of order \\(a^{-2}\\) or larger, an event of probability \\(O(e^{-c/a^4})\\) for some \\(c>0\\). On the complement of these events the principal angle equals the lift on every face, up to a branch endpoint of probability zero. Adding the charge bound therefore transfers the law to the actual compact-link observable. All three exceptional probabilities vanish with \\(M=v/a^3\\). They also dominate the polynomial bound on any fixed power of a smooth principal-angle pairing, which justifies the stated moment extension.\n\n**Physical sector and order of limits.** If direction \\(0\\) is Euclidean time, take a constant test supported on the \\(0i\\) component and set \\(t=2\\pi\\langle \\mathbf 1_{0i},f\\rangle/(L_0L_i)\\), where \\(\\mathbf 1_{0i}\\) is the constant unit two-form in that component. The insertion is \\(e^{ith_{0i}}\\). With \\(\\alpha=2\\pi^2 v/(e^2L_0^2L_i^2)\\), Poisson summation gives\n\\[\n\\sum_{h\\in\\mathbb Z}e^{-\\alpha h^2+ith}\n=\\sqrt{\\frac{\\pi}{\\alpha}}\\sum_{m\\in\\mathbb Z}\ne^{-(t-2\\pi m)^2/(4\\alpha)}.\n\\]\nThus the source shifts the dual Gaussian. For example, at \\(t=2\\pi\\) the normalized insertion is exactly one, whereas attaching \\(e^{itm}\\) to the unshifted Hamiltonian electric weights would already give a different second derivative at \\(t=0\\) whenever the electric and winding variances differ. More directly, the two phase-weighted sums have different Fourier coefficients unless \\(\\alpha=\\pi\\). The stated functional uses the Euclidean winding weights and integrates out flat holonomies, which have zero curvature. The mesh limit keeps the Euclidean time circumference finite throughout and requires no zero-temperature or infinite-volume limit.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/villain-curvature.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "f8d6e95a38a89ca51c9286292a5f35bc82c616b4fea4bd833a14e5c715a5cc9c"
+    },
+    "odd-explicit-joint": {
+      "candidate_sha256": "4a0f9c44811b93d36e2d1aa87aafb78e267b13c25851e4d20ce25120a6c338ee",
+      "coordinator_receipt": "6d26fdad65b9007a9040e63ce3d74c01d61373f7df71f452c00e94ab7637ed70",
+      "supervisor_receipt": "7e777ac1c237babd3965dc696ea5136a4fc3264c2038cb097d7bc34c86e8b321",
+      "register_head": "0e1e79b4ef9540d60d483838bd73d7dfe36d3e5a0d628010276a263f86520213",
+      "model_reply_sha256": "f989d0b9bb659534ae36b8a1d0f54a5a329b718ecf28130e94aefe3259cea6e1",
+      "response": "**SUPPORTED_IN_SCOPE.** With the stated Hessian normalization, the explicit trajectory \\(\\beta=N^{36}\\), \\(N=2n^2\\), \\(a=1/n\\) converges to independent Maxwell curvatures in the specified rooted colour coordinates. The global-colour singlet sector of that limiting Gaussian theory is gapless. The argument identifies no finite-lattice transfer-matrix spectrum or spectrum on a logarithmically matched Yang–Mills trajectory.\n\n### Normalization and order of limits\n\nWrite \\(P_N\\) for the orthogonal projection onto exact lattice two-cochains and \\(f_a\\) for the cell averages of a compactly supported two-form \\(f\\), with zero weights on unused boundary faces. For one orthonormal colour, the Gaussian field smeared against \\(f\\) has variance\n\\[\n\\operatorname{Var}\\!\\left(a^4\\sum_p a^{-2}(P_NZ)_p(f_a)_p\\right)\n=a^4\\langle f_a,P_N f_a\\rangle_{\\ell^2}.\n\\]\nThe factor \\(a^4\\) makes this the quadrature for the continuum \\(L^2\\) pairing. Counting each face orientation once and using the Hessian of \\(s\\) as the colour metric gives unit covariance on the exact subspace. Compactly supported exact tests are approximated by lattice coboundaries divided by \\(a\\). Compactly supported coexact tests are approximated by lattice adjoint differences divided by \\(a\\), which lie in the kernel of \\(P_N\\). The supports are eventually interior since \\(Na=2n\\). The two test classes are dense together because their \\(L^2\\) orthogonal complement consists of harmonic two-forms, which vanish on \\(\\mathbb R^4\\). Projection contraction extends covariance convergence to all \\(L^2\\) tests, and the summable Sobolev weights in four dimensions give the stated local tightness for \\(s>2\\).\n\nThe explicit estimate controls the simultaneous limit. With \\(M=O(N^4\\sqrt{\\log N})\\) and \\(\\sqrt\\beta=N^{18}\\), the action error is \\(O(N^{-2}(\\log N)^{3/2})\\) and the Haar log-density error is \\(O(N^{-24}\\log N)\\). Both localization tails are smaller than these errors. On the event that the coupled potential coordinates agree in the common chart, the physical curvature error is bounded by\n\\[\nO(a^{-2}M^2/\\sqrt\\beta)=O(N^{-9}\\log N).\n\\]\nThe probability of the complement tends to zero. This proves convergence along the given sequence without interchanging a fixed-box weak-coupling limit with a thermodynamic limit. The separate existence argument validly uses a diagonal selection at each fixed lattice.\n\n### Which sector is gapless\n\nIn the reconstructed Maxwell theory, take a normalized transverse one-photon packet \\(u\\) supported in \\(0<|\\mathbf k|<\\delta\\). The two-photon vector proportional to\n\\[\n\\sum_{A=1}^{\\dim G} a_A^\\dagger(u)^2\\Omega\n\\]\nhas positive norm, is orthogonal to the vacuum, and is invariant under the common adjoint action because that action preserves the colour metric. Its energy spectral support lies in \\((0,2\\delta]\\). Taking \\(\\delta\\) arbitrarily small proves gaplessness in the global-colour singlet sector of the reconstructed free field.\n\nA concrete failure mode is to treat fixed-separation convergence as a measurement of the lowest finite-regulator spectral energy. For example, \\(C_n(t)=e^{-t}+n^{-1}e^{-t/n}\\) converges to \\(e^{-t}\\) at every fixed \\(t\\), while its large-\\(t\\) decay rate at each \\(n\\) is \\(1/n\\). The two orders of extracting the decay rate give different answers. Here the direct Fock-space construction supplies the spectral conclusion for the limiting field. The lattice convergence concerns rooted smeared curvatures and their simultaneous-adjoint invariants, so applying that conclusion to a particular local Wilson observable or transfer sector would require a separate identification.\n\nThis was an analytical check of the supplied text. The included script was inspected as source, and the linked material was outside the evidence reviewed.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/explicit-wilson-limit.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/free-wilson-limit.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/curvature_check.py"
+      ],
+      "matches_published_files": false,
+      "published_join_sha256": "2cadec3d03a31a1b815c70b67437315e0d169e9ed6e22eebfa7bea13902f6583"
+    },
+    "odd-block-joint": {
+      "candidate_sha256": "a6dd896386f250744be6c1ff60acb7c5750a4f09ec54848467bee2836691a795",
+      "coordinator_receipt": "0fd0f41549c26058b7df532278e9a95c3681bd89fe68c4355bec1413dbddd02e",
+      "supervisor_receipt": "b43ef3ef61028d635e688deded8caa57f2f2493381fc06fb66952d1225fe11f6",
+      "register_head": "074015b020b78869d720c0b98676892b1f9ee0fd45398cf54afa632a51b9a379",
+      "model_reply_sha256": "5148fe05736b03ffac5ad87e3332c9c5c5c4e1f85ef65bbf9041b6cff362afc5",
+      "response": "**The blocked fluctuation claim follows from the stated density bounds. The fine physical trace comparison remains unresolved.** A concrete counterexample shows why the separate one-torus remainders cannot establish that comparison, even for traces of a single positive transfer operator. I used the supplied description of Bałaban’s theorem and did not inspect the article or additional ACR clauses.\n\n**Blocked observable.** With probability product Haar measure, the normalizing integral lies between \\(lH(O)\\) and \\(u\\). The two stated density inequalities therefore have the correct constants and pass to every weak limit on the fixed terminal graph. In \\(SU(2)\\), setting three plaquette links to the identity and varying the fourth through \\(\\operatorname{diag}(e^{i\\theta},e^{-i\\theta})\\) gives the normalized trace \\(\\cos\\theta\\). Two sufficiently small neighborhoods in \\(O\\) therefore give separated trace values and have uniformly positive probability. The conditional bound also holds. For each fixed exterior configuration in \\(O_Y\\), the best constant predictor under Haar conditioned on \\(O_X\\) is the conditional Haar mean. Integrating its squared error over \\(O_Y\\) gives exactly the stated lower bound. This proves survival of the blocked fluctuation as the fine mesh tends to zero at fixed physical box and terminal resolution.\n\n**Fine trace and normalization.** For a positive physical transfer operator with largest eigenvalue \\(\\lambda_{0,N}>0\\), the vacuum factor cancels exactly in \\(Z_N(n)^2/Z_N(2n)\\), where the second period uses exactly twice the first period’s slice count. Since \\(1\\le z_N(2t)\\le z_N(t)\\), the proposed upper bound on \\(z_N(t)\\) is correct. With the source’s convention \\(\\log Z_N(n)=E_N(n)+r_N(n)\\),\n\\[\n\\log\\Gamma_N(t)\n=2E_N(n)-E_N(2n)+2r_N(n)-r_N(2n).\n\\]\nThe bounded remainders reduce the problem to the stated one-sided counterterm comparison. Any normalization whose log is linear in the slice count cancels. A general period-dependent subtraction needs its own comparison.\n\nFor a concrete failure of the inference from separate remainder bounds, take positive transfers with one eigenvalue \\(1\\) and \\(M_N\\to\\infty\\) eigenvalues \\(e^{-a_N\\epsilon}\\), where \\(a_N\\to0\\) and \\(\\epsilon>0\\) is fixed. Then \\(Z_N(n)=1+M_Ne^{-na_N\\epsilon}\\). Set \\(E_N(n)=\\log Z_N(n)\\) and \\(r_N(n)=0\\) at every period. For \\(na_N\\to t>0\\), \\(\\Gamma_N(na_N)/M_N\\to1\\), and the vacuum-normalized counting measure has mass \\(M_N\\) at \\(\\epsilon\\). This is a counterexample to the inference from the remainder estimates alone. Whether Bałaban’s actual counterterms satisfy the comparison remains open in the supplied argument.\n\n**Order of limits and physical sector.** The compactness argument works by first bounding the traces along mesh refinement at each fixed positive reference time \\(s\\). For any target \\(t>s\\), the rounded times \\(s_N\\to s\\) eventually lie below \\(t\\). The spectral contribution above energy \\(R\\) is then at most \\(e^{-(t-s_N)R}z_N(s_N)\\), uniformly for sufficiently fine meshes. A sequence \\(s\\downarrow0\\) supplies such an estimate for every \\(t>0\\). Vague selection and these tail bounds give convergence of the Laplace transforms along one subsequence.\n\nThe transfer argument applies to the gauge-invariant trace if \\(Z_N(n)\\) is the fine periodic Wilson integral with the corresponding transfer normalization. In the standard periodic Wilson construction, integrating temporal links implements the gauge projection, so the trace is \\(\\operatorname{Tr}(P T^n)=\\operatorname{Tr}_{\\operatorname{ran}P}(T^n)\\) for a gauge-equivariant transfer \\(T\\) and gauge projector \\(P\\). The terminal Haar calculation computes a marginal of the blocked Euclidean field. Its variance supplies no estimate on that projected trace or on its positive-energy spectrum. The remaining obligation is a uniform upper bound on the counterterm difference for the actual fine physical integrals on compatible paired periods.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/balaban-blocks.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "a6dd896386f250744be6c1ff60acb7c5750a4f09ec54848467bee2836691a795"
+    },
+    "odd-cover-joint": {
+      "candidate_sha256": "f74ae5492634a914a8c3696333d01a3d6e72b37383be994ddb2d1afa1e5ce750",
+      "coordinator_receipt": "2235c3be80873ed1322246aa5f89b36b40e12a1f770e9cf6e53bc4fb1eb6e2bd",
+      "supervisor_receipt": "523420aa138c583367150abad28c268ca933364eef7eb230a96f2dddd269eb67",
+      "register_head": "c27e0fd9dd77d20c06fd10a0cf7dfd3e7d635c643059af0eba4f0d7ceabb479e",
+      "model_reply_sha256": "1ca8509edee27fb66384c8fdf79d81d16454f7356d5535c12222fac405853498",
+      "response": "The almost-local determinant lemma holds under its shared-periodization and uniformity hypotheses. The supplied argument leaves G.24 unresolved for the physical Wilson trace. Exponential localization on each torus alone permits a divergent one-sided counterterm defect, and the blocked-plaquette result concerns a different observable from the excitation spectrum of the physical transfer operator.\n\n### Determinant and normalization\n\nLet \\(L=\\log K\\) and let \\(F_n\\) be a fundamental time cell. The weighted Schur estimate makes the periodization of the log series absolutely convergent. Polynomial products commute with periodization, and the spectral bounds on the finite covers justify taking the same series there. The resulting trace identity is\n\\[\n2\\log\\det K_n-\\log\\det K_{2n}\n=2\\sum_{x\\in F_n}\\sum_{k\\in\\mathbb Z,\\ k\\ {\\rm odd}}\n   \\operatorname{tr}L(x,x+kn).\n\\]\nThe two copies of \\(F_n\\) in the longer torus account for the factor of two. The positive and negative odd windings supply another factor of two in the absolute bound. If \\(D_n\\) counts scalar degrees of freedom, including internal multiplicities, the stated bound \\(4C'D_ne^{-\\eta n}/(1-e^{-2\\eta n})\\) follows.\n\nFor a real Gaussian with the same per-coordinate integration convention on both covers, the log integral contributes \\(-\\tfrac12\\log\\det K\\) plus a constant times the dimension. The dimension term and a scalar multiplier of \\(K\\) common to the covers cancel exactly when the doubled dimension is \\(2D_n\\). In applying the lemma to a constrained integral, the actual integration subspace and any Jacobians or zero-mode factors must be accounted for in that normalization. The absolute determinant bound handles either sign of the determinant term. With the source’s convention \\(\\log Z_N=E_N+r_N\\), the needed upper bound is indeed on \\(2E_N(n)-E_N(2n)\\).\n\n**Concrete failure mode.** On the two covers take \\(K_n=I_{D_n}\\) and \\(K_{2n}=2I_{2D_n}\\). Both precisions have range zero and uniform spectral bounds. Yet their Gaussian integrals satisfy\n\\[\n2\\log Z_{\\rm G}(K_n)-\\log Z_{\\rm G}(K_{2n})=D_n\\log 2.\n\\]\nThis has the adverse sign and grows when the number of fine degrees of freedom grows. It violates the shared-lift hypothesis and shows exactly why per-torus locality and conditioning cannot replace that hypothesis. The same comparison for interacting terms needs a bound on the *summed* winding contribution per root, including path multiplicity.\n\n### Order of limits\n\nAt each fixed admissible \\(t>0\\), the scale sum converges uniformly in the ultraviolet cutoff provided the decay constants are uniform in blocking steps and the degree count grows at most polynomially in \\(b_j^{-1}\\). With \\(b_j=b_K L^{-i}\\), the decay is \\(\\exp[-\\eta(t/b_K)L^i]\\), which beats the geometric growth in the degree count. This estimate allows its bound to depend on \\(t\\).\n\nFor spectral compactness, the required order is to obtain bounds uniform in the mesh at a sequence of positive times \\(s_k\\downarrow0\\), along one compatible refinement subsequence. Each period and its exact double must use a common admissible terminal scale. For a target time \\(t>0\\), choose \\(s_k<t\\). If the rounded time \\(s_{k,N}\\) tends to \\(s_k\\) and \\(z_N(s_{k,N})\\le B_k\\), then\n\\[\n\\int_{(R,\\infty)} e^{-tE}\\,d\\mu_N(E)\n\\le B_k e^{-(t-s_{k,N})R}.\n\\]\nTogether with the local mass bound, this gives subsequential Laplace convergence. The determinant estimate at one fixed \\(t\\) supplies no such cofinal family on its own.\n\n### Physical sector\n\nThe inequality \\(z_N(t)\\le Z_N(n)^2/Z_N(2n)\\) is correct when \\(Z_N(n)\\) is the trace of \\(T_N^n\\) on the physical Hilbert space and \\(\\lambda_{0,N}\\) is the top eigenvalue there. The sector check at the Wilson-to-transfer step is the identity\n\\[\nZ_N(n)=\\operatorname{Tr}(P T_N^n)\n      =\\operatorname{Tr}_{\\mathcal H_{\\rm phys}}(T_N^n),\n\\]\nwhere \\(P\\) is the gauge projection and \\(T_N\\) commutes with it, up to any per-step scalar normalization that cancels in the ratio. For example, a transfer operator with eigenvalues \\(1\\) on a one-dimensional physical space and \\(r\\in(0,1)\\) on an unphysical state has physical doubling ratio \\(1\\). Its unrestricted trace instead gives \\((1+r^n)^2/(1+r^{2n})>1\\). The supplied excerpts do not establish how the constrained determinant, its normalization, and the remaining counterterms enter this projected trace on both periods.\n\nThe fixed-resolution plaquette argument does establish surviving fluctuations for the normalized blocked law under the stated density bounds. Its normalization removes the vacuum factor separately on each torus, so it supplies no estimate of the difference of vacuum factors. Likewise, counting-measure compactness permits the limit \\(\\delta_0\\), with all positive-energy levels escaping to infinity. Connecting the blocked fluctuations to a surviving physical excitation requires additional input.\n\nThe supplied material supports the conditional determinant lemma. Establishing G.24 for the physical trace still requires the two-period comparison for the actual constrained Gaussian and interacting counterterms, with their normalization traced through the gauge projection. The cited source equations were not independently inspected.",
+      "reviewed_files": [
+        "yang-mills/g4/full-attempt/rest-spectrum/periodized-shell.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/gaussian-periods.md",
+        "yang-mills/g4/full-attempt/rest-spectrum/determinant_check.py",
+        "yang-mills/g4/full-attempt/rest-spectrum/balaban-blocks.md"
+      ],
+      "matches_published_files": true,
+      "published_join_sha256": "f74ae5492634a914a8c3696333d01a3d6e72b37383be994ddb2d1afa1e5ce750"
+    }
+  },
+  "adjudication": [
+    "First probe found the one-character lower comparison missing from its proposal. Full reflected local law now includes the genuine heat-bath variance defect at every grid frequency and relative-momentum resolvent. These results depend on the earlier rooted and pressure estimates.",
+    "The ordinary rest magnetic moment is for an explicit family. Spectral measures of individual probes do not control the whole space. The clover is an insertion across two steps. Its inverse moment uses the vacuum-first order.",
+    "A positive regulated gap implies continuum exclusion with dense convergence. The converse can fail when regulator states disappear. The manuscript now states that its two-sided equivalence is for the regulated gap. The one-window and shifted-norm equalities require continuum Lorentz covariance and the spectrum condition.",
+    "Both fixed trace order in unbounded volume and an absolute endpoint coupling bound fail in the stated models. The electric calibration has flat dispersion. Z4 tests ordinary seams at finite physical volume. The four-error upper threshold of the side-six longer-period run fails; its time-interval prediction is not a confidence certificate.",
+    "The matched SU(2) pilot was repeated from four independent specified seeds, obtaining the same 37149 bytes on replay. Two starts per mesh do not establish thermal equilibration or determine lag signs. The finite gauge model tests transfer formulas only.",
+    "Three scalar algebraic consequences have Lean certificates and rejected mutations. No field construction, limiting measure, transfer factorization or four-dimensional gap is Lean checked here.",
+    "The compact three-dimensional Villain limit is for curvature on a finite torus with harmonic sectors. The simple-group four-dimensional limit uses an explicit ultraweak coupling, open boxes and rooted observables. It is a Gaussian continuum law with gapless invariant excitations, distinct from the logarithmically matched trajectory.",
+    "The three-dimensional Bałaban application uses Theorem 1 at a fixed final resolution only. Uniform two-period control of his counterterms has not been obtained. The Gaussian matrix lemma gives sufficient shell hypotheses; applying them to all of his counterterms is open.",
+    "The first open-box projector replay used a numerical cutoff too close to roundoff in the singular gradient space. The released replay first verifies a large spectral separation and uses that separation to select an explicit cutoff. The duplicated predicate in the projective-point enumeration was simplified.",
+    "Some published files have normalized links, final newlines and expanded scope or references after the reviews. Original candidate and published hashes are given. Individual workers reviewed their supplied packets; none certified the full research program."
+  ],
+  "lean": {
+    "version": "4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "parent": "1ca1c89b0ee32318a4fdcc855add99fa6400f115c1b50b05892bca3021a2ea0c",
+    "child": "be02c93a5e0b5da2a18b4f723e657b2fef07e1c746cd937a2c2ae6e3689b2949",
+    "positive_stdout": [
+      "'RestSpectrum.prediction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'RestSpectrum.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'RestSpectrum.moving' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "observations": [
+      [
+        "positive",
+        0,
+        "08d74508b562487a23e7f20d919152c5db4a170b7836c147684e0dd8c873ad9c"
+      ],
+      [
+        "negative_prediction",
+        1,
+        "660831940ba91bc7cd5a55fb12ee6033cf0a26d23caac72af2f49d719c66eb1a"
+      ],
+      [
+        "negative_enclosure",
+        1,
+        "9d6587bfa0bad3ca2a5daa901b48570cacd4a258e18d17c37460458e4338aa64"
+      ],
+      [
+        "negative_moving",
+        1,
+        "a4a30e411834b94ae250b3c251635efe440b377cc71134e8084bfc4d86003b3b"
+      ]
+    ]
+  },
+  "controls": {
+    "curvature_check.py": {
+      "open_boxes": [
+        {
+          "side": 2,
+          "vertices": 16,
+          "links": 32,
+          "faces": 24,
+          "rank": 17,
+          "projector_error": 4.996003610813204e-16,
+          "su2_action_and_curvature_errors": [
+            [
+              1000.0,
+              0.09802335422201125,
+              0.18956926591746928
+            ],
+            [
+              100000.0,
+              0.0098219996710327,
+              0.018687073446691158
+            ],
+            [
+              10000000.0,
+              0.000982386840327365,
+              0.0018656912809368873
+            ]
+          ]
+        },
+        {
+          "side": 3,
+          "vertices": 81,
+          "links": 216,
+          "faces": 216,
+          "rank": 136,
+          "projector_error": 1.2212453270876722e-15,
+          "su2_action_and_curvature_errors": [
+            [
+              1000.0,
+              0.40318160458281227,
+              0.30673854745033713
+            ],
+            [
+              100000.0,
+              0.031669918457680524,
+              0.03072457319737608
+            ],
+            [
+              10000000.0,
+              0.003079271420602936,
+              0.003072520200461184
+            ]
+          ]
+        }
+      ],
+      "villain": {
+        "flux_characteristic": 0.9996049852034962,
+        "projected_continuum_variance": 1.0385714285714287,
+        "lattice_variances": [
+          [
+            16,
+            1.004230107727232,
+            0.03434132084419672
+          ],
+          [
+            32,
+            1.0212926108722868,
+            0.017278817699141857
+          ],
+          [
+            64,
+            1.0299042996788663,
+            0.008667128892562381
+          ],
+          [
+            128,
+            1.0342308179490185,
+            0.0043406106224102015
+          ]
+        ]
+      }
+    },
+    "determinant_check.py": {
+      "finite_range": [
+        [
+          4,
+          0.004738881264819028,
+          0.6093013333333327
+        ],
+        [
+          6,
+          0.00016311107155964066,
+          0.16475508053333313
+        ],
+        [
+          8,
+          5.6142436601902546e-06,
+          0.04454977377621326
+        ],
+        [
+          12,
+          6.651301731608328e-09,
+          0.00325730838738541
+        ]
+      ],
+      "almost_local": [
+        [
+          4,
+          0.16411702956525098,
+          0.16411702956525248
+        ],
+        [
+          6,
+          0.033215825952379596,
+          0.03321582595237857
+        ],
+        [
+          8,
+          0.006726056495525601,
+          0.006726056495528095
+        ],
+        [
+          12,
+          0.0002758100946493869,
+          0.00027581009465683514
+        ]
+      ]
+    },
+    "open_check.py": [
+      {
+        "beta": 0.36,
+        "states": 512,
+        "one_step_target_gap": 1.7810272559610163,
+        "k": 3,
+        "shift_norm": 3.359323866426323e-06,
+        "cuts": [
+          [
+            4,
+            29,
+            0.2027014817235753,
+            2.121958711684108e-06
+          ],
+          [
+            6,
+            137,
+            0.13517141296104324,
+            3.1234534387636355e-06
+          ],
+          [
+            8,
+            375,
+            0.03089396748878125,
+            3.3462544503024625e-06
+          ],
+          [
+            12,
+            507,
+            0.002024653761936128,
+            3.359337320601532e-06
+          ],
+          [
+            16,
+            512,
+            0.0,
+            3.3593238664215494e-06
+          ]
+        ],
+        "shifted_trace_upper": [
+          [
+            1,
+            7.190129044291397e-06
+          ],
+          [
+            2,
+            4.299377902257583e-06
+          ],
+          [
+            4,
+            3.5133951533697818e-06
+          ],
+          [
+            8,
+            3.368357012129461e-06
+          ]
+        ]
+      },
+      {
+        "beta": 0.75,
+        "states": 512,
+        "one_step_target_gap": 0.03209465371170233,
+        "k": 3,
+        "shift_norm": 0.0003366413201599861,
+        "cuts": [
+          [
+            4,
+            29,
+            0.9115897154959127,
+            0.0002569547142726447
+          ],
+          [
+            6,
+            137,
+            0.7647410094204535,
+            0.0005923574845761837
+          ],
+          [
+            8,
+            375,
+            0.4168795945637034,
+            0.0003861830561891788
+          ],
+          [
+            12,
+            507,
+            0.08695282638799814,
+            0.0003371640865588857
+          ],
+          [
+            16,
+            512,
+            0.0,
+            0.00033664132015997843
+          ]
+        ],
+        "shifted_trace_upper": [
+          [
+            1,
+            0.0004875478273235742
+          ],
+          [
+            2,
+            0.00037098221464654994
+          ],
+          [
+            4,
+            0.00034620230921078945
+          ],
+          [
+            8,
+            0.00033981200244722454
+          ]
+        ]
+      }
+    ],
+    "pilot_check.py": [
+      {
+        "side": 6,
+        "start": "cold",
+        "samples": 8,
+        "average_plaquette": 0.7498342609609737,
+        "magnetic_contact": 0.3359855790869008,
+        "magnetic_lag1": -0.03126318742331335,
+        "clover_contact": 0.07053560102582311,
+        "clover_lag2": 0.0004237048600151093,
+        "spatial_gram_eigenvalues": [
+          0.044221853314593794,
+          0.04625152379647172,
+          0.11414894011772218
+        ]
+      },
+      {
+        "side": 6,
+        "start": "hot",
+        "samples": 8,
+        "average_plaquette": 0.7516646087557328,
+        "magnetic_contact": 0.47695561898729594,
+        "magnetic_lag1": 0.0845901930292956,
+        "clover_contact": 0.07065017784299336,
+        "clover_lag2": 0.006706481593832526,
+        "spatial_gram_eigenvalues": [
+          0.026504499807558847,
+          0.0426207710616565,
+          0.15920238046456073
+        ]
+      },
+      {
+        "side": 8,
+        "start": "cold",
+        "samples": 8,
+        "average_plaquette": 0.7595986992290021,
+        "magnetic_contact": 0.37615119798199376,
+        "magnetic_lag1": -0.0419530824049411,
+        "clover_contact": 0.051734588080997505,
+        "clover_lag2": -0.007302444851115166,
+        "spatial_gram_eigenvalues": [
+          0.037131929787497596,
+          0.047138889130492995,
+          0.12956573777287156
+        ]
+      },
+      {
+        "side": 8,
+        "start": "hot",
+        "samples": 8,
+        "average_plaquette": 0.7584529535910802,
+        "magnetic_contact": 0.4408652204919247,
+        "magnetic_lag1": 0.009299453780715332,
+        "clover_contact": 0.143944093521215,
+        "clover_lag2": 0.05144323021195367,
+        "spatial_gram_eigenvalues": [
+          0.03355469383349876,
+          0.04720834631919299,
+          0.14850187949299196
+        ]
+      }
+    ],
+    "prediction_check.py": [
+      {
+        "q": 3,
+        "points": 13,
+        "actual_additive": 0.7190442912984351,
+        "actual_joint": 0.6994714499452558,
+        "second_eigen": 0.4641016151377549
+      },
+      {
+        "q": 5,
+        "points": 31,
+        "actual_additive": 0.7382134379324816,
+        "actual_joint": 0.6619821836649697,
+        "second_eigen": 0.5124611797498113
+      },
+      {
+        "q": 7,
+        "points": 57,
+        "actual_additive": 0.7642734341527271,
+        "actual_joint": 0.6235276103488419,
+        "second_eigen": 0.5118578920369096
+      },
+      {
+        "q": 11,
+        "points": 133,
+        "actual_additive": 0.800285936554769,
+        "actual_joint": 0.5484546164783595,
+        "second_eigen": 0.4854408404799499
+      }
+    ],
+    "reflection_check.py": {
+      "pole_error": 1.070787902790471e-11,
+      "smallest_real": -4.951940014150855,
+      "rest_defect_examples": [
+        [
+          32,
+          0.9830550164754189,
+          1.016944983524581,
+          0.5,
+          1.5
+        ],
+        [
+          64,
+          0.991537246217531,
+          1.008462753782469,
+          0.5,
+          1.5
+        ],
+        [
+          128,
+          0.9957710714378112,
+          1.0042289285621888,
+          0.5,
+          1.5
+        ],
+        [
+          256,
+          0.9978861494479856,
+          1.0021138505520142,
+          0.5,
+          1.5
+        ]
+      ]
+    },
+    "spectral_check.py": {
+      "wick_error": 8.881784197001252e-16,
+      "grids": [
+        {
+          "n": 12,
+          "magnetic_contact": 0.17409701653932128,
+          "magnetic_gram": [
+            0.009271681725832792,
+            0.009271681725832799,
+            0.05803233884644042
+          ],
+          "charge_contacts": [
+            0.017144826042763756,
+            -0.007176822931638419
+          ],
+          "charge_state_norm": 0.0011871784349130482,
+          "inverse_moment": 0.0013955900897434593
+        },
+        {
+          "n": 24,
+          "magnetic_contact": 0.17409699869543596,
+          "magnetic_gram": [
+            0.009271674882936065,
+            0.009271674882936076,
+            0.05803233289847863
+          ],
+          "charge_contacts": [
+            0.01718276042262125,
+            -0.007164393669184101
+          ],
+          "charge_state_norm": 0.0011962016479833929,
+          "inverse_moment": 0.0014269865421265237
+        },
+        {
+          "n": 48,
+          "magnetic_contact": 0.17409699869543593,
+          "magnetic_gram": [
+            0.009271674882936072,
+            0.009271674882936082,
+            0.05803233289847864
+          ],
+          "charge_contacts": [
+            0.017185128839757823,
+            -0.007163314248582221
+          ],
+          "charge_state_norm": 0.001196393338293916,
+          "inverse_moment": 0.0014292501712966906
+        }
+      ],
+      "soft_ratios": [
+        [
+          0.4,
+          0.9906492689480219,
+          0.5192059873054033
+        ],
+        [
+          0.1,
+          0.9994165980545575,
+          0.8470713208062932
+        ],
+        [
+          0.025,
+          0.9999635413984871,
+          0.9592311180690728
+        ],
+        [
+          0.00625,
+          0.9999977213531142,
+          0.9896400839465793
+        ]
+      ]
+    },
+    "window_check.py": {
+      "orbit_norm": 0.9999999999999999,
+      "massless_threshold": 0.3223969419448344,
+      "free_dispersion": [
+        [
+          0,
+          0.32239694194374696,
+          [
+            0.323207570478231,
+            0.3226001372000121,
+            0.3224477746021831,
+            0.32240965222771545
+          ]
+        ],
+        [
+          0.5,
+          0.2802529212910437,
+          [
+            0.2795774075256646,
+            0.2803750180204086,
+            0.28015752230888685,
+            0.2802701731972845
+          ]
+        ],
+        [
+          1,
+          0.2048167107384761,
+          [
+            0.20656099508907802,
+            0.2052119601710632,
+            0.20487159094269705,
+            0.20483488026547425
+          ]
+        ]
+      ],
+      "example_window_lower_mass": 0.6029306790871064
+    },
+    "z4_check.py": {
+      "revision": "3d79c479526dd9482afb1179537e9a0b6d67f38f",
+      "coarse": {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "files": {
+          "seamratio_v2_meas_d3L4n8b4Q10_result.txt": "0ec4741deb8bd24ed8cdd121dccfe5ce57683b0fb7f32e15adfa4be65b164126"
+        },
+        "period_in_links": 8,
+        "spatial_side": 4,
+        "log_ratio": -0.13412762106889176,
+        "reported_bin_error": 0.09466642215392362,
+        "ratio": 0.8744784556064285,
+        "upper_four_error": 1.2770312747468688,
+        "M0": true,
+        "M1": true
+      },
+      "fine": {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "files": {
+          "seamratio_v4_meas_d3L6n12b6Q10s3048nodes0-1-2-3_result.txt": "a2aac8d93ee8b38438afb2ebd39551333800d9e3e9dd63a7ad4b13b52589efab",
+          "seamratio_v4_meas_d3L6n12b6Q10s3048nodes4-5-6_result.txt": "8e5956a23b64b408b43ca1559c87f50d3f08faf45afae20f62c5fc229501c2f0",
+          "seamratio_v4_meas_d3L6n12b6Q10s3048nodes7-8-9_result.txt": "af979f538c96dfc7a913e8b7d11c937d5baf46f18fb597d388265ca349824685"
+        },
+        "period_in_links": 12,
+        "spatial_side": 6,
+        "log_ratio": -0.021205299864249127,
+        "reported_bin_error": 0.20122141724675643,
+        "ratio": 0.9790179516836284,
+        "upper_four_error": 2.1895156809561995,
+        "M0": true,
+        "M1": false
+      },
+      "T1": {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "files": {
+          "seamratio_v4_meas_d3L4n4b4Q10s4032nodes0-1-2-3_result.txt": "ec9e6d1fa628b3808eda1a92ef85171b7ab8161901b4fb9142d4bdb33f75c97f",
+          "seamratio_v4_meas_d3L4n4b4Q10s4032nodes4-5-6_result.txt": "45ba3a968a88ce47c8cf83bc19da84a9b26b44c78f724e13a8de939e3bea6527",
+          "seamratio_v4_meas_d3L4n4b4Q10s4032nodes7-8-9_result.txt": "f32cad1e47fc397d7e6e9b2151202f721b2557c8fa596dcc779123196d0b691e"
+        },
+        "period_in_links": 4,
+        "spatial_side": 4,
+        "log_ratio": 0.390749579409432,
+        "reported_bin_error": 0.05669483321180382,
+        "ratio": 1.4780883233126343,
+        "upper_four_error": 1.8543401384368852,
+        "M0": true,
+        "M1": true,
+        "T1": true,
+        "distances_to_Q16": [
+          0.012749579409432,
+          0.19725042059056797
+        ]
+      }
+    },
+    "wilson_pilot.py_geometry": {
+      "max_geometry_error": 6.661338147750939e-16
+    }
+  },
+  "artifact_sha256": {
+    "balaban-blocks.md": "a6dd896386f250744be6c1ff60acb7c5750a4f09ec54848467bee2836691a795",
+    "calibrations.md": "0745f8ac1645b0d77c244ccd6a34e590374319ffd3d22593c0f1e5592d9791ff",
+    "clover.md": "54ea9aabfb0d3b1d476d311b95482f4331401dd7f4bc307f9a9d0387189009ab",
+    "curvature_check.py": "f599346803d18679509c7f6cf6d3607aa61ab15f4e59a809f7e54a9ac7493c7c",
+    "determinant_check.py": "9c986b9c444758fc54550a4c21497ea45e77f889cd91df6a96ecf0c3df955f3a",
+    "electric-seam.md": "273f836d646a375a873c4e5001987a33d0a68b7b4fc444dfd88220ad764faab8",
+    "explicit-wilson-limit.md": "fead1dd1ba6ca7d3eb85e76bfb202da83bcf3ef932abcb55cd305d85707e7d70",
+    "free-wilson-limit.md": "7fb82739d1e158241e62d93a5afadc914f8d94e39d19871603a06a32a8212d2b",
+    "gaussian-periods.md": "2960f95de64508928467d88f22f4841bbd2e91cae4e084af5873a68e8cbc4a10",
+    "magnetic.md": "34426ef2536d9056ab2b536fefa9830b9d6dd91707801087a4e595b7065da8ff",
+    "moving-window.md": "34fea7e9170769cb9495a75daa470fde4a80a77ff364e97485cf2322d7bf15d4",
+    "mutations.json": "1e986eebe774e56a528cb14d7aa3bdd556d4e2a4ebad729c5149f257e3fc5f8d",
+    "open-slab.md": "b471829f67ec607db4127ca5e382e64997b1927b2d9ba3b2bfa58d94a2a57092",
+    "open_check.py": "49a72fe0d64bcd0c401498135eeb58764bd5fb18a68fe23a38f937b5557014bc",
+    "periodized-shell.md": "721df5cde25759bdeef045403e7f64acf5a461adbc17b1d332f5fb28431d2ec2",
+    "pilot-data.json": "2aca7e04bef17d95e2f9e3a61f99ab28b8ad0ab182a633de1e622800f91b69a6",
+    "pilot_check.py": "cbd645047fb69f333e2b7dce533da4e4bcf558e4407f4dc45c22b72ef69ed93d",
+    "prediction.md": "1da3477e8694a353ca5beed304cfe96a2f63fb9ee47575fc7e3e8b4618d54f50",
+    "prediction_check.py": "f8e4b0e2e048724a1d4471e9942532a3dc54242b7d62c66e7d0e7e1fa5dc462e",
+    "README.md": "a22c606d858987f0d2a4b3465776a9f610e97b0eed28df59bece6b539652ee15",
+    "reflection.md": "f88661849934d4c52d07cb6664d196800241cd8b2171b2f8fe9f2ac0f301cea9",
+    "reflection_check.py": "81298c14c5b55365aac2864045dc19849a2c30005ae7efda7c5dc9a5a95ea138",
+    "RestSpectrum.lean": "6efa49a287711b7f276174fdc394c27757dc6b8cf2a52686988307f171e45642",
+    "seam-curve.receipt.txt": "aa02d4b8a550fe1085565383cb0436113209c3647ae8a116344d23c4dfe2a94c",
+    "seam-curve.spec.json": "e60c1e3e74f8b000179188021056ccf2897381760ee8c57d6786e2fd50dbd8dc",
+    "seam-curve.svg": "75bbb433226780a055025307cf5b0b7fffd8e084fded9e62f616efa612cc0793",
+    "seam-volume.md": "1a0dcd1ee0f485dc2dad5d018711c204a2282646c77cc56749b43b817a40571d",
+    "shifted-seam.md": "0afad8d69c06c31e4609d32c3aa89a1d32c6a737e79325cb50a1379d2936468a",
+    "spectral_check.py": "5eae7c9c648a7eb80d02b384954de662b33d021fa8174632266fec23f3a896dd",
+    "villain-curvature.md": "f8d6e95a38a89ca51c9286292a5f35bc82c616b4fea4bd833a14e5c715a5cc9c",
+    "volume-obstruction.md": "8f2933ae95a3016b6468be0c9079ff15e317df956e72ff5fcfd8183b68e5c43d",
+    "wilson_pilot.py": "156bfa7a3e05ff3710f03cfc8f298de654d6cf56c1e042ff56c050832d5d0800",
+    "window_check.py": "1413855028622a739102d09a94ce390d4976fecfe9d80b1f851a748b347ad13b",
+    "z4_check.py": "ec5bf61b5d64eb8025c16a1a6f3f411ae01c2e31660ffb5b164776c4e065964a"
+  }
+}

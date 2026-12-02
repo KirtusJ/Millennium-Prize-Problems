@@ -1,0 +1,39 @@
+# The full mass gap from one nonzero physical momentum window
+
+A kinematic reduction changes which four-dimensional Wilson estimate suffices. It is enough to exclude *all* low states in one open patch of nonzero **physical** spatial momentum, by a margin above the lower light-cone energy in that patch, provided the required relativistic continuum theory and spectral convergence are established. On the cubic lattice the entire patch can be represented inside the simultaneous odd subspace of the three spatial reflections. Two leading open-slab eigenvalues, in disjoint symmetry spaces, give a fixed-regulator enclosure. The uniform dynamical margin is open.
+
+### Continuum implication and its converse
+
+Let the joint energy-momentum spectral support of the vacuum representation be invariant under the proper orthochronous Lorentz group and lie in the closed forward cone. On its positive-energy part let $m$ be the infimum of $\sqrt{E^2-|\mathbf p|^2}$. Provided this part is nonempty, $m$ also equals the infimum of positive Hamiltonian energies. Indeed each timelike orbit includes its rest point and a nonzero lightlike orbit can be boosted to arbitrarily small positive energy. A sequence of timelike invariant masses tending to zero has the same implication. This uses support invariance and needs no one-particle eigenvalue, isolated shell or scattering construction. These are consequences of translation covariance under boosts; imposing them on an individual Wilson regulator would be an additional assumption. [Jaffe–Witten, axioms and problem statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+
+Fix any nonempty open ball $B$ in physical three-momentum whose closure lies strictly inside the positive octant and away from the origin. Set $p_{\min}=\inf_{\mathbf p\in B}|\mathbf p|$. The lower energy edge seen by the joint spectral projection onto $B$ is **exactly**
+$$
+                         E_B=\sqrt{p_{\min}^2+m^2}.
+$$
+The lower bound follows from the definition of $m$. For the reverse, select support points of positive energy with invariant mass tending to $m$. The Lorentz orbit through each such point reaches *any prescribed* $\mathbf p\in B$ on the matching positive-energy mass shell, including the massless case. A neighborhood of this transformed support point inside $B$ has a nonzero joint projection. Approach the radial infimum inside $B$ and let the mass tend to $m$. In particular a bound $E_B\ge E_*>p_{\min}$ yields a full physical gap at least $\sqrt{E_*^2-p_{\min}^2}$. A massless theory also has positive energies in this moving band; a strictly positive energy alone is insufficient. No claim about a single generalized eigenvector at one momentum is used.
+
+For example in common inverse-length units let $B$ be the open ball centered at $(1,1,1)$ of radius $1/4$. Then $p_{\min}=\sqrt3-1/4$. A common lower energy $1.6$ throughout that ball would imply a mass of at least $\sqrt{1.6^2-(\sqrt3-1/4)^2}$. These numbers illustrate the required comparison and have not been measured for Yang–Mills.
+
+### Why the spatially odd representation retains the complete patch
+
+Let $D$ be the group of eight independent spatial sign reversals. In a reflection-invariant theory write $V_g$ for its unitary action and $\chi(g)=\det g$. The sets $gB$ are disjoint. Every vector $v$ in the spectral subspace over $B$ is mapped isometrically to
+$$
+                Jv=8^{-1/2}\sum_{g\in D}\chi(g)V_gv .
+$$
+It obeys $V_h Jv=\chi(h)Jv$. Spatial momentum orthogonality gives its norm, and each $V_g$ commutes with physical time translations, so $J$ preserves the *entire energy spectral measure*. Conversely an odd vector over $\bigcup_g gB$ is determined by its component over $B$; explicitly $J^*J=I$, and $JJ^*$ is the identity on that odd subspace. The same statements hold on each finite periodic Wilson lattice for physical momentum labels with $a\mathbf p$ in the interior Brillouin zone and no zero or Nyquist coordinates. Use the actual allowed lattice characters in $aB$. The vacuum lies outside the patch. Therefore a complete odd-sector bound over the orbit is exactly the complete moving-band bound, without a factor eight in the gap or a restriction to intrinsically pseudoscalar particles. The reflected wave packets carry orbital parity. A calculation only on the single zero character, or only on three magnetic sources, does not have this completeness property.
+
+There is also a position-space explanation if only spatial clustering is available. For a finite group of spatial lattice isometries, choose a vector $y$ with distinct images $gy$. Sum signed copies of an arbitrary centered bounded positive-time field translated to $Rgy$ and acted on by $g$. This is globally odd under the chosen sign group. At any fixed physical time the off-diagonal correlations tend to zero by ordinary two-cluster factorization as $R\to\infty$, while each diagonal term has the original time correlation. Normalize by $\sqrt8$. Thus a common energy-gap exponent on the *complete* odd subspace at unrestricted spatial momenta passes to the full vacuum complement, by density and positivity. The cluster argument requires decay to zero only; the single-ball statement above uses Lorentz covariance instead. Neither establishes these continuum properties for Wilson theory.
+
+### The finite Wilson input still needed
+
+Use the [open physical slab](open-slab.md) of duration $s_a=ka\to s>0$, and the full Haar spin or Casimir cutoff with tail $\epsilon_a\to0$. Let $m_B$ be its largest measured matrix eigenvalue in the odd part of $\bigcup_g gB$ and $m_+$ the largest eigenvalue in the fully even spatial sign sector. They are both from the same uncentered open-slab law and basis. The spin cutoff commutes with translations and reflections. The finite-regulator vacuum is fully even by simplicity and pointwise positivity; the normalized even compression therefore has top between $1-\epsilon_a^2$ and one. The identical singular-value argument on the moving patch gives
+$$
+ (1-\epsilon_a^2)\,m_B/m_+ \ \le\
+   \exp[-s_a E_{B,a}]\
+ \le\ \min(1,m_B/m_++\epsilon_a^2)
+$$
+when the patch is nonempty, with $E_{B,a}$ its lowest physical energy. An empty patch at too small spatial volume supplies no evidence. The endpoint cutoff includes **all** networks in the indicated sector and all interior Wilson degrees of freedom; explicit summation may still be prohibitive.
+
+One sufficient result would be $\limsup m_B/m_+\le e^{-s E_*}$ with $E_*>p_{\min}$ through refinement and physical-volume growth. To pass it to the continuum, require convergence of joint physical translation and transfer matrix elements of a dense set of reconstructed states, with the physical Fourier scaling. For any continuous nonnegative test supported in $B$ and strictly below $E_*$, the regulated spectral integrals vanish eventually by the uniform margin relative to its compact support. Their continuum integrals vanish by that convergence. Density establishes the support exclusion and the preceding Lorentz argument applies. Regulator states with no surviving continuum overlap may defeat the proposed uniform finite test, so necessity here is at the level of the *continuum edge formula*. A nontrivial Yang–Mills construction, the required spectral survival, and the Wilson moving-band estimate are still separate obligations. [A4's survival analysis](https://github.com/KirtusJ/Millennium-Prize-Problems/pull/70)
+
+The [magnetic estimate](magnetic.md) controls actual Wilson sources even along $k_{\rm lat}=a\mathbf p$ in this same patch: their variance-normalized states have vanishing weight at any fixed physical energy. It measures only selected vectors. The missing bound asks for the supremum over the complete patch, where other normalized vectors may carry the entire low spectrum. [Finite group/orbit and dispersion controls](window_check.py)

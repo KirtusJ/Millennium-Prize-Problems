@@ -1,0 +1,22 @@
+[
+  {
+    "label": "negative_remainder",
+    "find": " + d^2/(36*b^2*(6*b-d)) := by",
+    "replace": " - d^2/(36*b^2*(6*b-d)) := by"
+  },
+  {
+    "label": "negative_density",
+    "find": "≤ 2*(x-y)^2*(x^2+y^2) := by",
+    "replace": "≤ (x-y)^2*(x^2+y^2) := by"
+  },
+  {
+    "label": "negative_loss",
+    "find": "(1-x^2)/2 ≤ 1-x := by",
+    "replace": "(1-x^2) ≤ 1-x := by"
+  },
+  {
+    "label": "negative_seam",
+    "find": "↔ 3*odd < even := by",
+    "replace": "↔ 2*odd < even := by"
+  }
+]

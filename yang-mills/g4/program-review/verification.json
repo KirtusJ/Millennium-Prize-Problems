@@ -1,0 +1,78 @@
+{
+  "base": "c3b92b89ae3bcb9dcc9f00387cfcbe626b0a4b83",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "hierarchy": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+  "hosted_reviews": {
+    "overview-phase": {
+      "input_sha256": "ce1d7b587343da9ffdf4b7bc177fcec5a2009040d66db1b8108bd84c5aa75fee",
+      "register": "428e81fb9194cb5bffcdd0904306f702b8f9530b671802978a042852daf41a9b",
+      "outer_receipt": "9ca08de1e77f17851c1ad5ebb95544522f354d3c1819d50ac07aa963454da1b1",
+      "inner_receipt": "f424a0cfce4516db7587da3e249a5225cecd234932c0ce2f382e4c75e24ef15c",
+      "worker_output_hash": "41377a17ba3770d56cd01ee72b3ba3239c3c3b6d0e6c9d1d990a878c10bbe7c2",
+      "response": "**Disposition: CONDITIONAL.** The Gamma limit, the phase-averaged continuum band, and the positive limiting Wilson combination follow under the physical transfer and convergence assumptions stated in the manuscript. The supplied Lean excerpt establishes pointwise positivity, continuity and averaging in the phase index, and an ordered limit for a correlation-derived quantity. The spectral argument also needs the reflected pairings to be matrix elements of the physical time semigroup for the same centered trace label. The imported reconstruction and the external assessment were not inspected.\n\n**Normalization and selected-phase limit.** A unit-integral mollifier centered at time \\(r/2\\) gives reflection separation \\(r\\). Applying \\(e^{-krH}\\) adds \\(kr\\) to that separation. Dividing the smeared vector by its norm therefore gives a moment approaching \\(C((1+k)r)/C(r)\\) as the width goes to zero at fixed \\(r\\). For each fixed integer \\(k\\), the short-distance asymptotic gives\n\\[\n\\frac{C((1+k)r)}{C(r)}\n\\sim (1+k)^{-8}\n\\left(\\frac{\\log(1/r)}{\\log(1/r)-\\log(1+k)}\\right)^2\n\\longrightarrow (1+k)^{-8}.\n\\]\nThe overall coefficient cancels and the zeroth moment is one. The finite-list choice of widths only requires convergence for each fixed \\(k\\), so it needs no uniform short-distance asymptotic over the growing list. Moment convergence on \\([0,1]\\) gives the law of \\(e^{-Y}\\) with \\(Y\\sim\\mathrm{Gamma}(8,1)\\). That law gives zero mass to \\(x=0\\), which justifies applying \\(-\\log x\\). The limiting probability of \\([4,12]\\) is about \\(0.85936\\), so the strict 80% claim follows. Rate one uses the convention that a translation by physical time \\(t\\) acts as \\(e^{-tH}\\).\n\n**Phase average and physical sector.** At fixed \\(r\\), if the separated pairings come from positive-time vectors for the physical contraction in each component and in the mixed theory, shrinking the smears yields positive measures on \\([0,1]\\). Their masses converge and their moments determine them uniquely. The supplied phase identity then gives averaging for polynomial tests. Uniform approximation extends it to continuous tests because \\(C_i(r)\\) is bounded on the compact phase space. An interior nonnegative test with positive selected integral stays positive on an open neighborhood, which has positive phase measure by full support. Its mixed integral is therefore positive. Convergence of the mixed smeared measures against this test yields a fixed smooth insertion with positive spectral weight in \\((4/r,12/r)\\). This witnesses an excitation in the gauge-invariant trace sector of the mixed OS representation, provided the reconstruction identifies the insertion and semigroup there as asserted. A vacuum contribution from centering in the selected phase lies at \\(x=1\\) and contributes zero to the interior test.\n\n**Concrete failure mode if the transfer premise is missing.** Every positive measure on \\([0,1]\\) satisfies \\(C_i(2r)\\le C_i(r)\\) when those values are its first and zeroth moments. Start with any positive decreasing function with the displayed short-distance asymptotic and add a nonnegative smooth bump around \\(2r_0\\), supported away from zero and \\(r_0\\), large enough that \\(C(2r_0)>C(r_0)\\). A one-point phase space gives continuity, full support, and exact averaging, while the bump preserves the short-distance asymptotic. Yet the moment measure at \\(r_0\\) cannot exist. This tests the inference from the displayed pointwise properties alone. The OS semigroup matrix-element identity supplies the missing constraint in the manuscript proof.\n\n**Order of limits and Wilson witness.** Choose \\(r\\) in the continuum, choose a fixed smooth mixed insertion with positive interior weight, and then choose the polynomial minorant. With \\(f\\) the interior test and \\(Q\\) a polynomial satisfying \\(\\|Q-f\\|_\\infty<\\epsilon\\), \\(P=Q-\\epsilon\\) obeys \\(P\\le f\\) and loses at most \\(2\\epsilon\\|v\\|^2\\) in expectation. Its finitely many pairings have fixed smooth separated supports. Applying the stated ordered convergence term by term on the specified family and volume subsequence gives a strictly positive limiting Wilson combination, hence positivity eventually in the stated order. Here \\(P(1)\\le0\\), so a zero-energy atom cannot produce the positive combination. A finite-torus spectral interpretation is unnecessary. Sending \\(r\\) down probes higher energies, and exclusion of an interval from this common probe gives no full-sector gap without the additional dense-family hypotheses.\n\nACR was applied to the supplied material by reasoning alone, without tools or external actions. The unprovided Core clauses were not inspected, so full procedural conformance is unverified."
+    },
+    "overview-disposition": {
+      "input_sha256": "f85d7329be04813386a96f3e99d33e71bfca6ebc6d2f67cd3c384439b20c87ec",
+      "register": "233296e7c43e14b1cd51a67f0b48c883664bc99ab76e91bd382f7443e09e8f21",
+      "outer_receipt": "e5a51e74f6fa881b0f6b9a54cf8c047791cac65b2c144ce376ead56021d335ff",
+      "inner_receipt": "a239b9f7baa85d9c6bec7297b221357e034f4c399257f8c02723c32f9820269b",
+      "worker_output_hash": "153a00375f8f8241e7e37ad0d255646a38643a50b001e453122c2422f238c05b",
+      "response": "**CONDITIONAL.** The finite physical energy band and its transfer to the mixed continuum follow from the stated stress-trace asymptotic, separated-point regularity, and phase-averaging identities. The Wilson-integral conclusion also needs ordered convergence for the fixed smeared insertions at every lag in the polynomial. I treated those cited inputs as supplied premises. The argument establishes positive spectral weight in the mixed trace probe and leaves the infrared gap of the assessed theory unresolved.\n\n### Normalization and order of limits\n\nThe reflected insertion at time \\(r/2\\) has separation \\(r\\), so the squared norm tends to \\(C(r)\\). Translation by \\(kr\\) gives separation \\((k+1)r\\). After dividing the vector by its norm, the transfer moment tends, in the shrinking-mollifier limit at fixed \\(r\\), to \\(C((k+1)r)/C(r)\\). For each fixed \\(k\\), the short-distance asymptotic gives\n\\[\n\\frac{C((k+1)r)}{C(r)}\\longrightarrow (k+1)^{-8}.\n\\]\nThe prefactor cancels and the ratio of logarithms tends to one. The finite-list choice of mollifier width in the source makes this argument valid along \\(r\\downarrow0\\).\n\nThese are the moments of \\(e^{-Y}\\) for \\(Y\\sim\\mathrm{Gamma}(8,1)\\). Polynomial density on \\([0,1]\\) gives weak convergence of the transfer-variable laws. The limiting law gives zero mass to both band endpoints, so the probability of \\(4\\le rH\\le12\\) tends to about \\(85.94\\%\\). The band is finite in physical units once \\(r\\) is fixed. Its lower edge tends to infinity as \\(r\\downarrow0\\).\n\nFor the Wilson witness, first choose \\(r\\), the mixed smearing, and the polynomial, then apply the stated regulator limits in their prescribed order to the resulting finite list of pairings. If a separate vacuum transfer estimate is used, its one-step operator must be vacuum-normalized and the number of steps \\(n\\) must satisfy \\(na_t\\to\\tau\\), with \\(a_t\\) the temporal spacing in the matched physical units. A fixed number of steps probes vanishing physical time as \\(a_t\\to0\\). The leading logarithmic running coefficient alone cannot fix those units.\n\n### What the probe computes\n\nContinuity of the common probe’s spectral integrals and full support of the phase measure carry a strictly positive interior-band test from the selected component to the mixture. Uniform polynomial approximation gives a minorant \\(P\\le f\\) with positive mixed expectation. Since \\(P(1)\\le0\\), a zero-energy atom cannot account for that positivity. Ordered convergence of the pairings then gives a strictly positive limiting Wilson combination on the specified external family.\n\nThe computed sector is the one seen by the gauge-invariant stress-trace insertion under physical time translation. The smearing does not project onto zero spatial momentum, and the calculation does not show that the trace-generated subspace exhausts the physical Hilbert space. To transfer an exclusion to a whole component, the identities must cover a common family whose span is dense there, with the required pairings for finite linear combinations.\n\n### Concrete failure mode for the gap inference\n\nTake any nonnegative \\(H\\) and trace vectors reproducing the computed pairings. On a larger Hilbert space set\n\\[\n\\widetilde H=H\\oplus M_E\n\\quad\\text{on}\\quad\n\\mathcal H\\oplus L^2((0,1),dE),\n\\qquad (M_Eg)(E)=E g(E).\n\\]\nEmbed every tested vector as \\(v\\oplus0\\). Every tested norm and transfer pairing is identical, and the added summand has no zero-energy eigenvector. Yet it has nonzero spectral subspaces in every \\((0,\\epsilon)\\), so \\(\\widetilde H\\) has no positive gap. This is a counterexample to the inference from probe data to a full-sector gap. It does not construct low-energy states in the assessed Yang–Mills theory.\n\nThe proposed dense-domain criterion closes precisely that loophole. Its polynomial is \\((1-S)(q-S)\\), negative on \\(q<S<1\\). Nonnegativity on a dense linear domain extends by boundedness to all vectors, forcing the spectral projection on that interval to vanish. With \\(S=e^{-\\tau H}\\), this excludes \\(0<E<-\\log(q)/\\tau\\). The supplied trace calculation does not establish that dense-domain inequality."
+    }
+  },
+  "external_lean_rebuilt": false,
+  "scope": [
+    "The two independent hosted executions received overlapping proof packets. They are scoped automated challenges within a common method, not independent human certification.",
+    "The phase packet also included the pinned TwoPointPhysicalObservable.lean source. The other packet included the broad review. The original joint candidate digests precede the added explicit two-lag contrast, checked analytically and in the attached bounded control.",
+    "The witness uses the actual reconstructed contraction for reflection-even trace labels, separated-point smoothness, compact full-support phase measure, and ordered UV/volume convergence for common renormalized Wilson insertions. The external construction was not rebuilt locally.",
+    "The finite-width, finite-energy test is a manuscript consequence. No bound towards the bottom of the complete continuum spectrum resulted from the replay."
+  ],
+  "witness_replay": {
+    "gamma_band": 0.8593618873669767,
+    "selected_uv_contrast": "6305/1679616",
+    "mixed_controls": [
+      {
+        "phase_weight": 0.01,
+        "contrast": 3.7538342097241274e-05,
+        "band": [
+          1.8769347191715606e-05,
+          10.883294871973456
+        ],
+        "actual_probability": 0.00849110802457198,
+        "lower_bound": 7.508232112619433e-05
+      },
+      {
+        "phase_weight": 0.2,
+        "contrast": 0.0007507668419448255,
+        "band": [
+          0.00037545389496584756,
+          7.887562598419466
+        ],
+        "actual_probability": 0.10624746263957104,
+        "lower_bound": 0.0015037916777473415
+      },
+      {
+        "phase_weight": 1.0,
+        "contrast": 0.0037538342097241276,
+        "band": [
+          0.0018786807208908932,
+          6.278124685985365
+        ],
+        "actual_probability": 0.29511603087406146,
+        "lower_bound": 0.007564459875969253
+      }
+    ]
+  },
+  "artifact_sha256": {
+    "inventory.json": "5923c13d784263ced0fa8452beea7db1c245b0a639882a4bd2ac73bdb1356648",
+    "phase-average.md": "9c802402d3233423469d88bf032fde01f424d7dbdd916917e1594be50557216a",
+    "README.md": "9ecd3af45d0b48e75a51674e48cc3ccf8947459da90c9b050061289c49715182",
+    "selected-phase.md": "8a1feac85f9195dca6e710b6011b049c7e9e155eb32afef27e5387c011c8a822",
+    "witness_check.py": "a92f39aee1b43f61defc3f88be2812f5e9713a4b439f5bd7d5f871e5ce7af29c"
+  }
+}

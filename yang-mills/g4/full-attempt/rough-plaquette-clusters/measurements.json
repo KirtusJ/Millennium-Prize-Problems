@@ -1,0 +1,413 @@
+{
+  "design": "Periodic four-dimensional SU(2) Wilson heat bath. Two starts per coupling. Raw readings only, no burn-in certificate or confidence intervals. Component adjacency includes vertices.",
+  "streams": [
+    {
+      "n": 6,
+      "beta": 3.276133577,
+      "start": "cold",
+      "seed": 573400,
+      "burn": 32,
+      "stride": 8,
+      "measurements": [
+        {
+          "sweep": 40,
+          "mean_action_density": 0.25389154728675706,
+          "max_action": 1.3897450840887777,
+          "weakest_xy_slice_max": 0.9609161096596999,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 899,
+              "bad_cells": 1200,
+              "max_component": 1200
+            },
+            "1.0": {
+              "rough_faces": 41,
+              "bad_cells": 152,
+              "max_component": 152
+            },
+            "1.5": {
+              "rough_faces": 0,
+              "bad_cells": 0,
+              "max_component": 0
+            }
+          }
+        },
+        {
+          "sweep": 48,
+          "mean_action_density": 0.24563125515723983,
+          "max_action": 1.6362763726399274,
+          "weakest_xy_slice_max": 0.8660229466736984,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 837,
+              "bad_cells": 1168,
+              "max_component": 1168
+            },
+            "1.0": {
+              "rough_faces": 35,
+              "bad_cells": 128,
+              "max_component": 128
+            },
+            "1.5": {
+              "rough_faces": 2,
+              "bad_cells": 8,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 56,
+          "mean_action_density": 0.2459905296017421,
+          "max_action": 1.618939743550991,
+          "weakest_xy_slice_max": 0.785815286574026,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 814,
+              "bad_cells": 1181,
+              "max_component": 1181
+            },
+            "1.0": {
+              "rough_faces": 41,
+              "bad_cells": 153,
+              "max_component": 153
+            },
+            "1.5": {
+              "rough_faces": 1,
+              "bad_cells": 4,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 64,
+          "mean_action_density": 0.2481017316886842,
+          "max_action": 1.6492195566017998,
+          "weakest_xy_slice_max": 0.8305230788009765,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 800,
+              "bad_cells": 1172,
+              "max_component": 1172
+            },
+            "1.0": {
+              "rough_faces": 35,
+              "bad_cells": 130,
+              "max_component": 130
+            },
+            "1.5": {
+              "rough_faces": 1,
+              "bad_cells": 4,
+              "max_component": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "beta": 3.276133577,
+      "start": "hot",
+      "seed": 573401,
+      "burn": 32,
+      "stride": 8,
+      "measurements": [
+        {
+          "sweep": 40,
+          "mean_action_density": 0.2523446131562615,
+          "max_action": 1.3283789581910286,
+          "weakest_xy_slice_max": 0.8681376854078986,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 885,
+              "bad_cells": 1210,
+              "max_component": 1210
+            },
+            "1.0": {
+              "rough_faces": 37,
+              "bad_cells": 128,
+              "max_component": 128
+            },
+            "1.5": {
+              "rough_faces": 0,
+              "bad_cells": 0,
+              "max_component": 0
+            }
+          }
+        },
+        {
+          "sweep": 48,
+          "mean_action_density": 0.25430171458748446,
+          "max_action": 1.5761353429539613,
+          "weakest_xy_slice_max": 0.7446456311415905,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 882,
+              "bad_cells": 1191,
+              "max_component": 1191
+            },
+            "1.0": {
+              "rough_faces": 46,
+              "bad_cells": 169,
+              "max_component": 169
+            },
+            "1.5": {
+              "rough_faces": 1,
+              "bad_cells": 4,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 56,
+          "mean_action_density": 0.25146513003582177,
+          "max_action": 1.5529456301294577,
+          "weakest_xy_slice_max": 0.8120020536549357,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 877,
+              "bad_cells": 1187,
+              "max_component": 1187
+            },
+            "1.0": {
+              "rough_faces": 50,
+              "bad_cells": 174,
+              "max_component": 174
+            },
+            "1.5": {
+              "rough_faces": 1,
+              "bad_cells": 4,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 64,
+          "mean_action_density": 0.2525159951507547,
+          "max_action": 1.5169090840760933,
+          "weakest_xy_slice_max": 1.0005283758006265,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 910,
+              "bad_cells": 1201,
+              "max_component": 1201
+            },
+            "1.0": {
+              "rough_faces": 47,
+              "bad_cells": 181,
+              "max_component": 181
+            },
+            "1.5": {
+              "rough_faces": 1,
+              "bad_cells": 4,
+              "max_component": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "beta": 3.399810242,
+      "start": "cold",
+      "seed": 573600,
+      "burn": 32,
+      "stride": 8,
+      "measurements": [
+        {
+          "sweep": 40,
+          "mean_action_density": 0.24059097611012545,
+          "max_action": 1.5554469978152712,
+          "weakest_xy_slice_max": 1.0340630126080452,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2466,
+              "bad_cells": 3605,
+              "max_component": 3605
+            },
+            "1.0": {
+              "rough_faces": 100,
+              "bad_cells": 378,
+              "max_component": 378
+            },
+            "1.5": {
+              "rough_faces": 2,
+              "bad_cells": 8,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 48,
+          "mean_action_density": 0.24238354947310572,
+          "max_action": 1.7018633320036982,
+          "weakest_xy_slice_max": 1.0467875015693429,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2473,
+              "bad_cells": 3637,
+              "max_component": 3637
+            },
+            "1.0": {
+              "rough_faces": 105,
+              "bad_cells": 396,
+              "max_component": 396
+            },
+            "1.5": {
+              "rough_faces": 2,
+              "bad_cells": 8,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 56,
+          "mean_action_density": 0.2441344834913155,
+          "max_action": 1.7308878850600697,
+          "weakest_xy_slice_max": 0.9852866360289607,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2518,
+              "bad_cells": 3657,
+              "max_component": 3657
+            },
+            "1.0": {
+              "rough_faces": 124,
+              "bad_cells": 445,
+              "max_component": 445
+            },
+            "1.5": {
+              "rough_faces": 1,
+              "bad_cells": 4,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 64,
+          "mean_action_density": 0.23816431037080368,
+          "max_action": 1.6129628641123608,
+          "weakest_xy_slice_max": 0.9455695231144176,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2362,
+              "bad_cells": 3593,
+              "max_component": 3593
+            },
+            "1.0": {
+              "rough_faces": 99,
+              "bad_cells": 366,
+              "max_component": 366
+            },
+            "1.5": {
+              "rough_faces": 3,
+              "bad_cells": 12,
+              "max_component": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "beta": 3.399810242,
+      "start": "hot",
+      "seed": 573601,
+      "burn": 32,
+      "stride": 8,
+      "measurements": [
+        {
+          "sweep": 40,
+          "mean_action_density": 0.24217520133295908,
+          "max_action": 1.6401014933512772,
+          "weakest_xy_slice_max": 0.9196128078253207,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2439,
+              "bad_cells": 3656,
+              "max_component": 3656
+            },
+            "1.0": {
+              "rough_faces": 102,
+              "bad_cells": 386,
+              "max_component": 382
+            },
+            "1.5": {
+              "rough_faces": 2,
+              "bad_cells": 8,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 48,
+          "mean_action_density": 0.2376335176196841,
+          "max_action": 1.6952967170324795,
+          "weakest_xy_slice_max": 0.9455110265700499,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2337,
+              "bad_cells": 3578,
+              "max_component": 3578
+            },
+            "1.0": {
+              "rough_faces": 96,
+              "bad_cells": 353,
+              "max_component": 341
+            },
+            "1.5": {
+              "rough_faces": 2,
+              "bad_cells": 8,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 56,
+          "mean_action_density": 0.24007297281200324,
+          "max_action": 1.6447001289130636,
+          "weakest_xy_slice_max": 0.9767150848505837,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2385,
+              "bad_cells": 3609,
+              "max_component": 3609
+            },
+            "1.0": {
+              "rough_faces": 78,
+              "bad_cells": 286,
+              "max_component": 282
+            },
+            "1.5": {
+              "rough_faces": 3,
+              "bad_cells": 12,
+              "max_component": 4
+            }
+          }
+        },
+        {
+          "sweep": 64,
+          "mean_action_density": 0.23955889308843792,
+          "max_action": 1.6607659983806777,
+          "weakest_xy_slice_max": 0.9596492629767001,
+          "threshold": {
+            "0.5": {
+              "rough_faces": 2392,
+              "bad_cells": 3610,
+              "max_component": 3610
+            },
+            "1.0": {
+              "rough_faces": 106,
+              "bad_cells": 368,
+              "max_component": 368
+            },
+            "1.5": {
+              "rough_faces": 1,
+              "bad_cells": 4,
+              "max_component": 4
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

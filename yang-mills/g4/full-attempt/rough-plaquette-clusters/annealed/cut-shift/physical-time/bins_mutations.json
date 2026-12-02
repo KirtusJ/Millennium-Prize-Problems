@@ -1,0 +1,12 @@
+[
+  {
+    "label": "negative_upper",
+    "find": "b / s ≤ (q + e) / (1 - e) := by",
+    "replace": "b / s ≤ q / (1 - e) := by"
+  },
+  {
+    "label": "negative_lower",
+    "find": "(q - e) / (1 + e) ≤ b / s ∧",
+    "replace": "q / (1 + e) ≤ b / s ∧"
+  }
+]

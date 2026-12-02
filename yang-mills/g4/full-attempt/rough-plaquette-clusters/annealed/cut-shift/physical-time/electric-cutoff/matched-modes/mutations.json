@@ -1,0 +1,17 @@
+[
+  {
+    "label": "negative_ends",
+    "find": "2*x*y + ((x-v)^2 + (y-v)^2) := by",
+    "replace": "2*x*y + ((x-v)^2 + (y-v)^2)/2 := by"
+  },
+  {
+    "label": "negative_relative",
+    "find": "e ≤ (1+4*b)*d := by",
+    "replace": "e ≤ d := by"
+  },
+  {
+    "label": "negative_budget",
+    "find": "xs.prod + singleFailure xs ≤ 1 := by",
+    "replace": "xs.prod + singleFailure xs ≤ 1/2 := by"
+  }
+]

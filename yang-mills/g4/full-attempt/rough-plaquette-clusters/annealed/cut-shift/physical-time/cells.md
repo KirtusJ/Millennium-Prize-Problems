@@ -1,0 +1,26 @@
+# Certifying a finite Wilson gap from actual endpoint cell probabilities
+
+The [single-period identity](refinement.md) involves a continuum of boundary links even on a finite lattice. It admits certified finite-dimensional approximations using only the **ordinary probabilities** of endpoint bins and the bare boundary Wilson action. The discretization bound below is uniform in the temporal slab thickness at fixed spatial lattice. The number of bins is a serious obstacle to numerical use on large lattices.
+
+**Positive kernels and relative error.** Let $B,C$ be positive-entry bounded integral operators on the same slice space and suppose $mC(x,y)\le B(x,y)\le MC(x,y)$ almost everywhere with $0<m\le M<\infty$. For $b=(m+M)/2$,
+$$
+ \|B-bC\|_{\rm op}\le \tfrac12(M-m)\|C\|_{\rm op}.
+$$
+Indeed the pointwise absolute output on $f$ is at most $(M-m)C|f|/2$. Thus the relative norm error after a harmless scalar rescaling is at most $\eta=(M-m)/(M+m)$. An oscillation bound $D$ on $\log(B/C)$ gives $\eta\le\tanh(D/2)$. This estimate avoids dividing a global Hellinger error by the largest singular value. A change of field-independent energy origin on either side cancels. Combined with the isometric lift in the preceding note this gives a sufficient four-dimensional block comparison if one can bound the oscillation (or directly the relative operator error) at matched coupling. Small errors from growing numbers of independent coordinates can still accumulate in the oscillation.
+
+**Actual finite-regulator endpoint test.** Use raw links with normalized product Haar measure on a spatial torus and let $E$ be their number. Independent site-gauge projection at both temporal ends gives a symmetric strictly positive slab kernel on the raw space. Its nonzero spectrum equals that of the physical operator: it kills the orthogonal complement of the invariant subspace. Partition each $SU(2)$ spatial link into finitely many measurable bins of positive Haar mass and diameter at most $\delta$ in unit-quaternion chordal distance. Take their product on the raw slice. Zero-mass bin boundaries can be assigned to either side. The bins need not preserve gauge orbits.
+
+For raw endpoints $x,\tilde x$ in one product bin and $y,\tilde y$ in another, compare the slab integrand keeping every interior and temporal link fixed. A changed occurrence of one link in a normalized real plaquette trace costs at most $\delta$ by telescoping the product of unit quaternions; inversion preserves this distance. Each endpoint spatial link occurs four times in its layer's spatial plaquettes of half weight and once in a temporal plaquette of full weight. At both ends together this gives
+$$
+ |\log T^k(x,y)-\log T^k(\tilde x,\tilde y)|\le d,\qquad d=6\beta E\delta .
+$$
+The argument applies also to a one-step slab when two endpoints occur in the same temporal plaquette. The pointwise multiplicative bounds survive integration over all remaining links. Additive action constants and $Z(2k)$ cancel in the comparison. [Wilson transfer and its spatial half-weights](https://doi.org/10.1007/BF01614090)
+
+Let $P_{ij}$ be the ordinary probability at circumference $2k$ that the two opposite raw slices lie in bins $i,j$. Form the matrix $G_{ij}=\sqrt{P_{ij}}$ entry by entry; $s_j(G)$ denote its singular values. Embedded in raw $L^2$ by the orthonormal bin indicators, its kernel in cell $(i,j)$ is the root mean square of $A=\sqrt p$ over that cell. The maximum and minimum of $A$ in any such cell differ by a factor at most $e^d$. Thus $e^{-d}\tilde A\le A\le e^d\tilde A$ for the lifted matrix $\tilde A$. The first inequality above gives relative operator error at most $\eta=\tanh d$ after rescaling the matrix by $\cosh d$. Writing $q_G=s_2(G)/s_1(G)$ yields the explicit enclosure
+$$
+ \max\{0,(q_G-\eta)/(1+\eta)\}\ \le e^{-ak\Delta_{a,L}}
+ \le \min\{1,(q_G+\eta)/(1-\eta)\}.
+$$
+These bounds follow by applying the singular-value variational inequality once to each of the first two singular values. As $\delta\downarrow0$ they converge to the exact ratio at every fixed regulator. Consequently any fixed finite Wilson lattice with positive gap ultimately admits a strictly sub-one certified upper ratio from exact bin probabilities at this single period. This is a consistency result; the upper bound can be vacuous at a feasible resolution. It provides no uniform weak-coupling rate by itself.
+
+A probability table with certified elementwise bounds $P^-_{ij}\le P_{ij}\le P^+_{ij}$ can also be used. For a chosen nonnegative estimate $\widehat G_{ij}$ inside the square-root interval, take the maximum distance to either endpoint in each entry to form $F_{ij}$. Then $\|G-\widehat G\|\le\|F\|$ by the same domination proof. If $\hat s_1>\|F\|$, sandwich $q_G$ between $\max(0,\hat s_2-\|F\|)/(\hat s_1+\|F\|)$ and $(\hat s_2+\|F\|)/(\hat s_1-\|F\|)$. Statistical error certification and endpoint discretization are separate. The recorded Wilson pilot supplies no such table. A direct high-dimensional histogram would grow exponentially with $E$. The practical analytical target is a neutral block law or an operator comparison that retains slow modes while integrating fast ones. [Exact small-group and sampled-cell controls](cells_check.py)

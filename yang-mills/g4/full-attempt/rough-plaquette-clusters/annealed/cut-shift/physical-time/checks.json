@@ -1,0 +1,647 @@
+{
+  "base": "cd04294c0ba1143093df8ac24147e5aef044acfe",
+  "A4": "a6c773e6337dc21b68944a263c4c21456876e125",
+  "B4": "c9c2023e6db6befcb9d37b1c495e32aa0ad30ab3",
+  "Z4": "3b0b08950ef6ae77ba455cb1a3bd2af68453f76b",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "execution": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+  "native_execution": false,
+  "independent_party_review": false,
+  "hosted_reviews": {
+    "static": {
+      "candidate_sha256": "8817894c0879cce7b906d5f2aee195f82efa5e7fd5243bb86d491ba50e7e2046",
+      "source": null,
+      "parent": "f13777c4e7d11dfabd669dd36830b9c6766afaf1d420b1809043b687957308bc",
+      "child": "f13fd5b21ce550a809d7ecd3c319fd3619cc81186530c2a43014bde48dead5e3",
+      "verified_head": "c17308b5adcee726031236b681bcd34d471848454b08d70d812d48d8ecbda43d",
+      "reply_sha256": "8647676be7534cc828ce4b2cc361a8ee5e00961786057c0c47f4abe9b2b0c468",
+      "response": "The bound is valid for the **bare Wilson transfer matrix with static adjoint sources**, provided the charged and vacuum transfer matrices use the same normalization. It gives a divergent bare energy gap under logarithmic refinement. It does not give a divergent renormalized energy or a gap in the source-free spectrum.\n\n**Normalization and the tensor bound.** With the Wilson plaquette weight \\(\\exp[(\\beta/2)\\operatorname{Tr}U_p]\\), each temporal link in four dimensions sees six staples. At fixed values of the other links, their sum gives a one-link weight proportional to \\(\\exp[(t/2)\\operatorname{Tr}(UV^\\dagger)]\\), with \\(0\\le t\\le6\\beta\\) and \\(V\\in SU(2)\\). The normalized adjoint moment is\n\\[\n\\mathbb E[\\operatorname{Ad}U]\n =\\frac{I_3(t)}{I_1(t)}\\,\\operatorname{Ad}V.\n\\]\nThe factor of three from the adjoint character average cancels the dimension three when converting the character average to a matrix coefficient. At \\(t=0\\) the moment is zero. For \\(t>0\\), the recurrence \\(I_1-I_3=4I_2/t\\) and \\(I_2\\ge I_3\\) give\n\\[\n\\frac{I_3(t)}{I_1(t)}\\le\\frac{t}{t+4}\n\\le \\kappa=\\frac{6\\beta}{6\\beta+4}.\n\\]\nHere \\(I\\) must be an independent subset **of the designated source sites**. No plaquette couples two selected temporal links, so their conditional adjoint moments factor in the original tensor slots. The unselected factors have norm one. Averaging over the conditioning variables with the normalized scalar weight proves \\(\\|K_q(X,Y)\\|_{\\rm op}\\le\\kappa^{|I|}K_0(X,Y)\\).\n\n**Transfer projection and the sector.** Pointwise kernel domination gives \\(\\|T_q f(X)\\|\\le\\kappa^{|I|}(T_0\\|f\\|)(X)\\). For a covariant \\(f\\), the scalar \\(\\|f\\|\\) is gauge invariant, so the bound uses the vacuum-sector norm \\(\\lambda_0\\) directly. The usual Wilson transfer construction supplies operator positivity through the positive character coefficients of the temporal plaquette weight and the orthogonal gauge projection. In the charged case the projection acts jointly on the spatial-link wavefunction and its external adjoint indices. Pointwise domination alone would not supply that positivity, and tracing the adjoint matrices before projection would not compute the same operator. The resulting spectrum is that of gluonic fields in the presence of the designated static sources, with screening allowed.\n\n**Order of limits.** At fixed lattice spacing \\(a\\) and finite spatial volume, the bottom of a nonempty charged sector obeys\n\\[\nE_q^{\\rm bare}-E_0\n\\ge \\frac{|I|}{a}\\log\\!\\left(1+\\frac{4}{6\\beta(a)}\\right).\n\\]\nAn extraction from a correlator takes the long-time limit at fixed cutoff and requires overlap with the state being extracted. The operator bound itself holds for every time power. Thus for a nonempty source set and \\(\\beta(a)=O(\\log(1/a))\\), it also forces suppression at fixed positive physical time for matrix elements with uniformly bounded endpoint norms, after vacuum normalization. The bound is uniform in spatial volume and does not require interchanging time and continuum limits. Subtracting a cutoff-dependent static-source self-energy changes the energy difference to which the bound applies.\n\n**Path restriction and a concrete failure mode.** For a fixed time-monotone adjoint transporter, select one traversed temporal link in each distinct interior time slab and condition on every other link. A Wilson plaquette contains temporal links from only one slab. If each selected link appears once, the conditional average of the ordered product is the ordered product with those factors replaced by their moments. This gives \\(\\kappa\\) per selected slab, with an endpoint norm prefactor if the endpoint insertions are independent of the selected links. An unnormalized adjoint trace can contribute a factor of three. If the restriction on repeated links is dropped, a path that traverses \\(U\\) and immediately retraces it has \\(\\operatorname{Ad}(U)\\operatorname{Ad}(U^{-1})=\\mathbf 1\\) even at zero tilt. The same cancellation occurs if an insertion supplies the inverse factor. This is why the one-link estimate controls the stated transporter and bounded test insertions, while leaving arbitrary relative-colour observables outside its scope.",
+      "reviewed_text": "4D pure SU2 Wilson transfer kernel K0(X,Y) integrates temporal links at all spatial sites with positive weights. Kq(X,Y) inserts tensor product of adjoint matrices at distinct designated sites (static external adjoints). Choose independent subset I on spatial nearest neighbor graph; conditional on remaining time links selected Haar factors independent with staple tilt t<=6 beta. Adj first moment norm I3/I1 <= kappa=6beta/(4+6beta). Tensor expectation norm bounded by kappa^|I|; Kq dominated by scalar K0 pointwise. Infer ||Tq||<=kappa^|I| lambda0 on covariant space, divergent bare energy difference at log refinement. Likewise long time-monotone path conditional on all except one temporal link per interior time layer collapses relative colour. Challenge component order, positivity, trace, transfer projection, path and source restrictions.\n"
+    },
+    "maxwell": {
+      "candidate_sha256": "aae2d143546ae970ae36d3d13b5008ee73275828a1ed8baa9fc0f70a3d7d0dec",
+      "source": null,
+      "parent": "91803aedf30592b27d19b00773faf734e25b99f2760f43690661aa3e7f2cd1db",
+      "child": "ece020d8d9edd90730e277b10786221f1d5d0cca2c76b32d53f127fd8539f95d",
+      "verified_head": "62f8436fc9b5986705ef5a2fdcdf83433836a996769bfd97f88ac5a6e1d53216",
+      "reply_sha256": "268330c60374501aae14616dbf3015c09d19f0d83b5be62ce862e2b404216a80",
+      "response": "The Gaussian cut calculation is correct for an exponentially tilted Maxwell measure, with the source and covariance normalized in the same convention. The sharp bound is for the colour-averaged law. A concrete failure mode is to use the same bound for a fixed source colour, or to interpret “Wilson-linearized” as a linear insertion in the measure.\n\n### Covariance, mean, and sector\n\nAt each nonzero spatial momentum, let \\(q\\) be the symbol of the forward lattice gradient, \\(\\lambda=|q|^2\\), and \\(\\lambda_\\perp=\\lambda-|q_1|^2\\). On transverse spatial potentials, \\(D_s^*D_s=\\lambda I\\). Thus the stated covariance and mean give\n\\[\nm^*C^+m\n=\\frac{1}{N^3}\\sum_{p\\ne0}|\\widehat S(p)|^2\n  \\frac{\\lambda_\\perp}{\\lambda}\n  \\frac{|g_p(k)-g_p(k+1)|^2}{g_p(0)}.\n\\]\nHere \\(C^+\\) is the inverse on the covariance range and is zero on its orthogonal complement. The factor \\(N^{-3}\\) assumes an unnormalized forward spatial Fourier transform and \\(N\\) sites along each spatial axis. The sum includes both members of each conjugate momentum pair, as required by Parseval for the real field. The mean lies in the covariance range, so the likelihood is a density on that range. If a separate source coefficient multiplies the stated mean, its squared magnitude multiplies \\(h\\).\n\nThis range is the space of **exact spatial curvatures on the cut**. The zero spatial momentum contributes no spatial curl. Longitudinal potentials and flat holonomies are invisible to these observables. The calculation therefore gives the marginal law of the full spatial curvature on the cut in the zero harmonic flux sector. It does not determine the law of temporal curvatures or holonomies.\n\nFor a retained temporal face with oriented transverse source \\(A_1(0)-A_1(1)\\), convolution with the periodic Green function gives \\(g_p(r)-g_p(r-1)\\) at cut time \\(r\\). The displayed \\(g_p(k)-g_p(k+1)\\) follows for \\(r=-k\\), using evenness of \\(g_p\\). Reversing the face flips the mean and leaves \\(h\\) unchanged. Restoring the omitted face generally changes \\(h\\), since its contribution must be added to the mean before squaring. The source description does not give enough indexing detail to verify independently that its middle slice is \\(r=-k\\) in this convention.\n\n### Likelihood and sharpness\n\nUnder the null, the three whitened projections along the mean template form \\(Z\\sim N(0,I_3)\\) for \\(h>0\\). If the alternative first chooses a uniform unit colour \\(u\\in S^2\\) and then shifts the mean by \\(\\sqrt h\\,u\\), its likelihood is\n\\[\nL(Z)=\\mathbb E_u e^{\\sqrt h\\,u\\cdot Z-h/2}.\n\\]\nFor independent uniform \\(u,v\\), the dot product \\(u\\cdot v\\) is uniform on \\([-1,1]\\). Consequently\n\\[\n\\mathbb E_0[(L-1)^2]\n=\\mathbb E_{u,v}e^{h u\\cdot v}-1\n=\\frac{\\sinh h}{h}-1.\n\\]\nCauchy–Schwarz gives the sharp shift in expectation divided by the **null** standard deviation, attained by \\(L-1\\) when \\(h>0\\). The quadratic statistic \\((|Z|^2-3)/\\sqrt6\\) has null variance one and expectation \\(h/\\sqrt6\\) under the alternative. At \\(h=0\\), the laws coincide and every standardized shift is zero. For a fixed colour, the sharp bound instead is \\(\\sqrt{e^h-1}\\). If the source is implemented by a first-order polynomial insertion \\(1+\\sqrt h\\,u\\cdot Z\\), colour averaging cancels the linear term exactly. That insertion does not produce the claimed mixture.\n\n### Endpoints and limits\n\nAt finite temporal period \\(T\\), all Green function arguments are modulo \\(T\\). The differences telescope to zero over a period. For odd \\(T\\), the difference also vanishes at \\(k=(T-1)/2\\), since those two arguments are reflections of each other. For example, \\(T=3,\\ k=1\\) gives \\(g_p(1)=g_p(2)\\) for every mode and hence \\(h=0\\). Replacing the periodic Green function by the infinite-time one first would generally give a positive cost at the same \\(k\\).\n\nFor the standard temporal nearest-neighbour Maxwell operator, taking \\(T\\to\\infty\\) at fixed spatial volume and fixed \\(k\\ge0\\) gives \\(g_p(k)=g_p(0)e^{-\\omega_p k}\\), with \\(\\cosh\\omega_p=1+\\lambda/2\\). The resulting cost tends to zero as \\(k\\to\\infty\\) at fixed spatial volume, where the nonzero momenta have a positive gap. A joint spatial, temporal, and cut-distance limit needs a specified scaling of the source and cut geometry. The finite-volume identity alone establishes no such limit.",
+      "reviewed_text": "Finite periodic three-colour Maxwell in zero harmonic flux with original one-face Wilson-linearized sheet on t=0 (outward temporal sheet omitted t=-1). Full middle-slice spatial curvatures have covariance C=g_p(0)D_s D_s^* where D_s is spatial curl. Mean m=(D_s e1) S_hat (g_p(k)-g_p(k+1)). Mahalanobis cost h=N^-3 sum |S_hat|²(lambda_perp/lambda) (delta g)^2/g0. Averaging source unit colour, centered likelihood has norm sqrt(sinh(h)/h-1), giving sharp standardized shift over arbitrary cut statistics of nonzero variance. Quadratic matched statistic gets h/sqrt6. Audit singular covariance, measure, gauge sector, mean and endpoints.\n"
+    },
+    "scales": {
+      "candidate_sha256": "08408c6cf82e72b53f190d7a56d16f5f8f3a8c7348ed737e5382f56caf103b24",
+      "source": null,
+      "parent": "39d802008e49e101331b5324607c583c98842aed19e43396ed079fc539ac7b8c",
+      "child": "54bae68ea8bd6eff17e23692503480d876c608c8a3a52ef5e3ccb969528f27c4",
+      "verified_head": "fec449b82ac8fb6ae64a381425dbdb6e0ee5fc77036d051b666311bb317ca928",
+      "reply_sha256": "18fcd001f7b0d4f6c84a42ae11f3da45d5d7eea2d2c896f046195186a8065da5",
+      "response": "The transfer denominator and the coefficient \\(4/\\pi^6\\) agree with the transverse, spatially nonzero calculation under the standard lattice normalization. The physical zero mode and the claimed optimal shift require additional definitions. The displayed scaling limit also needs \\(s>0\\) to be a finite limit.\n\n### Normalization and transfer denominator\n\nFor an unnormalized spatial Fourier transform, a sheet spanning \\(\\ell\\) sites in \\(x\\), with each sine sampled at \\(j=1,\\ldots,\\ell-1\\) as \\(\\sin(\\pi j/\\ell)\\), has\n\\[\n\\widehat S(0)=\\frac{2}{\\ell}\\,\\ell\n  \\left(\\sum_{j=1}^{\\ell-1}\\sin\\frac{\\pi j}{\\ell}\\right)^2\n=2\\cot^2\\!\\frac{\\pi}{2\\ell}=A .\n\\]\nThe sheet is nonnegative, so \\(A\\) is also the peak of \\(|\\widehat S|\\). At each fixed spatial mode \\(n\\), \\(|\\widehat S(n)|/A\\to1\\) when \\(\\ell/N\\to0\\).\n\nFor the periodic nearest-neighbor time inverse at spatial eigenvalue \\(\\lambda>0\\), define \\(2(\\cosh\\omega-1)=\\lambda\\) and \\(r=e^{-\\omega}\\). For \\(0\\le k<P\\),\n\\[\ng(k)=\\frac{r^k+r^{P-k}}{2\\sinh\\omega(1-r^P)},\\qquad\n\\frac{(g(k)-g(k+1))^2}{g(0)}\n=\\frac{(1-r)^2}{2\\sinh\\omega}\n \\frac{(r^k-r^{P-k-1})^2}{1-r^{2P}} .\n\\]\nThus the denominator really is \\(1-e^{-2pQ}\\). For the nearest-neighbor spatial Laplacian, \\(N\\omega\\to Q\\), and \\(N(1-r)^2/(2\\sinh\\omega)\\to Q/2\\). With the stated transverse multiplier and \\(0<s<p/2\\), the summands are bounded by \\(C|n|e^{-c|n|}\\) for suitable positive constants. This justifies taking the limit inside the sum. At \\(s=0\\), the proposed limiting series diverges.\n\n### Physical sector and a concrete zero-mode failure\n\nFor a source polarized along \\(x\\), \\(1-n_1^2/|n|^2\\) is the squared transverse projection at \\(n\\ne0\\). It leaves the spatially constant mode unspecified. The source has nonzero overlap with that mode since \\(\\widehat S(0)=A\\).\n\nFor example, retain the spatially constant polarization and remove only the constant **temporal** mode by using the periodic time Laplacian’s pseudoinverse. Then\n\\[\ng(0)=\\frac{P^2-1}{12P},\\qquad\ng(k)-g(k+1)=\\frac{P-2k-1}{2P}.\n\\]\nWith unit weight for that polarization, its additional contribution to \\(N^4h/A^2\\) tends to\n\\[\n\\frac{3}{p}\\left(1-\\frac{2s}{p}\\right)^2.\n\\]\nThis is a counterexample to omitting the zero mode solely on the strength of the nonzero-mode projector. The displayed sum computes the mean-zero spatial sector. Identifying it with the physical all-cut sector requires a constraint or prescription that removes the spatially constant polarization.\n\n### Whole-space coefficient and order of limits\n\nAt fixed positive physical width \\(\\rho\\), the continuum limit retains the sheet’s Fourier form factor. After taking the spatial and temporal extents to infinity at fixed \\(t\\), the long-time regime \\(t/\\rho\\to\\infty\\) samples momenta of order \\(1/t\\), where the normalized form factor tends to one. The physical sheet normalization gives \\(a^2A\\to8\\rho^2/\\pi^2\\). The leading integral is\n\\[\n\\int_{\\mathbb R^3}\\frac{d^3q}{(2\\pi)^3}\n  (1-\\widehat q_1^2)\\frac{|q|}{2}e^{-2t|q|}\n=\\frac{1}{16\\pi^2t^4}.\n\\]\nMultiplying by \\((8\\rho^2/\\pi^2)^2\\) gives \\(h\\sim(4/\\pi^6)(\\rho/t)^4\\). Taking long time at fixed spatial size after sending the time period to infinity gives a concrete different result. In the mean-zero sector the smallest contributing spatial momentum is \\(2\\pi/L\\), and the decay is exponential, proportional to \\(e^{-4\\pi t/L}\\).\n\nThe **optimal shift** remains unresolved as stated because the objective and normalization of the shift are unspecified. If it means the maximum mean shift of a unit-variance linear statistic for a Gaussian displacement with squared Mahalanobis norm \\(h\\), the answer is \\(\\sqrt h\\) by Cauchy–Schwarz. A claim of \\(h/\\sqrt6\\) would need a different statistic or objective.",
+      "reviewed_text": "S sheet component (2/ell) indicator x times sine(y)sine(z), peak Fourier mass A=2 cot²(pi/(2ell)). For all-cut Gaussian Mahalanobis cost h=N^-3 sum |S_hat|² lambda_perp/lambda*(g(k)-g(k+1))²/g(0). For k/N->s, P/N->p>2s, ell/N->0, N^4 h/A² -> sum_{n!=0} (1-n1²/|n|²) (Q/2)(exp(-sQ)-exp(-(p-s)Q))²/(1-exp(-2pQ)), Q=2pi|n|. In whole-space long-time continuum source-width rho, h~4/pi^6*(rho/t)^4 and optimal shift h/sqrt6. For fixed positive physical width let a->0 then L, time period ->infinity at fixed t. Disprove constants, zero mode terms, transfer denominator, order of limits.\n"
+    },
+    "detector": {
+      "candidate_sha256": "f84adc70e5f23da68d4b79673d09366042891cb1af40f1caf2a220c863335c6c",
+      "source": null,
+      "parent": "76bce49c56158f534027c0a7eda6f050f5fcbdd343eef8d1d3ab5a5f6e68e71a",
+      "child": "192be5befe324b67e4435690e1b5ee582003bd2ead6fd4f9839279b214538fe3",
+      "verified_head": "849b1bf99aeee28e738412b5a66ab5406438e75ebb3b7e1d6c4e5070490e5dc9",
+      "reply_sha256": "e67d678dfb1114035c9ee1bc433606d5f79eadb59308397508b60023320cde21",
+      "response": "At fixed spatial lattice and in the ground-state Markov law, the \\(2n\\)-th root gives the operator norm of the symmetrized transfer on the entire mean-zero gauge-invariant Hilbert space. For a positive Wilson transfer with a simple vacuum, this is the largest nonvacuum transfer value in that space. The statistic does not by itself isolate a particular symmetry channel or establish a continuum mass gap.\n\n**Normalization and the vacuum law.** On a connected spatial graph, tree gauge leaves \\(b\\) loop holonomies with a residual common conjugation. For \\(b>0\\), if \\(q_j\\in S^3\\) are their unit quaternions, the unit-norm embedding is \\(x=b^{-1/2}(q_1,\\ldots,q_b)\\). Haar measure on \\(SO(3)\\) must have mass one. The factor \\(b^{-1/2}\\) preserves polynomial totality at fixed \\(b\\), but it changes feature overlaps as the graph is refined. For \\(b=0\\), the quotient is a point and the connected statistic vanishes.\n\nLet \\(T\\) be the self-adjoint slice transfer on \\(L^2(\\nu)\\), where \\(\\nu\\) is the pushforward of the slice reference measure to the quotient. If \\(T\\psi_0=\\lambda_0\\psi_0\\) with \\(\\psi_0>0\\) and \\(\\|\\psi_0\\|_{L^2(\\nu)}=1\\), then\n\\[\nd\\pi=\\psi_0^2\\,d\\nu,\\qquad\nSf=\\frac{T(\\psi_0 f)}{\\lambda_0\\psi_0}.\n\\]\nThus \\(S1=1\\), and multiplication by \\(\\psi_0\\) identifies \\(L^2_0(\\pi)\\) with \\(\\psi_0^\\perp\\). The independent \\(X'\\) in the subtraction must have law \\(\\pi\\). Simplicity of the vacuum is needed to interpret removal of the single constant as removal of the full vacuum sector.\n\n**Totality and the root formula.** The Haar average of \\(R^{\\otimes m}\\) is the orthogonal projection \\(P_m\\) onto invariant tensors, so\n\\[\nK(x,y)=\\sum_{m\\ge0}\\langle F_m(x),F_m(y)\\rangle,\\qquad\nF_m(x)=P_m x^{\\otimes m}/\\sqrt{m!}.\n\\]\nAveraging polynomial approximants over the compact group proves uniform density in the continuous functions on the quotient. Those functions are dense in \\(L^2(\\pi)\\), so the centered feature coordinates \\(g_j\\) have dense linear span in \\(L^2_0(\\pi)\\). Moreover, \\(\\sum_j\\|g_j\\|_2^2\\le e\\). Stationarity and self-adjointness give\n\\[\nD(2n)=\\sum_j\\langle g_j,S^{2n}g_j\\rangle\n     =\\sum_j\\|S^n g_j\\|_2^2.\n\\]\nWrite \\(r=\\|S|_{L^2_0(\\pi)}\\|\\). The upper bound is \\(D(2n)\\le e\\,r^{2n}\\). For any \\(0<a<r\\), the spectral projection of \\(|S|\\) on \\((a,r]\\) is nonzero. Density gives a coordinate \\(g_j\\) with positive squared projection \\(c_a\\), yielding \\(D(2n)\\ge c_a a^{2n}\\). Taking roots and then \\(a\\uparrow r\\) proves the claim, including the case where the spectral edge is not an eigenvalue. If \\(S\\) is only self-adjoint, the even-time statistic measures the edge in absolute value. Positivity of the transfer as an operator is what permits the positive-energy interpretation.\n\n**Time order and physical sector.** A periodic temporal torus of length \\(N\\) gives a trace law. For a real multiplication observable \\(f\\), its two-point function is \\(\\operatorname{Tr}(T^{N-k} f T^k f)/\\operatorname{Tr}(T^N)\\). To obtain the vacuum identity, first send \\(N\\to\\infty\\) at fixed \\(k=2n\\), using ground-state dominance, then send \\(n\\to\\infty\\). A concrete failure at fixed \\(N\\) is to take \\(2n\\) through multiples of \\(N\\). The time arguments coincide, so any positive connected statistic is constant along that subsequence and its root tends to \\(1\\), even if the vacuum-chain radius is strictly below \\(1\\). The gauge projection computes the full gauge-invariant slice space represented by the holonomies. If the intended sector also fixes momentum, lattice rotation, or center-symmetry quantum numbers, project the features to that sector and establish density there. Gauge invariance alone does not impose those restrictions.\n\n**What refinement requires.** For temporal lattice spacing \\(a_t\\), the extracted finite-lattice energy is \\(-a_t^{-1}\\log r\\). To turn it into a continuum claim requires a specified tuning and volume limit, a continuum vacuum dynamics with the intended physical sector, and spectral control showing that the extracted energies converge to its gap. Totality at each cutoff supplies no uniform lower bound on overlap. For example, at cutoff \\(j\\) the spectral sum could be\n\\[\nD_j(t)=e^{-j}e^{-m t}+e^{-M t},\\qquad 0<m<M.\n\\]\nEvery fixed cutoff gives decay rate \\(m\\) as \\(t\\to\\infty\\), while the fixed-\\(t\\) limit gives rate \\(M\\). To extract the gap from a limiting correlator, one needs control that preserves spectral weight arbitrarily close to the intended edge. To extract it by taking the long-time limit separately at each cutoff, one instead needs convergence of the cutoff spectral edges. The finite-lattice root proof supplies neither.",
+      "reviewed_text": "For SU2 Wilson ground-state vacuum Markov chain S symmetrized transfer on gauge-invariant slice. Tree gauge maps finite spatial graph to b holonomies modulo common SO3 rotation. Embed normalized quaternions x in R^(4b) norm1, kernel K=Haar_R exp(<x,Ry>) with SO3 fixing scalars. Taylor degree features F_m(x)=P_inv x^tensor m/sqrt(m!), so their coordinates span invariant polynomials and dense in physical L² by symmetrizing Stone-Weierstrass. Connected single statistic D(2n)=E K(X0,X2n)-E K(X0,X') is sum squared ||S^n f_center||², all weights positive, total finite. Its 2n-th root tends to full vacuum-complement spectral radius. Check strict totality, vacuum law, first torus vs infinite time, rates/small overlap under refinement. What extra is needed to use it on continuum?\n"
+    },
+    "detector-control": {
+      "candidate_sha256": "024870a384a467dc51180f2bbbe8f6039d655b2076e72babcb2a8cf0d9401f0d",
+      "source": null,
+      "parent": "642a5915a95cf8e48368ba4d8d1be1c4d01429decab7abb472541b2a3886f6ec",
+      "child": "a5e817bdea4d7f19c864ffaa58decb22ac33bf7bafcd5c362726b7710cd54aad",
+      "verified_head": "f589adce7647a3f7a72bb2ba57def1f6885970f0f6c22745a0362f94888768ac",
+      "reply_sha256": "5e359c8022c1aecd5a918d5b63301b9fff72942850bc0ce805555cd037f8945b",
+      "response": "**Finding.** The quaternion expansion and normalized Wilson transfer spectrum check out under the assumptions below. The claim that the linkwise \\(SO(3)\\) orbit kernel computes the full Wilson singlet readout is false on a two-link cycle. The coefficient \\(2I_d(1)\\) is correct when the kernel is applied to the **cycle holonomy**. The dilution formula is correct for positive lags under fair, independent refreshes.\n\n### Normalization and chirality\n\nWrite the nonnegative weights as \\(p_i\\), with \\(\\sum_i p_i=1\\). For unit quaternion inputs, each \\(\\alpha_i\\alpha_i'+v_i\\cdot Rw_i\\) is an inner product of unit four-vectors. The full exponent therefore lies in \\([-1,1]\\). Absorb its scalar part into the quadratic form as a multiple of the identity. Since the resulting symmetric matrix \\(M\\) has \\(q^\\top Mq\\in[-1,1]\\) for every unit \\(q\\), its eigenvalues lie in that interval.\n\nNormalized uniform measure on \\(S^3\\) pushes forward to normalized Haar measure on \\(SO(3)\\). The double cover introduces no factor of two. The squared quaternion coordinates in an eigenbasis have the Dirichlet distribution with four parameters \\(1/2\\), so\n\\[\n\\mathbb E e^{q^\\top Mq}\n=\\sum_{d\\ge0}\\frac{h_d}{(d+1)!},\n\\qquad\n\\sum_{d\\ge0}h_dt^d=\\det(I-tM)^{-1/2}.\n\\]\nLogarithmic differentiation gives the stated trace recurrence with \\(h_0=1\\). The degree-\\(D\\) truncation has absolute error at most \\(e/(D+1)!\\).\n\nThe proper-rotation average retains chirality. A finite check uses equally weighted imaginary triples \\(v_i=e_i\\) and \\(w_i=e_i\\), then flips \\(w_3\\). If \\(X=\\frac13\\sum_i e_i\\cdot Rw_i\\), the first two moments agree and the third moments are \\(+1/27\\) and \\(-1/27\\). This follows from \\(\\mathbb E[R_{11}R_{22}R_{33}]=1/6\\), with the other cubic terms vanishing by sign symmetry. The cubic Taylor coefficients of \\(\\mathbb E e^{tX}\\) thus distinguish the two orientations.\n\n### Which singlet sector is computed\n\nOn a two-link cycle, compare \\(U=(1,1)\\) with \\(V=(g,g^{-1})\\), where \\(\\tfrac12\\operatorname{Tr}g=\\cos\\theta\\). Both configurations have identity holonomy and belong to the same local gauge orbit. Yet the linkwise kernel with equal weights gives\n\\[\nK(U,U)=e,\\qquad K(U,V)=e^{\\cos\\theta}.\n\\]\nTaking \\(\\theta=\\pi/2\\) gives \\(e\\) and \\(1\\). A kernel projected to the local gauge singlet in each argument must give equal values. The \\(SO(3)\\) average projects onto invariance under a **common conjugation** of the links. Local gauge transformations act independently at the vertices.\n\nFor the holonomy \\(H=U_1\\cdots U_l\\), the singlet Hilbert space on the cycle is the space of class functions of \\(H\\). In the orthonormal Haar basis of ordinary characters \\(\\chi_d\\), where \\(d\\) is the representation dimension, the Wilson weight has the expansion\n\\[\ne^{\\beta\\cos\\theta}\n=\\sum_{d\\ge1}\\frac{2d I_d(\\beta)}{\\beta}\\chi_d(\\theta).\n\\]\nConvolution divides the coefficient by \\(d\\). Normalizing the trivial transfer eigenvalue to one and taking the product over \\(l\\) links gives \\(\\lambda_d=[I_d(\\beta)/I_1(\\beta)]^l\\) for \\(\\beta>0\\). Applying the orbit kernel to the two holonomies and averaging their relative conjugation also divides the expansion coefficient by \\(d\\), giving \\(2I_d(1)\\chi_d(H)\\chi_d(H')\\). If the basis is written using normalized traces \\(\\chi_d/d\\), the transfer eigenvalues stay the same, but the kernel coefficient multiplying the product of normalized traces is \\(2d^2 I_d(1)\\).\n\n### Order of limits and dilution\n\nIn the stationary vacuum, at fixed \\(l\\) and \\(\\beta>0\\), the connected **holonomy** readout is\n\\[\nC(k)=\\sum_{d\\ge2}2I_d(1)\\lambda_d^k.\n\\]\nHere dropping \\(d=1\\) subtracts the vacuum contribution. The factorial Bessel coefficients give an absolutely summable bound, and \\(0<\\lambda_d<\\lambda_2<1\\) for \\(d>2\\). Hence \\(C(k)/\\lambda_2^k\\to 2I_2(1)\\) as \\(k\\to\\infty\\) at fixed parameters. A finite periodic temporal extent instead uses a normalized transfer trace and requires taking the vacuum limit to obtain this formula. The fixed-parameter asymptotic also gives no uniform large-\\(\\beta\\) estimate, since \\(\\lambda_2\\to1\\) at fixed \\(l\\).\n\nFor the signs, take the persistent coordinate to have autocorrelation \\(q^k\\) and all other coordinates to be independently refreshed at each step. For \\(k\\ge1\\), subtracting the independent-pair baseline \\(\\cosh(1/b)^b\\) gives the stated \\(D(k)\\). At zero lag, every coordinate matches itself, so\n\\[\nD(0)=e-\\cosh(1/b)^b.\n\\]\nFor \\(b>1\\) this differs from substituting \\(k=0\\) into the positive-lag formula. At fixed positive \\(k\\), \\(D(k)\\to0\\) as \\(b\\to\\infty\\), while \\(bD(k)\\to q^k\\). The unscaled signal and the rescaled signal therefore give different dilution limits.",
+      "reviewed_text": "Orbit kernel for full singlet Wilson readout: unit quaternions with weights sum1, average exp(sum(alpha_i alpha'_i+v_i dot Rw_i)w_i) over SO3 via q uniform S³ and quadratic q^TMq. Eigenvalues within [-1,1]; terms h_d/(d+1)! with d h_d=1/2 sum_{j=1}^d tr(M^j)h_{d-j}; Taylor remainder e/(D+1)!. On a periodic spatial cycle of l links 1+1 SU2 Wilson transfer eigenvalues in normalized trace-character basis (I_d(beta)/I1(beta))^l, orbit-kernel coefficient 2 I_d(1), d>=1. Connected subtract d=1. Dilution example on b independent signs all refreshed except one persistence q: K=exp(sum s_i s_i'/b), D(k)=cosh(1/b)^(b-1)sinh(1/b)q^k. Challenge constants, chirality, kernel & finite tests.\n"
+    },
+    "casimir": {
+      "candidate_sha256": "4985c1fa2b28bcead9f68447d0619518bd121c08cc8a13a4314a035cfe50382a",
+      "source": null,
+      "parent": "befcc916083778a5d875f93dc2a25f0cf680b78de39f3fc76cccf64bcf3458b9",
+      "child": "29b5ca6dbcf74d5aa9bff49647094f38b1cdbd456cc76dc48dbba8d2a03055a9",
+      "verified_head": "1c1f69cc92ee2072da9f4eaa57df6d6ed6f4eb4203de5540857136ec6be40a17",
+      "reply_sha256": "4c79298eed188b362e0ffd582a0a98eb304391183a149b65a9296f667bbef9d6",
+      "response": "The one-link contraction and the total variation bound for an independent product are correct at fixed finite \\(\\beta\\ge 0\\). They bound mixing of a product of link variables on \\(G\\). The calculation does not establish a gap in the gauge-invariant physical spectrum.\n\n### Normalization and one-link bound\n\nTake Haar measure \\(dg\\) to have mass one and use \\(\\Delta=\\sum_j X_j^2\\) for an orthonormal invariant frame in the given metric. Then \\(-\\sum_j d\\pi(X_j)^2=C_\\pi\\mathbf 1\\). Under the stated normalization, each staple contributes at most one to \\(\\psi\\). Integration by parts gives\n\\[\nI=-\\mathbb E_p\\Delta\\log p=\\beta C_R\\mathbb E_p\\psi\\le 6\\beta C_R.\n\\]\nFor \\(\\beta>0\\), this also checks the sign of the mean when \\(C_R>0\\).\n\nChoose the phases of the singular vectors so that \\(\\mathbb E_p f=m\\ge 0\\). In the underlying real Hilbert space, write \\(w=\\pi(g)v\\). Each \\(d\\pi(X_j)w\\) is orthogonal to \\(w\\), so the vector \\(u\\) in the derivative pairing can be replaced by \\(u-fw\\), whose squared norm is \\(1-f^2\\). Consequently,\n\\[\n|\\nabla f|^2\\le (1-f^2)\\sum_j\\|d\\pi(X_j)w\\|^2=C_\\pi(1-f^2).\n\\]\nThis step uses a sum of squared norms. It requires no tensor decomposition and no equality between a derivative tensor and a scalar multiple of the tangent projector. A second integration by parts gives\n\\[\nC_\\pi m=\\mathbb E_p\\langle\\nabla f,\\nabla\\log p\\rangle,\n\\qquad\nC_\\pi^2m^2\\le I C_\\pi(1-m^2).\n\\]\nThus \\(m^2\\le I/(I+C_\\pi)\\), with the stated uniform bound obtained by minimizing \\(C_\\pi\\) over nontrivial irreducible representations **of the actual group \\(G\\)**.\n\n### Product bound and order of limits\n\nFor a fixed \\(G\\), metric and \\(R\\), the normalized staple family has uniformly bounded Hessian. At a maximizer of \\(p\\), a ball of radius proportional to \\((1+\\beta)^{-1/2}\\) therefore has density at least a fixed multiple of \\(\\max p\\). Its Haar volume gives \\(\\|p\\|_\\infty\\le K(1+\\beta)^{\\dim G/2}\\), hence \\(\\|p\\|_2\\le K'(1+\\beta)^{\\dim G/4}\\). Peter–Weyl and multiplication of Fourier matrices under convolution give, for \\(n\\) independent links with possibly different allowed densities,\n\\[\n\\|\\mathcal L(U_1\\cdots U_n)-dg\\|_{\\rm TV}\n\\le \\tfrac12\\|p_1-1\\|_2\\,q_\\beta^{\\,n-1},\n\\qquad\nq_\\beta=\\sqrt{\\frac{6\\beta C_R}{6\\beta C_R+C_{\\min}}}.\n\\]\nOne link supplies the \\(L^2\\) prefactor, which accounts for the exponent \\(n-1\\). Conditional on a common background, the same proof applies if the links are jointly independent under that conditioning. Separate one-link conditional density formulas alone do not establish that factorization.\n\nFor nontrivial \\(R\\), \\(-\\log q_\\beta\\sim C_{\\min}/(12\\beta C_R)\\) as \\(\\beta\\to\\infty\\). The bound proves convergence as \\(n\\to\\infty\\) at fixed \\(\\beta\\), with no uniform positive rate in \\(\\beta\\). For a concrete failure of interchanging limits, take \\(G=SU(2)\\), the defining representation, and identical independent densities with \\(\\psi(g)=\\operatorname{Re}\\operatorname{tr}(g)/2\\). This staple has a unique maximum at the identity. At fixed \\(n\\), the product concentrates at the identity as \\(\\beta\\to\\infty\\) and its TV distance from Haar tends to one. Taking \\(n\\to\\infty\\) first at finite \\(\\beta\\) gives zero.\n\n### Which gap is computed\n\nThe norm bound acts on nonconstant Peter–Weyl modes of a single group variable. For an open temporal path the product transforms as \\(W\\mapsto h_xWh_y^{-1}\\) under gauge transformations at distinct endpoints. In a gauge-invariant ensemble with both endpoint transformations free, its marginal is already Haar by invariance under left multiplication alone. Thus an exactly Haar open-path marginal can coexist with physical correlations, and its mixing rate cannot identify their spectral gap. A physical gap requires control of the transfer operator on gauge-invariant states, with any charged or static-source sector specified separately.\n\nThe adjoint Casimir also cannot replace \\(C_{\\min}\\) in the all-modes bound. For \\(SU(2)\\) the spin-\\(\\tfrac12\\) mode has Casimir \\(3/8\\) of the adjoint Casimir in the same metric. For \\(SO(3)\\) that mode does not descend to the group. The proof works group by group, with strength set by \\(C_{\\min}/C_R\\). Even within \\(SU(2)\\), that ratio tends to zero as the spin of the Wilson representation grows, so the displayed estimate gives no uniform contraction margin over all choices of \\(G\\) and \\(R\\).",
+      "reviewed_text": "General connected compact simple G, fixed bi-invariant metric and irreducible unitary Wilson action representation R. Conditional Haar density p=exp(beta psi)/Z for a link with <=6 normalized real Wilson staples, psi<=6 and -Delta psi=C_R psi. Fisher I=E|grad log p|²=-E Delta log p<=6 beta C_R. For irreducible pi with Casimir C>0 choose unit singular u,v with m=||E pi(U)||=E f, f=Re<u,pi(U)v>. Pointwise sum directional derivative squares <= C(1-f²) since each d_j pi(U)v tangent to real unit sphere and sum norm²=C. Integration by parts C m=E grad f dot grad log p. Cauchy gives m<=sqrt(I/(I+C)). Thus for all irreps contraction <=sqrt(6 beta C_R/(6 beta C_R+Cmin)), and arbitrary independently conditioned temporal path links give exponential convergence to Haar in TV with prefactor C(1+beta)^{dim G/4} from one-step L² (bounded Hessian logp at max). Check tensor, Haar conventions, adjoint vs physical gap, and strength for all groups.\n"
+    },
+    "midpoint": {
+      "candidate_sha256": "36e9a8f242c2da369af57960b9f801cd91602f21c94b8423ba629b3783a8e315",
+      "source": null,
+      "parent": "7c3bae61b04db376357102a371c4e85bea03d6998e2267abad0a670ef2f22bcd",
+      "child": "c0a7a9ba7dec87560924c2d3ce0782f74c43ea95ca712f7604365c09397f172c",
+      "verified_head": "3a0ebd8807091d393d89b90898b9e498ac6d94075a69611a28615f813adf52af",
+      "reply_sha256": "e5f231d1eb909bff56f70b91aa19846736a0124bad7a130118df254f0a214ede",
+      "response": "The finite-period inequality has the stated factors, assuming a positive semidefinite transfer operator and finite thermal traces. The full-gap conclusion fails in the stated scope. Totality of the slice coordinates does not by itself ensure that multiplication by those coordinates connects the vacuum to the lowest physical excitation.\n\n### Normalization and bound\n\nWrite \\(Z_s=1+R_s\\) and let \\(m\\) be the thermal feature mean at period \\(2k\\). Independent-configuration subtraction removes \\(\\|m\\|^2\\). At the midpoint the resulting score satisfies\n\\[\nZ_{2k}D_{2k}(k)=\n\\sum_{i,j}r_i^k r_j^k\n\\bigl\\|f_{ij}-m\\delta_{ij}\\bigr\\|^2.\n\\]\nThe terms with exactly one vacuum index contribute \\(2D_0(k)\\) because the two off-diagonal matrix elements are adjoints. Every remaining term is nonnegative.\n\nUsing vacuum centering instead gives the same \\(2D_0(k)\\), plus the sum over \\(i,j>0\\), minus \\(Z_{2k}\\|m-f_{00}\\|^2\\). The feature norm bound gives \\(\\|f_{ij}-f_{00}\\delta_{ij}\\|^2\\le 4e\\), so the sum over \\(i,j>0\\) is at most \\(4eR_k^2\\). This proves the stated residual bound. If \\(\\Gamma(s)\\) denotes inverse thermal purity, then \\(\\Gamma(s)=Z_s^2/Z_{2s}\\ge Z_s\\) because \\(0\\le r_i\\le1\\). The displayed enclosure follows, including the use of \\(D_{2k}(k)\\) alone in the lower bound, since \\(Z_{2k}\\ge1\\) and the score is nonnegative.\n\n### Concrete failure of the gap claim\n\nTake two gauge-invariant slice states, with trivial gauge action, and set \\(T=\\operatorname{diag}(1,r)\\) for \\(0<r<1\\). Use the scalar feature with values \\(0\\) and \\(1\\). Its centered version spans the nonconstant slice functions, and the feature is bounded. The transfer matrix is compact and positive definite, with a unique vacuum. The feature acts by multiplication, so \\(f_{01}=0\\). Consequently,\n\\[\nD_0(k)=0,\\qquad D_{2k}(k)=\\frac{r^{2k}}{(1+r^{2k})^2}.\n\\]\nThe ratio is undefined, and the thermal score has exponential rate \\(-2\\log r\\), twice the physical gap \\(-\\log r\\). This example uses operator positivity. A strictly positive transfer kernel, or another hypothesis that ensures vacuum-generated features span the physical sector, would address the missing overlap.\n\nAt fixed regulator, let \\(r_*\\in(0,1)\\) be the largest excited transfer ratio. If some power of the transfer operator has finite trace, then \\(R_k=O(r_*^k)\\). If the feature has nonzero vacuum overlap with at least one state in the \\(r_*\\) eigenspace, then \\(D_0(k)\\sim A r_*^k\\), where \\(A>0\\) sums the squared overlaps over that eigenspace. The error is \\(O(r_*^{2k})\\), which proves the ratio limit and the full-gap rate under these hypotheses. Excited-state degeneracy only changes \\(A\\). Vacuum degeneracy can leave \\(r_*=1\\) and prevents this error argument from establishing the limit. Compactness alone also does not guarantee finite thermal traces.\n\nThe rate argument takes \\(k\\to\\infty\\) at fixed regulator. Interchanging that limit with regulator removal requires additional control of the thermal trace and spectral weight near the gap.",
+      "reviewed_text": "Full gauge-invariant slice statistic: K=sum f_j(x) f_j(y) with Hilbert feature sup norm²<=e, total centered coordinates. Transfer ratios r_i=T_i/T0, r0=1, R_s=sum_i>0 r_i^s. Period=2k, thermal mean subtraction via independent configurations, score D_2k(k). Vacuum score D0(k)=sum_i>0 r_i^k ||f_0i||². Expanding thermal-centered matrix elements gives nonnegative residual beyond twice vacuum off-diagonal. Expanding vacuum-centered ones and subtracting mean-difference square instead bounds residual <=4e R_k². Thus 0<= (1+R_2k)D_2k(k)-2D0(k)<=4e R_k². Purity gives computable enclosure max(0,(D_2k(k)-4e(Gamma(k)-1)^2)/2)<=D0(k)<=Gamma(2k)D_2k(k)/2. At fixed regulator compact positive transfer and totality yield D_2k(k)/(2D0(k))->1 and exact exponential rate full physical gap. Attack any erroneous factor, degeneracy or positivity.\n"
+    },
+    "dobrushin": {
+      "candidate_sha256": "fe620d6809cbe487acf92f92b0f030b0cb0b371a74223000b63dd4216f196a73",
+      "source": null,
+      "parent": "10a961260791353d9189d05bea61cf28eefdcf34920678ee8324b916fe644156",
+      "child": "293159834e0f2eb035e3580384fb8dce8d2b01c4a2931da7bd136a8d0e0a58eb",
+      "verified_head": "25558f26df245011627485e4e55199d7db044b51f7d3974b3e1d7a6fa6da2b4e",
+      "reply_sha256": "78b748c802dc52ef7b791d1bdc687896a1af1cd018a4ec2d90b9c995ba399b76",
+      "response": "The claimed exponent is supported for the gauge-invariant transfer-matrix gap at each fixed finite spatial volume, in temporal lattice units. The Wilson normalization must be \\(e^{(\\beta/2)\\operatorname{Tr}U_p}\\). The weak-coupling construction also works and gives a concrete failure of the single-link Dobrushin criterion at large \\(\\beta\\).\n\n**Normalization, incidence, and exponent**\n\nFor SU(2), \\(\\tfrac12\\operatorname{Tr}U_p\\in[-1,1]\\). Changing a neighboring link in \\(n\\) shared plaquettes gives a log-density ratio with oscillation at most \\(4\\beta n\\). The total variation bound for log-ratio oscillation \\(a\\) is \\(\\tanh(a/4)\\), with total variation defined as \\(\\sup_A|\\mu(A)-\\nu(A)|\\). Thus the influence is at most \\(\\tanh(\\beta n)\\le n\\tanh\\beta\\).\n\nA spatial link has 12 spatial neighbors at the same time center, one spatial neighbor at each displacement \\(\\pm1\\), and two temporal neighbors at each displacement \\(\\pm\\tfrac12\\). A temporal link has six temporal neighbors at the same center and six spatial neighbors at each displacement \\(\\pm\\tfrac12\\). Periods at least four keep the forward and backward incidences distinct. This gives the stated matrix and\n\\[\n\\det(I-M(s))\n=1-18u+48u^2-2u(1+6u)\\cosh s.\n\\]\nAt \\(s=0\\), both row sums are \\(18u<1\\). The Perron root increases with \\(s>0\\), and its first crossing of 1 occurs at the stated \\(\\operatorname{arcosh}\\) value, denoted \\(s_*\\). At \\(\\beta=0\\) the slices are independent and the bound has the limiting interpretation \\(s_*=\\infty\\).\n\n**Conditional comparison and order of limits**\n\nCompare the conditional laws given two arbitrary configurations of the initial spatial slice. The Dobrushin comparison bound sums paths from each target link to the fixed slice. Every lifted path reaching that slice from the opposite slice has displacement congruent to \\(k\\) modulo \\(2k\\), hence absolute displacement at least \\(k\\). Summing the two signed exponential weights bounds the path sum by \\(e^{-sk}\\) times a constant controlled by \\(\\sum_{\\ell\\ge0}M(s)^\\ell\\). A coupling and a union bound over the \\(3N^3\\) target links give the claimed slice TV bound. Averaging over the initial configuration gives the joint-versus-product bound.\n\nThe comparison holds for \\(s<s_*\\). At fixed \\(N\\) and \\(s\\), the prefactor disappears from the exponential rate as \\(k\\to\\infty\\). Taking \\(s\\uparrow s_*\\) afterward gives the stated exponent. The estimate gives no joint-versus-product TV decay when \\(N\\) is sent to infinity first at fixed \\(k\\).\n\n**Physical sector**\n\nIntegrating the temporal links between adjacent slices implements the local gauge projection in the transfer matrix. In temporal gauge the unprojected transfer operator has the form \\(BKB\\), with \\(B\\) multiplication by the square root of the spatial plaquette weight. The kernel \\(K\\) is a product of single-link kernels \\(e^{\\beta q\\cdot q'}\\), where \\(q,q'\\) are unit quaternions. These kernels are positive semidefinite by their power series in \\(q\\cdot q'\\). The gauge projection commutes with \\(BKB\\), so the resulting operator \\(T\\) is positive semidefinite and acts on the gauge-invariant sector. Its strictly positive integral kernel gives a simple largest eigenvalue \\(\\lambda_0\\) with a positive eigenfunction \\(\\psi_0\\).\n\nFor any physical eigenfunction \\(\\psi_j\\) with eigenvalue \\(\\lambda_j>0\\), there is a bounded gauge-invariant slice function \\(f\\) with \\(\\langle\\psi_j,f\\psi_0\\rangle\\ne0\\). Center \\(f\\) by its mean on the periodic lattice. Its opposite-slice covariance is then \\(\\operatorname{Tr}(T^k fT^k f)/\\operatorname{Tr}(T^{2k})\\), with \\(f\\) acting by multiplication. The spectral sum has nonnegative terms, and the vacuum-to-\\(j\\) term gives a lower bound of order \\((\\lambda_j/\\lambda_0)^k\\) for large \\(k\\) at fixed \\(N\\). The TV upper bound therefore implies \\(-\\log(\\lambda_j/\\lambda_0)\\ge s_*\\). This establishes the physical finite-volume gap without gauge fixing the conditioned slice. An infinite-volume spectral-gap claim would need a separate passage to the infinite-volume theory.\n\n**Weak-coupling check**\n\nFor each selected parallel neighbor, set the transverse links to identity and choose the other five parallel links so their staple contributions are the five fifth roots of unity in an SU(2) Cartan subgroup. Their sum vanishes. Flipping the selected link from \\(I\\) to \\(-I\\) gives conditional laws that concentrate at opposite group elements as \\(\\beta\\to\\infty\\), so their TV tends to one. Each Dobrushin coefficient takes its own supremum, so the six constructions can use different exterior configurations. The row sum consequently exceeds one for sufficiently large \\(\\beta\\). This is a failure of the contraction criterion.",
+      "reviewed_text": "4D isotropic pure SU2 Wilson strong coupling u=tanh beta<1/18, even periodic lattice periods >=4. Dobrushin influence for shared plaquettes multiplicity n: changing one exterior link oscillates log density ratio <=4 beta n -> TV<=tanh(beta n)<=nu. Condition on all spatial links of one time slice. Comparison/coupled heatbath propagates discrepancies along shared-plaquette paths. At opposite time k in P=2k, every lifted path has |time displacement|>=k. Use exp(+/-s displacement) weighted row sums; link-time centers t, t+1/2. Two-type matrix M=u[[12+2cosh s,4cosh(s/2)],[12cosh(s/2),6]]. Hence endpoint joint-vs-independent TV <=C(beta,s)*3N³ exp(-sk) whenever rho(M)<1. This bounds single bounded total slice kernel; k->infty at each finite N gives a Delta >= arcosh((1-18u+48u²)/(2u(1+6u))). Weak endpoint: for each of six parallel neighbors choose other five staples summing zero using 5th roots in SU2 Cartan and transverse links identity; vary selected neighbor from I to -I, TV->1, so actual single-link Dobrushin row >=6TV at large beta. Challenge incidence, exponent, conditional comparison, fixed-volume prefactors or missing gauge assumption.\n"
+    },
+    "singlet-full": {
+      "candidate_sha256": "12584a700790e47d95e88f63f214cb4caea37b51d278c3848500182d73e44856",
+      "source": "singlet.md",
+      "parent": "aaac913ab32c1792d86a3b959763a83e14bf21a91905bbc4a54635485e190e07",
+      "child": "2f4060c60d5adb278b7c2869c35e5ba6130936e6e52ca441d4a3befaf475adf5",
+      "verified_head": "953a55a854efecd5baea4e2e029769b2e1505066dba959de75230a77803a0216",
+      "reply_sha256": "1ba61b68a4ba50ae59da1dcc2655a8ece8ccd5846701afbb573e708de803a987",
+      "response": "**SUPPORTED_IN_SCOPE.** The midpoint statistic recovers the full gauge-invariant transfer gap at each fixed finite Wilson regulator. Its leading term is twice the vacuum connected score, because at the midpoint either of the two equal propagation intervals can carry the excitation.\n\n### Normalization and long-time limit\n\nWrite \\(z=\\operatorname{Tr}U^{2k}=Z(2k)/\\lambda_0^{2k}\\), using the transfer normalization for the partition function. For each real feature coordinate let \\(A_\\alpha=\\Phi_\\alpha-m_{2k,\\alpha}\\), acting by multiplication. The independent replica has the same one-slice marginal, so its contribution is exactly \\(\\|m_{2k}\\|^2\\). The measured difference is therefore\n\\[\nzD_{2k}(k)=\\sum_\\alpha\\operatorname{Tr}(U^k A_\\alpha U^k A_\\alpha)\n=\\sum_{i,j}(r_i r_j)^k\\|\\Phi_{ij}-m_{2k}\\delta_{ij}\\|^2.\n\\]\nThe ordered pairs \\((0,j)\\) and \\((j,0)\\) for \\(j>0\\) contribute \\(2D_0(k)\\). To bound the remainder, center first at \\(m_0\\). This removes the \\(00\\) term. The squared norm of each centered matrix element is at most \\(4e\\), by the pointwise feature norm bound and Cauchy–Schwarz on the slice. Changing the center back to the thermal mean subtracts \\(z\\|m_{2k}-m_0\\|^2\\). This proves (1), including both its sign and its factor of two.\n\nThe purity enclosure also has the stated direction. For \\(p_i=r_i^s/z_s\\), one has \\(1/\\Gamma(s)=\\sum_i p_i^2\\le p_0=1/z_s\\). Hence \\(R_s\\le\\Gamma(s)-1\\), which gives the two bounds on \\(D_0(k)\\) when substituted into (1).\n\nLet \\(c=\\sum_{j:r_j=r_1}\\|\\Phi_{0j}\\|^2\\). The sector argument below gives \\(c>0\\). The weights are summable, so dominated convergence gives \\(D_0(k)/r_1^k\\to c\\). At this regulator \\(R_k\\le r_1^{k-2}R_2\\), so the remainder in (1) is \\(O(r_1^{2k})\\) and \\(z\\to1\\). Consequently,\n\\[\nD_{2k}(k)=2c\\,r_1^k(1+o(1)).\n\\]\nThe \\(k\\)-th root is therefore \\(r_1\\) in the limit, and the physical time in the exponent is \\(ka\\).\n\n### Physical sector\n\nTree gauge gives the full space of based cotree holonomies modulo common \\(SU(2)\\) conjugation. Haar projection averages over that residual gauge action. The resulting invariant polynomials are dense in continuous functions on the full gauge orbit space, including functions of winding holonomies. The kernel's invariance under separate gauge-frame changes on the two slices thus does not impose a projection onto center-neutral states, zero spatial momentum, or a particular glueball channel. In particular, the trace of a winding holonomy is sensitive to the corresponding center transformation and is an invariant polynomial in the cotree coordinates.\n\nCentering the feature coordinates gives a dense span in the zero-mean subspace of \\(L^2(\\Omega^2\\,dX)\\). Since \\(\\Omega>0\\) almost everywhere, multiplication by \\(\\Omega\\) is onto the physical Hilbert space and takes that zero-mean subspace onto \\(\\Omega^\\perp\\). If \\(c\\) were zero, the entire \\(r_1\\) eigenspace would be orthogonal to that dense span. This proves the required overlap with the lowest excitation of the **full** physical space.\n\n### Scope of the limit\n\nThe proof takes \\(k\\to\\infty\\) with \\(a\\), the spatial torus, \\(\\beta\\), and the feature weights fixed. Neither the overlap \\(c\\) nor the remainder constant is controlled uniformly under refinement. In the supplied fair-sign example, the overlap factor is asymptotic to \\(1/b\\). With \\(q=e^{-1/b}\\) and time step \\(1/b\\), the decay rate in physical time is \\(1\\) at every \\(b\\), yet the connected score vanishes in the refinement limit even at fixed physical time. This gives a concrete failure mode for taking refinement before extracting the exponent. An eventual exponential bound with a common physical exponent at each regulator does imply the stated regulator gap bound.\n\nThis proof uses the finite-regulator transfer properties stated in the source. The linked implementations and numerical readings were not inspected."
+    },
+    "strong-full": {
+      "candidate_sha256": "847afe51ddd6e3dd3ff7ec311cfa08045b9892d1badabc560b82ff4375eae6b7",
+      "source": "strong-coupling.md",
+      "parent": "c777b1131c165398409f2584c0749f4e24911d402ec6f260eecb8b86bf1f5d93",
+      "child": "debf4063a4ffb3b4cbd5cd7b870ae33917536c05be38930eb25cf502b0583074",
+      "verified_head": "3f858325c0332751f985c9294258c0cb141e0bcbb061fed6334cf5f6ce1dc153",
+      "reply_sha256": "12af0ec384c27d1f0d7f9324c8d87b000e09afc24cb1a1a85af55b8a14d7385f",
+      "response": "The stated gap bound holds at fixed lattice spacing for the full finite-volume gauge-invariant Wilson transfer spectrum. It also holds in the infinite-volume vacuum Hilbert space generated by local observables. The finite-volume bound can be proved directly from the slice comparison. The supplied text leaves \\(K\\) undefined, so its specific midpoint statistic cannot be checked from this source alone.\n\n### Finite-volume proof and physical sector\n\nLet \\(T\\) be the one-step Wilson transfer operator on gauge-invariant functions of the spatial links, with spatial plaquette weights split equally between the two ends of each step. Integrating the temporal links implements the projection onto invariance under the site gauge group. Consequently the ordinary periodic measure of length \\(2k\\) uses \\(\\operatorname{Tr}_{\\rm phys}T^{2k}\\). There is no additional projection onto the trivial spatial center-charge sector. In particular, gauge-invariant winding observables are available at fixed spatial volume.\n\nAt fixed volume the Wilson transfer kernel is continuous and strictly positive on the compact configuration space. The physical transfer operator is compact, is positive in the operator sense by Wilson reflection positivity, and has a simple top eigenvalue \\(\\lambda_0>0\\) with a strictly positive eigenfunction \\(\\psi_0\\). Set \\(S=T/\\lambda_0\\). For a bounded gauge-invariant slice function \\(f\\), let \\(M_f\\) denote multiplication by \\(f\\). The periodic two-point function is\n\\[\n\\mathbb E_{2k}\\!\\left[\\overline{f(X_0)}f(X_k)\\right]\n=\\frac{\\operatorname{Tr}_{\\rm phys}(S^kM_{\\bar f}S^kM_f)}\n{\\operatorname{Tr}_{\\rm phys}(S^{2k})}.\n\\]\nAs \\(k\\to\\infty\\) at fixed spatial volume, the denominator tends to one and the periodic one-point function tends to \\(\\langle\\psi_0,M_f\\psi_0\\rangle\\), with \\(\\|\\psi_0\\|=1\\).\n\nSuppose an excited eigenvector \\(\\psi_j\\) has eigenvalue \\(q>e^{-s}\\) for \\(S\\). Choose a bounded invariant \\(f\\) with \\(\\langle\\psi_j,M_f\\psi_0\\rangle\\ne0\\), and center it in the vacuum. Such an \\(f\\) exists because \\(\\psi_0>0\\) and bounded invariant multipliers of \\(\\psi_0\\) are dense in the physical Hilbert space. In the spectral expansion of the two-point trace, every term is nonnegative, and the vacuum-to-\\(j\\) term is a positive constant times \\(q^k\\). The squared periodic mean of the centered \\(f\\) is \\(O(r^{4k})\\), where \\(r<1\\) is the largest excited eigenvalue of \\(S\\), since \\(S\\) is Hilbert–Schmidt. Taking \\(q=r\\) if any violating eigenvalue exists gives a connected correlation bounded below by a positive constant times \\(r^k\\) for large \\(k\\). The supplied slice comparison bounds that same connected correlation in absolute value by \\(C_{f,s}|B|e^{-sk}\\), a contradiction.\n\nThis argument probes every physical eigenvector through functions of the entire slice. It gives \\(a\\Delta_{a,L}=-\\log r\\ge s\\). The transfer step is \\(a\\) and the separation is \\(k\\) steps, which fixes the energy normalization despite the trace having period \\(2k\\).\n\n### Constant and order of limits\n\nThe likelihood oscillation bound \\(4\\beta n_{ij}\\) gives the stated total variation bound with the convention \\(\\mathrm{TV}(p,q)=\\sup_E|p(E)-q(E)|\\). The weighted incidence counts give the stated \\(M_s\\), and its determinant is\n\\[\n\\det(I-M_s)=1-18u+48u^2-2u(1+6u)\\cosh s.\n\\]\nThe Perron root starts at \\(18u<1\\), increases strictly for \\(s>0\\), and reaches one at the displayed endpoint. The arcosh argument exceeds one because its numerator minus its denominator is \\((1-18u)(1-2u)>0\\). Taking the supremum over exponents strictly below the endpoint gives the boxed inequality.\n\nThe finite-volume proof takes \\(k\\to\\infty\\) with \\(|B|\\) fixed. The infinite-volume proof uses a separate estimate with finite cylinder supports, so its prefactor stays bounded as the spatial volume grows. The supplied spectral argument then gives the same bound on the reconstructed local vacuum complement at fixed \\(a\\). It makes no assertion about infinite-volume sectors outside that Hilbert space or about a continuum limit. The weak-coupling staple construction also checks out as an obstruction to worst-case single-link contraction: the six parallel-neighbour entries give a spectral-radius lower bound of \\(6\\,\\mathrm{TV}(p_+,p_-)\\), which eventually exceeds one."
+    },
+    "maxwell-full": {
+      "candidate_sha256": "376f84c5e5f1cb338874552991e5f93e3189b6a3613e42f51d168cb7208727f6",
+      "source": "maxwell.md",
+      "parent": "21bfbb76c2c166335908f0292bf45c186a9c9efdfe6872d428b3486cfd5cb95a",
+      "child": "909f16db9e4b8ddc5ba4a5adb34ad66d90c04f040952434e420f832e6f9518ab",
+      "verified_head": "aee56ec216814c9a7e72d7bb43592299c595e2d0dd9393a7b6ffbc953e83022d",
+      "reply_sha256": "f636071be16c5d55c7593173608e5a229648c8a19db9cfc86b1e85d3f8d75594",
+      "response": "The calculation is correct for the zero-harmonic-flux Gaussian model with three independent colours in the stated covariance units, provided the one-face insertion induces the stated mean shift. The proof covers all spatial curvatures on one time slice. There is one endpoint defect in the shrinking-source statement: if the width \\(\\ell=1\\) is admissible, then \\(A_\\ell=0\\) and the displayed ratio is undefined. The source is zero at that width, so the unscaled conclusion \\(d_{\\rm opt}\\to0\\) still holds.\n\n**Normalization and observed sector.** At each nonzero spatial momentum, write \\(q_j=e^{ip_j}-1\\). The spatial curl annihilates the longitudinal direction \\(q\\), and its covariance pseudoinverse gives\n\\[\ne_1^*D_p^*(D_pD_p^*)^+D_pe_1\n=1-\\frac{|q_1|^2}{\\sum_j |q_j|^2}\n=\\frac{\\lambda_\\perp}{\\lambda}.\n\\]\nParseval for the unnormalized transform uses \\(N^{-3}\\) and the full grid. The conjugate modes account for the two real components of each non-self-conjugate pair. The spatial zero mode is absent because its curl vanishes. The \\(A_0\\) term from the temporal face contributes a spatial gradient to the correlation and is annihilated by the curl. With source endpoints at \\(0\\) and \\(-1\\), the two time distances are \\(k\\) and \\(k+1\\). Reversing the overall face orientation changes the sign of the mean and leaves \\(h\\) and the colour average invariant.\n\nFor a fixed unit colour \\(u\\), the marginal Gaussian likelihood is \\(\\exp(u\\cdot Y-h/2)\\), with \\(Y\\sim N(0,hI_3)\\) under the baseline. For independent uniform \\(u,v\\), the dot product \\(u\\cdot v\\) is uniform on \\([-1,1]\\), so\n\\[\n\\mathbb E_0 L=1,\\qquad \\mathbb E_0 L^2=\\frac12\\int_{-1}^1e^{hx}\\,dx=\\frac{\\sinh h}{h}.\n\\]\nA standardized shift is the inner product of the centered, standardized readout with \\(L-1\\). Cauchy–Schwarz gives the stated optimum, attained by \\(L-1\\) when \\(h>0\\). The quadratic readout has shift \\(h^2\\) and baseline variance \\(6h^2\\), giving \\(h/\\sqrt6\\). This optimization takes place entirely on the transverse spatial-curl range of the slice.\n\n**Order of limits.** Subtracting the periodic Green functions gives the stated image term at distance \\(P-k-1\\). For each fixed nonzero Fourier label, \\(N\\omega\\to Q\\) and \\(N(1-e^{-\\omega})^2/(2\\sinh\\omega)\\to Q/2\\). Uniformly on the principal grid, \\(P\\omega\\) is bounded away from zero and both time distances are bounded below by a positive multiple of \\(N\\). The normalized summands are therefore bounded by \\(C|n|e^{-c|n|}\\), which is summable. For \\(A_\\ell>0\\), the normalized Fourier modulus tends to one as \\(\\ell/N\\to0\\). This gives the displayed limit and \\(h=O((\\ell/N)^4)\\). The exact optimum then bounds even readouts chosen separately on each mesh.\n\nAt fixed physical width, the factors from \\(N^{-3}\\), \\(|\\widehat S|^2\\), and the Green-function quotient scale as \\(a^3\\), \\(a^{-4}\\), and \\(a\\), respectively. This leaves the stated finite-box normalization. Sending \\(T\\to\\infty\\) first removes the periodic image, and the \\(L\\to\\infty\\) Riemann sum gives the stated integral. Its integrand extends continuously through zero and has exponentially controlled tails for \\(t>0\\). The long-time coefficient also checks: the angular average is \\(2/3\\), the radial integral is \\(\\int_0^\\infty r^3e^{-2tr}\\,dr=3/(8t^4)\\), and \\(|\\widehat s_\\rho(0)|^2=64\\rho^4/\\pi^4\\). The variance bound gives the stated relative correction \\(5\\rho^2/(12t^2)\\). At fixed spatial volume after \\(T\\to\\infty\\), the momentum gap instead gives exponential decay. Thus the order of limits matters for the power law.\n\nThe supplied text leaves one source-specific premise conditional. The linked definitions of the Maxwell comparison and original one-face source were not inspected, so this audit cannot independently establish that their normalized insertion has exactly the covariance units, mean amplitude, and sheet placement used above. Those inputs determine \\(h\\) and its coefficient. No tools or external actions were used."
+    },
+    "static-full": {
+      "candidate_sha256": "961ddc5caede137f85a7818efca0250c845cb16bd59f6504cf6fc1e02d1363b9",
+      "source": "static.md",
+      "parent": "dbd14cf2f04057777198ec8f86e5d38520d911a46da63c34370d5e5346dd40e5",
+      "child": "4110c6b7dc502c0641b3157e4ac008f0d0c97de3edcf1e306f754a0f4dba4ebf",
+      "verified_head": "0ad71f504931c5e62be76e569dc29ecf2ad311ca84b8bdd32a99c204bb64e365",
+      "reply_sha256": "d40d47aefa063430ff27a8c9e42c8a47362c73dba2e3fb4aa44c92fae66d456e",
+      "response": "The one-link contraction is valid for the prescribed bare connector. It gives suppression at fixed positive physical lag on the stated logarithmic continuum sequence, provided the quoted cut-variance floor holds there. The transfer-matrix calculation bounds the energy of **bare external static adjoint charges**. It gives no bound on the source-free mass gap.\n\n**Normalization.** With normalized Haar measure and Wilson weight \\(\\exp[(\\beta/2)\\operatorname{Re}\\operatorname{tr}(US)]\\), the \\(SU(2)\\) staple sum is \\(S=rV\\), where \\(V\\in SU(2)\\) and \\(0\\le r\\le6\\), with \\(r=0\\) handled by continuity. After a group translation, the density is proportional to \\(e^{s\\cos\\theta}\\) with \\(s=\\beta r\\). The adjoint Fourier coefficient is \\(I_3(s)/I_1(s)\\), obtained by dividing the normalized adjoint character integral by the one-link partition function. The recurrence \\(I_1-I_3=4I_2/s\\) and \\(I_2\\ge I_3\\) give\n\\[\n\\frac{I_3(s)}{I_1(s)}\\le \\frac{s}{s+4}\\le\\kappa.\n\\]\nEach elementary plaquette couples temporal links in just one time slab. Conditioning on the complement of the selected links therefore gives a product law, provided the source reweighting is measurable on that complement. Multiplying the adjoint means in path order gives \\(\\kappa^h\\). The bound also holds when conditioning on a coarser exterior with respect to which \\(u\\) and \\(v\\) are measurable, by the tower property.\n\nFor the fit, if \\(\\nu P=b_Lc_L+b_Hc_H\\), where \\(c_i=\\nu[u\\cdot\\operatorname{Ad}(W)V_i]\\), Cauchy–Schwarz gives\n\\[\n\\frac{(\\nu P)^2}{B\\sigma}\n\\le \\frac{c_L^2+c_H^2}{\\sigma}\n\\le \\kappa^{2h}\\frac{\\nu(|V_L|^2+|V_H|^2)}{\\sigma}.\n\\]\nThis uses \\(B>0\\) and \\(\\sigma>0\\), with \\(\\sigma\\) the standard deviation. No uniform lower bound on \\(B\\) is needed. The linked fit identity, cut-energy estimate and four-link variance floor were not inspected. The fitted suppression is conditional on those inputs, including the variance floor for the original periodic ensemble and the stated range of cut sizes.\n\n**Order of limits.** The displayed upper bound has logarithm, up to an additive constant,\n\\[\n-2h\\log\\!\\left(1+\\frac{2}{3\\beta}\\right)\n+16\\log(1+\\beta)+6\\log\\ell+6\\log(1+\\log N).\n\\]\nAt fixed positive physical lag the straight connector has \\(h\\asymp a^{-1}\\asymp N\\) when \\(aN\\) is fixed. With logarithmic growth of \\(\\beta\\) in \\(N\\) and \\(\\ell\\le\\beta^{1/64}\\), the negative term dominates. A concrete failure of the same argument occurs if one takes only \\(h/(\\beta\\log\\beta)\\to\\infty\\) and allows \\(N\\) to grow independently. For example, take \\(h=\\lceil\\beta(\\log\\beta)^2\\rceil\\), \\(\\ell=1\\), and \\(N=\\lceil\\exp(\\exp((\\log\\beta)^3))\\rceil\\). Then the displayed upper bound grows because its \\(6\\log(1+\\log N)\\) term dominates. This is a failure of that bound to prove suppression outside the stated scaling, even if the variance floor extends there. At fixed \\(h\\), the contraction factor tends to one as \\(\\beta\\to\\infty\\).\n\n**Physical sector.** For distinct designated sites, a spatially independent subset puts at most one selected temporal link in any plaquette of a slab. The tensor-slot integration gives the stated pointwise kernel domination. Taking the pointwise norm of a jointly gauge-covariant input gives a gauge-invariant scalar input, so the scalar operator norm is the vacuum-sector norm with the same spatial half-weights and normalization. The positive transfer on the jointly projected space therefore gives\n\\[\nE_Q-E_0\\ge \\frac{|I|}{a}\\log\\!\\left(1+\\frac{2}{3\\beta}\\right).\n\\]\nIts divergence on the logarithmic sequence is a statement about the bare static-source energy. Multiplying the charged transfer by a line-mass factor shifts this energy, and the bound does not determine the energy after that subtraction. The vacuum complement belongs to the source-free transfer operator and is outside the charged-kernel estimate.\n\nThe compact-group extension also follows from the supplied argument. Integration by parts gives the Fisher-information bound, and real orthogonal projection gives the matrix-coefficient gradient bound with the stated Casimir. For \\(h\\ge1\\), one conditional density supplies the initial centered \\(L^2\\) norm and the remaining \\(h-1\\) convolutions contract it. This yields the stated total-variation estimate for the conditional bare connector law."
+    },
+    "seam-full": {
+      "candidate_sha256": "4d5249e9666a072237bafbc5f1ad81efa5354c3e7952c4ea5a8be6833c239da6",
+      "source": "seam.md",
+      "parent": "a87fade2e5b54193c12358b89ad1d88e8da5e0c1b4736aadbd36810c23461a42",
+      "child": "bfd7590a4b73acaee0c6cdb35cb1004423b14bf6832a14f9311a0dd5e78e8d4c",
+      "verified_head": "6782fdbdd8eb80d9b338b7b08ca0cca8f6d78cde32379e7a8fe08ef7db412b48",
+      "reply_sha256": "1fcb15df39cc5ae0279485989b9672451daa1a411be4e0a4189921754ae34572",
+      "response": "The endpoint calculation gives a concrete failure of periodicity for the fixed hard sum. The scalar Neumann heat-trace result follows under the stated uniform-convergence hypothesis and a fixed \\(I>0\\). The physical trace and physical gap remain unresolved.\n\n### The hard sum has a nonzero seam\n\nAt \\(a=1\\), relabelling \\(m=n+e_1\\) shifts the omitted square from \\(S\\) to \\(S+e_1\\). The column \\(x=-1\\) re-enters the sum, and the column \\(x=2\\) drops out. For \\(N\\ge8\\) these columns are distinct modulo \\(N\\). The zero mode belongs to both omitted sets, so the subtraction requires no value there. Using the supplied fixed-momentum limit on the six surviving terms gives\n\\[\n\\lim_{N\\to\\infty}[g_N(1)-g_N(0)]\n=\\frac12\\left[\\left(1-\\frac14\\right)\n+2\\left(\\frac14-\\frac4{25}\\right)\\right]\n=\\frac{93}{200}.\n\\]\nThe sign is positive, and subtracting the same \\(g_N(1/4)\\) at both endpoints leaves the difference unchanged. With the reflection symmetry used in the source, the opposite charge gives the same difference. The cancellation occurs at finite cutoff, so the calculation takes a limit of six terms and never exchanges a limit with a divergent sum. It refutes periodicity for the fixed exclusion prescription. A periodic scalar extension obtained by folding the Weyl interval is a different prescription.\n\n### Normalization and order of limits\n\nFor one real oscillator with normalized vacuum \\(\\psi_\\omega(q)=(\\omega/\\pi)^{1/4}e^{-\\omega q^2/2}\\), direct differentiation gives\n\\[\n\\langle\\psi_\\omega,\\partial_a\\psi_\\omega\\rangle=0,\\qquad\n\\|\\partial_a\\psi_\\omega\\|^2=\\frac18(\\partial_a\\log\\omega)^2.\n\\]\nThis verifies the one-real-coordinate factor. With angular kinetic energy \\(-\\partial_\\theta^2/(2I)\\) and \\(\\theta=2\\pi a\\), compression of that kinetic term gives \\((-\\partial_a^2+g_N)/(8\\pi^2I)\\) when \\(g_N\\) is the full metric of the chosen vacuum. The factor of four in the seam calculation is part of the supplied definition. Its identification with physical oscillator multiplicity requires the mode counting and constraints. The compression of an oscillator Hamiltonian would also contribute its vacuum energy if that energy is included in the starting Hamiltonian. I used only the supplied text, so the finite-cutoff summand, G.20’s derivative estimate, and the physical mode counting were not independently checked.\n\nGiven the stated uniform convergence of the subtracted potential on the Neumann interval, min–max gives \\(|E_{j,N}-E_{j,*}|\\le\\epsilon_N\\) for every eigenvalue of the shifted operator. Thus, for its heat trace \\(Z_N(t)\\),\n\\[\ne^{-t\\epsilon_N}Z_*(t)\\le Z_N(t)\\le e^{t\\epsilon_N}Z_*(t).\n\\]\nThis proves trace convergence at fixed \\(t>0\\). For inverse purity \\(Z_N(T)^2/Z_N(2T)\\), the constant shift cancels exactly even at finite \\(N\\), and the ratio to the limiting inverse purity lies between \\(e^{-4T\\epsilon_N}\\) and \\(e^{4T\\epsilon_N}\\). These bounds justify taking \\(N\\to\\infty\\) at fixed \\(T\\), then \\(T\\to\\infty\\). The latter limit is one because the scalar ground state is simple. The first gap is positive in the limit and differs from the limiting gap by at most \\(2\\epsilon_N\\). The trace comparison alone gives no uniform estimate for arbitrarily growing \\(T\\).\n\n### Sector computed\n\nThe trace is over one scalar coefficient on the Weyl interval, with Neumann conditions and the fast state fixed to its instantaneous real vacuum. A physical identification would require a matching map for the exchanged modes, a compatible kinetic domain, and control of the states and couplings omitted by the projection. Even when a variational comparison bounds individual full-space energies, it does not order the gaps, since both the ground and first excited energies can move. The seam calculation therefore establishes a defect in the fixed hard prescription, while the positive gap belongs to the scalar reference. The supplied material also leaves the claimed independence of the curved-chart two-well proof unverified."
+    },
+    "refinement-full": {
+      "candidate_sha256": "e4a4c817ab72f0e64cbe6524f8ea9bd6e635363a00fedf10bb644d833916adea",
+      "source": "refinement.md",
+      "parent": "e2f9ef1929b09ef53c513b3618004185c7f7da1fb7ebe508fe2112a3cc6cb2a4",
+      "child": "3488f4c616dfe69ac00a2086610e73a4855f13083d4f8c8e7c27ecdc2d5ef24d",
+      "verified_head": "9023b7c5d36909bdf7d5647bd76dfaeeb6a1857dd9f9aff6c9dd0e3c5f247497",
+      "reply_sha256": "d9e2dbd47dfef776d90d6e2b5eca160487d95d57a57a85f67324136c1a0db68f",
+      "response": "**SUPPORTED_IN_SCOPE** for the finite-regulator identity and the conditional uniform-gap bound. At an exact common physical lag \\(t=ka>0\\), the full midpoint density determines the lowest excitation gap on the complete gauge-invariant slice Hilbert space. A uniform gap along the actual Wilson refinement sequence remains **UNRESOLVED** because the required defect estimate is absent. This assessment uses the supplied text and analytical checks. The linked sources and additional ACR clauses were not inspected.\n\n### Normalization and finite-regulator proof\n\nCutting the periodic lattice at the two observed slices gives the product \\(T^k(x,y)T^k(y,x)\\). Symmetry makes it a square, and pointwise nonnegativity lets the positive square root recover \\(T^k(x,y)\\). With the same reference measure used for the density and the transfer operator,\n\\[\n\\|T^k\\|_{\\mathrm{HS}}^2\n=\\int T^k(x,y)^2\\,d\\mu(x)d\\mu(y)\n=\\operatorname{Tr}(T^{2k})=Z(2k).\n\\]\nThus \\(\\|A\\|_{\\mathrm{HS}}=1\\). Operator positivity of the Wilson transfer matrix is a separate input from pointwise kernel positivity. It ensures that the singular values are \\(\\lambda_j^k/\\sqrt{Z(2k)}\\) in decreasing transfer-eigenvalue order. For a simple vacuum and the next eigenvalue \\(\\lambda_1>0\\),\n\\[\n-\\frac1t\\log\\frac{s_2(A)}{s_1(A)}\n=-\\frac1a\\log\\frac{\\lambda_1}{\\lambda_0}\n=\\Delta_{a,L}.\n\\]\nThe two trace identities follow from these same singular values. The affinity maximum follows by writing \\(\\sqrt f,\\sqrt g\\) as nonnegative unit vectors. The operator norm bounds their bilinear form, and the normalized positive vacuum attains it at both endpoints.\n\n### Physical space and blocking\n\nThe singular-value optimization ranges over the complete gauge-invariant orbit space. It therefore gives the lowest excitation across the symmetry sectors present in that space. If “singlet” means a further restriction, such as zero momentum, scalar lattice symmetry, or the trivial electric-flux sector where applicable, the unrestricted \\(s_2\\) does not identify that restricted gap. A symmetry restriction, or evidence locating the first excitation in the intended sector, would be needed for that identification.\n\nThe condition \\(\\mathbb E[w\\mid B]=1\\) makes \\(J\\) an isometry. The lifted coarse amplitude vanishes on \\(\\ker J^*\\), where the orthogonality condition is specifically \\(\\mathbb E[\\sqrt w\\,h\\mid B]=0\\). The perturbation bound acts on that complement as well as on the coarse image. With \\(P_*=\\inf_n\\prod_{j\\le n}(1-\\eta_j)\\), the stated strict threshold gives\n\\[\nq_n\\le \\frac{1+q_0}{P_*}-1<1.\n\\]\nThis yields a uniform positive lower bound on \\(-t^{-1}\\log q_n\\) at the common lag. The Hellinger split also has the stated normalization. The joint affinity is the coarse affinity integrand multiplied by the conditional affinity in each pair of fibres, and \\(d_H^2=2-2\\,\\text{affinity}\\) gives the formula.\n\n### Order of limits and a concrete failure mode\n\nThe spectral identity is exact at each finite cutoff and volume. It requires no \\(t\\to\\infty\\) limit. If the integer separations give varying physical lags \\(t_n=a_nk_n\\), each ratio uses its own \\(t_n\\), and the actual operator defects must be controlled at those lags. A uniform ratio bound \\(q_n\\le\\rho<1\\) still gives a uniform energy bound when the lags are uniformly bounded above. Any infinite-volume or continuum gap claim additionally needs control along the intended limiting sequence and a link to the limiting physical spectrum.\n\nThe independent two-state coordinates give a concrete failure of the Hellinger criterion at large volume. For fixed \\(0<v\\le q_{\\rm coarse}\\), the gap is unchanged while the joint affinity is \\((1+v^2)^{-M/2}\\), so \\(d_H\\to\\sqrt2\\). In contrast, after dividing each amplitude by its top singular value, the two operators agree on the spectator vacuum block and the fine operator has norm exactly \\(v\\) on its complement. This verifies the stated obstruction and leaves the actual Wilson operator-norm estimate as the missing step."
+    },
+    "cells-full": {
+      "candidate_sha256": "85f6d3049f5513453bd11e29b89b692bc9820ca21cfad549bad3356b79366c78",
+      "source": "cells.md",
+      "parent": "bf7a62e85aecaaa67035410e42e1a198983a9e60b090294a753d0c141a8627ce",
+      "child": "20eb95d89cf747cb72d3c3b48b08a5667ca6392f329358e53d1e3219f022b376",
+      "verified_head": "f09b2b35153101bcfa45a539dda38d92fcd6ca02ed6bb131fc970654aed753e2",
+      "reply_sha256": "b85e15b8106f6e569553f477d3b51c65c9acf57d4d830073782002269385baee",
+      "response": "**SUPPORTED_IN_SCOPE.** The enclosure certifies the gap above the vacuum on the full gauge-invariant Hilbert space of the fixed finite Wilson lattice. If the intended gap is restricted to a specified electric-flux or symmetry sector, the stated matrix does not implement that restriction.\n\n**Normalization.** With normalized product Haar measure on the raw slice, cutting the circumference-\\(2k\\) path integral at the two opposite slices gives\n\\[\np(x,y)\n=\\frac{T^k(x,y)T^k(y,x)}{\\operatorname{Tr}(T^{2k})}\n=\\frac{T^k(x,y)^2}{\\operatorname{Tr}(T^{2k})}.\n\\]\nThe spatial half-weights from the two slabs add to one full Wilson weight at each cut. Symmetry and pointwise positivity therefore give \\(A=\\sqrt p=T^k/\\sqrt{\\operatorname{Tr}(T^{2k})}\\), and \\(\\|A\\|_{\\rm HS}=1\\). If the two bins have Haar masses \\(\\mu_i,\\mu_j\\), the lifted kernel on that cell is \\(\\sqrt{P_{ij}/(\\mu_i\\mu_j)}\\). Its matrix in the orthonormal bin indicators is exactly \\(G_{ij}=\\sqrt{P_{ij}}\\).\n\n**Error bound and limits.** The endpoint count gives \\(4/2+1=3\\) plaquette-weight units per link at each end, yielding \\(d=6\\beta E\\delta\\). At fixed interior links, the integrand ratio lies between \\(e^{-d}\\) and \\(e^d\\), and integration preserves those inequalities. Since the cell root mean square lies between the essential infimum and supremum of \\(A\\), the same bounds hold for \\(A/\\tilde A\\). With \\(b=\\cosh d\\), this gives\n\\[\n\\|A-b\\tilde A\\|_{\\rm op}\\le \\tanh(d)\\,b\\,s_1(G).\n\\]\nApplying the singular-value perturbation bound to the first two singular values yields the stated enclosure. The probability-table extension also follows from entrywise domination and the same perturbation bound, provided \\(\\hat s_1>\\|F\\|\\).\n\nThe oscillation bound is uniform in \\(k\\), and the enclosure converges as \\(\\delta\\to0\\) at fixed regulator and fixed \\(k\\). The error is additive in the ratio. At any fixed nonzero \\(d\\), if the true gap is positive and \\(k\\to\\infty\\), the lower bound eventually becomes zero and the upper bound stays bounded away from zero. Taking \\(-\\log(\\cdot)/(ak)\\) then gives a gap lower bound tending to zero. This is a concrete failure mode for taking the thick-slab limit at fixed resolution. The estimate also gives no convergence along a growing-lattice or weak-coupling sequence unless the resolution controls \\(\\beta E\\delta\\).\n\n**Physical sector.** Integrating the temporal links implements the site-gauge projection, so gauge-variant states contribute only zero eigenvalues. For the Wilson transfer operator at \\(\\beta\\ge0\\), operator positivity justifies reading the singular-value ratio as \\((\\lambda_2/\\lambda_1)^k\\). Pointwise positivity alone would be insufficient for that step. The projection retains every site-gauge-invariant sector, including nontrivial electric-flux sectors. If the leading eigenvalue in a nontrivial flux sector were above the first excited eigenvalue in the vacuum sector, the test would return the flux excitation gap. Arbitrarily fine bins would still give that answer.\n\nThis audit used the supplied text and mathematical reasoning only. The linked references and additional ACR clauses were not inspected."
+    }
+  },
+  "lean": {
+    "source": "0b8e59758727007dbb6683a3d71c1ac83b816ba1c15e9a7fd2cd9610f0eb3bbd",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "version": "4.19.0",
+    "parent": "e6ea827584037cebab839dd9bd33a139786fd10ff39862146d7fefd249bca623",
+    "child": "987d163e4db521326d3d0992e02bd63035d68cc2a96c95afca8c06a7c50642c5",
+    "observed": [
+      [
+        "positive",
+        0,
+        "5e62e83d850fa4f1d3aab62b596be2025d0d584ae104fcf10807459401853fd8"
+      ],
+      [
+        "negative_casimir",
+        1,
+        "718ebc8eb123bfb67e24d430aa992fb21cfe6bc5fd01471bb85be2b467b1be5f"
+      ],
+      [
+        "negative_midpoint",
+        1,
+        "9242ef3118d4abc30702394007ae8d4d391bd1784d1e8dd9e15d0ef40fd29e7b"
+      ]
+    ],
+    "stdout": [
+      "'PhysicalTime.fisher' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'PhysicalTime.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "controls": {
+    "singlet_checks": {
+      "geometry": {
+        "gauge_error": 1.1102230246251565e-16,
+        "degree16_exact_arithmetic_error": 7.64233316597679e-15,
+        "triple_vs_mirror": 0.012763799164612344
+      },
+      "circle": {
+        "single_link_beta": 4.0,
+        "spatial_links": 3,
+        "transfer_radius": 0.28495171160535615,
+        "coefficient_error": 6.661338147750939e-16,
+        "rows": [
+          {
+            "k": 1,
+            "vacuum": 0.07915268028762097,
+            "periodic": 0.15529595523868278,
+            "periodic_over_twice_vacuum": 0.9809898709328367,
+            "thermal_error": 0.009849976454724352
+          },
+          {
+            "k": 2,
+            "vacuum": 0.022115674118598806,
+            "periodic": 0.0443016539840726,
+            "periodic_over_twice_vacuum": 1.0015895004262125,
+            "thermal_error": 0.0003625011467268263
+          },
+          {
+            "k": 4,
+            "vacuum": 0.0017900903676141644,
+            "periodic": 0.0035819615228649404,
+            "periodic_over_twice_vacuum": 1.0004974016029662,
+            "thermal_error": 1.936488543249383e-06
+          },
+          {
+            "k": 8,
+            "vacuum": 1.1801373333286009e-05,
+            "periodic": 2.3602830395486052e-05,
+            "periodic_over_twice_vacuum": 1.0000035474224767,
+            "thermal_error": 8.377351090794625e-11
+          }
+        ]
+      },
+      "dilution": [
+        {
+          "cycles": 4,
+          "rate": 0.7788007830714049,
+          "vacuum_lag10_amplitude": 0.022751825403975558
+        },
+        {
+          "cycles": 16,
+          "rate": 0.9394130628134758,
+          "vacuum_lag10_amplitude": 0.034470205251832226
+        },
+        {
+          "cycles": 64,
+          "rate": 0.9844964370054085,
+          "vacuum_lag10_amplitude": 0.013468491602825941
+        },
+        {
+          "cycles": 256,
+          "rate": 0.9961013694701175,
+          "vacuum_lag10_amplitude": 0.003763929036349077
+        }
+      ]
+    },
+    "maxwell_check": {
+      "direct": {
+        "real_space": 0.0002588708714428163,
+        "fourier": 0.0002588708714427903,
+        "rank": 126
+      },
+      "fixed_box_limit": 25.41584067967868,
+      "normalized_cutoff_rows": [
+        [
+          32,
+          13.86700737422031
+        ],
+        [
+          64,
+          19.184482785977806
+        ],
+        [
+          128,
+          22.220075953247612
+        ],
+        [
+          256,
+          23.80468485408901
+        ],
+        [
+          512,
+          24.60800964259971
+        ],
+        [
+          1024,
+          25.011511534937668
+        ]
+      ],
+      "far_field": [
+        [
+          1,
+          0.7839345935577763
+        ],
+        [
+          0.5,
+          0.9360412834240559
+        ],
+        [
+          0.125,
+          0.9957556820691202
+        ]
+      ]
+    },
+    "influence_check": {
+      "incidence": {
+        "edges": 1024,
+        "test_tilt": 0.73,
+        "row_error": 1.7763568394002505e-15
+      },
+      "thresholds": [
+        [
+          0.015,
+          3.813121750274649
+        ],
+        [
+          0.04,
+          1.954817145298328
+        ],
+        [
+          0.055,
+          0.36402451726829355
+        ]
+      ],
+      "parallel_neighbour_tv": [
+        [
+          0.04,
+          0.016974962891366734,
+          0.01697494794811983
+        ],
+        [
+          1,
+          0.4012403385855388,
+          0.4012400080098104
+        ],
+        [
+          2.3,
+          0.7548897892287016,
+          0.7548893181075114
+        ],
+        [
+          5,
+          0.9750398970815428,
+          0.9750397051548769
+        ],
+        [
+          12,
+          0.9999651593010449,
+          0.99996515781814
+        ]
+      ]
+    },
+    "static_check": {
+      "samples": [
+        [
+          0.01,
+          1,
+          0.014997750506128532,
+          0.23791547571544322
+        ],
+        [
+          0.01,
+          2,
+          0.0001499662580980153,
+          0.14834045293024464
+        ],
+        [
+          0.01,
+          3,
+          1.1246963259193913e-06,
+          0.10889310129609416
+        ],
+        [
+          0.01,
+          4,
+          6.7479755242011e-09,
+          0.08627959628145762
+        ],
+        [
+          0.25,
+          1,
+          0.3441440070687608,
+          0.7745966692414834
+        ],
+        [
+          0.25,
+          2,
+          0.0822826478166375,
+          0.6
+        ],
+        [
+          0.25,
+          3,
+          0.015013415802210916,
+          0.4803844614152614
+        ],
+        [
+          0.25,
+          4,
+          0.002211096871512599,
+          0.39735970711951313
+        ],
+        [
+          2.3,
+          1,
+          0.8934317585279756,
+          0.965625409997289
+        ],
+        [
+          2.3,
+          2,
+          0.7410342728904422,
+          0.9154543572248391
+        ],
+        [
+          2.3,
+          3,
+          0.5712429442277831,
+          0.8567628336893993
+        ],
+        [
+          2.3,
+          4,
+          0.4098789429033215,
+          0.7956302677348189
+        ],
+        [
+          4,
+          1,
+          0.9381797688480606,
+          0.9797958971132712
+        ],
+        [
+          4,
+          2,
+          0.843636705191991,
+          0.9486832980505138
+        ],
+        [
+          4,
+          3,
+          0.7272705925500627,
+          0.909717652294684
+        ],
+        [
+          4,
+          4,
+          0.6012131743419701,
+          0.8660254037844386
+        ]
+      ]
+    },
+    "seam_check": {
+      "limit": "93/200",
+      "cutoff_rows": [
+        [
+          8,
+          0.504750289644929,
+          0.5047502896449291
+        ],
+        [
+          16,
+          0.47688471763106866,
+          0.47688471763106877
+        ],
+        [
+          32,
+          0.4680853766817181,
+          0.4680853766817181
+        ],
+        [
+          64,
+          0.4657783692887998,
+          0.4657783692887997
+        ],
+        [
+          128,
+          0.4651950296576235,
+          0.4651950296576242
+        ],
+        [
+          256,
+          0.4650487847208442,
+          0.4650487847208423
+        ]
+      ]
+    },
+    "refinement_check": {
+      "circle": [
+        [
+          2,
+          0.08119747794682207,
+          0.08119747794682207
+        ],
+        [
+          3,
+          0.023137360318985115,
+          0.023137360318985105
+        ],
+        [
+          4,
+          0.006593030424924662,
+          0.006593030424924655
+        ]
+      ],
+      "fibre_defect": 0.2255623726371827,
+      "spectators": [
+        [
+          1,
+          0.03883864861815967,
+          0.19999999999999998
+        ],
+        [
+          2,
+          0.0769230769230769,
+          0.19999999999999998
+        ],
+        [
+          4,
+          0.15088757396449698,
+          0.19999999999999998
+        ],
+        [
+          6,
+          0.2220072826581706,
+          0.19999999999999998
+        ]
+      ]
+    },
+    "cells_check": {
+      "circle_quadrature": [
+        {
+          "cells": 8,
+          "width": 0.12819161698333673,
+          "ratio": 0.0782153693540343,
+          "enclosure": [
+            0.0,
+            0.23576843992432445
+          ],
+          "true": 0.08119747794682204
+        },
+        {
+          "cells": 16,
+          "width": 0.06010762686917223,
+          "ratio": 0.08044975008605884,
+          "enclosure": [
+            0.019258232322115616,
+            0.14945784636036555
+          ],
+          "true": 0.08119747794682204
+        },
+        {
+          "cells": 32,
+          "width": 0.024192017447834443,
+          "ratio": 0.08102551962003379,
+          "enclosure": [
+            0.055495924045262116,
+            0.10782071045203931
+          ],
+          "true": 0.08119747794682204
+        },
+        {
+          "cells": 96,
+          "width": 0.0,
+          "ratio": 0.08119747794682204,
+          "enclosure": [
+            0.08119747794682204,
+            0.08119747794682204
+          ],
+          "true": 0.08119747794682204
+        }
+      ],
+      "finite_group": {
+        "cells": 2,
+        "width": 0.22089383158019443,
+        "ratio": 0.4,
+        "enclosure": [
+          0.150020290560831,
+          0.7888397929554353
+        ],
+        "true": 0.40000000000000013
+      }
+    }
+  },
+  "original_pilot_sha256": {
+    "pilot-2-cold.json": "50521e2d34850f3a6b787b3d45c98ede8438d26930add9788bb54ffbc134ed3a",
+    "pilot-2-hot.json": "e3e650391904c77a6c2e8de5cd605e784630b544f3f1e54e5ebda4690ae5c3af",
+    "pilot-3-cold.json": "273324c6dbe14c6b11fa7495e1b2add3de38cf2cd2a33c8ccf3374ce635eb354",
+    "pilot-3-hot.json": "decbdab11152ca9e8a484f7efae6e1d9bb7ca476427706e7e86c8d943a39976d",
+    "pilot-4-cold.json": "0fc69082a3e219233acf16b7f16ec156009af0d42b22d529d7fd4cddd5d8f2ed",
+    "pilot-4-hot.json": "5816de9f89b972cc90762f53c251ee8ee9dd5ae8471b2f5753e144d61607ab87"
+  },
+  "paired_runs": 6,
+  "independent_replica_histories": 12,
+  "paired_readings": 192,
+  "artifact_sha256": {
+    "bins_mutations.json": "a2e3b91fd6f5f0fe60c1f9add73c589ec70ffd0f08d3c626de8782c78d1abe59",
+    "cells.md": "85f6d3049f5513453bd11e29b89b692bc9820ca21cfad549bad3356b79366c78",
+    "cells_check.py": "e341c13a74135ad4d4d19eacb2df0a6405c24c40ef701af97c095a95077859b5",
+    "influence_check.py": "7265ca4a006eddcc1b2f28e94549b2e8bbf5be16c15ab70f2912c205efcdeadb",
+    "maxwell.md": "376f84c5e5f1cb338874552991e5f93e3189b6a3613e42f51d168cb7208727f6",
+    "maxwell_check.py": "5ed5606f63b85e01943012c9b965d8d6a9012cbdaca4daa91cc07536782bddbb",
+    "measurements.json": "fbaac70ee8f0ba05458800c3de02de90d1b81a11714aa3d82705bda2d726a7af",
+    "MidpointBins.lean": "42ca29273b18e7ad20030b5ccdcd3b95631ea31693013efea13a099a7a359379",
+    "mutations.json": "fb8a973b6cb1d33390229408ea2117c3c7ceb5ebdc7b185342885db01d099cc2",
+    "PhysicalTime.lean": "0b8e59758727007dbb6683a3d71c1ac83b816ba1c15e9a7fd2cd9610f0eb3bbd",
+    "readings.md": "1f767812fdcac140ff9e9f1c18945e5a0e0eed8d98b73a7911ebf20d9b21cfea",
+    "README.md": "0f944557941f8dfb884d4822232bd4b32eb92e6cd6c7b4a9f3d847981db54e5e",
+    "refinement.md": "e4a4c817ab72f0e64cbe6524f8ea9bd6e635363a00fedf10bb644d833916adea",
+    "refinement_check.py": "c5f6d51db19911364fb1c14d26978ad354c2770f6d253d29dd50216512cb2355",
+    "seam.md": "4d5249e9666a072237bafbc5f1ad81efa5354c3e7952c4ea5a8be6833c239da6",
+    "seam_check.py": "c4f93d35de6c190cad4c5becbfa7b2e83271a3fef069a738d67e861ce759b3cd",
+    "singlet.md": "12584a700790e47d95e88f63f214cb4caea37b51d278c3848500182d73e44856",
+    "singlet.py": "10697b7c5d479d93550cbfaad80071f15532c2de5ec0b550de736046822c70a3",
+    "singlet_checks.py": "e9044dfbffc02eca2356b42bb7e65dec0e4d9c8c20e09125f8db8490bb4e1360",
+    "static.md": "961ddc5caede137f85a7818efca0250c845cb16bd59f6504cf6fc1e02d1363b9",
+    "static_check.py": "e9bbbc0d4c63314454202557951b6005117084d190846935133e70a748d45a5c",
+    "strong-coupling.md": "847afe51ddd6e3dd3ff7ec311cfa08045b9892d1badabc560b82ff4375eae6b7",
+    "wilson_midpoint.py": "039d7ea99ca9db68881e16e9a24022919022a0fc78accaa4a3e3f10124914543"
+  },
+  "continuation_parent": "05b3bca0a729c91f0b4cf9ac6b611c1d5ac38a58",
+  "Z4_seam_disposition": "b3c5257fec6d879e249749e7e0f59133bad159f5",
+  "lean_bin_enclosure": {
+    "source": "42ca29273b18e7ad20030b5ccdcd3b95631ea31693013efea13a099a7a359379",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "version": "4.19.0",
+    "parent": "a5c8c5fd876f9c0ee4a938c335ad3a3420ac0a6f47ff0521dd79cd76604c5cff",
+    "child": "cdeb6c498e26bec11bb3a7b00d3c936b0d21bddb4eea5bde23ff74d6d2ffbe0a",
+    "observed": [
+      [
+        "positive",
+        0,
+        "4d4a60b458c7bdb51b65b3319571fbec520a894aa203a3c1284cd8284e0fdb02"
+      ],
+      [
+        "negative_upper",
+        1,
+        "d501b9dcc424b18f699cba93da35f117a7ea9f41344ff29d129c42189b58e082"
+      ],
+      [
+        "negative_lower",
+        1,
+        "89cfb794a94790404d1c2a60f5c469ee7fad9dd4335b60a273609f1470451d9a"
+      ]
+    ],
+    "stdout": [
+      "'MidpointBins.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  }
+}

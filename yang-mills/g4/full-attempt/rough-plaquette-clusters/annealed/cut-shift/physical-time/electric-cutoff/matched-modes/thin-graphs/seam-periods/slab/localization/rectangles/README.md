@@ -1,0 +1,19 @@
+# Wilson loop response through one staple replacement
+
+**G4 · 29 November 2026 · PR #59.** In the four-dimensional Wilson measure, adding bent six-link loops to the elementary squares and planar rectangles exposes three fluctuations per elementary three-cube that vanish at quadratic order. Multiplying them by $\sqrt\beta$ recovers a cubic nonabelian magnetic observable. With this change of basis the joint thermal heat-bath estimate covers **all 66 loop columns per site**, uniformly over translated coefficient arrays. It applies to each fixed compact connected simple group with a faithful action representation. [Uniform estimate](all-six.md) · [Compact-group hypotheses](compact-groups.md)
+
+| Question | Result |
+| --- | --- |
+| What cancels in a cube? | Six faces and twelve bent contours have quadratic rank 15. The three missing directions have independent cubic Wilson responses. [Cube proof](bent-cube.md) · [Exact coefficient recovery](stencil_check.py) |
+| What spectrum do those fields see? | The limiting vacuum transfer weight below lattice energy $h$ is proportional to $h^{14}$. The coefficient and the order of limits follow from two averaged magnetic fields and one magnetic difference. [Spectrum and normalization](cubic-spectrum.md) |
+| Can a single prescribed spatial momentum be resolved? | Away from all three zero-component planes the actual normalized plaquette or planar-rectangle measure tends to the two-photon law at that same character. Its lower energy edge is $\omega(k)$ in lattice units. [Spatial reflection proof](sharp-momentum.md) |
+| What about a sum at zero momentum? | Its Wilson variance defect at fixed *sampler* time converges to Maxwell's. Sending that time to infinity after refinement recovers the Maxwell variance. A slow Wilson contribution to the ordinary variance remains possible. [Planar forms](frame.md) · [Order of limits](susceptibility.md) |
+| What would imply a physical gap? | At $t=\tau/a^2$ a fixed contraction of the complete centered physical slice in sampler time suffices. There is a finite spin-network test with a constant error allowance. Its uniform Wilson bound remains open. [Transfer proof](slice.md) · [Finite-sector matrix](finite-slice.md) |
+| Which controls distinguish the two evolutions? | A massless magnetic mode, a massive scalar, and an exactly enumerated finite compact gauge system give different predictions for sampler and physical time. [Gaussian calibration and curves](physical-control.md) · [Finite gauge theory](gauge-calibration.md) |
+| What do the directors' independent tracks supply? | Z4's independent seed passes Q2 and misses the M1 margin. B4's complete-observation channel factors the two-slice kernel at the sampler midpoint. A4's physical-energy survival requirement remains essential. [Director disposition](director-checks.md) |
+
+The continuum existence and mass-gap problems remain open here. The new fields resolve additional physical transfer **weight in lattice units**. Controlling the Wilson spectrum at a fixed positive physical energy through refinement and spatial volume growth requires further estimates and a nontrivial continuum theory. [Jaffe–Witten](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+
+Lean checks the closed-cube cancellation, the three cubic witness equations and the numerical spin-cutoff implication. The remaining arguments are manuscript proofs. The verification record includes the independent finite-group enumeration, group-matrix controls, all 660 cubic coefficients, the bounded Gaussian simulation, the native plot receipt, and recursive PCP review scope. [Lean source](Response.lean) · [Checks and receipts](checks.json)
+
+The next calculation resolves reflection-odd physical transfer weights at rest and reduces a continuum gap test to one open momentum window. [Physical Wilson spectrum and shifted time boundaries](../../../../../../../../../../../rest-spectrum/README.md)

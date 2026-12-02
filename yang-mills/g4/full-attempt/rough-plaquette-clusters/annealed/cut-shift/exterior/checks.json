@@ -1,0 +1,436 @@
+{
+  "base": "a294f3ca1c3168ede5ce51a39b884c426476bee5",
+  "source_pins": {
+    "A4": "ec34ecbbf1674f841855049080749f629af2233e",
+    "B4": "bfbbc4f526acd61dc1bf9bee425de3a788b9e464"
+  },
+  "measurements": "Four matched paired reanalyses plus four independently seeded fresh streams. The latter were replayed with the same random numbers for the winding split; all per-origin anchor, face mean, raw curvature square and conditional first two contributions matched exactly.",
+  "method": {
+    "release_fingerprint": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+    "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "files": 58,
+    "matches_required": true
+  },
+  "execution": "Director -> PCP program coordinator -> PCP child supervisor -> PCP model",
+  "native_execution": false,
+  "independent_party_review": false,
+  "lean": {
+    "version": "4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "source_sha256": "7553761f7759e7ffef621091dbdf09d2579b47c26bba3e45cea3c2dfe19ee2b4",
+    "parent": "d3a257223d590684cb98be2341de1b8034356503f6f38d66029223a49feca610",
+    "child": "abd056ef9d594a9cc2f1f38ade6138ba8c250b6cdc174d669b0899a6398692ec",
+    "observed": [
+      [
+        "positive",
+        0,
+        "edfbd30f3fe6587a4fcb041c757de89de58d2bac1ccff0830f99d54f2ded13b0"
+      ],
+      [
+        "negative_seam",
+        1,
+        "7cf425bd9ff5599f01528f4c74bac99a12cf2fcd448fedc2b77e2a8d9b959ccd"
+      ],
+      [
+        "negative_purity",
+        1,
+        "07121a1014304c6eafa5e5e2dfdba8830a34452cedfd721899526e639e7bed22"
+      ]
+    ],
+    "stdout": [
+      "C:\\Users\\donke\\g4-wilson-clusters\\yang-mills\\g4\\full-attempt\\rough-plaquette-clusters\\annealed\\cut-shift\\exterior\\Exterior.lean:12:6: warning: this tactic is never executed",
+      "note: this linter can be disabled with `set_option linter.unreachableTactic false`",
+      "C:\\Users\\donke\\g4-wilson-clusters\\yang-mills\\g4\\full-attempt\\rough-plaquette-clusters\\annealed\\cut-shift\\exterior\\Exterior.lean:12:6: warning: 'ring' tactic does nothing",
+      "note: this linter can be disabled with `set_option linter.unusedTactic false`",
+      "'Exterior.mobile_seam' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Exterior.relative_decay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Exterior.purity_upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "workers": {
+    "xwig": {
+      "brief": "Actual periodic SU2. Cut observable rooted X=sqrt(beta) sum q Ad(tree) Im(plaquettes 12 and 13), F=|X|². On this spatial slice integrate only direction1 links with even y+z and (y,z)!=(0,0), excluding shifted-source footprint if a neighbouring time. At source integrate even y+z direction1 nontree changed edges; all other links are the common exterior. No shared action plaquette; face insertion independent of cut links after exclusion, F independent of face links, tree fixed. Given exterior X=A+sum M_i U_i linear in unit quaternions and conditional Wilson law factorizes. E(F|ext)=|A+sum M_i E U_i|²+sum tr(M_i Cov(U_i) M_i^T). Thus Cov(G,F)=Cov(E[G|ext],E[F|ext]); original variance denominator retained. Check at periodic seams, selection, and weighting, what can refute sign on typical exteriors?",
+      "response": "The conditional moment formula survives if the selected links share no action plaquette, the transport tree is fixed, and each observable depends only on its own selected links once the exterior is fixed. Link inversion is linear in real quaternion coordinates. Under those hypotheses the covariance identity is exact, and the original variance denominator must be retained. A common residual gauge rotation preserves the rooted norm.\n\nThe first open hypothesis is plaquette disjointness on the periodic lattice. The even-\\(y+z\\) rule can select both direction-1 links across an odd transverse seam. For example, with \\(L_y=3\\) and \\(z=1\\) replaced by an even nonzero \\(z\\), the sites \\(y=0,2\\) are both selected if neither is excluded. Even transverse periods fix that seam issue. Temporal plaquettes still require checking the shifted-source exclusion across the periodic time seam, along with the tree and insertion footprints.\n\nFor a sign control, sample exteriors from the Wilson marginal, including the integrated-link partition factors. For independent exterior pairs, measure \\((g(e)-g(e'))(h(e)-h(e'))/2\\), with \\(g=E[G\\mid e]\\) and \\(h=E[F\\mid e]\\). Its mean is the covariance. An opposite sign on typical pairs refutes the full sign only if the omitted contribution cannot reverse it.",
+      "parent": "0ac6dd1131bb80c6d69cc0a0fd5ecc031b58861e3411a32b5446dc5b746318ce",
+      "child": "c0a29861d87186811128ddd412f0ec802b5392f8ec9798c40def5d741261edcc",
+      "candidate": "c847124d98aaa5388e946685d827f90a50b101edf6d41352630ef9732392a856",
+      "readback": "4fd7b33ee044ee9dd6a67a7843bb89c3080d5b5559a1ff3d95c254209d37d049",
+      "register_head": "4cdcb81955c3b4ddd0622239ccb7a6a596f708935f0e696e5f846da0d1a095d6"
+    },
+    "xheat": {
+      "brief": "Assume common finite rotor + oscillator Hamiltonians in #59, E_N -> +infty, with exact same subtraction for all times. For all s>0, Tr exp(-sH_N) <= rotor_heat(s) times product_m(1-exp(-2ms/L))^{-48m}, so log Z_N(s)<=C/s² for s<=1. Then 1<=exp(tE_N)Z_N(t)<=exp(sE_N+C/s²), minimize s ~ E_N^{-1/3}. Thus log Z_N(2T)/log Z_N(T)->2 and log inverse purity <=O(E_N^{2/3}) but no bounded ratio follows. Challenge projections, optimizing s, spectral directions. Also variational ansatz psi(theta) normalized oscillator product vaccum at alpha=f(theta). Metric <=C(1+log N)|f'|². Center at critical point on width (1+log N)^(-1/4); E_N<=C sqrt(1+log N) gives log ratio <= C(log N)^{1/3}.",
+      "response": "Let \\(E_N\\) be the ground energy in the sector traced and \\(R_N(t)=e^{tE_N}Z_N(t)\\). Then \\(R_N(t)\\ge1\\) and \\(R_N\\) decreases. For \\(0<s\\le\\min(t,1)\\), the heat bound gives \\(\\log R_N(t)\\le sE_N+C/s^2\\). Taking \\(s=(2C/E_N)^{1/3}\\) works eventually at each fixed \\(t>0\\). Thus \\(\\log Z_N(2T)/\\log Z_N(T)\\to2\\) for fixed \\(T>0\\), and \\(0\\le\\log[Z_N(T)^2/Z_N(2T)]\\le O(E_N^{2/3})\\). A uniform purity bound remains open.\n\nAn orthogonal gauge projection commuting with \\(H_N\\) can only lower the heat trace. The lower bound requires the projected ground energy and a common scalar subtraction at all times.\n\nThe first open step in the variational argument is the full sector Rayleigh quotient. For smooth \\(f\\) near a critical point, the metric and localization costs scale as \\((1+\\log N)w^2+w^{-2}\\). The metric estimate leaves the subtracted potential and oscillator energy, and the trial state's gauge admissibility, unchecked.\n\nA discriminating control is to project the localized ansatz, measure its surviving norm, and evaluate its normalized energy term by term at \\(w=(1+\\log N)^{-1/4}\\) across cutoffs.",
+      "parent": "d034422573ab284f5eec6158d9300e4187dca0f8f271d9a75d80663a90158f66",
+      "child": "89b85bd6af9acb856c6600a1896ad8a174e443c4c52d5a6299d770c1ef18f75f",
+      "candidate": "3f62cfb6e8f64e5c0d0fb8ff9ca9a3a46f0b54bcdeb5afac7b80bb91184f4c58",
+      "readback": "07069acec23b4db25c08c6a4533a3cbd19c8a75892bbfafc855fe174fb16e03f",
+      "register_head": "58fe0614a32bef2192aa233accdb1bf2cef02be71eb9e089f783407ddf4d8ca2"
+    },
+    "xgrad": {
+      "brief": "Can an exterior-averaged survival theorem for the actual compact Wilson conditionals be obtained in a controlled relaxed exterior model? Consider the same SU(2) single Dirichlet sine-mode wave, interior slab and an opposing exterior Wilson slab glued at common lower face. Integrate that face constrained to a common bounded scaled vector z with Lebesgue weight, normalized after integration. Interior Gaussian partition exp(-J|z|²/2), exterior envelope exp(-K|z|²/2). Insertion shifts interior z+u, exterior unchanged, cut mean b(z+u). For full z Gaussian, comparing normalized laws gives change b²(K/(J+K))², and baseline variance 6(v+b²/(J+K))². Do cutoff uniform for actual compact law with a slowly expanding prior ball, and distinguish shared boundary spatial plaquette counted once, trace normalization and full unrestricted Wilson exterior. Challenge.",
+      "response": "The relaxed Gaussian calculation survives for a three-component isotropic cut field. Completing the square gives \\(\\mathbb E[z]=-Ju/(J+K)\\) under the normalized insertion, so the change in the mean squared cut norm is \\(b^2|u|^2[K/(J+K)]^2\\). The stated change assumes \\(|u|=1\\). The baseline variance is \\(6[v+b^2/(J+K)]^2\\) if \\(v\\) is the conditional variance per component. Survival requires \\(bK|u|\\ne0\\).\n\nThe first open hypothesis is that the compact Wilson **boundary partition weights and conditional cut moments** approach these Gaussian expressions after gauge projection. Pointwise convergence on fixed balls gives no expanding-cutoff estimate. Establish convergence at fixed radius first, then remove the cutoff with a tail bound for both normalized laws, including fourth moments. A slowly expanding ball can justify a diagonal limit for the restricted model. The unrestricted exterior requires separate control of the excluded boundary configurations and modes.\n\nA discriminating control is to compare the gauge-projected compact cut moments with the predicted \\(K/(J+K)\\) response as slab thickness varies, holding the boundary measure fixed. Derive \\(J,K\\) using one trace convention and assign each shared spatial plaquette exactly once.",
+      "parent": "190c44a516f855a014d59bc02157460d8731002daa3080db2251f01c84d415c9",
+      "child": "f0ed72e5907cf21e1bf117e25111438be00d6e615f633d5f53053a301697d5c8",
+      "candidate": "51daa35295c9aed4f110ebd2e5e64907f9e4ba6737dda84a71b7f7e382b72d18",
+      "readback": "9a5b69da2c74753e7b85f73ea68e94592b850fc7ac33edba7f6d5fa3630848a0",
+      "register_head": "cca49f153c7a076d40331e25d6ee10de5d84ece4f3cdd42b3f36a24700a6b177"
+    },
+    "xslab": {
+      "brief": "Check actual SU(2) Wilson two slabs [−d,m] x [0,ell]^3, identity far/lateral walls, all seam links free, source additive local spatial tree logs S*u/sqrt(beta) at t0 but only interior action incl seam spatial + inward temporal changed. Same full torus band q middle observable, exterior of rectangle pinned. In Maxwell the single transverse Dirichlet eigenmode S decouples. J=ell(sinh alpha coth(m alpha)+lambda/2); K=ell(sinh alpha coth(d alpha)-lambda/2), assign shared spatial plaquettes once. Gaussian integration of full lower slab plus common face yields cut mean bK/(J+K) u, b=<q,dS>sinh((m-k)alpha)/sinh(m alpha), unchanged baseline variance V of one unscaled component (sqrt beta). Bound V<=C/ell² by zero-extension to full periodic exact curl; V>=b²/(J+K). Then d>=c>0 for fixed positive d/ell,m/ell as ell->inf. Are there missing source action or orthogonal-mode interference, seam coupling to time gauge, transport noise? Distinguish full periodic typical.",
+      "response": "The first open hypothesis is the source identity. For a seam amplitude \\(x\\), the proposed mean follows if the sourced upper slab is exactly a translated quadratic, \\(\\tfrac12J(x-u)^2\\), and the measured component has conditional mean \\(b(x-u)\\). Then \\(\\mathbb E x=Ju/(J+K)\\), and the cut-minus-baseline mean is \\(-bKu/(J+K)\\) with that shift convention. A local tree-log shift alone does not establish either identity. Derive both from the seam spatial and inward temporal plaquettes after eliminating temporal gauge variables, with the shared plaquettes counted once.\n\nIn the projected Gaussian model, the variance lower bound survives if the observable’s seam response is \\(b\\). The periodic upper bound requires an admissible zero extension and a bound on the projected periodic covariance of the actual \\(q\\). A positive limiting standardized gap also needs a quantitative lower bound on \\(|b|/\\sqrt V\\) and a fixed nonzero \\(u\\). Positive slab aspect ratios alone do not ensure overlap.\n\nA discriminating control is to compute the projected finite-volume Hessian and source vector and compare the measured linear response with \\(-bK/(J+K)\\), including all orthogonal modes. This checks the fixed-volume Maxwell limit. A joint Wilson limit or full-periodic typicality requires separate control.",
+      "parent": "0d6b2a8c160135f8b7bbf7fe55dde8451e57787e26e8cea994d855792d93df78",
+      "child": "67b0592bd98a0ff6db9552118048aff450ac8d4ca968a050aecb8d32d174c5c1",
+      "candidate": "7032f07030d81dea09e9e6374b800bf1cd1f3ba05a4bd4831aebaa1423fb3a1b",
+      "readback": "502384918ce1c7bcecf3ef3ce50605a070c9382c811e6946ef3dad2a0970481f",
+      "register_head": "bb54cdbf66c4dc924bc3f09cadee54d6fb0b1091ab87e994c2b4abba2f2b70b4"
+    },
+    "xcompact": {
+      "brief": "Check compact comparison for same two slabs, H=max ell,d+m<=beta^(1/128), identity outside, seam integrated, source fixed direction in local spatial tree, relative temporal forest (gauge invariant scalar integrate direction or fix root on lateral boundary). G good all ORIGINAL plaquette angle O(beta^-2/5), then all link logs <=rho=C H² beta^-2/5. Each seam tree transport log <=CH rho; modified physical link log differs from A+s_e u by O(s_e H rho) using derivative of composed log map and identity at zero displacement. Total relative log density to Gaussian piecewise action incl Haar <=C beta H^5 rho^3+ C H^4 rho² = O(beta^-1/10). Both bad probabilities exp(-c beta^1/5): modified plaquette angle differs by <=C/sqrt beta from original, small-link lower partition. In Gaussian raw curl shift has norm <=C sqrt(ell/beta) (inward time and spatial curls), hence unmodified projected means o(beta^-2/5), coordinate var <=1/beta. On good the ell sqrt beta scaled cut error <=C H^7 beta^-3/10; complement negligible. Check all estimates incl torus q supported throughout, outside all links identity.",
+      "response": "The exponent arithmetic survives. With \\(\\rho=CH^2\\beta^{-2/5}\\), the action remainder is \\(O(H^{11}\\beta^{-1/5})=O(\\beta^{-1/10})\\), and the stated cut error vanishes uniformly under the bound on \\(H\\).\n\nThe first open hypothesis is the uniform bound from original plaquette angles to **every** gauge-fixed link log. Small plaquettes control products around loops with controlled fillings. On a torus, flat connections can have nontrivial holonomy. Fixing the source direction or a root leaves that issue open. Show that the prescribed exterior identities and seam constraints eliminate those holonomies, and exhibit fillings of area \\(O(H^2)\\) for the loops defining the retained links.\n\nFor the Gaussian check, if \\(D\\) is the curl on the actual seam-constrained integration space and \\(b\\) is the raw shift, the unmodified curl has mean \\(-P_{\\operatorname{im}D}b\\) and covariance \\(\\beta^{-1}P_{\\operatorname{im}D}\\), assuming the action is \\(\\beta\\|DA+b\\|^2/2\\) and the kernel is quotiented. The variance bound is for curl coordinates. Matching normalized seam measures and bounding the scaled observable on the bad set remain necessary.\n\nA discriminating control is to set every original plaquette to identity and solve the admissible configurations modulo the stated gauge. Any surviving nontrivial holonomy falsifies the all-link bound.",
+      "parent": "d15cfbc08722ee947fee73c9cf55cbff08ee39a815060bab40302314e786c40d",
+      "child": "0dd1eed23cee658a68075201d110de52aeb9f808a605e49168af2b9a1f91c4c4",
+      "candidate": "5d69fc22e2267af6d4c384237d0108a18cd812f61194c7fb8873c5f6f85e8cb3",
+      "readback": "9629428b471a40a8931865aa5fddca8618754456e9fca496d8c86232ec590031",
+      "register_head": "7749ea21dfa60f0311af8eba351611971796919a98941326237a59f59d1a60ef"
+    },
+    "xquant": {
+      "brief": "Actual exterior covariance via integrated source g and cut h; exact pair identity normalized by c sd(F), local residual split h=M+n for conditional squared mean vs trace conditional colour covariance. For any measurable typical set B with probability p, covariance = pCov_B +(1-p)Cov_out +p(1-p)(gB-gout)(hB-hout). Alternative pair statistic use both-in-B and Cauchy on omitted pairs. Integrated tested for all configurations, keeping same means and denominator across subsets. Are any pair-trimming normalization pitfalls? Need keep both side normalization, confidence for reused old short streams, no independent new evidence.",
+      "response": "The covariance split survives for \\(0<p<1\\), with the trivial endpoint cases handled separately. For independent draws \\(X,Y\\), \\(\\operatorname{Cov}(g,h)=\\tfrac12\\mathbb E[(g(X)-g(Y))(h(X)-h(Y))]\\). Restricting the expectation to pairs with both draws in \\(B\\) gives \\(p^2\\operatorname{Cov}_B(g,h)\\), while conditioning on that event gives \\(\\operatorname{Cov}_B(g,h)\\). The \\(p\\) in the covariance split accounts for within-\\(B\\) variation in a different decomposition. Common centering cancels in pair differences and does not change either weight.\n\nThe first unresolved point is how the trimmed statistic is averaged. Using the retained-pair count while interpreting the result as a contribution to the full statistic loses the \\(p^2\\) factor. Keep \\(c\\,\\mathrm{sd}(F)\\) fixed and nonzero on both sides, and bound the omitted contribution by Cauchy–Schwarz on the omitted-pair event.\n\nThe conditional squared-mean plus covariance-trace identity survives for square-integrable vectors when the residual has zero conditional mean. The supplied text does not specify the gauge projector or order of limits, so neither can be checked.\n\nOn a fixed batch, sum both-in, mixed, and both-out pair contributions with the same full-pair denominator and compare against direct covariance. Reused short streams provide no independent confirmation.",
+      "parent": "c9a75fe3c8b821bbb88a3abf7e5d5f4423d70657808228ad69cc7a2724862c7d",
+      "child": "1f6f97959d595c9a00f08c98e9e843a8dbf79d959b25e7c086c142035a5310e1",
+      "candidate": "7ed58c79c85b9033be3b66776b9d292a082ceaaaf3e68db924220dc81bf8a084",
+      "readback": "118912d4a9ecce93bbc04be0264a4162bb68873b34473168686027a1c0bf71fc",
+      "register_head": "df28f54141f8e9f923b2d5bd25d9014c36dc5203637965e6fcbc4fac3bf8fef7"
+    },
+    "xtube": {
+      "brief": "Periodic time SU2 tube (Z/P)x[0,ell]^3, all lateral tangential links identity, no frozen time faces. All exterior of tube in spatial torus identity. H=max(ell,P)<=beta^1/128, P>=2m+2,k=m/2 fixed m/ell. For conditional Wilson compare globally Maxwell after relative AXIAL gauge along spatial x1. Bottom and top x1 planes fixed identity, lateral wall y=0, x1 loops bound last seam via rectangle to that wall; temporal neighbour proof uses just x1-0 strip even across t wrap. No uncontrolled temporal flat holonomy because time links on x1=0 wall fixed. Then original and tilted rare tails same as two-slab; full space and all time faces integrated. Transverse S mode is decoupled; nonzero response at cut proportional <q,dS>[g_p(k)-g_p(k+1)]; g temporal periodic inverse Laplacian+lambda. Gauge forest sets some S links to identity; additive mode computation should use ungauged potential quotient (orthogonal gradient slice on space-time); gauge-invariant curl insertions. Check topology, gauge independence of additive source when forest along x1, rank/covariance, typical exteriors and refinement scope.",
+      "response": "The fixed wall excludes an independent temporal holonomy in the flat sector. Relative axial gauge still leaves each boundary-to-boundary \\(x_1\\) transporter on a seam link. Setting that link to identity would require the transporter itself to be identity. A rectangle to the fixed lateral wall can bound the seam by its plaquette errors, including for temporal comparisons across the periodic wrap.\n\nThe first unproved step is the global Wilson-to-Maxwell comparison at **relative rare-tail accuracy**. Small plaquette errors and Gaussian covariance convergence do not establish the claimed tail equivalence. The comparison needs uniform error bounds along the stated joint scaling, under both measures and over any exterior class claimed. The identity exterior alone supplies no typical-exterior result.\n\nThe mode response survives conditionally. An additive source descends to the quotient only if it annihilates every allowed gradient. With a normalized transverse eigenmode of eigenvalue \\(\\lambda>0\\), the unit-source periodic Green function gives \\(g(k)-g(k+1)>0\\) for integer \\(0\\le k<(P-1)/2\\). Nonzero response also requires \\(\\langle q,dS\\rangle\\ne0\\).\n\nAs a discriminating control, compare the projected Gaussian rank and source–curl covariance in two relative forests, retaining seam variables, then test Wilson/Gaussian tail ratios under the tilt along the stated scaling.",
+      "parent": "e86ce3220857673e849c08d46cd1a9f88d51073a87650a4e6ddc09248278e517",
+      "child": "9ab9d114b1770b24bdde719bc67387ace0f630f3a53c0b0769a7c3f333062c55",
+      "candidate": "0acf1556d5731f396f3360d20921719a144c2ed8de8cc271b7edd5b1b2674407",
+      "readback": "ff3040a9e898dc2680ac781aa7fe181612aef6988931873ed4f75e492128bfa0",
+      "register_head": "2f4d6027e486140651d2b3bb0532987151cbbfec0a13c90369e3b459bcbb98be"
+    },
+    "xfar": {
+      "brief": "Generalize slab to arbitrary bounded far TIME-face data, lateral walls identity fixed, all seam and upper/lower interior free, d,h buffers >=C ell log beta, k=m/2 fixed multiple ell, H=max(d+h,ell)<=beta^1/128. At both ends allow arbitrary spatial links in common boundary frame with sqrt(beta)|log U|<=beta^1/32. Actual periodic q cut, outside slice links identity. Gaussian expansion same on original good set relative forest, affine raw shifts and mean bounded, cube corrections. On spatial relative 1-forms with lateral tangent zero use cos functions on ith edge-midpoint and sine on two transverse axes; Hodge Laplacian transverse eigenvalues sum 4sin²>=8sin²(pi/(2ell)). Curl kills gradients. Far boundary baseline cut mean M bounded by C ell beta^1/32 e^{-c D/ell} using spatial harmonic propagator and modulus q norm. Source shift B=bK/(J+K) remains ~1/ell. Common covariance isotropic. For any law of end faces (before source tilt) and any normalized positive tilt over walls+u, if |M|<=r B then shifted mean of F>=3V+(1-r)^2B², baseline<=3V+r²B², so positive uniformly r<1/2. Uniform errors for second/fourth moments and baseline sd. Challenge relative spatial boundary spectrum/zero modes, normalization, deep-wall frame impacts on observable, slab volume. Nonidentity outside faces only at far time links, no claim typical unrestricted Wilson sides.",
+      "response": "The conditional Gaussian comparison survives if \\(F=|X|^2\\), \\(V\\) is the variance per component and is common to both ensembles, and the source adds a vector of norm \\(B\\) in the frame used for \\(M\\). The triangle inequality then gives a gap of at least \\((1-2r)B^2\\). Arbitrary mixing and positive reweighting preserve the bound if it holds pointwise in the conditioned data.\n\nThe first open step is the transfer from the relative Hodge spectrum to the actual periodic-cut observable. The proposed modes give the stated gap for the tensor-product relative Laplacian. The argument still needs to show that the linearized cut annihilates exact modes after the seam and frame identifications, and that its normalized pairing with the propagated face data has the claimed \\(C\\ell\\) prefactor. The spectral gap alone gives neither. The nonlinear comparison also needs a uniform second-moment remainder \\(o(B^2)\\) along the allowed joint growth of \\(\\ell,H,\\beta\\). A fixed-volume expansion does not establish that.\n\nA discriminating control is to insert a pure-gradient far-face perturbation into the linearized slab with the actual cut and fixed walls. A nonzero cut response falsifies the projection step.",
+      "parent": "83efc4610fd0fed38ad82ef98eb3b67a6a32a513d02a4925927de2c40b67f7b3",
+      "child": "67aae67ccca34d1316fabf344a4aa2ce9751e8583568db25346bfabd35be57e2",
+      "candidate": "c561fabf45e2982d8f61c9d2bf7dee0b28dcb3f669f2137149853c40b1ee7e03",
+      "readback": "a017745de1e4efc402b584e6bd73af86ce3313dd73dc83f32c306dd65ec6e9d7",
+      "register_head": "d7302a8112dc33de42a2c5ea3d090a39c55575dd023db8118db27ed049ebc452"
+    },
+    "xperiod": {
+      "brief": "Challenge stronger arbitrary-even-period tube theorem. Spatial [0,ell]^3 with lateral tangential links identity; all time slices free with periodic P>=4D+2 even. Symmetric one-step kernel on spatial Haar links integrates temporal links with beta action A_t=temporal plus half two spatial faces. Trace Holder E_beta exp(beta A_t/2)=Tr(T_beta/2 T_beta^(P-1))/Z_beta <= (Z_beta/2/Z_beta)^(1/P) <= exp(C ell³ log beta) by all links near identity, selfadjoint even P. Each changed plaquette tiny, |log G(u)| <= epsilon beta A_0 + C_e ell by square-root distance/Young, uniformly in directions, giving moment+inverse mean budgets. Far time faces <= beta^{-1+1/32} per plaquette except probability exp(-c beta^1/32) if ell<=beta^1/256, under both baseline+normalized tilt. Independent slice axial gauges rel sides pin all end logs <=C ell² beta^-1/2+1/64 <= beta^-1/2+1/32. On [-D,D] D=ceil(C0 ell log beta) all end links within common compact comparison window. Complete actual time faces (all links) fluctuate; integrate first, discard rare configurations even after standardized moments. Fixed spatial walls only. Any hidden inequality/circularity? No time-limit P dependence? Correct cutoff sizes and gauge.",
+      "response": "The trace bound survives if \\(A_t\\) is a nonnegative plaquette deficit and \\(T_\\beta\\) has kernel \\(e^{-\\beta A_t}\\) integrated over temporal links. Inserting \\(e^{\\beta A_t/2}\\) replaces one kernel by \\(T_{\\beta/2}\\). Schatten Hölder gives the stated direction because for self-adjoint \\(T\\) and even \\(P\\), \\(\\|T\\|_P^P=\\operatorname{Tr}T^P\\). The near-identity volume estimate loses \\(O(P\\ell^3\\log\\beta)\\) in the exponent, canceled by the \\(1/P\\) power. For two designated slices, the tail cost \\(\\beta^{1/32}\\) dominates \\(\\ell^3\\log\\beta\\), uniformly in \\(P\\). A union bound over all \\(P\\) slices would lose that uniformity.\n\nThe axial cutoff arithmetic also survives: \\(1/64+2/256=3/128<1/32\\). The gauge step still needs a side-fixed construction bounding every spatial end link by a product of \\(O(\\ell^2)\\) controlled plaquettes, with the observable carried through the gauge change. Slice curvature alone supplies no bound on temporal links. Discriminating control: with spatial links and constrained wall links equal to identity, put a nonidentity temporal holonomy on an interior worldline. Spatial face deficits vanish, yet periodic gauge transformations preserve the holonomy’s conjugacy class.\n\nDiscarding rare faces after standardization separately requires quantitative control of the standardizing denominators.",
+      "parent": "70125b8671d9b6fc69ce97552f47b53ba6d8f8b9ce3d59f16e9ae2f22b875fb6",
+      "child": "ebcfb9515847f70edf323c1822267c8b96879c5ced157a787fbc5c5533ef1c03",
+      "candidate": "51ca0b7733c3b6e8c0461351795b9648117d09946ad267a20959070e9bfc1987",
+      "readback": "749447699c116e45b2194993471820fde4c747ab3dc2479f0ac0add8e92eb63a",
+      "register_head": "446d8a3d5438d6130c2ab0afaaaf93090ee949ad51b9215f9691792543967720"
+    },
+    "xtrans": {
+      "brief": "Open spatial 3-cube with lateral tangential Dirichlet links: components i are length-ell midpoint cosines in own direction (Neumann edge components), ordinary sine in two transverse axes. Gradient of Dirichlet vertex scalar lies in span s=(2sin(pi n_i/(2ell))) for all n_i>=1; if one n_i=0 only matching component exists, divergence zero. Finite differences give curl norm sum per mode lambda|A|²-|s·A|², lambda>=8 sin²(pi/(2ell)) on transverse modes. Thus far boundary transverse harmonics decay e^{-cD/ell}. Baseline cut mean <= C ell beta^1/32 exp(-c D/ell), from ||q||<=C/sqrt(ell), operator norm d_s<=sqrt12, ||Y||<=C ell^1.5 beta^1/32. Source addition at inner seam independent of far data and same bK/(J+K). Compatible any small far faces with Dirichlet sides. Check cos(0) normalization for n_i=0, temporal gradients, operator bounds and unknown longitudinal fields in Wilson to Maxwell comparison.",
+      "response": "The spatial curl bound survives with orthonormal modes. The constant midpoint cosine has norm \\(\\sqrt{\\ell}\\), while the nonzero midpoint cosines have norm \\(\\sqrt{\\ell/2}\\). A mode with exactly one zero index has only the matching component and is divergence-free. At least two indices are positive, giving the stated lower bound on \\(\\lambda\\). The three supplied norms multiply to \\(O(\\ell\\beta^{1/32})\\).\n\nThe first open step is “thus” decay. A spatial gap gives exponential attenuation once the propagation equation and boundary conditions in the \\(D\\) direction are specified. For the standard discrete Maxwell recurrence, the decaying branch has rate \\(2\\operatorname{arsinh}(\\sqrt{\\lambda}/2)\\). A Wilson comparison needs a separate estimate for the gauge-invariant observable. Spatial transverse projection alone does not control \\(F_{0i}=\\Delta_0 A_i-\\Delta_i A_0\\). Even with the stated bound, vanishing requires \\(cD/\\ell-\\log\\ell-\\tfrac1{32}\\log\\beta\\to+\\infty\\).\n\nAs a control, impose the same seam source with and without a normalized lowest one-zero transverse mode on the far face. Repeat with the source removed. Check the decay rate, the source increment \\(bK/(J+K)\\), and whether that increment changes with the far data. Check shared-edge compatibility before imposing the mode.",
+      "parent": "fd6fb8da44f7ed5a22a3453efff2bf17ab60b362c49f7a8218fc89010fbffed0",
+      "child": "ba0f5a1183f9886cd37de2caef7ee7da9cd817f2ca7f9c1db9c85aa8fe174b73",
+      "candidate": "820aca60da999ef79965beb8295fdf7456b82076f43e97f4f0350cd9f52a984b",
+      "readback": "798b15638381e46c32c34f1b6fe1be861ea730cd7294ee3b4e55ad8583bd363b",
+      "register_head": "b5b807ebd16ffe91f8a25a8612616be63ba4246d594fc4e4b9ee5cd64cf9f7f3"
+    },
+    "xline": {
+      "brief": "Exact torus band q for 12,13 is separable with same direction-1 factor u(x) which is periodic reflection-symmetric about (ell-1)/2. On even N,ell, map x->ell-1-x swaps two halves of [ell,N-1]. Band has M1 frequencies per axis. By Cauchy projection f_{[0,ell-1]} <=ell M1/N. Thus squared weight at x>=(N+ell)/2 at least (1-ell M1/N)/2; >=42% at infinite aspect. Power inside cube per orientation <=ell²(ell+1)(M1/N)^3->(2pi)^-3. For high x, positive first path = full based straight Wilson line W1 times negative first path, making X=A+Ad(W1)B. Exact split rest, high squares and cross. All parallel selected direction1 links contribute to plaquettes at same x, producing independent conditional noises of two groups. Check parity, bounds, evidence implications: statements on weights alone do not establish dynamical variance or holonomy dominance.",
+      "response": "For even \\(N,\\ell\\), the reflection exchanges the two halves of \\([\\ell,N-1]\\) exactly. With unit total squared norm and \\(M_1\\) orthonormal Fourier modes, Cauchy–Schwarz gives the stated slab and cube bounds for the separable band. The high-half bound tends to \\(42.04\\%\\) if \\(\\ell M_1/N\\to1/(2\\pi)\\). The cube bound has the quoted limit if also \\(\\ell\\to\\infty\\). Infinite aspect alone needs a mode-count argument establishing that scaling in the chosen order of limits.\n\nThe first open algebraic hypothesis is the path convention. Check that the positive transporter equals \\(W_1\\) times the negative transporter with \\(W_1\\) based at the common root and oriented as stated. Then the adjoint split follows. Any gauge projection used afterward needs its own check, and the squared-norm split must retain the cross term.\n\nThe first invalid inference is conditional independence from link direction and \\(x\\)-locality alone. Parallel links at the same \\(x\\) can share a Wilson plaquette. For the Wilson action, check that no plaquette meets both groups after conditioning on their complement. As a discriminating control, resample the groups under that conditional law and measure the gauge-invariant cross term and conditional variance. Band weight alone establishes neither variance nor holonomy dominance.",
+      "parent": "c7e42bb37e34f3a06bdce123f07e6e39f6d4dd532a097802589869121a5266fa",
+      "child": "32c304528172fc6a277943f955f7ce83ad2f3cc6923a161cb82ac3e5004540bb",
+      "candidate": "757eea03b16f69badafdfb5d9a4d5e7bdac26e203fe07b95c1c65ab6f3399504",
+      "readback": "4b5dea53a466b5a2e6a3c179bd82bf13af6d85825a77ebc69a8101ec0824a8e3",
+      "register_head": "d02fcd0d30af25593e015e381a3a5933bb9fdb9b1f7c0bebedf967bace3d9b2a"
+    },
+    "xrate": {
+      "brief": "For the same prescribed rotor, there is at least one completely neutral factorized oscillator at n=(2,0), frequency (2N/L)sin(2pi/N)<=4pi/L. Its inverse purity is coth(t omega/2), so full and global-Cartan-projected inverse purity >=coth(2pi t/L)>1. Remaining charged and neutral excitation inverse purity >=1. Positive trace short-time envelope and variational Gaussian fibre (neutral product, cross terms zero) imply log ratio O((log N)^1/3). Distinguish leading log ratio 2 vs inverse-purity <2. Challenge factorization and signs; no claim about local Gauss projection.",
+      "response": "The oscillator bound survives **if** \\(n=(2,0)\\) supplies an independent positive-frequency oscillator, the Hamiltonian splits off that oscillator, and global Cartan acts trivially on its entire Fock space. Then both Gibbs states factorize, and each has inverse purity at least \\(\\coth(t\\omega/2)\\ge \\coth(2\\pi t/L)>1\\) for \\(0<t/L<\\infty\\). The inequality follows because \\(\\coth\\) decreases and \\(\\omega\\le 4\\pi/L\\). The remaining normalized density operator contributes inverse purity at least one.\n\nThe **first open hypothesis** is exact factorization. A neutral Fourier label and vanishing cross terms in a trial Gaussian do not establish a tensor factor of the physical Hamiltonian. Even with factorization, trace positivity alone gives no \\(O((\\log N)^{1/3})\\) bound on the log ratio. The trace estimates must control numerator and denominator in the required directions. A leading coefficient of \\(2\\) in a log asymptotic is a separate statement from inverse purity below \\(2\\).\n\n**Discriminating control.** At finite \\(N\\), check whether \\(Z_P(s)/Z_{\\rm osc}(s)\\) matches the trace of the independently constructed projected remainder at \\(s=t,2t\\). Use \\(Z_P(t)^2/Z_P(2t)\\) with the same commuting projector throughout, then take \\(N\\to\\infty\\) at fixed \\(t/L\\).",
+      "parent": "9501485b5c6a5a7664d423cd8ceaa7f39a9688df2ccf9e5cf9ecaa6eb38b92bc",
+      "child": "4ba39f88c2a556512d040f9457b1b0f67bbaae5fa783784fe63c4873a09bff24",
+      "candidate": "c132002b1145134640ef238f90cecfdcd052dd5a222757be26ac675c2ef1af6f",
+      "readback": "d579e9017b5336492ba2860d670b65d63728d4c862a860eed812785cd6306445",
+      "register_head": "055482696971cbab4c2d2e45e2b417e3b5bcee1cd090f29b288c7c5c659daf40"
+    }
+  },
+  "controls": {
+    "slab_check": [
+      {
+        "ell": 2,
+        "lower": 1,
+        "upper": 2,
+        "n": 14,
+        "free": 13,
+        "b": 0.0007317982471161618,
+        "V": 1.652488481259629e-06,
+        "J": 9.666666666666668,
+        "K": 1.9999999999999982,
+        "computed": 0.00012545112807705623,
+        "predicted": 0.0001254511280770562,
+        "standardized": 0.003888078956798688
+      },
+      {
+        "ell": 2,
+        "lower": 2,
+        "upper": 2,
+        "n": 20,
+        "free": 19,
+        "b": 0.00012732200375003457,
+        "V": 5.006305079667652e-08,
+        "J": 9.666666666666668,
+        "K": 1.6666666666666652,
+        "computed": 1.872382408088744e-05,
+        "predicted": 1.8723824080887422e-05,
+        "standardized": 0.002858881585881388
+      },
+      {
+        "ell": 3,
+        "lower": 3,
+        "upper": 4,
+        "n": 28,
+        "free": 224,
+        "b": 8.860177551299588e-05,
+        "V": 1.4732115666945994e-07,
+        "J": 8.19642857142857,
+        "K": 2.2,
+        "computed": 1.874912185366041e-05,
+        "predicted": 1.8749121853660418e-05,
+        "standardized": 0.0009741394200270181
+      },
+      {
+        "ell": 3,
+        "lower": 6,
+        "upper": 4,
+        "n": 26,
+        "free": 332,
+        "b": 0.0001270483226374336,
+        "V": 3.0293362989644907e-07,
+        "J": 8.19642857142857,
+        "K": 2.1961538461538455,
+        "computed": 2.684776999560243e-05,
+        "predicted": 2.684776999560243e-05,
+        "standardized": 0.0009713893174398285
+      }
+    ],
+    "time_checks": {
+      "open_faces": [
+        {
+          "ell": 2,
+          "depth": 3,
+          "min_lambda": 3.9999999999999982,
+          "transverse": 5,
+          "gradients": 1,
+          "arbitrary_wall_mean": 9.43890978752519e-06,
+          "mode_solution": 9.438909787525217e-06,
+          "pure_gradient_far_face": 3.684050077752381e-20
+        },
+        {
+          "ell": 3,
+          "depth": 3,
+          "min_lambda": 1.999999999999997,
+          "transverse": 28,
+          "gradients": 8,
+          "arbitrary_wall_mean": -1.889856135787178e-05,
+          "mode_solution": -1.8898561357871734e-05,
+          "pure_gradient_far_face": -2.096188646283774e-20
+        },
+        {
+          "ell": 3,
+          "depth": 5,
+          "min_lambda": 1.999999999999997,
+          "transverse": 28,
+          "gradients": 8,
+          "arbitrary_wall_mean": -1.3519263517363477e-06,
+          "mode_solution": -1.3519263517363464e-06,
+          "pure_gradient_far_face": 8.872629519768247e-21
+        }
+      ],
+      "periodic": [
+        {
+          "ell": 2,
+          "temporal": 6,
+          "axial_forest": 1,
+          "free": 36,
+          "response": 0.00010976973706742432,
+          "mode_response": 0.0001097697370674243
+        },
+        {
+          "ell": 2,
+          "temporal": 6,
+          "axial_forest": 2,
+          "free": 36,
+          "response": 0.00010976973706742424,
+          "mode_response": 0.0001097697370674243
+        },
+        {
+          "ell": 2,
+          "temporal": 10,
+          "axial_forest": 1,
+          "free": 60,
+          "response": 0.00011032366341090995,
+          "mode_response": 0.00011032366341091002
+        },
+        {
+          "ell": 2,
+          "temporal": 10,
+          "axial_forest": 2,
+          "free": 60,
+          "response": 0.00011032366341091005,
+          "mode_response": 0.00011032366341091002
+        },
+        {
+          "ell": 3,
+          "temporal": 6,
+          "axial_forest": 1,
+          "free": 216,
+          "response": 0.00027640399235343303,
+          "mode_response": 0.0002764039923534333
+        },
+        {
+          "ell": 3,
+          "temporal": 6,
+          "axial_forest": 2,
+          "free": 216,
+          "response": 0.00027640399235343336,
+          "mode_response": 0.0002764039923534333
+        }
+      ]
+    },
+    "verify_cut": {
+      "stencil": [
+        {
+          "ell": 2,
+          "parity": 0,
+          "sites": 1356,
+          "cut_error": 1.4784892582902023e-16,
+          "conditional_staple_change": 0.0,
+          "source_change": 0.0,
+          "gauge_error": 5.551115123125783e-16,
+          "connector_error": 2.8441001681421824e-16
+        },
+        {
+          "ell": 2,
+          "parity": 1,
+          "sites": 1372,
+          "cut_error": 3.1041857514598254e-16,
+          "conditional_staple_change": 0.0,
+          "source_change": 0.0,
+          "gauge_error": 1.6653345369377348e-16,
+          "connector_error": 2.8441001681421824e-16
+        },
+        {
+          "ell": 4,
+          "parity": 0,
+          "sites": 10948,
+          "cut_error": 3.8583463578333287e-16,
+          "conditional_staple_change": 0.0,
+          "source_change": 0.0,
+          "gauge_error": 9.992007221626409e-16,
+          "connector_error": 1.0007415106216803e-15
+        },
+        {
+          "ell": 4,
+          "parity": 1,
+          "sites": 10976,
+          "cut_error": 4.1519003731401124e-16,
+          "conditional_staple_change": 0.0,
+          "source_change": 0.0,
+          "gauge_error": 4.440892098500626e-16,
+          "connector_error": 1.0007415106216803e-15
+        }
+      ],
+      "bessel_quadrature_orders": [
+        96
+      ],
+      "concentrations": [
+        0.0,
+        0.01,
+        1.0,
+        8.0,
+        21.0
+      ]
+    },
+    "rotor_check": {
+      "nonphysical_control": "7 rotor angles, charged Cartesian occupations of total degree <=3, four neutral levels",
+      "cutoff": 8,
+      "angle_sites": 7,
+      "intact_neutral_dimension": 2,
+      "trace_factorization_at_two_periods": [
+        0.9999999999999997,
+        1.0000000000000007
+      ],
+      "neutral_gamma": 1.2320152385126106,
+      "projected_gamma": 8.489559969957519,
+      "remainder_gamma": 6.890791367326608
+    },
+    "spatial": [
+      {
+        "ell": 2,
+        "n": 14,
+        "modes_per_axis": 2,
+        "inside_fraction": 0.0014398989287455106,
+        "inside_ceiling": 0.034985422740524776,
+        "long_path_fraction": 0.3642165094355415,
+        "long_path_floor": 0.35714285714285715
+      },
+      {
+        "ell": 4,
+        "n": 28,
+        "modes_per_axis": 2,
+        "inside_fraction": 0.0015067179945284503,
+        "inside_ceiling": 0.029154518950437313,
+        "long_path_fraction": 0.36583002161964817,
+        "long_path_floor": 0.35714285714285715
+      },
+      {
+        "ell": 8,
+        "n": 512,
+        "modes_per_axis": 10,
+        "inside_fraction": 0.00019241209511637318,
+        "inside_ceiling": 0.004291534423828125,
+        "long_path_fraction": 0.42581927206290215,
+        "long_path_floor": 0.421875
+      },
+      {
+        "ell": 16,
+        "n": 2048,
+        "modes_per_axis": 20,
+        "inside_fraction": 0.00017540009234829503,
+        "inside_ceiling": 0.0040531158447265625,
+        "long_path_fraction": 0.4256351852896229,
+        "long_path_floor": 0.421875
+      },
+      {
+        "ell": 32,
+        "n": 8192,
+        "modes_per_axis": 40,
+        "inside_fraction": 0.00016661853710105192,
+        "inside_ceiling": 0.003933906555175781,
+        "long_path_fraction": 0.4255330334547549,
+        "long_path_floor": 0.421875
+      }
+    ]
+  },
+  "artifact_sha256": {
+    "cut_average.py": "d43bb33fb53ade285ceb1532acee8b1e94b0b82f6245dae6eadb38609fae7a3c",
+    "Exterior.lean": "7553761f7759e7ffef621091dbdf09d2579b47c26bba3e45cea3c2dfe19ee2b4",
+    "measurements.json": "d7581c81e081df9337714218d55312244fb35049034a6363aedfab6769be75c7",
+    "mutations.json": "527b72fc9de1b4bd3fab58d0a076827f26473ba32373069b980c8b569c73070f",
+    "paired.py": "73f3d1e19cb902c5b54777eb4b76b926527087bb085723926906490e38ff1104",
+    "periodic-time.md": "28b6a3476858e57df6d98f085994b5bb2bf5b7cbbc2ec6779a20f30242b09a1f",
+    "periodic.md": "4d7be92529316ab3d6844d37f0da883d501ff11c630e2107b220e1da12d58c4a",
+    "README.md": "84b8478d1fad1ecfa1803bdc483c0ca1a006e114bc8e9e838a095f9ad01ea1d6",
+    "rotor-rates.md": "26f543920d969f8804cbdcc135f86bce86595c7aff9db4ef8390949017d5831d",
+    "rotor_check.py": "58a956183ea386d8eadce4602107046ad23ec7a3e241ab16313ac6579d88d5e6",
+    "slab_check.py": "5768501473e55a830360c483e7aed34e1d93cd499e2c33d63f35550ee09c498c",
+    "spatial.py": "43287b93fd4170eb4f5e16ae96a14e13d4d8ff0d6d710b183c80c3cbe3bdd421",
+    "time_checks.py": "8b87daafb90121cc22ca7d396f69f8c8df217d968bd155ab7e2ea1c0ba018cd8",
+    "two-slabs.md": "84ced1b1d33b5b11eff054dab8b364d230601a6de2d629a53263cb3983ac74bb",
+    "verify_cut.py": "fa6203fd63f0c675176957de3a086d51044cfd0b467e0c5702c23664f3b453ec",
+    "winding.md": "c57bfbe095d9d18a8183937e4efad87aad37f90caf9ea43c24c281564e84b8a0"
+  }
+}
