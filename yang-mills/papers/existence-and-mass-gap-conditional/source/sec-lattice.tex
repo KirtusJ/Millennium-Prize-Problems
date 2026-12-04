@@ -160,7 +160,17 @@ Lemma~\ref{l:inherit} and the positivity of the limit hold with Lemma~\ref{l:rp}
 Lemma~\ref{l:states}, since they concern test functions of fixed compact support. The contraction bound
 (P3) and the inequality~\eqref{e:latdecay} are not available in this form on a torus, where the time shift
 does not preserve the positive-time algebra; this is why the theorem is stated for lattice states on
-$\Z^4$. A gap hypothesis of the weak kind, which is a statement about numbers, applies to any approximating
+$\Z^4$. The restriction is necessary and not a matter of convenience: on a periodic time axis the
+correlations are traces over all states and not vacuum expectations, and a gap in lattice units does not
+force a trivial limit. A reviewer's example: a symmetric stochastic transfer matrix on $2M$ states with
+eigenvalue $1$ once, $\tfrac12$ with multiplicity $M-1$ and $\tfrac12r$ with multiplicity $M$, and the
+observable $\pm1$ on paired states, has on a ring of $N$ steps the correlation
+$\bigl[(r/2)^k+(r/2)^{N-k}+(M-1)2^{-N}(r^k+r^{N-k})\bigr]/\bigl[1+(M-1)2^{-N}+M(r/2)^N\bigr]$; with
+$a_n=2^{-n}$, $N_n=n2^n$, $M_n-1=4^{N_n}$ and $r_n=(1+a_n)^{-1}$ the circumference $N_na_n$ tends to
+infinity, the gap is $\log2$ in lattice units, and the correlation at $k_na_n\to t$ tends to $e^{-t}$, while
+the vacuum correlation $(r_n/2)^{k_n}$ tends to zero. (We verified the limit from the displayed formula and
+not the formula itself.) An extension of Theorem~\ref{t:nogo} to tori would need a bound on the weight of
+excited states in the trace. A gap hypothesis of the weak kind, which is a statement about numbers, applies to any approximating
 sequence, including the iterated limit of E2 (first $a\to0$ in a fixed box, then the box to infinity), by
 Proposition~\ref{p:persist}.
 (2) Fields that transform under $W_4$ by a finite-dimensional representation, such as the lattice versions
