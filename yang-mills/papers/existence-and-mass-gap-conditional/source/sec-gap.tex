@@ -114,12 +114,20 @@ finite, the extrapolations are fits, and effective masses bound the mass from ab
 \subsection{What would refute the stipulation}
 The stipulations are stated so that each has a definite refutation.
 \begin{enumerate}[leftmargin=2em]
-\item \emph{Of\/ $\lgap$.} A single cluster $f\in\cV_+$ for which
-$B^{\xi_*}(f,\tau_tf)-|B^{\xi_*}(\one,f)|^2$ is not bounded by any exponential. By
-Theorem~\ref{t:crit} this is equivalent to spectrum of $H^{\xi_*}$ accumulating at zero; a massless
-particle coupled to gauge-invariant local fields would produce it.
-\item \emph{Of L4.} A proof that $\gamma_n/a_n\to0$ along the sequence, that is, that the correlation length
-in lattice units grows faster than $1/a_n$.
+\item \emph{Of\/ $\lgap(m)$, for a given $m$.} A single cluster $f\in\cV_+$ for which
+$e^{mt}\bigl(B^{\xi_*}(f,\tau_tf)-|B^{\xi_*}(\one,f)|^2\bigr)$ is unbounded in $t$. By
+Theorem~\ref{t:crit} such an $f$ exists exactly when $H^{\xi_*}$ has spectrum in $(0,m)$ (the vacuum of the
+selected phase being unique by E6). The cluster may well decay at a smaller rate: for a Hamiltonian with
+levels $0$ and $\tfrac12$ and $m=1$, the excited vector gives $e^{-t/2}$.
+\item \emph{Of\/ $\lgap(m)$ for every $m>0$.} For each $m>0$ a cluster $f_m$ as above; equivalently,
+spectrum of $H^{\xi_*}$ accumulating at zero. The clusters may depend on $m$. One cluster whose truncated
+correlation is bounded by no exponential is sufficient and is what a massless particle coupled to
+gauge-invariant local fields would produce, but it is not necessary: on finitely supported sequences with
+$He_0=0$, $He_k=k^{-1}e_k$, every vector decays at some positive rate of its own, the vacuum is unique, and
+the spectrum accumulates at zero.
+\item \emph{Of \textup{L4} with a given $m$.} $\liminf_n\gamma_n/a_n<m$. \emph{Of \textup{L4} for every
+$m>0$:} $\liminf_n\gamma_n/a_n=0$, that is, along a subsequence the correlation length in lattice units
+grows faster than $1/a_n$.
 \item \emph{Of a proposed proof.} Applicability of the argument, unchanged, to $\U(1)$
 (Section~\ref{ss:record}); or a lower bound on $\gamma_n$ uniform in $n$, which by
 Theorem~\ref{t:nogo} proves triviality instead.

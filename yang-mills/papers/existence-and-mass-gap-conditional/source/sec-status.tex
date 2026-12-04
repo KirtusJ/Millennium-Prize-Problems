@@ -4,10 +4,14 @@ Table~\ref{tab:ledger} sets the requirements of Section~\ref{s:problem} against 
 the theorems of record G1 to G5; the construction~E as its assessment of 10 November 2026 describes it; and
 E together with $\lgap$. The entries for~E are those of~\cite{YMG} and inherit its standing: the assessors
 write that they ``do not claim to fully understand the proof yet'', and the independent verification of the
-Osterwalder--Schrader axioms covers the correlation functions of one field. Statements by a working group
-on the problem hosted by the Kavli Institute for Theoretical Physics, the latest of which is dated
-25 November 2026, were not read for this paper~\cite{KITP}; a reader who needs the current standing of~E
-should consult them.
+Osterwalder--Schrader axioms covers the correlation functions of one field. A committee hosted by the Kavli Institute for Theoretical Physics has issued four statements on the
+submission~\cite{KITP}. We read the fourth, dated 25 November 2026. It says of the first submission that
+``the formal theorem OpenAI offered as the test of its claim was initially a bit too weak to establish that
+the theory constructed is Yang--Mills theory, and we had to formulate stronger tests of our own, which the
+submission passed''; that ``the earlier work on which the construction rests is not properly credited''; and
+that the remaining material was released on that day unassessed, the release being ``not an endorsement of
+this material''. The first three statements were not read. A reader who needs the current standing of~E
+should consult the committee's releases.
 
 \begin{table}[ht]
 \centering\small
@@ -71,7 +75,10 @@ and stipulations, formulated and proved the statements of Sections~\ref{s:forms}
 formal proofs of Appendix~\ref{app:lean} and the program of Appendix~\ref{app:prog}, and drafted the text.
 Instances of the same model, given the text of the statements and asked to break them with programs of
 their own, served as internal reviewers; their findings are incorporated and their reports are in the
-supplementary material~\cite{Supp}. Readings of several sources recorded in earlier working notes of the
+supplementary material~\cite{Supp}. A further review was made, at the author's request, by a language model
+of a second developer (a GPT model of OpenAI); it corrected the strong-coupling condition quoted in
+Section~\ref{ss:G3}, the quantifiers of the list of refutations in Section~\ref{s:gap}, the statement of
+stipulation L7 and the mixture check of Appendix~\ref{app:prog}, and those corrections are incorporated. Readings of several sources recorded in earlier working notes of the
 same study were made by language-model assistants and not by the author; where this paper relies on such a
 reading the bibliography says so.
 
@@ -79,8 +86,8 @@ reading the bibliography says so.
 The machine-checked statements are listed in Appendix~\ref{app:lean}; they are three elementary steps, and
 nothing else in the paper is machine-checked. The numerical checks of Appendix~\ref{app:prog} test formulas
 on finite models and prove nothing. No person other than the author has read the paper, and there has been
-no independent human mathematical review. Agreement among instances of one language model is not
-independent review and is not peer review.
+no independent human mathematical review. Agreement among instances of one language model, or between
+language models of two developers, is not independent review and is not peer review.
 
 \subsection*{Data and code availability}
 The \LaTeX{} source, the Lean file with its output, the program with its result file, and the review

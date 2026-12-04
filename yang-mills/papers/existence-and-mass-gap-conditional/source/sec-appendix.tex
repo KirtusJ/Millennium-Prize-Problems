@@ -44,8 +44,7 @@ The program \texttt{supplement/checks/ym\_gs\_checks\_v2.py} of~\cite{Supp} test
 Section~\ref{s:forms} and the mechanism of Theorem~\ref{t:nogo} on finite models: diagonal Hamiltonians,
 direct sums of them for mixtures, and a one-dimensional Gaussian chain. Its predicates were written in the
 header before the first run, the seed is fixed, and the result file is not overwritten. These are checks of
-formulas against errors of sign, normalisation and quantifier. They prove nothing, and the mixture check in
-particular computes both sides from the same model.
+formulas against errors of sign, normalisation and quantifier. They prove nothing.
 
 \emph{Outcome.} The first version failed two of its fourteen predicates, both concerning step~(a) of
 Theorem~\ref{t:quant}, through defects of the program: an orbit bound was computed with a map whose part
@@ -70,8 +69,8 @@ P2 & inequality (B2) on $300$ vectors, seven times & holds\\
 P2c & a level below $m$ is detected from a spanning set & ratio $1.8\times10^{6}$; holds\\
 P2d & degenerate vacuum: the limit is $\|(E_0-P_\Omega)u\|^2>0$ & holds\\
 P3 & effective masses bound the lowest level from above & smallest excess $0.022$; holds\\
-P4 & mixture of four phases, one of weight zero: variance identity; mass is the least mass among phases of
-positive weight; three vacua; one vacuum if the phases coincide & holds (four predicates)\\
+P4 & mixture of four phases, one of weight zero: (a) variance identity; (b)--(d) mass and number of vacua
+of the mixture & (a) holds; (b)--(d) reported as holding but defective, see below\\
 P5 & boost: energy brought into $(0,m)$ below the mass shell, never from above it & $2000+2000$ points; holds\\
 P6 & Gaussian chain: fixed gap in lattice units gives a vanishing limit away from coincidences; scaling
 gap gives the continuum correlation & $3.9\times10^{-85}$ at $n=10$; holds (two predicates)\\
@@ -79,6 +78,31 @@ gap gives the continuum correlation & $3.9\times10^{-85}$ at $n=10$; holds (two 
 \end{tabular}
 \caption{Numerical checks. ``Holds'' means the predicate fixed in advance was satisfied.}\label{tab:checks}
 \end{table}
+
+\emph{Correction to the mixture check.} A reviewer found that predicates P4(b) to P4(d) did not do what
+their description said: the program joined the lists of levels supplied for the phases instead of computing
+the spectrum of the mixture from its form, and counted distinct levels, which cannot measure the dimension
+of a kernel. The finding is correct; version~2 and its result are kept unchanged. The program
+\texttt{supplement/checks/ym\_gs\_mixture\_checks\_v1.py} replaces those three predicates. It builds each
+Hilbert space as the quotient of a common space by the null space of the form, computes the transfer
+operator on the quotient, and reads the number of vacua and the mass from that operator; nothing is read
+from the levels used to build a model. Its ten predicates, fixed before the first run, all hold, and two
+runs in fresh directories gave identical result files (SHA-256
+\texttt{f3b91a9f\allowbreak 2228aacf\allowbreak d657a8ea\allowbreak 23f7a1ff\allowbreak d9efb7fe\allowbreak
+0d0e4f7b\allowbreak a46bb866\allowbreak 899eed32}):
+\begin{itemize}[leftmargin=2em]
+\item three exact controls supplied by the reviewer: two phases with the same levels and different forms,
+whose mixture has two vacua; the same phase twice, one vacuum; two different forms with the same
+expectations (the example after Proposition~\ref{p:single}), one vacuum and mass~$2$;
+\item the former oracle, applied to the first control, returns one vacuum where there are two;
+\item $60$ random models with four phases of different expectations, one of weight zero and smaller mass
+($240$ phases, the hypotheses tested on each): the mass of the mixture is the least mass among phases of
+positive weight (Proposition~\ref{p:mix}; largest relative deviation $4\times10^{-15}$), the variance
+identity~\eqref{e:variance} holds on $1200$ vectors (largest deviation $1.2\times10^{-12}$), and the mixture
+has more than one vacuum in every model (three in each);
+\item $60$ random models whose phases have different forms and one common expectation functional: the
+mixture has exactly one vacuum in every model, and its mass is again the least.
+\end{itemize}
 
 \section{Index of hypotheses}\label{app:index}
 \begin{center}\small

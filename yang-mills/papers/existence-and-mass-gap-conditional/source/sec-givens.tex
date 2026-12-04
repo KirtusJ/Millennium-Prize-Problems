@@ -75,11 +75,33 @@ and the Hamiltonian and needs neither rotation invariance nor the growth conditi
 Section~\ref{s:forms} (Theorem~\ref{t:quant}; compare~\cite[Ch.~6]{GJ}).
 
 \subsection{G3: clustering at fixed strong coupling}\label{ss:G3}
-For $G=\SU(N)$ and $\mathrm{SO}(N)$ in any dimension $d$, with the coupling in 't~Hooft scaling, Shen, Zhu
-and Zhu~\cite{SZZ} prove that for $|\beta|<1/(16(d-1))$ the infinite-volume measure is unique and satisfies
-log-Sobolev and Poincar\'e inequalities, and that covariances of functions of finitely many edges decay
-exponentially in their separation. So at a fixed, sufficiently strong coupling the lattice transfer
-operator has a positive gap in lattice units. Earlier cluster expansions reach the same regime for general
+For $G=\SU(N)$ and $G=\mathrm{SO}(N)$ in any dimension $d$, with the coupling in 't~Hooft scaling, Shen,
+Zhu and Zhu~\cite{SZZ} work under the strong-coupling condition (their Assumption~1.1, in the form~(1.3))
+\[
+|\beta|<\frac{1}{16(d-1)}\quad\text{for }\SU(N),\qquad
+|\beta|<\frac{1}{32(d-1)}-\frac{1}{16N(d-1)}=\frac{N-2}{32N(d-1)}\quad\text{for }\mathrm{SO}(N);
+\]
+in $d=4$ these are $|\beta|<1/48$ and $|\beta|<(N-2)/(96N)$. Under it they prove that the infinite-volume
+measure is unique (Theorem~1.2) and satisfies a log-Sobolev inequality (Theorem~1.4), and that for smooth
+functions $f$, $g$ of finitely many edges with disjoint sets of edges $\Lambda_f$, $\Lambda_g$
+(Corollary~1.6)
+\[
+\mathrm{Cov}(f,g)\le c_1\,\dim\mathfrak g\;e^{-c_N\,d(\Lambda_f,\Lambda_g)}
+\bigl(|||f|||_\infty|||g|||_\infty+\|f\|_{L^2}\|g\|_{L^2}\bigr),
+\]
+where $c_1$ depends on the numbers of edges $|\Lambda_f|$, $|\Lambda_g|$ and the rate $c_N>0$ on the
+coupling, $N$ and $d$ only.
+
+The step from this to the transfer operator is ours. Let $f$ be a smooth function of finitely many edges
+in positive time. The norms and the number of edges of the translate $\tau_{2k}f$ do not depend on $k$, and
+its distance from the reflected function grows like $2k$, so the corollary gives
+$B(f,\tau_{2k}f)-|B(\one,f)|^2\le K_fe^{-2c_Nk}$ for $k\ge k_f$. The classes of such $f$ span a dense subspace,
+and the converse half of Remark~\ref{r:discrete} gives $\gamma\ge c_N>0$: at a fixed coupling in this range
+the transfer operator of the infinite-volume state has a gap in lattice units. (We take the state to be the
+measure of~\cite{SZZ}, which is the limit of their finite-volume measures; we have not compared their
+boundary conditions with the tori of Lemma~\ref{l:states}. Their Poincar\'e inequality concerns the
+generator of a stochastic dynamics, a different operator from the transfer operator, and is not what is
+used.) Earlier cluster expansions reach the strong-coupling regime for general
 compact groups~\cite{OS78,Sei82}; we cite~\cite{SZZ} because its statement was located and read. By
 Theorem~\ref{t:C} a statement of this kind cannot hold with a constant that survives $a_n\to0$.
 

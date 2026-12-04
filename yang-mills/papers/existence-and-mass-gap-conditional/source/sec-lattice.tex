@@ -133,10 +133,24 @@ Under L4w, apply Proposition~\ref{p:persist}, taking for $b_n$ and $c_n$ the two
 L4w; they converge to $B(f,\tau_tf)$ and $|B(\one,f)|^2$ by Lemma~\ref{l:inherit}(a). The displayed inequality is
 Theorem~\ref{t:crit}(C).
 (iii) Proposition~\ref{p:mass}; here $D_f=F$ because $\ker H=\C\Omega$.
-(iv) The system $S$ satisfies E0$'$ by L7, Euclidean invariance by (i) and L6, reflection positivity and
-symmetry by (i), where positivity extends from compactly supported test functions to those of~\cite{OS2} by
-the continuity that L7 provides, and the cluster property by (ii). The reconstruction theorem (G2) gives the
-Wightman theory, with $\cH$ and $H$ as its Hilbert space and Hamiltonian. Lemma~\ref{l:boost} converts the
+(iv) By L7 each $S(v;\cdot)$ is a continuous functional on ${}^0\!\cS(\R^{4k})$ satisfying E0$'$. The space
+$C_c^\infty(\R^{4k}_{\ne})$ is dense in ${}^0\!\cS(\R^{4k})$. Indeed, let $f\in{}^0\!\cS$, let $\chi$ be smooth,
+equal to $0$ on $[0,1]$ and to $1$ on $[2,\infty)$, and put
+\[
+f_\varepsilon(x)=f(x)\,\bigl(1-\chi(\varepsilon|x|)\bigr)\prod_{i<j}\chi\bigl(|x_i-x_j|/\varepsilon\bigr)
+\in C_c^\infty(\R^{4k}_{\ne}).
+\]
+By Taylor's formula, $f$ and each of its derivatives are bounded by
+$C_{N,M}\,|x_i-x_j|^N(1+|x|)^{-M}$ for all $N$, $M$, while a derivative of order $\alpha$ of the cut-offs is
+$O(\varepsilon^{-|\alpha|})$ and is supported where some $|x_i-x_j|\le2\varepsilon$ or $|x|\ge1/\varepsilon$;
+so $f_\varepsilon\to f$ in every Schwartz seminorm. If $f$ is supported in positive times, a translation of
+$f_\varepsilon$ by $\varepsilon$ in time has compact support in positive times and the same limit. Hence symmetry and Euclidean
+invariance, from (i) and L6, and reflection positivity, from (i), pass by continuity from compactly supported
+test functions to those of~\cite{OS1,OS2}; and the Hilbert space that those test functions define is the
+space $\cH$ of (i), since the classes of $\cV_+$ are dense in it by the same approximation and the
+continuity of $B$. The reconstruction theorem (G2) gives the Wightman theory, with $\cH$ and $H$ as its
+Hilbert space and Hamiltonian. Its vacuum is unique because $\ker H=\C\Omega$ by (ii): a vector invariant
+under all translations is invariant under time translations. Lemma~\ref{l:boost} converts the
 gap of $H$ into the statement on the energy--momentum spectrum.
 \end{proof}
 
