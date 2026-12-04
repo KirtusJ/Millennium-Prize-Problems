@@ -26,7 +26,7 @@ let $\mathcal C_k$ be a countable subset of $C_c^\infty(\R^{4k}_+)$ such that
 $\mathcal C_k\cap C_c^\infty(K)$ is dense in the Fr\'echet space $C_c^\infty(K)$ for each $K$ of an
 exhaustion of\/ $\R^{4k}_+$ by compact sets. Let $\cV_0$ consist of $\one$ and the
 families with a single non-zero component $f_v\in\mathcal C_{|v|}$, $v$ a word over $I_0$. By
-multilinearity in the labels every class in $\cH^s$ is a finite combination of classes of single
+multilinearity in the labels every class $[f]$, $f\in\cV_+$, is a finite combination of classes of single
 components with words over $I_0$. For such a component, if $h_j\to h$ in $C_c^\infty(K)$ then
 $B^s(h-h_j,h-h_j)=\int\!\!\int\overline{(h-h_j)(\theta x)}\,(h-h_j)(y)\,S^s(v^*v;x,y)\,dx\,dy\to0$, because
 the kernel is continuous (E1) and therefore bounded on the compact set $\theta K\times K$.
@@ -60,6 +60,13 @@ $\nu$-almost every $\xi\in\mathcal X$.
 holds. More generally, $\ker H^{\mix}=\C\Omega^{\mix}$ if and only if\/ $S^\xi=S^{\mix}$ for every
 $\xi\in\mathcal X$.
 \item $\lgap_{\mathrm{vol}}(m)$ implies $\lgap_{\mix}(m)$.
+\item If\/ $\spec H^{\mix}\cap(0,m)=\emptyset$, then $\spec H^\xi\cap(0,m)=\emptyset$ for \emph{every}
+$\xi\in\mathcal X$, and in particular\/ $\lgap(m)$ holds. Hence
+\begin{align*}
+\spec H^{\mix}\cap(0,m)=\emptyset
+&\iff\spec H^{\xi}\cap(0,m)=\emptyset\ \text{ for all }\xi\in\mathcal X\\
+&\ \Longrightarrow\ \spec H^{\xi_*}\cap(0,m)=\emptyset\iff\lgap(m).
+\end{align*}
 \end{enumerate}
 \end{theorem}
 \begin{proof}
@@ -109,6 +116,37 @@ $\lgap(m)$. The converse in the last sentence is Proposition~\ref{p:single} agai
 (v) Proposition~\ref{p:persist} for the form $B^{\mix}$, with
 $b_k=\sum_{v,w}S_{p_k}(v^*w;\Theta f_v\otimes\tau_tf_w)$ and $c_k=|\sum_vS_{p_k}(v;f_v)|^2$, which converge by
 E2; the conclusion (B1) gives (B2), which is $\lgap_{\mix}(m)$.
+
+(vi) Fix $\tau>0$ and put $r=e^{-m\tau}$. For a reflection-positive form with Hamiltonian $H$ and
+$P=e^{-\tau H}$, the function $(r-s)(1-s)$ is non-negative on $[0,1]$ exactly off the interval $(r,1)$, so
+\begin{gather*}
+\spec H\cap(0,m)=\emptyset\iff(r-P)(1-P)\ge0\iff q(f)\ge0\ \text{ for all }f\in\cV,\\
+q(f):=r\,B(f,f)-(1+r)\,B(f,\tau_\tau f)+B(f,\tau_{2\tau}f),
+\end{gather*}
+the last because $q(f)=\langle[f],(r-P)(1-P)[f]\rangle$ and the classes $[f]$ are dense. Call a
+\emph{sharp cluster} a finite formal combination $F=\sum_ic_i\,(v^{(i)};x^{(i)})$ of words placed at
+configurations $x^{(i)}$ of distinct points with positive times, and define $B^s(F,\tau_tF)$ for $t\ge0$ by
+evaluating the kernels of E1: it is the finite sum of the numbers
+$\overline{c_i}c_j\,S^s\bigl(v^{(i)*}v^{(j)};\theta x^{(i)},x^{(j)}+te_0\bigr)$, whose arguments are distinct
+points because reflected points have negative times. Write $q^s(F)$ for the corresponding combination.
+
+\emph{Step 1.} If $\spec H^\xi\cap(0,m)=\emptyset$, then $q^\xi(F)\ge0$ for every sharp cluster $F$: replace
+each point evaluation by a smooth approximate identity supported near the point in positive times; this
+gives $f_\varepsilon\in\cV_+$ with $q^\xi(f_\varepsilon)\ge0$, and $q^\xi(f_\varepsilon)\to q^\xi(F)$ because
+the kernels are continuous near the finitely many configurations involved.
+
+\emph{Step 2.} For a fixed sharp cluster $F$, the function $\xi\mapsto q^\xi(F)$ is a finite combination of
+kernel values at fixed distinct points and is continuous by E4. By (iii) it is non-negative on a set of
+full $\nu$-measure, which is dense because $\nu$ charges every non-empty open set. So $q^\xi(F)\ge0$ for
+every $\xi\in\mathcal X$.
+
+\emph{Step 3.} Fix $\xi$ and $f\in\cV_+$. Each of the three terms of $q^\xi(f)$ is an integral of a continuous
+function of compact support, $\overline{f_v(x)}f_w(y)\,S^\xi(v^*w;\theta x,y+te_0)$ summed over words, and is the
+limit of its Riemann sums over a common sequence of grids; each Riemann sum is $q^\xi(F)$ for a sharp
+cluster $F$ (grid points at which two of the points of a configuration coincide carry the value $f=0$ and
+are omitted). So $q^\xi(f)\ge0$ for all $f\in\cV_+$, and $\spec H^\xi\cap(0,m)=\emptyset$ by the displayed
+equivalence. For $\xi=\xi_*$ this is $\lgap(m)$ by (i). The last equivalence of the display is (iii)
+together with what was just proved.
 \end{proof}
 
 \subsection{Remarks on the theorem}
@@ -136,17 +174,20 @@ Section~\ref{s:problem}.
 \end{remark}
 
 \begin{remark}[a gap of the mixed limit without clustering]\label{r:select}
-Suppose only that $\spec H^{\mix}\cap(0,m)=\emptyset$, with no assumption on $\ker H^{\mix}$. By (iii) the
-set $E'$ of phases whose Hamiltonian has no spectrum in $(0,m)$ has full measure, and so has $E\cap E'$.
-Whether the selected phase lies in $E'$ is then a question about the selection: E6 says that the
-construction ``chooses a $\xi_*\in E$'', and if every property it proves for $\xi_*$ holds for every element
-of $E$, the choice can be made in $E\cap E'$. We have not checked that this is so and do not use it.
+Part~(vi) removes a question that part~(iii) alone leaves open, namely whether the selected phase belongs
+to the set of full measure on which the gap holds: under E4 as transcribed it does, whichever phase is
+selected. The argument uses the continuity of $\xi\mapsto S^\xi(v;x)$ at fixed distinct points and the full
+support of $\nu$, both taken from the glossary of~\cite{YMG}; if the construction supplies only measurable
+dependence on $\xi$, or continuity on a smaller set of labels, part~(vi) is not available and only~(iii)
+remains. Note what (vi) does not give. A gap of $H^{\mix}$ above a degenerate vacuum is not clustering of
+the mixed limit: by~\eqref{e:variance} the phases may still differ in their expectations. Part~(vi) is due
+to a reviewer (Section~\ref{s:disc}); the proof given here was checked by us.
 \end{remark}
 
 \begin{remark}[the mixed limit is the natural object]
 The lattice produces $S^{\mix}$; the phases are obtained from it by an abstract decomposition. Parts (iii)
-to (v) say that the gap question can be asked of $S^{\mix}$, and hence of the finite-volume theories,
-without loss: a gap of almost every phase is a gap of $H^{\mix}$, and clustering of $S^{\mix}$ removes the
+to (vi) say that the gap question can be asked of $S^{\mix}$, and hence of the finite-volume theories,
+without loss: a gap of $H^{\mix}$ is a gap of every phase, and clustering of $S^{\mix}$ removes the
 decomposition altogether. By~\eqref{e:variance}, non-uniqueness of the vacuum of the mixed theory is exactly
 a non-zero variance of some correlation function across phases.
 \end{remark}

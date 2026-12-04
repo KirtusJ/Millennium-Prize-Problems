@@ -64,10 +64,20 @@ sequence must leave every region of couplings on which $\gamma$ is bounded below
 
 \emph{Finite gauge groups.} For finite groups in four dimensions Adhikari and Cao~\cite{AC} prove
 exponential decay of correlations at all sufficiently weak couplings, at a rate per lattice step that
-grows with $\beta$ (their Theorem~1.1, as located in the source by an assistant). In the terms of
-Theorem~\ref{t:nogo}, $\gamma_n\to\infty$ as $\beta_n\to\infty$, and every limit of the form L1 to L3 along
-such a sequence is trivial. A lattice gap at weak coupling is therefore not by itself evidence of a
-continuum mass gap; what matters is its size in units of $a_n$.
+grows with $\beta$. Their Theorem~1.1 is for the Wilson measure on a finite box, for
+$\beta\ge\Delta_G^{-1}(114+4\log|G|)$, and bounds the covariance of two functions of the holonomies of loops
+in two rectangles at distance $L$ by a constant times $e^{-(\beta/2)\Delta_G(L-1)}$, the constant depending on
+the sizes of the rectangles; the functions are required to be \emph{conjugacy invariant}, that is, invariant
+under conjugation of each holonomy separately. This class contains Wilson loops and functions of them. It
+does not contain every gauge-invariant local function: gauge invariance asks for invariance under
+simultaneous conjugation only, and in some finite groups two pairs of elements can be conjugate entry by
+entry in every word without being simultaneously conjugate. So the theorem does not by itself bound the
+lattice gap $\gamma_n$ of the full transfer operator, and we do not claim that it does. What follows from it,
+by the argument of Theorem~\ref{t:nogo} applied in the weak form of Proposition~\ref{p:persist}, is this: if
+the fields of L2 are functions of Wilson loops and the states are limits of the finite boxes of~\cite{AC},
+then along $\beta_n\to\infty$ every limit of the form L1 to L3 factorises, because the correlations of these
+fields decay at a rate per lattice step that tends to infinity. A decay rate at weak coupling is therefore
+not by itself evidence of a continuum mass gap; what matters is its size in units of $a_n$.
 
 \emph{The group $\U(1)$.} The Wilson theory with $G=\U(1)$ in four dimensions is reflection positive
 (Lemma~\ref{l:rp} holds for every compact group) and, by the strong-coupling
@@ -80,13 +90,17 @@ scaling limit of the four-dimensional $\U(1)$ lattice theory is the free electro
 no mass gap. We have read the abstracts of the first two and rely on an assistant's reading of the third.
 To the extent that the massless phase has a gauge-invariant local correlation that decays more slowly than
 every exponential, which is what the word means, \eqref{e:latdecay} gives $\gamma(\beta)=0$ there, and the
-analogue of L4 for $\U(1)$ fails along every sequence $\beta_n\to\infty$.
+analogue of L4 for $\U(1)$ fails along every sequence of lattice states (limits of Wilson measures,
+Section~\ref{ss:G1}) with $\beta_n\to\infty$. The restriction to such states matters: the pure-gauge measure
+described after Lemma~\ref{l:states} is invariant and reflection positive for every group, $\U(1)$ included,
+and has $\gamma=\infty$; it satisfies L4 and fails L5.
 
 The consequence is a test that costs nothing to apply. Theorems~\ref{t:A} and~\ref{t:C} do not use the
 group and hold word for word for $G=\U(1)$. Along a sequence with $\beta_n$ bounded, L4 can hold for any
-group, with a trivial limit (Theorem~\ref{t:nogo}); the stipulation has content along sequences with
-$\beta_n\to\infty$, which~\eqref{e:af} requires, and there it fails for $\U(1)$. Hence \emph{a proof of L4
-along a sequence with $\beta_n\to\infty$, or of\/ $\lgap$ in any of its forms, must use a property of the
+group, with a trivial limit (Theorem~\ref{t:nogo}); the stipulation has content together with L5, along
+sequences of lattice states with $\beta_n\to\infty$, which~\eqref{e:af} requires, and there it fails for
+$\U(1)$. Hence \emph{a proof of L4 with L5 along a sequence of Wilson lattice states with
+$\beta_n\to\infty$, or of\/ $\lgap$ in any of its forms, must use a property of the
 gauge group that $\U(1)$ does not have, and an argument that goes through unchanged for $\U(1)$ contains an
 error.} The official statement asks for compact simple groups, and this is why.
 
@@ -111,7 +125,9 @@ $\gamma_n/a_n$ has a finite non-zero limit. They are evidence and not proof: the
 finite, the extrapolations are fits, and effective masses bound the gap from above only
 (Proposition~\ref{p:mass} and the remarks after it: the bound is for the subtracted correlation, and in
 discrete time for even time separations from the source, or for all of them when the transfer operator is
-positive; how the computations cited treat these points was not examined here).
+positive; how the computations cited treat these points was not examined here). Nor can data of any fixed
+precision give a lower bound: $2^{-k}$ and $(1-\varepsilon)2^{-k}+\varepsilon(999/1000)^k$ differ by at most
+$\varepsilon$ at every time and have gaps $\log2$ and $\log(1000/999)$.
 
 \subsection{What would refute the stipulation}
 The stipulations are stated so that each has a definite refutation.

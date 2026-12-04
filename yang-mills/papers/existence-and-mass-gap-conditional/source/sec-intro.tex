@@ -36,11 +36,11 @@ lattice theory, the reconstruction theorem of Osterwalder and Schrader, exponent
 coupling, and the results on the ultraviolet problem as the official text describes them. The
 \emph{conditional given}~E is the October 2026 construction. We have not verified it; we take from the
 assessment~\cite{YMG} nine statements E1 to E9 about what it provides, and every result that uses them says
-so. If any of the nine fails, the results of Section~\ref{s:rel} lose that hypothesis and nothing else in
+so. If any of the nine fails, the results of Section~\ref{s:rel} lose that hypothesis, Section~\ref{ss:scaling} and the ledger lose the entries that cite it, and nothing else in
 the paper changes.
 \item \emph{Stipulations} are statements that nobody has proved and that this paper does not prove. They are
 assumptions, written as displayed inequalities and limits so that each can be attacked separately. The
-lattice route has eight, L1 to L8. Relative to~E there is one, called $\lgap$: exponential clustering of the
+lattice route has eight items, L1 to L8, of which L1 and L2 are choices and six are stipulations. Relative to~E there is one, called $\lgap$: exponential clustering of the
 Euclidean correlation functions of the selected phase (Section~\ref{s:stip}).
 \item \emph{Theorems} are what we prove: the implications from givens and stipulations to the requirements
 of the problem, the equivalences between different forms of the gap stipulation, and one obstruction.
@@ -51,7 +51,8 @@ The terms used in the three statements below are defined in Sections~\ref{s:stip
 three are proved in full in this paper from the hypotheses they name.
 
 \begin{maintheorem}[lattice route; Theorem~\ref{t:lattice}]\label{t:A}
-Let $(\mu_n)$ be reflection-positive, translation-invariant states of lattice gauge theory on the lattices
+Let $(\mu_n)$ be reflection-positive states of lattice gauge theory, invariant under the translations and
+point symmetries of the lattice, on the lattices
 $a_n\Z^4$, $a_n\to0$, and let finitely many families of real, local, gauge-invariant lattice fields be given
 whose smeared correlation functions converge on test functions supported away from coinciding points
 \textup{(L1--L3)}. Then:
@@ -89,6 +90,8 @@ Hamiltonian of $\nu$-almost every phase has none.
 functions as the mixed limit, and\/ $\lgap(m)$ holds.
 \item If the correlation functions of the finite-volume continuum theories cluster at rate $m$ with an
 error that vanishes as the volume grows, the mixed limit clusters exponentially at rate~$m$.
+\item If the Hamiltonian of the mixed limit has no spectrum in $(0,m)$, then the Hamiltonian of every
+phase has none, and\/ $\lgap(m)$ holds.
 \end{enumerate}
 \end{maintheorem}
 
@@ -104,9 +107,9 @@ non-trivial limit requires $\gamma_n\le(\Delta+o(1))\,a_n$.
 Theorem~\ref{t:A}(ii) and Theorem~\ref{t:C} are two readings of one statement
 (Proposition~\ref{p:transfer}): every limit point $g$ of the sequence $\gamma_n/a_n$ satisfies
 $\spec H\subset\{0\}\cup[g,\infty)$. The stipulation of a gap is thus the lower half of a two-sided
-condition, $m\,a_n\le\gamma_n\le(\Delta+o(1))\,a_n$, whose upper half is forced. Along a sequence of
-couplings that follows asymptotic freedom the lattice spacing is exponentially small in the inverse
-coupling, and so is the window (Section~\ref{ss:scaling}).
+condition, $(m-o(1))\,a_n\le\gamma_n\le(\Delta+o(1))\,a_n$, whose upper half is forced. Along a sequence of
+couplings that follows asymptotic freedom the lattice spacing is exponentially small in the coupling
+$\beta$, and so is the window (Section~\ref{ss:scaling}).
 
 \subsection{What is not claimed}\label{ss:notclaimed}
 \begin{enumerate}[leftmargin=2em]

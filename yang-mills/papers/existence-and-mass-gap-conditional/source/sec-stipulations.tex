@@ -69,6 +69,13 @@ $K_f<\infty$ such that for every $t>0$ and every sequence of integers $k_n$ with
 -\Bigl|\sum_vS^{(n)}(v;f_v)\Bigr|^2\Bigr]\ \le\ K_f\,e^{-mt}.
 \]
 
+\smallskip\noindent Given L1 to L3, L4 implies L4w with $K_f=B(f,f)-|B(\one,f)|^2$ (Proposition~\ref{p:transfer}), and not
+conversely:
+L4w sees only the vectors that the chosen fields generate. With $a_n=2^{-n}$ and transfer operators
+$\mathrm{diag}\bigl(1,(1+a_n)^{-1},(1+a_n^2)^{-1}\bigr)$, fields that reach only the first two coordinates have
+correlations converging to $e^{-t}$, a limit with unit mass, while $\gamma_n/a_n\le a_n\to0$. A proof of L4
+has to control states that the chosen fields do not excite; a proof of L4w does not.
+
 \item[L5. Non-triviality \textup{(unproved)}]
 There is $f\in\cV_+$ with $B(f,f)>|B(\one,f)|^2$, where $B$ is the reflection form of the limit $S$.
 
@@ -88,7 +95,7 @@ does not imply this.
 The limiting fields are in correspondence with the gauge-invariant local polynomials in the curvature and
 its covariant derivatives, and the limits $S$ agree at short distances with the predictions of asymptotic
 freedom and perturbative renormalisation theory, including a stress tensor and an operator product
-expansion (requirements R3 and R4); and L1 to L8 hold for every compact simple $G$ (requirement R1).
+expansion (requirements R3 and R4); and L1 to L7 and the foregoing hold for every compact simple $G$ (requirement R1).
 \end{description}
 L8 is carried as a single item because no theorem of this paper uses it or bears on it. It is the content
 of the ultraviolet problem, on which G5 and E report.
@@ -125,8 +132,10 @@ vanishes at fixed $t$ as the volume grows, for instance $K_f\,e^{-m(L_p-t)}$ on 
 Theorem~\ref{t:B} gives
 \[
 \lgap_{\mathrm{vol}}(m)\ \Longrightarrow\ \lgap_{\mix}(m)\ \Longrightarrow\ \lgap(m)\ \Longleftrightarrow\
-\spec H^{\xi_*}\subset\{0\}\cup[m,\infty).
+\spec H^{\xi_*}\subset\{0\}\cup[m,\infty),
 \]
+and, by its part~(vi), $\lgap(m)$ also follows from the absence of spectrum of the mixed Hamiltonian in
+$(0,m)$, which is weaker than $\lgap_{\mix}(m)$ because it allows a degenerate vacuum.
 
 \subsection{Requirements against hypotheses}
 Table~\ref{tab:cross} states which hypothesis answers which requirement on each route. An entry names
@@ -139,12 +148,12 @@ route through E every entry rests on the standing of E described in Section~\ref
 Requirement & Lattice route & Relative to E\\
 \midrule
 R1 every compact simple $G$ & L8 & E is stated for every such $G$; $\lgap$ is needed for each\\
-R2 axioms & L1--L3, L6, L7 with G1, G2 (Theorem~\ref{t:A}(i),(iv)) & E5--E7\\
+R2 axioms & L1--L3, L6, L7 with G1, G2, and L4 or L4w for the unique vacuum (Theorem~\ref{t:A}(i),(ii),(iv)) & E5--E7\\
 R3 local fields & L8 & E1\\
 R4 short distances & L8 & E3, E9; agreement to all orders not proved\\
 R5 non-trivial & L5 & E8\\
 R6 gap & L4 or L4w (Theorem~\ref{t:A}(ii)) & $\lgap$ (Theorem~\ref{t:B}(i),(ii))\\
-R7 finite mass & L5 (Theorem~\ref{t:A}(iii)) & E8 (Theorem~\ref{t:B}(ii))\\
+R7 finite mass & L5 together with L4 or L4w (Theorem~\ref{t:A}(iii)) & E8 (Theorem~\ref{t:B}(ii))\\
 R8 properties of the limit & hold for every limit satisfying the stipulations & limit is subsequential;
 uniqueness open\\
 \bottomrule

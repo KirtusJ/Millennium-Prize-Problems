@@ -165,7 +165,8 @@ sequence, including the iterated limit of E2 (first $a\to0$ in a fixed box, then
 Proposition~\ref{p:persist}.
 (2) Fields that transform under $W_4$ by a finite-dimensional representation, such as the lattice versions
 of $\Tr F_{\mu\nu}F_{\rho\sigma}$, are handled by carrying the representation through
-Lemma~\ref{l:inherit}(b),(c); nothing else changes.
+Lemma~\ref{l:inherit}(b),(c); for components that change sign under the time reflection the form~\eqref{e:B}
+must carry that sign as well. We do not treat them.
 (3) Only reflection positivity and lattice symmetry of $\mu_n$ are used, so any lattice action with these
 properties may replace Wilson's.
 \end{remark}
@@ -176,12 +177,14 @@ Assume \textup{L1--L3} and let $\Delta=\inf(\spec H\setminus\{0\})\in[0,\infty]$
 \[
 \limsup_{n\to\infty}\frac{\gamma_n}{a_n}\ \le\ \Delta .
 \]
-If\/ $\limsup_n\gamma_n/a_n=\infty$, in particular if\/ $\inf_n\gamma_n>0$, then $\cH=\C\Omega$, $H=0$, and
+If\/ $\ker H\ne\C\Omega$, then $\gamma_n/a_n\to0$. If\/ $\limsup_n\gamma_n/a_n=\infty$, in particular if\/
+$\inf_n\gamma_n>0$, then $\cH=\C\Omega$, $H=0$, and
 there are constants $c_i$, $i\in I$, with $S(v;\cdot)=\prod_jc_{v_j}$ for every word $v$.
 \end{theorem}
 \begin{proof}
 Let $g=\limsup_n\gamma_n/a_n$, which is a limit point. If $g=0$ there is nothing to prove. If
-$0<g<\infty$, Proposition~\ref{p:transfer} gives $\spec H\subset\{0\}\cup[g,\infty)$, so $\Delta\ge g$. If
+$g>0$, Proposition~\ref{p:transfer} gives $\ker H=\C\Omega$, which proves the second sentence. If
+$0<g<\infty$, it gives $\spec H\subset\{0\}\cup[g,\infty)$, so $\Delta\ge g$. If
 $g=\infty$ it gives $\cH=\C\Omega$, so $H=0$ and $\Delta=\infty$.
 
 In the last case $B(f,g)=\overline{B(\one,f)}\,B(\one,g)$ for all $f,g\in\cV_+$. For single components,
@@ -195,7 +198,7 @@ and the factorisation, $S(v;\cdot)$ is near $x$ the product of two correlation f
 and induction on $k$ gives $S(v;\cdot)=\prod_jc_{v_j}$ near every $x$, hence everywhere.
 \end{proof}
 \begin{corollary}\label{c:window}
-Assume \textup{L1--L3} and \textup{L5}. Then $\gamma_n\to0$; more precisely $\gamma_n/a_n$ is bounded. If
+Assume \textup{L1--L3} and \textup{L5}. Then $\gamma_n\to0$; more precisely $\limsup_n\gamma_n/a_n<\infty$. If
 also \textup{L4} holds with $m>0$, then for every $\varepsilon>0$ and all large $n$
 \[
 (m-\varepsilon)\,a_n\ \le\ \gamma_n\ \le\ (\Delta+\varepsilon)\,a_n,\qquad m\le\Delta<\infty .

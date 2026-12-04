@@ -25,7 +25,8 @@ For every $F\in\cA_+$, $\mu_{\beta,L}(\overline{\theta F}\,F)\ge0$.
 \end{lemma}
 \begin{proof}
 Edges are of three kinds: those in the two fixed hyperplanes, with variables $U_0$; those in the open slab
-$0<t<L$ or joining it to a fixed hyperplane, with variables $U_>$; and the reflections of the second kind,
+$0<t<L$ or joining it to a fixed hyperplane (for $L=1$, the time-like edges from $t=0$ to $t=1$), with
+variables $U_>$; and the reflections of the second kind,
 with variables $U_<$. Plaquettes are of three kinds accordingly: the set $P_0$ of spatial plaquettes in the
 fixed hyperplanes, the set $P_+$ of the other plaquettes in the closed slab, and $\theta P_+$. Since
 $\re\chi(g^{-1})=\re\chi(g)$, one has $w_{\theta p}=\theta w_p$. Put $W=F\prod_{p\in P_+}w_p$, a function of
@@ -56,8 +57,14 @@ $\mu(\overline{\theta F}F)\ge0$. Such $F$ are dense in $L^2(\mu)$ restricted to 
 $|\mu(\overline{\theta A}\,B)|\le\|A\|_2\|B\|_2$ because $\theta$ preserves $\mu$; so the inequality extends
 to all bounded measurable $F$.
 \end{proof}
-We call a measure with the properties in Lemma~\ref{l:states} a \emph{lattice state at coupling $\beta$}.
-Nothing in this paper needs it to be unique.
+We call a measure obtained as in this proof, a weak limit point of the Wilson measures $\mu_{\beta,L}$ on
+tori, a \emph{lattice state at coupling $\beta$}; nothing in this paper needs it to be unique. The properties
+stated in the lemma do not by themselves tie a measure to the coupling: with independent Haar variables
+$g_x$ at the sites, the pure-gauge configuration $U_{xy}=g_xg_y^{-1}$ has a law that is invariant and
+reflection positive, has every plaquette equal to the identity, and is not a limit of Wilson measures at any
+finite $\beta$. The theorems of Sections~\ref{s:forms} and~\ref{s:lattice} use only invariance and reflection
+positivity and hold for any such measure; the statements of Section~\ref{ss:record} about particular
+couplings concern lattice states in the sense just defined.
 
 \subsection{G2: reconstruction}\label{ss:G2}
 Osterwalder and Schrader~\cite{OS1,OS2} proved that Euclidean correlation functions (Schwinger functions)
@@ -103,7 +110,8 @@ boundary conditions with the tori of Lemma~\ref{l:states}. Their Poincar\'e ineq
 generator of a stochastic dynamics, a different operator from the transfer operator, and is not what is
 used.) Earlier cluster expansions reach the strong-coupling regime for general
 compact groups~\cite{OS78,Sei82}; we cite~\cite{SZZ} because its statement was located and read. By
-Theorem~\ref{t:C} a statement of this kind cannot hold with a constant that survives $a_n\to0$.
+Theorem~\ref{t:C} a statement of this kind cannot hold with a constant that survives $a_n\to0$ along a
+sequence with a non-trivial limit.
 
 \subsection{G4: asymptotic freedom}\label{ss:G4}
 The one-loop coefficient of the renormalisation-group function of non-abelian gauge theory is negative
