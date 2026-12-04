@@ -1,0 +1,229 @@
+\section{The lattice route}\label{s:lattice}
+
+\subsection{The Hilbert space of a lattice state}\label{ss:latH}
+Let $\mu$ be a lattice state (Lemma~\ref{l:states}) on the lattice $a\Z^4$, let $\cA_+$ be the algebra of
+bounded measurable functions of the edge variables in $t\ge0$, and let $\tau$ be the shift by one lattice
+step in the positive time direction, which maps $\cA_+$ into itself. Put
+$B_\mu(F,G)=\mu(\overline{\theta F}\,G)$.
+
+\begin{lemma}\label{l:latform}
+$(\cA_+,1,(\tau^k)_{k\ge0},B_\mu)$ is a reflection-positive form in discrete time.
+\end{lemma}
+\begin{proof}
+(P1) is Lemma~\ref{l:states}. For (P2), $\theta\tau=\tau^{-1}\theta$ and $\mu$ is invariant under $\tau$, so
+$\mu(\overline{\theta F}\,\tau G)=\mu(\tau^{-1}\overline{\theta F}\;G)=\mu(\overline{\theta\tau F}\,G)$.
+(P3) holds with $p_F=0$ because $|B_\mu(\tau^kF,\tau^kF)|\le\|F\|_\infty^2$.
+\end{proof}
+By Theorem~\ref{t:quant} we obtain a Hilbert space $\cH_\mu$, a vacuum $\Omega_\mu=[1]$ and a self-adjoint
+contraction $T_\mu$, the transfer operator, with $B_\mu(F,\tau^kG)=\langle[F],T_\mu^k[G]\rangle$. We write
+$\|T_\mu|_{\Omega_\mu^\perp}\|=e^{-\gamma}$ and call $\gamma\in[0,\infty]$ the \emph{lattice gap in lattice
+units}, and $\gamma/a$ the lattice gap in physical units. This fixes the objects named in L4. (With the
+reflections through hyperplanes between sites one also has $T_\mu\ge0$; we do not use it.)
+
+\subsection{What the limit inherits}
+Assume L1 to L3. For $f\in\cV_+$ define the lattice function
+\[
+F_n=f_\emptyset+\sum_{v\ne\emptyset}a_n^{4|v|}\sum_{x\in(a_n\Z^4)^{|v|}}f_v(x)\prod_jO^{(n)}_{v_j}(x_j).
+\]
+\begin{lemma}\label{l:inherit}
+Assume \textup{L1--L3}.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.4em]
+\item Each limit $S(v;\cdot)$ is a distribution on $\R^{4|v|}_{\ne}$. If $K\subset\R^{4|v|}_{\ne}$ is compact
+and $g_n\to g$ in $C_c^\infty(K)$, then $S^{(n)}(v;g_n)\to S(v;g)$.
+\item $S$ is real, $S(v;\bar f)=\overline{S(v;f)}$; it is symmetric under simultaneous permutations; it is
+invariant under all translations of\/ $\R^4$ and under the group $W_4$ of signed permutations of the
+coordinates, acting on all arguments together.
+\item For $f,g\in\cV_+$ and all sufficiently large $n$, the functions $F_n,G_n$ belong to $\cA_+$, and
+for $k\ge0$
+\[
+B_{\mu_n}(F_n,\tau^kG_n)=\sum_{v,w}S^{(n)}\bigl(vw;\Theta f_v\otimes\tau_{ka_n}g_w\bigr).
+\]
+In particular $B_{\mu_n}(F_n,G_n)\to B(f,g)$ and $\mu_n(F_n)\to B(\one,f)$.
+\item $S$ is a reflection-positive system of correlation functions in the sense of
+Definition~\ref{d:schw}, and $(\cV_+,\one,\tau,B)$ is a reflection-positive form in continuous time.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) For each $n$ the functional $S^{(n)}(v;\cdot)$ is a finite sum of point evaluations on $C_c^\infty(K)$,
+hence continuous on this Fr\'echet space. By L3 the sequence converges pointwise, so by the
+Banach--Steinhaus theorem it is equicontinuous and the limit is continuous: there are a continuous seminorm
+$q$ and a constant $C$ with $|S^{(n)}(v;h)|\le C\,q(h)$ for all $n$ and $h$. Then
+$|S^{(n)}(v;g_n)-S(v;g)|\le C\,q(g_n-g)+|S^{(n)}(v;g)-S(v;g)|\to0$.
+
+(b) Reality holds for each $n$ because the $O^{(n)}_i$ are real, and symmetry because they commute. Let
+$h\in\R^4$ and choose $h_n\in a_n\Z^4$ with $h_n\to h$. Invariance of $\mu_n$ under lattice translations
+gives $S^{(n)}(v;f(\cdot-h_n))=S^{(n)}(v;f)$ exactly, and $f(\cdot-h_n)\to f(\cdot-h)$ in $C_c^\infty(K')$
+for a compact neighbourhood $K'$ of the translated support; by (a), $S(v;f(\cdot-h))=S(v;f)$. An element of
+$W_4$ maps the lattice to itself, preserves $\mu_n$, and carries $O^{(n)}_i(x)$ to $O^{(n)}_i(Rx)$ by L2, so
+$S^{(n)}(v;f\circ R)=S^{(n)}(v;f)$ exactly.
+
+(c) The supports of the components of $f$ lie in $x_j^0\ge\delta$ for some $\delta>0$. When $ra_n\le\delta$
+each $O^{(n)}_{v_j}(x_j)$ occurring in $F_n$ depends only on edges in $t\ge0$. Since $\theta$ is a symmetry
+of the lattice and of the fields, $\theta O^{(n)}_i(x)=O^{(n)}_i(\theta x)$, and re-indexing the sum shows
+that $\overline{\theta F_n}$ is the lattice function of $\Theta f$; shifting by $k$ steps turns $G_n$ into
+the lattice function of $\tau_{ka_n}g$. Multiplying out and applying $\mu_n$ gives the formula. The two
+limits follow from L3.
+
+(d) Symmetry and invariance under time translation are in (b). By (c), $B(f,f)$ is the limit of
+the non-negative numbers $B_{\mu_n}(F_n,F_n)$, and $B(\one,\one)=S(\emptyset)=1$: this is (P1). (P2) follows from
+translation invariance and $\Theta\tau_t=\tau_{-t}\Theta$. (P4) holds because $t\mapsto\Theta f_v\otimes\tau_tg_w$
+is continuous into $C_c^\infty(K)$ for a suitable $K$ and $S$ is a distribution. For (P3), fix $t\ge0$ and
+integers $k_n$ with $k_na_n\to t$. Theorem~\ref{t:quant}(a), applied to the lattice form of
+Lemma~\ref{l:latform}, gives $B_{\mu_n}(\tau^{k_n}F_n,\tau^{k_n}F_n)\le B_{\mu_n}(F_n,F_n)$. By (c) and (a)
+the left side tends to $B(\tau_tf,\tau_tf)$ and the right side to $B(f,f)$. So
+$B(\tau_tf,\tau_tf)\le B(f,f)$, which is (P3) with $p_f=0$.
+\end{proof}
+The point of the lemma is that convergence of numbers (L3) is the only analytic input. Continuity in the
+test function, the full translation group of $\R^4$, positivity and the contraction property are not
+additional assumptions: they are inherited, the first by the uniform boundedness principle and the others
+because they are closed conditions that hold on every lattice.
+
+\begin{proposition}[transfer of the lattice gap]\label{p:transfer}
+Assume \textup{L1--L3} and let $g\in[0,\infty]$ be a limit point of the sequence $\gamma_n/a_n$. Then for
+all $f\in\cV_+$ and $t>0$
+\begin{equation}\label{e:transfer}
+B(f,\tau_tf)-|B(\one,f)|^2\le e^{-gt}\bigl(B(f,f)-|B(\one,f)|^2\bigr),
+\end{equation}
+with $e^{-gt}=0$ if $g=\infty$. Consequently, if $g>0$ then $\ker H=\C\Omega$ and\/
+$\spec H\subset\{0\}\cup[g,\infty)$; and if $g=\infty$ then $\cH=\C\Omega$.
+\end{proposition}
+\begin{proof}
+Let $n$ run through a subsequence with $\gamma_n/a_n\to g$, and let $k_n=\lfloor t/a_n\rfloor$. By
+\eqref{e:latdecay} for the lattice form of $\mu_n$,
+\[
+B_{\mu_n}(F_n,\tau^{k_n}F_n)-|\mu_n(F_n)|^2\le e^{-\gamma_nk_n}\bigl(B_{\mu_n}(F_n,F_n)-|\mu_n(F_n)|^2\bigr).
+\]
+By Lemma~\ref{l:inherit}(a),(c) the left side tends to $B(f,\tau_tf)-|B(\one,f)|^2$ and the bracket on the
+right to $B(f,f)-|B(\one,f)|^2$, while $\gamma_nk_n=(\gamma_n/a_n)(k_na_n)\to gt$. This is
+\eqref{e:transfer}. If $0<g<\infty$, \eqref{e:transfer} is (B2) with $m=g$. If $g=\infty$, then
+$B(f,\tau_tf)=|B(\one,f)|^2$ for all $t>0$, and letting $t\downarrow0$ with (P4) gives
+$\|[f]-\langle\Omega,[f]\rangle\Omega\|^2=B(f,f)-|B(\one,f)|^2=0$ for every $f$.
+\end{proof}
+
+\subsection{Theorem A}
+\begin{theorem}\label{t:lattice}
+Let $G$ be a compact Lie group and assume \textup{L1--L3}.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em]
+\item The limits $S$ form a system of correlation functions that is real, symmetric, invariant under the
+translations of\/ $\R^4$ and under $W_4$, and reflection positive. There are a Hilbert space $\cH$, a unit
+vector $\Omega$ and a self-adjoint operator $H\ge0$ with $H\Omega=0$ and a linear map $f\mapsto[f]$ of
+$\cV_+$ onto a dense subspace of $\cH$ such that $B(f,\tau_tg)=\langle[f],e^{-tH}[g]\rangle$ for all
+$t\ge0$.
+\item If \textup{L4} or \textup{L4w} holds with a constant $m>0$, then $\ker H=\C\Omega$ and\/
+$\spec H\subset\{0\}\cup[m,\infty)$, and for all $f,g\in\cV_+$ and $t\ge0$
+\[
+\bigl|B(f,\tau_tg)-\overline{B(\one,f)}B(\one,g)\bigr|\le e^{-mt}
+\bigl(B(f,f)-|B(\one,f)|^2\bigr)^{1/2}\bigl(B(g,g)-|B(\one,g)|^2\bigr)^{1/2}.
+\]
+\item If moreover \textup{L5} holds, the mass $\Delta=\inf(\spec H\setminus\{0\})$ satisfies
+$m\le\Delta<\infty$, and for every $f\in\cV_+$ with $F(0)>0$, where $F(t)=B(f,\tau_tf)-|B(\one,f)|^2$,
+\[
+\Delta\le\frac1t\log\frac{F(s)}{F(s+t)}\qquad(s\ge0,\ t>0).
+\]
+\item If moreover \textup{L6} and \textup{L7} hold, then $S$ is the system of Schwinger functions of a
+Wightman theory of finitely many scalar fields with a unique vacuum, whose Hilbert space and Hamiltonian
+are $\cH$ and $H$, and whose energy--momentum spectrum is contained in
+$\{0\}\cup\{p:\ (p^0)^2-|\mathbf p|^2\ge m^2,\ p^0>0\}$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) Lemma~\ref{l:inherit} and Theorem~\ref{t:quant}.
+(ii) Under L4, $g=\liminf_n\gamma_n/a_n\ge m$ is a limit point and Proposition~\ref{p:transfer} applies.
+Under L4w, apply Proposition~\ref{p:persist}, taking for $b_n$ and $c_n$ the two terms in the bracket of
+L4w; they converge to $B(f,\tau_tf)$ and $|B(\one,f)|^2$ by Lemma~\ref{l:inherit}(a). The displayed inequality is
+Theorem~\ref{t:crit}(C).
+(iii) Proposition~\ref{p:mass}; here $D_f=F$ because $\ker H=\C\Omega$.
+(iv) By L7 each $S(v;\cdot)$ is a continuous functional on ${}^0\!\cS(\R^{4k})$ satisfying E0$'$. The space
+$C_c^\infty(\R^{4k}_{\ne})$ is dense in ${}^0\!\cS(\R^{4k})$. Indeed, let $f\in{}^0\!\cS$, let $\chi$ be smooth,
+equal to $0$ on $[0,1]$ and to $1$ on $[2,\infty)$, and put
+\[
+f_\varepsilon(x)=f(x)\,\bigl(1-\chi(\varepsilon|x|)\bigr)\prod_{i<j}\chi\bigl(|x_i-x_j|/\varepsilon\bigr)
+\in C_c^\infty(\R^{4k}_{\ne}).
+\]
+By Taylor's formula, $f$ and each of its derivatives are bounded by
+$C_{N,M}\,|x_i-x_j|^N(1+|x|)^{-M}$ for all $N$, $M$, while a derivative of order $\alpha$ of the cut-offs is
+$O(\varepsilon^{-|\alpha|})$ and is supported where some $|x_i-x_j|\le2\varepsilon$ or $|x|\ge1/\varepsilon$;
+so $f_\varepsilon\to f$ in every Schwartz seminorm. If $f$ is supported in positive times, a translation of
+$f_\varepsilon$ by $\varepsilon$ in time has compact support in positive times and the same limit. Hence symmetry and Euclidean
+invariance, from (i) and L6, and reflection positivity, from (i), pass by continuity from compactly supported
+test functions to those of~\cite{OS1,OS2}; and the Hilbert space that those test functions define is the
+space $\cH$ of (i), since the classes of $\cV_+$ are dense in it by the same approximation and the
+continuity of $B$. The reconstruction theorem (G2) gives the Wightman theory, with $\cH$ and $H$ as its
+Hilbert space and Hamiltonian. Its vacuum is unique because $\ker H=\C\Omega$ by (ii): a vector invariant
+under all translations is invariant under time translations. Lemma~\ref{l:boost} converts the
+gap of $H$ into the statement on the energy--momentum spectrum.
+\end{proof}
+
+\begin{remark}[tori, tensors, other actions]
+(1) For Wilson measures on tori of side $L_n$ with $a_nL_n\to\infty$, parts (a) to (c) of
+Lemma~\ref{l:inherit} and the positivity of the limit hold with Lemma~\ref{l:rp} in place of
+Lemma~\ref{l:states}, since they concern test functions of fixed compact support. The contraction bound
+(P3) and the inequality~\eqref{e:latdecay} are not available in this form on a torus, where the time shift
+does not preserve the positive-time algebra; this is why the theorem is stated for lattice states on
+$\Z^4$. The restriction is necessary and not a matter of convenience: on a periodic time axis the
+correlations are traces over all states and not vacuum expectations, and a gap in lattice units does not
+force a trivial limit. A reviewer's example: a symmetric stochastic transfer matrix on $2M$ states with
+eigenvalue $1$ once, $\tfrac12$ with multiplicity $M-1$ and $\tfrac12r$ with multiplicity $M$, and the
+observable $\pm1$ on paired states, has on a ring of $N$ steps the correlation
+\[
+\frac{(r/2)^k+(r/2)^{N-k}+(M-1)\,2^{-N}\bigl(r^k+r^{N-k}\bigr)}{1+(M-1)\,2^{-N}+M\,(r/2)^N}
+\]
+at separation $k$. With
+$a_n=2^{-n}$, $N_n=n2^n$, $M_n-1=4^{N_n}$ and $r_n=(1+a_n)^{-1}$ the circumference $N_na_n$ tends to
+infinity, the gap is $\log2$ in lattice units, and the correlation at $k_na_n\to t$ tends to $e^{-t}$, while
+the vacuum correlation $(r_n/2)^{k_n}$ tends to zero. (We verified the limit from the displayed formula and
+not the formula itself.) An extension of Theorem~\ref{t:nogo} to tori would need a bound on the weight of
+excited states in the trace. A gap hypothesis of the weak kind, which is a statement about numbers, applies to any approximating
+sequence, including the iterated limit of E2 (first $a\to0$ in a fixed box, then the box to infinity), by
+Proposition~\ref{p:persist}.
+(2) Fields that transform under $W_4$ by a finite-dimensional representation, such as the lattice versions
+of $\Tr F_{\mu\nu}F_{\rho\sigma}$, are handled by carrying the representation through
+Lemma~\ref{l:inherit}(b),(c); for components that change sign under the time reflection the form~\eqref{e:B}
+must carry that sign as well. We do not treat them.
+(3) Only reflection positivity and lattice symmetry of $\mu_n$ are used, so any lattice action with these
+properties may replace Wilson's.
+\end{remark}
+
+\subsection{Theorem C}
+\begin{theorem}\label{t:nogo}
+Assume \textup{L1--L3} and let $\Delta=\inf(\spec H\setminus\{0\})\in[0,\infty]$. Then
+\[
+\limsup_{n\to\infty}\frac{\gamma_n}{a_n}\ \le\ \Delta .
+\]
+If\/ $\ker H\ne\C\Omega$, then $\gamma_n/a_n\to0$. If\/ $\limsup_n\gamma_n/a_n=\infty$, in particular if\/
+$\inf_n\gamma_n>0$, then $\cH=\C\Omega$, $H=0$, and
+there are constants $c_i$, $i\in I$, with $S(v;\cdot)=\prod_jc_{v_j}$ for every word $v$.
+\end{theorem}
+\begin{proof}
+Let $g=\limsup_n\gamma_n/a_n$, which is a limit point. If $g=0$ there is nothing to prove. If
+$g>0$, Proposition~\ref{p:transfer} gives $\ker H=\C\Omega$, which proves the second sentence. If
+$0<g<\infty$, it gives $\spec H\subset\{0\}\cup[g,\infty)$, so $\Delta\ge g$. If
+$g=\infty$ it gives $\cH=\C\Omega$, so $H=0$ and $\Delta=\infty$.
+
+In the last case $B(f,g)=\overline{B(\one,f)}\,B(\one,g)$ for all $f,g\in\cV_+$. For single components,
+using reality and invariance under $\theta\in W_4$, this reads $S(vw;h\otimes g)=S(v;h)\,S(w;g)$ whenever
+$h$ is supported at negative and $g$ at positive times; by invariance under translations and $W_4$ the same
+holds whenever some coordinate hyperplane separates the support of $h$ from that of $g$. A
+translation-invariant distribution of one point is a constant, $S(i;\cdot)=c_i$. Let $k\ge2$ and
+$x\in\R^{4k}_{\ne}$. Some coordinate takes at least two values on $x_1,\dots,x_k$, so a coordinate hyperplane
+splits the points into two non-empty groups, and it does so throughout a neighbourhood of $x$. By symmetry
+and the factorisation, $S(v;\cdot)$ is near $x$ the product of two correlation functions of fewer points,
+and induction on $k$ gives $S(v;\cdot)=\prod_jc_{v_j}$ near every $x$, hence everywhere.
+\end{proof}
+\begin{corollary}\label{c:window}
+Assume \textup{L1--L3} and \textup{L5}. Then $\gamma_n\to0$; more precisely $\limsup_n\gamma_n/a_n<\infty$. If
+also \textup{L4} holds with $m>0$, then for every $\varepsilon>0$ and all large $n$
+\[
+(m-\varepsilon)\,a_n\ \le\ \gamma_n\ \le\ (\Delta+\varepsilon)\,a_n,\qquad m\le\Delta<\infty .
+\]
+\end{corollary}
+\begin{proof}
+L5 gives $\cH\ne\C\Omega$, so $\limsup_n\gamma_n/a_n<\infty$ by Theorem~\ref{t:nogo}. Under L4 the vacuum is
+unique, so $\Delta<\infty$ by Proposition~\ref{p:mass}(a), and the two bounds are L4 and
+Theorem~\ref{t:nogo}.
+\end{proof}
+Theorem~\ref{t:nogo} needs no hypothesis on the group or the dimension, and none on how $\beta_n$ depends
+on $a_n$. It says that a non-trivial continuum limit is a critical phenomenon of the lattice theory in the
+literal sense, the correlation length $1/\gamma_n$ in lattice units must diverge at least like $1/a_n$, and
+it locates the difficulty of L4: what must be proved is a lower bound on a quantity that is forced to tend
+to zero, at the same rate at which it tends to zero.

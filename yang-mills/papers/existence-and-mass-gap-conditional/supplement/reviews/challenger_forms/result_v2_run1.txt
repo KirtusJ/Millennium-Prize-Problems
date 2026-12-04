@@ -1,0 +1,67 @@
+command line: python3 forms_check_v2.py 20261204 result_v2_run1.txt
+seed 20261204 numpy 2.5.3 mpmath 1.3.0 sympy 1.14.0
+C0    HOLDS  value 0.142073, rate m=2
+
+== E1  Theorem 5.2, exact rational, discrete time ==
+instances 120 counts {'P123': 67, 'P12_notP3': 53, 'viol_when_P3': 0, 'noviol_when_notP3': 0, 'growth_in_null': 28, 'step_fail': 0, 'hyp_fail': 0} worst ratio B(M^k f,M^k f)/B(f,f) on qualifying: 1.0
+P1a   HOLDS  qualifying instances 67
+P1b   HOLDS  instances with (P1),(P2), not (P3): 53; without a violation found: 0
+P1c   HOLDS  induction-step failures 0
+P1d   HOLDS  qualifying instances whose tau grows inside the null space: 28
+
+== E1  P1e: quantisation from (G,A) alone, continuous time ==
+max |P_t - exp(-tH)| = 4.1332134723074913e-13  max asymmetry of P_1 = 2.927658115936538e-13  min kept/dropped eigenvalue ratio of G = 2010179708937.7324  spectra as constructed: 40 / 40
+P1e   HOLDS  max error 4.133e-13
+
+== E2  Theorem 5.3 ==
+instances 400 counts {'A1': 130, 'notA1': 270, 'a2_viol': 0, 'notA1_allA3': 270, 'notA1_allA3_span': 0, 'notA1_span_random': 261, 'notA1_span_random_allA3': 0, 'c2c_bad': 0, 'B1': 55, 'notB1': 345, 'notB1_allB3': 345, 'notB1_allB3_span': 0, 'C_viol': 0, 'g_viol': 0, 'a3_true_checked': 868, 'a3_false_checked': 752} min growth r_7/r_0 when (A3) fails: 2198.45
+P2a   HOLDS  instances with (A1): 130
+P2b   HOLDS  (A1) false: 270; adversarial V0 all-(A3): 270, of these spanning: 0; random spanning V0: 261, of these all-(A3): 0
+P2c   HOLDS  exact-true cases 868, exact-false cases 752, smallest growth 2198.45
+P2d   HOLDS  (B1) false: 345; adversarial V0 all-(B3): 345, of these spanning: 0
+P2e   HOLDS  instances with (B1): 55
+P2g   HOLDS  
+P2f   HOLDS  dim ker H = 2: (A2) holds, (B2)/(C) violated: 1+e^-2t > 2e^-2t for t>0
+continuous spectrum [m,inf): ratios [(0.5, '0.53854468'), (1, '0.40365264'), (5, '0.14788912'), (20, '0.04562909'), (80, '0.012198667')]  spectrum [m/2,inf): r(80)/r(1) = 6.31877e+15
+P2h   HOLDS  
+
+== E3  Proposition 5.5 ==
+counts {'inst': 290, 'viol': 0, 'nonpos': 0, 'bracket_bad': 0, 'minspan_bad': 0, 'span_inst': 285} smallest excess of an effective mass over Delta: -1.65304e-39
+P3a   HOLDS  instances with D_f(0)>0: 290
+P3b   HOLDS  
+P3c   HOLDS  spanning instances 285
+degenerate vacuum, f=(1,1,1), Delta=2: effective mass (s=1,t=1) of raw correlation 0.0563604, of B-|B(1,f)|^2 0.108778, of D_f 2.0
+P3d   FAILS  expected FAIL (attack): 'every effective mass of every diagonal correlation' is true for D_f only
+discrete time T|perp=diag(1/2,-2/5), u=(1,1): D(0..3) = ['2', '1/10', '41/100', '61/1000']  log(D(1)/D(2)) = -1.410987, gamma = log 2 = 0.693147; even-s bound holds: True
+P3e   FAILS  expected FAIL (attack): (5.5b) does not transfer to discrete time at odd s unless T>=0
+
+== E4  Remark 5.4 ==
+counts {'inst': 300, 'viol': 0, 'conv_bad': 0, 'span': 281}
+P4a   HOLDS  
+P4b   HOLDS  spanning instances 281
+P4c   HOLDS  T=-1 on perp: odd moments = -|u|^2 <= K e^{-ck} for every c, while gamma = 0
+
+== E5  Mixtures ==
+counts {'inst': 60, 'p1p2_bad': 0, 'contr_bad': 0, 'L_bad': 0, 'D_bad': 0, 'gap_bad': 0, 'zero_phase_lowest': 60, 'var_bad': 0, 'ker_bad': 0, 'comp_kernel_bad': 0} max relative errors {'L': np.float64(4.343598566966239e-14), 'D': np.float64(1.391454232027463e-13), 'gap': np.float64(5.089262344881718e-13), 'var': np.float64(4.059566753647486e-14)}
+P5a   HOLDS  
+P5b   HOLDS  max rel. error L 4.34e-14, D 1.39e-13
+P5c   HOLDS  instances where the weight-zero phase has the strictly smallest gap: 60; max |gap error| 5.09e-13
+P5d   HOLDS  max rel. error 4.06e-14
+P5e   HOLDS  
+phase 1 kernel dim 2 phase 2 kernel dim 1  lhs 0.5326078851624145  variance 0.11309667400216004  lhs-variance 0.41951121116025447  mean degeneracy term 0.419511211160256
+P5f   HOLDS  hypothesis of 5.10 needed; corrected identity holds
+phases: kernel dims [1, 1, 1]  gaps [0.7, 0.7, 0.7]  min pairwise max|G^xi-G^xi'| = 1.924133619302557  max difference of one-point functionals = 1.8610729195778454e-15  mixture: kernel dim 1 gap 0.6999999999999992
+P5g   FAILS  expected FAIL (attack): distinct clustering forms whose mixture clusters (they differ, but not in B(1,.))
+continuum family: -(1/t) log D^nu(t) at t=50,200,800: ['1.564377516', '1.523026762', '1.507495819']  inf of component masses = 1, ess inf = 1.5
+P5h   HOLDS  
+P5i exhibit: (i) components rank one, pairwise distinct one-point functionals: True  (ii) for fixed f equality off supp f: True  (iii) mixture rank one: True
+P5i   FAILS  expected FAIL (attack): pairwise distinct clustering components (distinct even in B(1,.)), nu non-atomic, mixture clusters
+
+== E6  Lemma 5.11 ==
+largest gamma used: 7972.9265408289175
+counts {'n': 4000, 'bad': 0, 'group_bad': 0, 'rot_bad': 0, 'light': 1000, 'ctrl': 1000, 'ctrl_bad': 0, 'd2': 1000, 'd2_bad': 0}
+P6a   HOLDS  points 4000 of which lightlike 1000
+P6b   HOLDS  control points 1000
+P6c   HOLDS  1+1 points 1000
+
+SUMMARY {"C0": "HOLDS", "P1a": "HOLDS", "P1b": "HOLDS", "P1c": "HOLDS", "P1d": "HOLDS", "P1e": "HOLDS", "P2a": "HOLDS", "P2b": "HOLDS", "P2c": "HOLDS", "P2d": "HOLDS", "P2e": "HOLDS", "P2f": "HOLDS", "P2g": "HOLDS", "P2h": "HOLDS", "P3a": "HOLDS", "P3b": "HOLDS", "P3c": "HOLDS", "P3d": "FAILS", "P3e": "FAILS", "P4a": "HOLDS", "P4b": "HOLDS", "P4c": "HOLDS", "P5a": "HOLDS", "P5b": "HOLDS", "P5c": "HOLDS", "P5d": "HOLDS", "P5e": "HOLDS", "P5f": "HOLDS", "P5g": "FAILS", "P5h": "HOLDS", "P5i": "FAILS", "P6a": "HOLDS", "P6b": "HOLDS", "P6c": "HOLDS"}

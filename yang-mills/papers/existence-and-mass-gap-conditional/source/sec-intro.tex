@@ -1,0 +1,148 @@
+\section{Introduction}\label{s:intro}
+
+\subsection{The problem}
+The Yang--Mills existence and mass gap problem, in the official formulation of Jaffe and
+Witten~\cite{JW}, reads:
+\begin{quote}
+\emph{Prove that for any compact simple gauge group $G$, a non-trivial quantum Yang--Mills theory exists on
+$\R^4$ and has a mass gap $\Delta>0$. Existence includes establishing axiomatic properties at least as strong
+as those cited in} [Streater--Wightman~\cite{SW}; Osterwalder--Schrader~\cite{OS1,OS2}].
+\end{quote}
+The text that precedes this statement fixes what the words mean. Section~\ref{s:problem} lists the
+requirements it imposes, each with the sentence of~\cite{JW} from which it is taken.
+
+\subsection{Status of the problem at the date of this paper}
+The Clay Mathematics Institute lists the problem as unsolved (page consulted 4 December 2026). On 28 October
+2026 a construction of a continuum theory from Wilson's lattice gauge theory was submitted in formal,
+machine-checkable form~\cite{OAI}. A group of specialists has since published an assessment of it~\cite{YMG};
+its release of 10 November 2026 says that the submission ``proves that a relativistic quantum field theory
+satisfying the Wightman axioms can be constructed as a scaling limit of four-dimensional Wilson lattice
+gauge theory for any simple compact gauge group'', that it ``does not prove that the infinite-volume limit is
+unique or that there is a mass gap'', and adds: ``We do not claim to fully understand the proof yet.'' Its
+summary of the fourth requirement is one line: ``The construction provides no evidence for or against a mass
+gap in the theory.'' The same document lists, among its open questions, to ``establish a uniform mass gap,
+giving exponential decay of corresponding correlations and a spectral gap in the Osterwalder--Schrader
+Hamiltonian''.
+
+So the existence half of the problem has a candidate answer that is under examination, and the mass gap
+half is open. This paper is about the second half and about the exact joint between the two.
+
+\subsection{What this paper does}
+The paper has the form of a conditional theorem with its hypotheses sorted by standing.
+\begin{itemize}[leftmargin=2em]
+\item \emph{Givens} are statements with a published proof. They are of two kinds, and the paper keeps them
+apart. Givens G1 to G5 (Section~\ref{s:givens}) are theorems of record: reflection positivity of the Wilson
+lattice theory, the reconstruction theorem of Osterwalder and Schrader, exponential clustering at strong
+coupling, and the results on the ultraviolet problem as the official text describes them. The
+\emph{conditional given}~E is the October 2026 construction. We have not verified it; we take from the
+assessment~\cite{YMG} nine statements E1 to E9 about what it provides, and every result that uses them says
+so. If any of the nine fails, the results of Section~\ref{s:rel} lose that hypothesis, Section~\ref{ss:scaling} and the ledger lose the entries that cite it, and nothing else in
+the paper changes.
+\item \emph{Stipulations} are statements that nobody has proved and that this paper does not prove. They are
+assumptions, written as displayed inequalities and limits so that each can be attacked separately. The
+lattice route has eight items, L1 to L8, of which L1 and L2 are choices and six are stipulations. Relative to~E there is one, called $\lgap$: exponential clustering of the
+Euclidean correlation functions of the selected phase (Section~\ref{s:stip}).
+\item \emph{Theorems} are what we prove: the implications from givens and stipulations to the requirements
+of the problem, the equivalences between different forms of the gap stipulation, and one obstruction.
+\end{itemize}
+
+\subsection{Results}
+The terms used in the three statements below are defined in Sections~\ref{s:stip} and~\ref{s:forms}. All
+three are proved in full in this paper from the hypotheses they name.
+
+\begin{maintheorem}[lattice route; Theorem~\ref{t:lattice}]\label{t:A}
+Let $(\mu_n)$ be reflection-positive states of lattice gauge theory, invariant under the translations and
+point symmetries of the lattice, on the lattices
+$a_n\Z^4$, $a_n\to0$, and let finitely many families of real, local, gauge-invariant lattice fields be given
+whose smeared correlation functions converge on test functions supported away from coinciding points
+\textup{(L1--L3)}. Then:
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em]
+\item the limits are distributions that are symmetric, invariant under all translations of\/ $\R^4$ and
+under the symmetries of the hypercubic lattice, and reflection positive; they define a Hilbert space $\cH$,
+a unit vector $\Omega$ and a self-adjoint operator $H\ge0$ with $H\Omega=0$, such that
+$\langle[f],e^{-tH}[g]\rangle$ is the limiting correlation of $f$ reflected with $g$ translated by~$t$;
+\item if in addition the lattice transfer operators have gaps that are bounded below by $m>0$ in physical
+units \textup{(L4)}, then $\ker H=\C\Omega$ and $\spec H\subset\{0\}\cup[m,\infty)$;
+\item if in addition some truncated correlation $B(f,f)-|B(\one,f)|^2$ of the limit is not zero
+\textup{(L5)}, then the mass $\Delta=\inf(\spec H\setminus\{0\})$ satisfies $m\le\Delta<\infty$, and
+$\Delta\le t^{-1}\log\bigl(F(s)/F(s+t)\bigr)$ for every $F(t)=B(f,\tau_tf)-|B(\one,f)|^2$ with $F(0)>0$ and
+all $s\ge0$, $t>0$;
+\item if in addition the limits are invariant under rotations and satisfy the regularity condition of
+Osterwalder and Schrader \textup{(L6, L7)}, they are the Schwinger functions of a Wightman theory whose
+energy--momentum spectrum lies in $\{0\}\cup\{p:\ p^2\ge m^2,\ p^0>0\}$.
+\end{enumerate}
+\end{maintheorem}
+
+\begin{maintheorem}[relative to the October 2026 construction; Theorem~\ref{t:rel}]\label{t:B}
+Assume the statements \textup{E1} and \textup{E4--E8} that the assessment~\cite{YMG} makes about that
+construction, and for part~\textup{(v)} also \textup{E2}. Let
+$\xi_*$ be its selected phase, $H^{\xi_*}$ the Hamiltonian of the Hilbert space built from the Euclidean
+correlation functions of that phase, and $m>0$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em]
+\item The stipulation $\lgap(m)$, exponential clustering at rate $m$ of the Euclidean correlations of the
+phase $\xi_*$ along the time direction, holds if and only if\/ $\spec H^{\xi_*}\subset\{0\}\cup[m,\infty)$.
+\item If\/ $\lgap(m)$ holds, the Wightman theory of the selected phase has a unique vacuum and its
+Hamiltonian has no spectrum in $(0,m)$; its energy--momentum spectrum lies in
+$\{0\}\cup\{p:\ p^2\ge m^2,\ p^0>0\}$; and its mass is finite: $m\le\Delta<\infty$.
+\item The Hamiltonian of the mixed infinite-volume limit has no spectrum in $(0,m)$ if and only if the
+Hamiltonian of $\nu$-almost every phase has none.
+\item If the mixed limit clusters exponentially at rate $m$, then every phase has the same correlation
+functions as the mixed limit, and\/ $\lgap(m)$ holds.
+\item If the correlation functions of the finite-volume continuum theories cluster at rate $m$ with an
+error that vanishes as the volume grows, the mixed limit clusters exponentially at rate~$m$.
+\item If the Hamiltonian of the mixed limit has no spectrum in $(0,m)$, then the Hamiltonian of every
+phase has none, and\/ $\lgap(m)$ holds.
+\end{enumerate}
+\end{maintheorem}
+
+\begin{maintheorem}[an obstruction; Theorem~\ref{t:nogo}]\label{t:C}
+In the setting of Theorem~\ref{t:A}, let $e^{-\gamma_n}$ be the norm of the lattice transfer operator of
+$\mu_n$ on the orthogonal complement of the vacuum, so that $\gamma_n$ is the lattice gap in lattice units.
+Then $\limsup_n\gamma_n/a_n\le\Delta$, where $\Delta=\inf(\spec H\setminus\{0\})$. In particular, if\/
+$\gamma_n/a_n$ is unbounded, then $\cH=\C\Omega$ and every limiting correlation function is a constant. A
+lower bound on $\gamma_n$ that is uniform in $n$ therefore proves that the limit is trivial, and a
+non-trivial limit requires $\gamma_n\le(\Delta+o(1))\,a_n$.
+\end{maintheorem}
+
+Theorem~\ref{t:A}(ii) and Theorem~\ref{t:C} are two readings of one statement
+(Proposition~\ref{p:transfer}): every limit point $g$ of the sequence $\gamma_n/a_n$ satisfies
+$\spec H\subset\{0\}\cup[g,\infty)$. The stipulation of a gap is thus the lower half of a two-sided
+condition, $(m-o(1))\,a_n\le\gamma_n\le(\Delta+o(1))\,a_n$, whose upper half is forced. Along a sequence of
+couplings that follows asymptotic freedom the lattice spacing is exponentially small in the coupling
+$\beta$, and so is the window (Section~\ref{ss:scaling}).
+
+\subsection{What is not claimed}\label{ss:notclaimed}
+\begin{enumerate}[leftmargin=2em]
+\item No mass gap is proved, for any gauge group, in the continuum or uniformly along any sequence of
+lattice theories. Stipulations L4 and $\lgap$ are assumptions.
+\item No continuum theory is constructed here. Convergence of the lattice correlation functions (L3) is a
+stipulation of the lattice route, and in Section~\ref{s:rel} existence is taken from the construction~E on
+the authority of its assessors, who state that they do not yet fully understand its proof.
+\item We do not claim that the construction~E is correct, complete, or accepted. We did not rebuild or read
+its formal sources. Statements E1 to E9 are our transcription of the assessment~\cite{YMG}; where the
+transcription involves a reading of ours, the reading is marked (Section~\ref{ss:E}).
+\item We do not claim that E together with $\lgap$ would settle the problem. The assessment itself records
+requirements that E leaves open besides the gap (Section~\ref{s:status}), and the judgment belongs to the
+procedures of the Clay Mathematics Institute.
+\item The theorems proved here are elementary consequences of the spectral theorem, reflection positivity
+and weak compactness. Their individual ingredients are standard, and we cite the sources where each is
+found. What we have not found written down is the sorted list itself: which requirement follows from which
+hypothesis, with the mixture of phases and the lattice-unit obstruction included.
+\end{enumerate}
+
+\subsection{Organisation and conventions}
+Section~\ref{s:problem} quotes the requirements R1 to R8. Section~\ref{s:givens} states the givens and
+Section~\ref{s:stip} the stipulations. Section~\ref{s:forms} proves the general results on reflection-positive
+forms: the Hilbert space, the spectral criterion, the bound on the mass, limits and mixtures.
+Section~\ref{s:lattice} proves Theorems~\ref{t:A} and~\ref{t:C}, and Section~\ref{s:rel} proves
+Theorem~\ref{t:B}. Section~\ref{s:gap} discusses the gap stipulation: its forms, the theorems of record that
+bear on it, why a proof must distinguish the gauge group from $\U(1)$, the numerical evidence, and what
+would refute it. Section~\ref{s:status} is the ledger of requirements against hypotheses, and
+Section~\ref{s:disc} records provenance, the assistance of artificial-intelligence systems and the state of
+verification. The bibliography says, for each entry, how much of it was read for this paper.
+
+Points of $\R^4$ are written $x=(x^0,\mathbf{x})$ with $x^0$ the Euclidean time, and
+$\theta(x^0,\mathbf{x})=(-x^0,\mathbf{x})$. Inner products are conjugate-linear in the first argument. The
+spectrum of an operator $H$ is written $\spec H$. ``Gap'' without qualification means an interval $(0,m)$
+free of spectrum of a non-negative Hamiltonian; ``mass'' means $\inf(\spec H\setminus\{0\})$, which is the
+supremum of such $m$.

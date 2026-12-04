@@ -1,0 +1,4 @@
+Target: sec-forms.tex of the paper copy (sha256 of the base file below); wording only, no statement or proof is changed in substance.
+Changes: gloss after Prop 5.10 (literal reading refuted by P5g, P5i); effective-mass gloss after Prop 5.5 (P3d, P3e); "only diagonal correlations" after Thm 5.3; t_j >= 0; gamma=infinity convention; inf of empty set; continuous time in Prop 5.5; meaning of essential infimum; dimension in Lemma 5.11.
+Rerun: python3 forms_check_v2.py 20261204 <new result file>; the patched paper compiled with pdflatex (two passes, exit 0) in a scratch copy. proposed_sec-forms_wording.patch (v1) is superseded and kept.
+2e816ef133eac80613e2e95156fc124bfe868811a4b087171d835cca2b4d51e4  ../paper/sec-forms.tex

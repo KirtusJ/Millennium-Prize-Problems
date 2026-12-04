@@ -1,0 +1,26 @@
+WORK LOG (challenger, Section 5 "Reflection-positive forms"); same model family as the author, not independent.
+Input read: ../paper/sec-forms.tex (target), sec-appendix.tex, sec-construction.tex, parts of sec-givens.tex, sec-lattice.tex, sec-gap.tex (uses of Section 5 only).
+Not read: the supplement (Lean file, check program), any repository, any review record.
+
+0. CONTROL (answered first; file notes_00_control.txt): e^-2 + e^-5 = 0.142073 ; largest m = 2.
+
+1. Commands, in order (cwd = this folder):
+   python3 forms_check.py 20261204 result_run1.txt            exit 0   (33 predicates; P3a, P6a FAILED through program defects; kept)
+   python3 forms_check_v2.py 20261204 result_v2_run1.txt      exit 0   (34 predicates)
+   (cd rerun_v2_fresh && python3 forms_check_v2.py 20261204 result_v2_run1.txt)   exit 0, byte-identical result file
+   python3 forms_check_v2.py 7 result_v2_seed7.txt            exit 0   (same verdicts)
+   (cd lean_scratch && PATH=$HOME/.elan/bin:$PATH lake env lean Chk.lean)   run 1 exit 1 (Chk_attempt1_failed.lean, lean_run1.log: one nlinarith timeout in my own proof), run 2 exit 0 (lean_run2.log), axioms propext, Classical.choice, Quot.sound for all three theorems
+   patch: git diff --no-index on patch_build/a,b ; git apply --check in patch_build/compile2 ; pdflatex main.tex twice, exit 0, 0 errors/undefined references
+
+2. Failed predicates, all kept:
+   run 1  P3a FAILS  -- defect of my program (float s+t rounded before 40-digit evaluation; excess -1.4e-15). v2: exact rational times; HOLDS (290 qualifying instances).
+   run 1  P6a FAILS  -- defect of my program (threshold 1e-9 on Lambda^T eta Lambda - eta without basis for gamma up to ~8e3; 2 of 4000 points; no point failed 0<q^0<m). v2: 40-digit check; HOLDS.
+   v1,v2  P3d FAILS (attack, expected): effective mass of unsubtracted correlation 0.0564 and of B-|B(1,f)|^2 0.109 against Delta = 2 (degenerate vacuum, f=(1,1,1), H=diag(0,0,2)).
+   v1,v2  P3e FAILS (attack, expected): discrete time, T|perp = diag(1/2,-2/5), u=(1,1): log(D(1)/D(2)) = log(10/41) = -1.411 < gamma = log 2.
+   v1,v2  P5g FAILS (attack, expected): three pairwise distinct clustering forms with equal B(1,.), mixture kernel dimension 1.
+   v2     P5i FAILS (attack, expected): X=[0,1] Lebesgue, components pairwise distinct in B(1,.), each clusters, mixture clusters.
+
+3. Tools made: scratch Lean project lean_scratch/ (lakefile requiring Mathlib v4.12.0, cache fetched with `lake exe cache get`), purpose: check that the three statements PRINTED in Appendix A are provable as printed (my own proofs; the paper's Lean file was not read or compiled).
+   No package was installed with pip (numpy 2.5.3, mpmath 1.3.0, sympy 1.14.0, scipy 1.18.1 were present).
+
+4. Limits of the programs: P2b/P2d decide (A3)/(B3) by the exact weight criterion, which is the linear-algebra content of the proof itself; they cannot disagree with it. Finite-dimensional models plus two one-parameter continuous-spectrum families (mpmath quadrature). Nothing here is a proof.

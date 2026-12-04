@@ -1,0 +1,193 @@
+\section{Relative to the October 2026 construction}\label{s:rel}
+
+Throughout this section E1 and E4 to E8 of Section~\ref{ss:E} are assumed, with our reading~\eqref{e:J} of
+E7; part~(v) of Theorem~\ref{t:rel} uses E2 as well. No statement here is unconditional.
+
+\subsection{The setting}
+Let $\cV_+$ be the space of Definition~\ref{d:schw} with words over the label space $\mathsf F$, and $B^s$
+the reflection form~\eqref{e:B} of $S^s$, for $s=\mix$ and $s=\xi\in\mathcal X$. By E5 each
+$(\cV_+,\one,\tau,B^s)$ is a reflection-positive form in continuous time, with Hilbert space $\cH^s$, vacuum
+$\Omega^s$ and Hamiltonian $H^s\ge0$.
+
+\begin{lemma}\label{l:setting}
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.4em]
+\item The family $(B^\xi)_{\xi\in\mathcal X}$ satisfies Definition~\ref{d:mixture}, and its mixture
+$B^\nu$ is $B^{\mix}$.
+\item There is a countable set $\cV_0\subset\cV_+$ whose classes span a dense subspace of\/ $\cH^s$ for
+every $s$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) Each $B^\xi(f,g)$ is a finite sum of terms $S^\xi(v^*w;\Theta f_v\otimes g_w)$, which are integrable in
+$\xi$ and integrate to the corresponding terms of $B^{\mix}$ by~\eqref{e:mixture}.
+
+(b) Let $I_0$ be a countable basis of the vector space $\mathsf F=\bigcup_d\mathsf F_d$, and for each $k$
+let $\mathcal C_k$ be a countable subset of $C_c^\infty(\R^{4k}_+)$ such that
+$\mathcal C_k\cap C_c^\infty(K)$ is dense in the Fr\'echet space $C_c^\infty(K)$ for each $K$ of an
+exhaustion of\/ $\R^{4k}_+$ by compact sets. Let $\cV_0$ consist of $\one$ and the
+families with a single non-zero component $f_v\in\mathcal C_{|v|}$, $v$ a word over $I_0$. By
+multilinearity in the labels every class $[f]$, $f\in\cV_+$, is a finite combination of classes of single
+components with words over $I_0$. For such a component, if $h_j\to h$ in $C_c^\infty(K)$ then
+$B^s(h-h_j,h-h_j)=\int\!\!\int\overline{(h-h_j)(\theta x)}\,(h-h_j)(y)\,S^s(v^*v;x,y)\,dx\,dy\to0$, because
+the kernel is continuous (E1) and therefore bounded on the compact set $\theta K\times K$.
+\end{proof}
+
+\subsection{Theorem B}
+\begin{theorem}\label{t:rel}
+Assume \textup{E1} and \textup{E4--E8}, and for part~\textup{(v)} also \textup{E2}. Let $m>0$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em]
+\item $\lgap(m)$ holds if and only if\/ $\spec H^{\xi_*}\subset\{0\}\cup[m,\infty)$. If it holds, the
+constant in~\eqref{e:sigma} can be taken to be $K_f=B^{\xi_*}(f,f)-|B^{\xi_*}(\one,f)|^2$, and for all
+$f,g\in\cV_+$ and $t\ge0$
+\[
+\bigl|B^{\xi_*}(f,\tau_tg)-\overline{B^{\xi_*}(\one,f)}\,B^{\xi_*}(\one,g)\bigr|\le e^{-mt}\,K_f^{1/2}K_g^{1/2}.
+\]
+\item Suppose $\lgap(m)$ holds. Then the relativistic theory of \textup{E7} satisfies: \textup{(a)}
+$\spec H_W\subset\{0\}\cup[m,\infty)$; \textup{(b)} the joint spectrum of energy and momentum is contained
+in $\{0\}\cup\{p:\ (p^0)^2-|\mathbf p|^2\ge m^2,\ p^0>0\}$; \textup{(c)} $\ker H_W=\C\Omega_W$; \textup{(d)}
+$\cH_W\ne\C\Omega_W$, and the masses $\Delta^{\xi_*}=\inf(\spec H^{\xi_*}\setminus\{0\})$ and
+$\Delta_W=\inf(\spec H_W\setminus\{0\})$ satisfy
+\[
+m\ \le\ \Delta^{\xi_*}\ \le\ \Delta_W\ <\ \infty,\qquad
+\Delta^{\xi_*}\le\frac1t\log\frac{F_h(s)}{F_h(s+t)}\quad(s\ge0,\ t>0),
+\]
+for every $h\in C_c^\infty(\R^4_+)$ with $F_h(0)>0$, where
+$F_h(t)=S^{\xi_*}\bigl(\Theta,\Theta;\Theta h\otimes\tau_th\bigr)$; such $h$ exist. Statements \textup{(c)}
+and \textup{(d)}, except for the lower bound $m\le\Delta^{\xi_*}$, hold without $\lgap(m)$.
+\item $\spec H^{\mix}\cap(0,m)=\emptyset$ if and only if\/ $\spec H^\xi\cap(0,m)=\emptyset$ for
+$\nu$-almost every $\xi\in\mathcal X$.
+\item If\/ $\lgap_{\mix}(m)$ holds, then $S^\xi=S^{\mix}$ for every $\xi\in\mathcal X$, and\/ $\lgap(m)$
+holds. More generally, $\ker H^{\mix}=\C\Omega^{\mix}$ if and only if\/ $S^\xi=S^{\mix}$ for every
+$\xi\in\mathcal X$.
+\item $\lgap_{\mathrm{vol}}(m)$ implies $\lgap_{\mix}(m)$.
+\item If\/ $\spec H^{\mix}\cap(0,m)=\emptyset$, then $\spec H^\xi\cap(0,m)=\emptyset$ for \emph{every}
+$\xi\in\mathcal X$, and in particular\/ $\lgap(m)$ holds. Hence
+\begin{align*}
+\spec H^{\mix}\cap(0,m)=\emptyset
+&\iff\spec H^{\xi}\cap(0,m)=\emptyset\ \text{ for all }\xi\in\mathcal X\\
+&\ \Longrightarrow\ \spec H^{\xi_*}\cap(0,m)=\emptyset\iff\lgap(m).
+\end{align*}
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) By E6, $\ker H^{\xi_*}=\C\Omega^{\xi_*}$. The inequality~\eqref{e:sigma} is (B3) of
+Theorem~\ref{t:crit} for the form $B^{\xi_*}$ with $\cV_0=\cV_+$, and (B1), (B2), (C) are the other
+assertions.
+
+(ii) Let $R=J\cH_W$, a closed subspace because $J$ is isometric. By~\eqref{e:J},
+$e^{-tH^{\xi_*}}R\subset R$ for $t\ge0$; the operators $e^{-tH^{\xi_*}}$ are self-adjoint, so they also
+preserve $R^\perp$ and commute with the projection onto $R$. Hence $R$ reduces $H^{\xi_*}$, and $J$ is a
+unitary map of $\cH_W$ onto $R$ that carries $H_W$ to the part of $H^{\xi_*}$ in $R$. The spectrum of a part
+is contained in the spectrum of the whole, so
+\begin{equation}\label{e:incl}
+\spec H_W\subset\spec H^{\xi_*}.
+\end{equation}
+With (i) this gives (a), and Lemma~\ref{l:boost} gives (b). For (c), without any gap hypothesis: if
+$H_W\psi=0$, the joint spectral measure of the translations in the vector $\psi$ is carried by
+$\{p^0=0\}\cap\overline V_+=\{0\}$, so $\psi$ is invariant under translations and by E7 a multiple of
+$\Omega_W$. For (d): the vacuum expectation value of $\Phi_\Theta(f)$ is the boundary value of the
+continuation of the one-point function $S^{\xi_*}(\Theta;\cdot)=0$, so it vanishes. If
+$\cH_W=\C\Omega_W$, the domain of the fields would be $\C\Omega_W$ and
+$\Phi_\Theta(f)\Omega_W=\langle\Omega_W,\Phi_\Theta(f)\Omega_W\rangle\Omega_W=0$ for all $f$, contradicting
+E8. So $\cH_W\ne\C\Omega_W=\ker H_W$, whence $H_W\ne0$ and $\Delta_W<\infty$; and
+$\Delta^{\xi_*}\le\Delta_W$ by~\eqref{e:incl}. Next, let $f^h\in\cV_+$ have the single component $h$ at
+the word $(\Theta)$. Then $B^{\xi_*}(\one,f^h)=S^{\xi_*}(\Theta;h)=0$ and
+$B^{\xi_*}(f^h,\tau_tf^h)=F_h(t)$. If $F_h(0)=0$ for all $h$, polarisation would give
+$\int\!\!\int\overline{h_1(\theta x)}\,h_2(y)\,S^{\xi_*}(\Theta,\Theta;x,y)\,dx\,dy=0$ for all
+$h_1,h_2\in C_c^\infty(\R^4_+)$, hence $S^{\xi_*}(\Theta,\Theta;x,y)=0$ whenever $x^0<0<y^0$, contradicting
+\eqref{e:trace} for small $r$. For $h$ with $F_h(0)>0$, Proposition~\ref{p:mass}(b) applies with
+$D_{f^h}=F_h$, because $\ker H^{\xi_*}=\C\Omega^{\xi_*}$. Finally $m\le\Delta^{\xi_*}$ is (i).
+
+(iii) Proposition~\ref{p:mix}, whose hypotheses hold by Lemma~\ref{l:setting}.
+
+(iv) Assume $\ker H^{\mix}=\C\Omega^{\mix}$; under $\lgap_{\mix}(m)$ this holds by
+Theorem~\ref{t:crit}, (B3)$\Rightarrow$(B1). By E6 and Proposition~\ref{p:single}, for every $f\in\cV_+$
+one has $B^\xi(\one,f)=B^{\mix}(\one,f)$ for almost every $\xi$. Fix a word $v$ of length $k\ge1$. Applying
+this to the countably many single components $h\in\mathcal C_k$ of Lemma~\ref{l:setting}, we find a
+$\nu$-null set $N_v$ such that $\int h(x)\bigl(S^\xi(v;x)-S^{\mix}(v;x)\bigr)dx=0$ for all
+$h\in\mathcal C_k$ and all $\xi\notin N_v$. The kernels are continuous and $\mathcal C_k$ is dense, so
+$S^\xi(v;x)=S^{\mix}(v;x)$ for all $x\in\R^{4k}_+$, and by invariance under time translations for all
+$x\in\R^{4k}_{\ne}$, when $\xi\notin N_v$. Now fix $x$. The function
+$\xi\mapsto S^\xi(v;x)-S^{\mix}(v;x)$ is continuous by E4 and vanishes off a null set; since $\nu$ charges
+every non-empty open set, the complement of a null set is dense, and the function vanishes identically.
+Thus $S^\xi=S^{\mix}$ for every $\xi$, in particular for $\xi_*$, and $\lgap_{\mix}(m)$ becomes
+$\lgap(m)$. The converse in the last sentence is Proposition~\ref{p:single} again.
+
+(v) Proposition~\ref{p:persist} for the form $B^{\mix}$, with
+$b_k=\sum_{v,w}S_{p_k}(v^*w;\Theta f_v\otimes\tau_tf_w)$ and $c_k=|\sum_vS_{p_k}(v;f_v)|^2$, which converge by
+E2; the conclusion (B1) gives (B2), which is $\lgap_{\mix}(m)$.
+
+(vi) Fix $\tau>0$ and put $r=e^{-m\tau}$. For a reflection-positive form with Hamiltonian $H$ and
+$P=e^{-\tau H}$, the function $(r-s)(1-s)$ is non-negative on $[0,1]$ exactly off the interval $(r,1)$, so
+\begin{gather*}
+\spec H\cap(0,m)=\emptyset\iff(r-P)(1-P)\ge0\iff q(f)\ge0\ \text{ for all }f\in\cV,\\
+q(f):=r\,B(f,f)-(1+r)\,B(f,\tau_\tau f)+B(f,\tau_{2\tau}f),
+\end{gather*}
+the last because $q(f)=\langle[f],(r-P)(1-P)[f]\rangle$ and the classes $[f]$ are dense. Call a
+\emph{sharp cluster} a finite formal combination $F=\sum_ic_i\,(v^{(i)};x^{(i)})$ of words placed at
+configurations $x^{(i)}$ of distinct points with positive times, and define $B^s(F,\tau_tF)$ for $t\ge0$ by
+evaluating the kernels of E1: it is the finite sum of the numbers
+$\overline{c_i}c_j\,S^s\bigl(v^{(i)*}v^{(j)};\theta x^{(i)},x^{(j)}+te_0\bigr)$, whose arguments are distinct
+points because reflected points have negative times. Write $q^s(F)$ for the corresponding combination.
+
+\emph{Step 1.} If $\spec H^\xi\cap(0,m)=\emptyset$, then $q^\xi(F)\ge0$ for every sharp cluster $F$: replace
+each point evaluation by a smooth approximate identity supported near the point in positive times; this
+gives $f_\varepsilon\in\cV_+$ with $q^\xi(f_\varepsilon)\ge0$, and $q^\xi(f_\varepsilon)\to q^\xi(F)$ because
+the kernels are continuous near the finitely many configurations involved.
+
+\emph{Step 2.} For a fixed sharp cluster $F$, the function $\xi\mapsto q^\xi(F)$ is a finite combination of
+kernel values at fixed distinct points and is continuous by E4. By (iii) it is non-negative on a set of
+full $\nu$-measure, which is dense because $\nu$ charges every non-empty open set. So $q^\xi(F)\ge0$ for
+every $\xi\in\mathcal X$.
+
+\emph{Step 3.} Fix $\xi$ and $f\in\cV_+$. Each of the three terms of $q^\xi(f)$ is an integral of a continuous
+function of compact support, $\overline{f_v(x)}f_w(y)\,S^\xi(v^*w;\theta x,y+te_0)$ summed over words, and is the
+limit of its Riemann sums over a common sequence of grids; each Riemann sum is $q^\xi(F)$ for a sharp
+cluster $F$ (grid points at which two of the points of a configuration coincide carry the value $f=0$ and
+are omitted). So $q^\xi(f)\ge0$ for all $f\in\cV_+$, and $\spec H^\xi\cap(0,m)=\emptyset$ by the displayed
+equivalence. For $\xi=\xi_*$ this is $\lgap(m)$ by (i). The last equivalence of the display is (iii)
+together with what was just proved.
+\end{proof}
+
+\subsection{Remarks on the theorem}
+\begin{remark}[what the map $J$ does and does not give]\label{r:J}
+Only the inclusion~\eqref{e:incl} is used, so $\lgap(m)$ is sufficient for the relativistic gap. It is also
+necessary if $J$ is onto, since then $H_W$ and $H^{\xi_*}$ are unitarily equivalent. In the reconstruction
+of~\cite{OS1,OS2} the two Hilbert spaces are the same space. The assessment does not say whether the
+construction's map is onto, and we do not assume it. If our reading~\eqref{e:J} of ``intertwines
+translations'' were wrong, part (ii) would have to be re-derived from the construction's own
+reconstruction theorem; parts (i), (iii), (iv) and (v) do not involve $J$.
+\end{remark}
+
+\begin{remark}[two-point functions are not enough for a lower bound]\label{r:twopoint}
+$\lgap(m)$ quantifies over all clusters $f\in\cV_+$, that is, over words of several fields at several
+points. It cannot in general be replaced by the same bound for two-point functions of the local fields: the
+classes of one-point clusters need not span a dense subspace of $\cH^{\xi_*}$. For bounds from above the
+situation is the opposite: by Theorem~\ref{t:rel}(ii)(d) a single two-point function bounds the mass.
+\end{remark}
+
+\begin{remark}[direction]
+By Euclidean invariance (E5) the time direction in $\lgap$ may be replaced by any other: the form built with
+the reflection in another hyperplane is carried to $B^{\xi_*}$ by a rotation. In particular $\lgap(m)$
+implies exponential decay in spatial separation, which is the clustering statement quoted from~\cite{JW} in
+Section~\ref{s:problem}.
+\end{remark}
+
+\begin{remark}[a gap of the mixed limit without clustering]\label{r:select}
+Part~(vi) removes a question that part~(iii) alone leaves open, namely whether the selected phase belongs
+to the set of full measure on which the gap holds: under E4 as transcribed it does, whichever phase is
+selected. The argument uses the continuity of $\xi\mapsto S^\xi(v;x)$ at fixed distinct points and the full
+support of $\nu$, both taken from the glossary of~\cite{YMG}; if the construction supplies only measurable
+dependence on $\xi$, or continuity on a smaller set of labels, part~(vi) is not available and only~(iii)
+remains. Note what (vi) does not give. A gap of $H^{\mix}$ above a degenerate vacuum is not clustering of
+the mixed limit: by~\eqref{e:variance} the phases may still differ in their expectations. Part~(vi) is due
+to a reviewer (Section~\ref{s:disc}); the proof given here was checked by us.
+\end{remark}
+
+\begin{remark}[the mixed limit is the natural object]
+The lattice produces $S^{\mix}$; the phases are obtained from it by an abstract decomposition. Parts (iii)
+to (vi) say that the gap question can be asked of $S^{\mix}$, and hence of the finite-volume theories,
+without loss: a gap of $H^{\mix}$ is a gap of every phase, and clustering of $S^{\mix}$ removes the
+decomposition altogether. By~\eqref{e:variance}, non-uniqueness of the vacuum of the mixed theory is exactly
+a non-zero variance of some correlation function across phases.
+\end{remark}

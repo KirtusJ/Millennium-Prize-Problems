@@ -1,0 +1,162 @@
+\section{Stipulations}\label{s:stip}
+
+A stipulation is an assumption. None of those below is proved here or, to our knowledge, anywhere, for any
+compact simple group; the exceptions (items that are choices rather than claims) are marked. We first fix
+the notation in which they are written.
+
+\subsection{Notation: correlation functions and the reflection form}\label{ss:notation}
+Let $I$ be a countable set of field labels with an involution $i\mapsto i^*$; for real fields the
+involution is the identity. A \emph{word} is a finite list $v=(v_1,\dots,v_k)$ of labels, $|v|=k$, and
+$v^*=(v_1^*,\dots,v_k^*)$; the empty word is $\emptyset$. Put
+\[
+\R^{4k}_{\ne}=\{(x_1,\dots,x_k)\in(\R^4)^k:\ x_i\ne x_j\ (i\ne j)\},\qquad
+\R^{4k}_{+}=\{x\in\R^{4k}_{\ne}:\ x_j^0>0\ \text{for all } j\}.
+\]
+\begin{definition}\label{d:schw}
+A \emph{system of correlation functions} is a family $S=(S(v;\cdot))_v$ indexed by words, where
+$S(v;\cdot)$ is a distribution on the open set $\R^{4|v|}_{\ne}$ and $S(\emptyset)=1$, such that
+$S(v;f)$ is unchanged when the labels of $v$ and the arguments of $f$ are permuted together, and unchanged
+when all arguments of $f$ are translated in the time direction. Let $\cV_+$ be the complex vector space of
+families $f=(f_v)_v$ with $f_\emptyset\in\C$, $f_v\in C_c^\infty(\R^{4|v|}_{+})$ and only finitely many
+$f_v\ne0$; let $\one\in\cV_+$ have $\one_\emptyset=1$ and all other components zero; for $t\ge0$ let
+$(\tau_tf)_v(x_1,\dots,x_k)=f_v(x_1-te_0,\dots,x_k-te_0)$; and let
+$(\Theta f_v)(x_1,\dots,x_k)=\overline{f_v(\theta x_1,\dots,\theta x_k)}$. The \emph{reflection form} of $S$ is
+\begin{equation}\label{e:B}
+B(f,g)=\sum_{v,w}S\bigl(v^*w;\ \Theta f_v\otimes g_w\bigr)\qquad(f,g\in\cV_+),
+\end{equation}
+where $v^*w$ is the concatenated word. The sum is finite, and $\Theta f_v\otimes g_w$ has compact support in
+$\R^{4(|v|+|w|)}_{\ne}$ because the arguments of the first factor have negative times and those of the second
+positive times.
+\end{definition}
+Thus $B(\one,f)=\sum_vS(v;f_v)$ collects the correlation functions themselves, and
+$B(f,\tau_tg)$ is a correlation between a cluster of fields reflected to negative times and a cluster moved
+forward by $t$. The system is \emph{reflection positive} if $B(f,f)\ge0$ for all $f\in\cV_+$.
+
+\subsection{The lattice route: L1 to L8}\label{ss:L}
+\begin{description}[leftmargin=2.2em,style=nextline]
+\item[L1. Sequence \textup{(a choice; always available by Lemma~\ref{l:states})}]
+Lattice spacings $a_n\to0$, couplings $\beta_n\ge0$ and, for each $n$, a lattice state $\mu_n$ at coupling
+$\beta_n$ for the group $G$, regarded as a state on the lattice $a_n\Z^4\subset\R^4$.
+
+\item[L2. Lattice fields \textup{(a choice)}]
+A finite set $I$ and an integer $r\ge1$; for each $i\in I$ and each $n$ a real, continuous, gauge-invariant
+function $O^{(n)}_i$ of the edge variables within $r$ lattice units of the origin, invariant under the
+point symmetries of the lattice that fix the origin. Its translate to the site $x\in a_n\Z^4$ is written
+$O^{(n)}_i(x)$. Renormalisation constants are part of $O^{(n)}_i$: for example
+$O^{(n)}=Z_n\bigl(\sum_{p\ni0}(1-\re\chi(U_p)/\chi(1))-c_n\bigr)$ with real $Z_n$, $c_n$ depending on $n$
+in any way. The \emph{lattice correlation functions} are, for a word $v$ of length $k$ and
+$f\in C_c^\infty(\R^{4k}_{\ne})$,
+\begin{equation}\label{e:latS}
+S^{(n)}(v;f)=a_n^{4k}\sum_{x\in(a_n\Z^4)^k}f(x_1,\dots,x_k)\;\mu_n\Bigl(\prod_{j=1}^kO^{(n)}_{v_j}(x_j)\Bigr).
+\end{equation}
+
+\item[L3. Convergence \textup{(unproved)}]
+For every word $v$ and every $f\in C_c^\infty(\R^{4|v|}_{\ne})$ the limit
+$S(v;f)=\lim_{n\to\infty}S^{(n)}(v;f)$ exists.
+
+\item[L4. A gap uniform in physical units \textup{(unproved)}]
+Let $T_n$ be the transfer operator of $\mu_n$ for one lattice step in the time direction, on the Hilbert
+space $\cH_n$ that reflection positivity associates with $\mu_n$, and $\Omega_n$ its vacuum vector
+(Section~\ref{ss:latH}). Write $\|T_n|_{\Omega_n^\perp}\|=e^{-\gamma_n}$ with $\gamma_n\in[0,\infty]$. The
+stipulation is
+\[
+\liminf_{n\to\infty}\ \frac{\gamma_n}{a_n}\ \ge\ m\ >\ 0 .
+\]
+\emph{Weak form \textup{L4w}}, which concerns the chosen fields only: for every $f\in\cV_+$ there is
+$K_f<\infty$ such that for every $t>0$ and every sequence of integers $k_n$ with $k_na_n\to t$,
+\[
+\limsup_{n\to\infty}\Bigl[\,\sum_{v,w}S^{(n)}\bigl(v^*w;\Theta f_v\otimes\tau_{k_na_n}f_w\bigr)
+-\Bigl|\sum_vS^{(n)}(v;f_v)\Bigr|^2\Bigr]\ \le\ K_f\,e^{-mt}.
+\]
+
+\smallskip\noindent Given L1 to L3, L4 implies L4w with $K_f=B(f,f)-|B(\one,f)|^2$ (Proposition~\ref{p:transfer}), and not
+conversely:
+L4w sees only the vectors that the chosen fields generate. With $a_n=2^{-n}$ and transfer operators
+$\mathrm{diag}\bigl(1,(1+a_n)^{-1},(1+a_n^2)^{-1}\bigr)$, fields that reach only the first two coordinates have
+correlations converging to $e^{-t}$, a limit with unit mass, while $\gamma_n/a_n\le a_n\to0$. A proof of L4
+has to control states that the chosen fields do not excite; a proof of L4w does not.
+
+\item[L5. Non-triviality \textup{(unproved)}]
+There is $f\in\cV_+$ with $B(f,f)>|B(\one,f)|^2$, where $B$ is the reflection form of the limit $S$.
+
+\item[L6. Rotation invariance \textup{(unproved)}]
+$S(v;f\circ R)=S(v;f)$ for every rotation $R\in\mathrm{SO}(4)$ acting on all arguments.
+
+\item[L7. Regularity \textup{(unproved)}]
+Let ${}^0\!\cS(\R^{4k})$ be the space of Schwartz functions on $\R^{4k}$ that vanish with all their
+derivatives wherever two of the $k$ points coincide, the test-function space of~\cite{OS1,OS2}. For every
+word $v$ of length $k$ the functional $S(v;\cdot)$ on $C_c^\infty(\R^{4k}_{\ne})$ extends to a continuous
+linear functional on ${}^0\!\cS(\R^{4k})$, and the extensions satisfy the bounds of the condition E0$'$
+of~\cite{OS2}: one Schwartz seminorm and constants growing at most factorially in $k$ (a ``linear growth
+condition''), in the precise form given there. Convergence in L3 on compactly supported test functions
+does not imply this.
+
+\item[L8. Identification \textup{(unproved)}]
+The limiting fields are in correspondence with the gauge-invariant local polynomials in the curvature and
+its covariant derivatives, and the limits $S$ agree at short distances with the predictions of asymptotic
+freedom and perturbative renormalisation theory, including a stress tensor and an operator product
+expansion (requirements R3 and R4); and L1 to L7 and the foregoing hold for every compact simple $G$ (requirement R1).
+\end{description}
+L8 is carried as a single item because no theorem of this paper uses it or bears on it. It is the content
+of the ultraviolet problem, on which G5 and E report.
+
+\subsection{Relative to the construction E: the stipulation \texorpdfstring{$\lgap$}{Sigma}}\label{ss:sigma}
+Take the labels, phases and correlation functions of E1 and E4, and let $B^{s}$ be the reflection form
+\eqref{e:B} of $S^s$ for $s=\mix$ or $s=\xi\in\mathcal X$, on the space $\cV_+$ built with the labels of
+$\mathsf F$ (multilinearity lets one restrict to a countable basis).
+
+\begin{description}[leftmargin=2.2em,style=nextline]
+\item[$\lgap(m)$. Exponential clustering of the selected phase \textup{(unproved)}]
+For every $f\in\cV_+$ there is $K_f<\infty$ with
+\begin{equation}\label{e:sigma}
+B^{\xi_*}(f,\tau_tf)-\bigl|B^{\xi_*}(\one,f)\bigr|^2\ \le\ K_f\,e^{-mt}\qquad\text{for all }t\ge0 .
+\end{equation}
+\item[$\lgap_{\mix}(m)$. Exponential clustering of the mixed limit \textup{(unproved)}]
+The same inequality with $B^{\mix}$ in place of $B^{\xi_*}$.
+\item[$\lgap_{\mathrm{vol}}(m)$. Clustering in finite volume with vanishing error \textup{(unproved)}]
+Let $S_{p}$ be the fixed-volume correlation functions of E2 and $p_k$ the subsequence along which they
+converge to $S^{\mix}$. For every $f\in\cV_+$ there is $K_f<\infty$ such that for every $t\ge0$
+\[
+\limsup_{k\to\infty}\Bigl[\,\sum_{v,w}S_{p_k}\bigl(v^*w;\Theta f_v\otimes\tau_tf_w\bigr)
+-\Bigl|\sum_vS_{p_k}(v;f_v)\Bigr|^2\Bigr]\ \le\ K_f\,e^{-mt}.
+\]
+\end{description}
+In words, $\lgap(m)$ says: in the selected phase, the correlation between any cluster of gauge-invariant
+local fields and the reflected copy of the same cluster, minus the square of the cluster's expectation,
+decays at least like $e^{-mt}$ when the two are moved a Euclidean time $t$ apart. Only these diagonal
+correlations enter, the constant $K_f$ may depend on the cluster in any way, and by
+Theorem~\ref{t:crit} it suffices to have the inequality for a set of $f$ whose classes span a dense
+subspace and for large $t$. The form $\lgap_{\mathrm{vol}}$ allows any finite-volume correction that
+vanishes at fixed $t$ as the volume grows, for instance $K_f\,e^{-m(L_p-t)}$ on a torus of side $L_p$.
+
+Theorem~\ref{t:B} gives
+\[
+\lgap_{\mathrm{vol}}(m)\ \Longrightarrow\ \lgap_{\mix}(m)\ \Longrightarrow\ \lgap(m)\ \Longleftrightarrow\
+\spec H^{\xi_*}\subset\{0\}\cup[m,\infty),
+\]
+and, by its part~(vi), $\lgap(m)$ also follows from the absence of spectrum of the mixed Hamiltonian in
+$(0,m)$, which is weaker than $\lgap_{\mix}(m)$ because it allows a degenerate vacuum.
+
+\subsection{Requirements against hypotheses}
+Table~\ref{tab:cross} states which hypothesis answers which requirement on each route. An entry names
+hypotheses, not accomplishments: on the lattice route every entry beyond L1 and L2 is unproved, and on the
+route through E every entry rests on the standing of E described in Section~\ref{ss:E}.
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.35\textwidth}@{}}
+\toprule
+Requirement & Lattice route & Relative to E\\
+\midrule
+R1 every compact simple $G$ & L8 & E is stated for every such $G$; $\lgap$ is needed for each\\
+R2 axioms & L1--L3, L6, L7 with G1, G2, and L4 or L4w for the unique vacuum (Theorem~\ref{t:A}(i),(ii),(iv)) & E5--E7\\
+R3 local fields & L8 & E1\\
+R4 short distances & L8 & E3, E9; agreement to all orders not proved\\
+R5 non-trivial & L5 & E8\\
+R6 gap & L4 or L4w (Theorem~\ref{t:A}(ii)) & $\lgap$ (Theorem~\ref{t:B}(i),(ii))\\
+R7 finite mass & L5 together with L4 or L4w (Theorem~\ref{t:A}(iii)) & E8 (Theorem~\ref{t:B}(ii))\\
+R8 properties of the limit & hold for every limit satisfying the stipulations & limit is subsequential;
+uniqueness open\\
+\bottomrule
+\end{tabular}
+\caption{Requirements of Section~\ref{s:problem} against the hypotheses that answer them.}\label{tab:cross}
+\end{table}

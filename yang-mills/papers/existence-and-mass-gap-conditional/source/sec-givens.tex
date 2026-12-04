@@ -1,0 +1,254 @@
+\section{Givens}\label{s:givens}
+
+A given is a statement with a published proof that this paper uses or leans on. For each we say what is
+used and how far the source was read; the bibliography repeats the reading status. G1 is proved again here
+because the proof is short and fixes the conventions; the others are cited.
+
+\subsection{G1: the Wilson lattice theory and its reflection positivity}\label{ss:G1}
+Let $G$ be a compact Lie group with normalised Haar measure, $\chi$ the character of a faithful unitary
+representation, and $\beta\ge0$. On a lattice $\Lambda$, which is either $\Z^4$ or a torus
+$(\Z/2L\Z)^4$, a configuration assigns $U_e\in G$ to each positively oriented edge and $U_e^{-1}$ to its
+reverse. For a plaquette $p$ let $U_p$ be the ordered product around it and
+$w_p(U)=\exp\bigl(\beta\,\re\chi(U_p)\bigr)$, which does not depend on the starting corner or the
+orientation. On the torus the Wilson measure~\cite{Wil} is
+\begin{equation}\label{e:wilson}
+d\mu_{\beta,L}(U)=Z_{\beta,L}^{-1}\prod_{p}w_p(U)\prod_{e}dU_e .
+\end{equation}
+Let $\theta$ be the reflection $t\mapsto-t$ of the time coordinate. It fixes the hyperplanes $t=0$ and
+$t=L$ of the torus, acts on edges and plaquettes, and acts on functions by
+$(\theta F)(U)=F(\theta^*U)$, where $(\theta^*U)_e=U_{\theta e}$ with the orientation carried along. Let
+$\cA_+$ be the algebra of bounded measurable functions of the variables $U_e$ with $e$ contained in the
+closed slab $0\le t\le L$.
+
+\begin{lemma}[reflection positivity at lattice sites; Osterwalder and Seiler~\cite{OS78}]\label{l:rp}
+For every $F\in\cA_+$, $\mu_{\beta,L}(\overline{\theta F}\,F)\ge0$.
+\end{lemma}
+\begin{proof}
+Edges are of three kinds: those in the two fixed hyperplanes, with variables $U_0$; those in the open slab
+$0<t<L$ or joining it to a fixed hyperplane (for $L=1$, the time-like edges from $t=0$ to $t=1$), with
+variables $U_>$; and the reflections of the second kind,
+with variables $U_<$. Plaquettes are of three kinds accordingly: the set $P_0$ of spatial plaquettes in the
+fixed hyperplanes, the set $P_+$ of the other plaquettes in the closed slab, and $\theta P_+$. Since
+$\re\chi(g^{-1})=\re\chi(g)$, one has $w_{\theta p}=\theta w_p$. Put $W=F\prod_{p\in P_+}w_p$, a function of
+$(U_0,U_>)$, and $I(U_0)=\int W\,dU_>$. The map $U_<\mapsto\theta^*U_<$ is a bijection of the variables
+composed with inversions in $G$, so it preserves the product of Haar measures and
+$\int\overline{\theta W}\,dU_<=\overline{I(U_0)}$. Hence
+\[
+Z_{\beta,L}\;\mu_{\beta,L}(\overline{\theta F}\,F)=\int\prod_{p\in P_0}w_p(U_0)\,\bigl|I(U_0)\bigr|^2\,dU_0\ \ge0 .\qedhere
+\]
+\end{proof}
+The same holds for the reflection of any coordinate. No gauge fixing is used and $F$ need not be gauge
+invariant. Reflections in hyperplanes midway between lattice sites are also positive for this
+action~\cite{OS78,Lu77,Sei82}; we do not need them.
+
+\begin{lemma}[infinite-volume states]\label{l:states}
+For every $\beta\ge0$ there is a probability measure $\mu$ on $G^{E(\Z^4)}$, the configurations on the edges
+of\/ $\Z^4$, that is invariant under the translations and the point symmetries of the lattice and satisfies
+$\mu(\overline{\theta F}\,F)\ge0$ for every bounded measurable $F$ depending only on edges in $t\ge0$.
+\end{lemma}
+\begin{proof}
+The space $G^{E(\Z^4)}$ is compact and metrisable. Identify the box $[-L+1,L-1]^4$ with a subset of the
+torus $(\Z/2L\Z)^4$; then $\mu_{\beta,L}$ assigns an expectation to every continuous function of finitely
+many edges once $L$ is large. By compactness of the set of probability measures in the weak topology there
+are $L_j\to\infty$ and $\mu$ with $\mu_{\beta,L_j}(F)\to\mu(F)$ for all such $F$. Invariance under a lattice
+symmetry holds for $\mu_{\beta,L}$ on each such $F$ when $L$ is large, hence for $\mu$. For continuous $F$ of
+finitely many edges in $t\ge0$, Lemma~\ref{l:rp} applies for large $L$ and gives
+$\mu(\overline{\theta F}F)\ge0$. Such $F$ are dense in $L^2(\mu)$ restricted to the edges in $t\ge0$, and
+$|\mu(\overline{\theta A}\,B)|\le\|A\|_2\|B\|_2$ because $\theta$ preserves $\mu$; so the inequality extends
+to all bounded measurable $F$.
+\end{proof}
+We call a measure obtained as in this proof, a weak limit point of the Wilson measures $\mu_{\beta,L}$ on
+tori, a \emph{lattice state at coupling $\beta$}; nothing in this paper needs it to be unique. The properties
+stated in the lemma do not by themselves tie a measure to the coupling: with independent Haar variables
+$g_x$ at the sites, the pure-gauge configuration $U_{xy}=g_xg_y^{-1}$ has a law that is invariant and
+reflection positive, has every plaquette equal to the identity, and is not a limit of Wilson measures at any
+finite $\beta$. The theorems of Sections~\ref{s:forms} and~\ref{s:lattice} use only invariance and reflection
+positivity and hold for any such measure; the statements of Section~\ref{ss:record} about particular
+couplings concern lattice states in the sense just defined.
+
+\subsection{G2: reconstruction}\label{ss:G2}
+Osterwalder and Schrader~\cite{OS1,OS2} proved that Euclidean correlation functions (Schwinger functions)
+that are (E0$'$) tempered with a linear growth condition in the number of points, (E1) invariant under the
+Euclidean group, (E2) reflection positive and (E3) symmetric are the analytic continuations of the Wightman
+functions of a unique relativistic theory satisfying the axioms of~\cite{SW} except possibly uniqueness of
+the vacuum, and that the cluster property (E4) is equivalent to uniqueness of the vacuum. (The labels
+E0$'$ to E4 in this paragraph are those of~\cite{OS1,OS2}; the labels E1 to E9 of Section~\ref{ss:E} are
+ours and are unrelated.) In that theory the
+Hilbert space is the one obtained from reflection positivity, and the Hamiltonian is the generator of the
+semigroup of Euclidean time translations. The test functions are those vanishing with all derivatives at
+coinciding points, so Schwinger functions need be defined only away from coincidences. We use this theorem
+once, as stated, in Theorem~\ref{t:A}(iv). The first half of the argument, which produces the Hilbert space
+and the Hamiltonian and needs neither rotation invariance nor the growth condition, is proved in
+Section~\ref{s:forms} (Theorem~\ref{t:quant}; compare~\cite[Ch.~6]{GJ}).
+
+\subsection{G3: clustering at fixed strong coupling}\label{ss:G3}
+For $G=\SU(N)$ and $G=\mathrm{SO}(N)$ in any dimension $d$, with the coupling in 't~Hooft scaling, Shen,
+Zhu and Zhu~\cite{SZZ} work under the strong-coupling condition (their Assumption~1.1, in the form~(1.3))
+\[
+|\beta|<\frac{1}{16(d-1)}\quad\text{for }\SU(N),\qquad
+|\beta|<\frac{1}{32(d-1)}-\frac{1}{16N(d-1)}=\frac{N-2}{32N(d-1)}\quad\text{for }\mathrm{SO}(N);
+\]
+in $d=4$ these are $|\beta|<1/48$ and $|\beta|<(N-2)/(96N)$. Under it they prove that the infinite-volume
+measure is unique (Theorem~1.2) and satisfies a log-Sobolev inequality (Theorem~1.4), and that for smooth
+functions $f$, $g$ of finitely many edges with disjoint sets of edges $\Lambda_f$, $\Lambda_g$
+(Corollary~1.6)
+\[
+\mathrm{Cov}(f,g)\le c_1\,\dim\mathfrak g\;e^{-c_N\,d(\Lambda_f,\Lambda_g)}
+\bigl(|||f|||_\infty|||g|||_\infty+\|f\|_{L^2}\|g\|_{L^2}\bigr),
+\]
+where $c_1$ depends on the numbers of edges $|\Lambda_f|$, $|\Lambda_g|$ and the rate $c_N>0$ on the
+coupling, $N$ and $d$ only.
+
+The step from this to the transfer operator is ours. Let $f$ be a smooth function of finitely many edges
+in positive time. The norms and the number of edges of the translate $\tau_{2k}f$ do not depend on $k$, and
+its distance from the reflected function grows like $2k$, so the corollary gives
+$B(f,\tau_{2k}f)-|B(\one,f)|^2\le K_fe^{-2c_Nk}$ for $k\ge k_f$. The classes of such $f$ span a dense subspace,
+and the converse half of Remark~\ref{r:discrete} gives $\gamma\ge c_N>0$: at a fixed coupling in this range
+the transfer operator of the infinite-volume state has a gap in lattice units. (We take the state to be the
+measure of~\cite{SZZ}, which is the limit of their finite-volume measures; we have not compared their
+boundary conditions with the tori of Lemma~\ref{l:states}. Their Poincar\'e inequality concerns the
+generator of a stochastic dynamics, a different operator from the transfer operator, and is not what is
+used.) Earlier cluster expansions reach the strong-coupling regime for general
+compact groups~\cite{OS78,Sei82}; we cite~\cite{SZZ} because its statement was located and read. By
+Theorem~\ref{t:C} a statement of this kind cannot hold with a constant that survives $a_n\to0$ along a
+sequence with a non-trivial limit.
+
+\subsection{G4: asymptotic freedom}\label{ss:G4}
+The one-loop coefficient of the renormalisation-group function of non-abelian gauge theory is negative
+(Gross and Wilczek~\cite{GW}; Politzer~\cite{Pol}). In the normalisation of~\cite{YMG}, with
+$\beta=1/g_0^2$ and $C_{\mathfrak g}$ the Casimir constant of the Lie algebra, the bare coupling of a
+lattice theory with spacing $a$ that describes fixed physics is expected to satisfy
+\begin{equation}\label{e:af}
+\frac{\beta(a)}{\log(1/a)}\longrightarrow 2b_0,\qquad b_0=\frac{11\,C_{\mathfrak g}}{48\pi^2}\qquad(a\to0).
+\end{equation}
+This is a perturbative prediction, not a theorem about the lattice theory. It is used in this paper only
+in Section~\ref{ss:scaling}, to express the lattice spacing through the coupling, and there it is taken
+from~E3, which asserts~\eqref{e:af} for the sequence of the construction.
+
+\subsection{G5: the ultraviolet problem before 2026}\label{ss:G5}
+We rely on the description in~\cite[\S6]{JW} and have not reread the originals. Ba\l{}aban studied the
+renormalisation transformations of the lattice theory on a torus with estimates uniform in the lattice
+spacing, in three dimensions~\cite{Ba85} and in four~\cite{Ba87}, including ``an analysis of asymptotic
+freedom to control the renormalization group flow''; Magnen, Rivasseau and S\'en\'eor constructed the
+four-dimensional theory with an infrared cutoff~\cite{MRS}. The same section says that ``at present we do
+not know any non-trivial relativistic field theory that satisfies the Wightman (or any other reasonable)
+axioms in four dimensions'', and names the two-dimensional abelian Higgs model of Brydges, Fr\"ohlich and
+Seiler~\cite{BFS} as ``the only complete example of an interacting gauge theory satisfying the axioms'', with
+a mass gap. G5 is context; no proof here uses it.
+
+\subsection{The conditional given E: the October 2026 construction}\label{ss:E}
+The statements below are transcribed from the assessment~\cite{YMG} (release of 10 November 2026), with the
+place in that document. We write ``the construction'' for the submission~\cite{OAI}. \emph{Standing:} the
+assessment reports that the formal proof was rebuilt and checked by the Lean kernel; that the public
+statement originally submitted for comparison ``omitted some of the connections to the lattice construction
+established by its proof'', so that the assessors rest their review on a stronger combined statement of
+their own; that an independent verification of the Osterwalder--Schrader axioms was carried out for the
+correlation functions of one field in one phase only (the centred trace of the stress tensor in the selected
+phase); and that its authors do not yet claim to understand the proof fully. We take E1 to E9 as hypotheses.
+We did not build or read the formal sources.
+
+Throughout, $G\subset\U(m)$ is a closed matrix group whose Lie algebra $\mathfrak g$ is simple and
+non-abelian; every compact simple Lie group has such a realisation.
+
+\begin{description}[leftmargin=2.2em,style=nextline]
+\item[E1. Fields and correlation functions \textup{(\S3, \S5, glossary entries \emph{smooth},
+\emph{permutation})}]
+There is a complex vector space $\mathsf F=\bigcup_d\mathsf F_d$ of field labels, each $\mathsf F_d$
+finite-dimensional, with a conjugation $v\mapsto v^*$; $\mathsf F_d$ is a quotient of the space of
+gauge-invariant polynomials of weight at most $d$ in the curvature and its covariant derivatives. For
+$s=\mix$ and for each $s=\xi$ in a set $\mathcal X$ of phases, and for each finite list
+$v=(v_1,\dots,v_k)$ of labels, there is a kernel $S^s(v;x)$, smooth on the set $\R^{4k}_{\ne}$ of
+configurations of $k$ distinct points, multilinear in the labels and invariant under simultaneous
+permutation of labels and points. For $f\in C_c^\infty(\R^{4k}_{\ne})$ we write
+$S^s(v;f)=\int f(x)\,S^s(v;x)\,dx$.
+
+\item[E2. Lattice origin \textup{(\S4, Theorem~4.1; \S5, Theorem~5.1)}]
+There are lattice spacings $a_N\to0$, side lengths $L_p\to\infty$ and couplings $\beta_{N,p}$ such that the
+smeared correlation functions of renormalised gauge-invariant lattice observables in the Wilson measure
+\eqref{e:wilson} on the torus of side $L_p$ and spacing $a_N$ converge as $N\to\infty$, for every test
+function supported away from coincidences and inside the box, to $S_p(v;f)$; and for every sequence of
+volumes there is a subsequence $p_k$ with $S_{p_k}(v;f)\to S^{\mix}(v;f)$ for all $v$ and all
+$f\in C_c^\infty(\R^{4k}_{\ne})$. The infinite-volume limit is obtained by compactness and is not shown to be
+independent of the subsequence.
+
+\item[E3. Coupling \textup{(Theorem~4.1, eq.~(7); \S7.4, Theorem~7.2)}]
+$\lim_{N}\sup_p\bigl|\beta_{N,p}/\log(a_N^{-1})-11C_{\mathfrak g}/(24\pi^2)\bigr|=0$, which
+is~\eqref{e:af}; and an effective coupling $g_W(r)$, defined from the construction after the ultraviolet
+limit and a subsequential infinite-volume limit, satisfies $\log(1/r)\,g_W(r)^2\to1/(2b_0)$ as
+$r\downarrow0$ for ``any selected subsequential infinite-volume limit''. The assessment notes that $g_W(r)$
+is not proved to be independent of that limit.
+
+\item[E4. Decomposition into phases \textup{(\S6.1, eq.~(12); glossary entries \emph{Character},
+\emph{phaseMeasure}, \emph{mixture}, \emph{characterContinuity}, \emph{fullSupport})}]
+$\mathcal X$ is a compact metric space and $\nu$ a Borel probability measure on it that gives positive mass
+to every non-empty open set. For fixed labels and distinct points, $\xi\mapsto S^\xi(v;x)$ is continuous.
+For all $v$ and all $f\in C_c^\infty(\R^{4k}_{\ne})$, the function $\xi\mapsto S^\xi(v;f)$ is
+$\nu$-integrable and
+\begin{equation}\label{e:mixture}
+S^{\mix}(v;f)=\int_{\mathcal X}S^\xi(v;f)\,d\nu(\xi).
+\end{equation}
+\emph{Our reading.} The assessment states~\eqref{e:mixture} ``for $\nu$ a probability measure on a compact
+metric space $\mathcal X$, and any list of labels $v$ and allowed test function $f$''. It defines ``allowed''
+in finite volume; in infinite volume we take it to mean $f\in C_c^\infty(\R^{4k}_{\ne})$, the class of its
+Theorem~5.1. That $\nu$ is a Borel measure and that the integrand is measurable and integrable are implied
+by the displayed formula and are written out by us.
+
+\item[E5. Euclidean structure \textup{(\S6, \S6.1, \S6.3)}]
+For $s=\mix$ and every $s=\xi$, the correlation functions $S^s$ are invariant under the Euclidean group and
+reflection positive, and the Hilbert space obtained from them carries the semigroup $e^{-tH^s}$ of time
+translations with $H^s\ge0$. In the terms of Section~\ref{s:forms}: the form $B^s$ of
+Definition~\ref{d:schw} is a reflection-positive form in the sense of Definition~\ref{d:osform}.
+
+\item[E6. The selected phase \textup{(glossary entry \emph{selected})}]
+There is a set $E\subset\mathcal X$ with $\nu(E)=1$ such that the space of ground states of each phase
+$\xi\in E$ is one-dimensional: $\ker H^\xi=\C\,\Omega^\xi$. The construction selects a phase $\xi_*\in E$.
+(The set $E$ of the assessment is cut out by a second condition as well, the vanishing of a rescaled
+two-point function of the stress-tensor trace along a chosen sequence of distances; we do not use it. We
+take $E$ to be $\nu$-measurable, which the statement $\nu(E)=1$ presupposes.)
+
+\item[E7. The relativistic theory of the selected phase \textup{(\S6.1, Theorem~6.1; glossary entry
+\emph{axioms})}]
+There are a Hilbert space $\cH_W$, a strongly continuous unitary representation $U$ of the proper
+orthochronous Poincar\'e group whose translations have their joint spectrum in the closed forward cone, a
+unit vector $\Omega_W$ such that every translation-invariant vector is a multiple of it, and fields
+$\Phi_v(f)$, $v\in\mathsf F$, $f\in\cS(\R^4)$, on a common invariant domain spanned by the field words
+applied to $\Omega_W$, covariant and locally commuting, whose vacuum expectation values are the boundary
+values of the analytic continuation of the $S^{\xi_*}$. (Theorem~6.1 of the assessment lists further
+properties, among them regularity of the fields and their adjoints; we transcribe those we use.) Moreover there is an isometric map
+$J\colon\cH_W\to\cH^{\xi_*}$ into the Euclidean Hilbert space of the selected phase with
+$J\Omega_W=\Omega^{\xi_*}$ which ``intertwines translations''.
+
+\emph{Our reading.} For the time direction we read the last phrase as
+\begin{equation}\label{e:J}
+J\,e^{-tH_W}=e^{-tH^{\xi_*}}J\qquad(t\ge0),
+\end{equation}
+where $H_W\ge0$ generates the time translations of $U$. The assessment uses the map in this way, to carry
+``nonnegative energy in the OS Hilbert space'' to the relativistic side. It does not say that $J$ is onto.
+
+\item[E8. A non-zero field \textup{(\S7.2, eqs.~(14)--(16), Theorem~7.1)}]
+There is a label $\Theta$, the trace of the stress tensor minus its expectation in the selected
+phase, with $\Theta=\Theta^*$ (our inference: the stress tensor is ``fixed by field conjugation'', \S7.1, and
+the subtracted expectation is real), $S^{\xi_*}(\Theta;x)=0$ and
+\begin{equation}\label{e:trace}
+\lim_{r\downarrow0}\ r^8\log^2(1/r)\;S^{\xi_*}\bigl(\Theta,\Theta;-\tfrac r2e_0,\tfrac r2e_0\bigr)
+=\frac{3\dim_\R\mathfrak g}{\pi^4},\qquad e_0=(1,0,0,0),
+\end{equation}
+and some smeared field $\Phi_\Theta(f)$ is not zero.
+
+\item[E9. Further short-distance structure \textup{(\S7.1, \S7.3--7.5)}]
+A conserved stress tensor with a Ward identity; an operator product expansion with bounds on the remainder;
+convergence, for the mixed theory and along one sequence of scales, of rescaled averaged stress-tensor
+correlations to those of $\dim\mathfrak g$ independent free Maxwell fields; and the exclusion of a specified class of free-field descriptions of
+the two-point function in~\eqref{e:trace}. The assessment adds: ``Perturbative agreement to all orders
+remains unproved.''
+\end{description}
+
+Theorem~\ref{t:B} uses E1 and E4 to E8, and its part~(v) uses in addition the convergence stated in E2. E3
+and E9 are not used in any proof; they enter the ledger of
+Section~\ref{s:status} and the discussion of Section~\ref{ss:scaling}. Two points of the transcription
+deserve notice. In E7, the main text of the assessment states the reconstruction ``for every character
+$\xi\in\mathcal X$'' and its glossary states it for the selected phase; we use it for $\xi_*$ only. In E5,
+the assessment describes the Euclidean Hilbert space and the semigroup $e^{-tH}$ explicitly for the mixed
+theory (glossary entry \emph{Character}) and refers to ``the selected phase's Osterwalder--Schrader Hilbert
+space'' and its non-negative energy; that each phase satisfies reflection positivity is said in \S6.1
+(``these component theories are proven to obey the variants of the OS axioms including clustering'').

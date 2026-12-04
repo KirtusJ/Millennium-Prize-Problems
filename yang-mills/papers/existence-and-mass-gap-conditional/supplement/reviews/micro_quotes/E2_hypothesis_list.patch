@@ -1,0 +1,33 @@
+--- a/sec-givens.tex	2026-12-04 22:35:37.363052987 +0000
++++ b/sec-givens.tex	2026-12-04 22:35:37.374840550 +0000
+@@ -197,7 +197,7 @@
+ remains unproved.''
+ \end{description}
+ 
+-Theorem~\ref{t:B} uses E1 and E4 to E8. E2, E3 and E9 are not used in any proof; they enter the ledger of
++Theorem~\ref{t:B} uses E1 and E4 to E8, and its part~(v) also uses the convergence stated in E2. E3 and E9 are not used in any proof; they enter the ledger of
+ Section~\ref{s:status} and the discussion of Section~\ref{ss:scaling}. Two points of the transcription
+ deserve notice. In E7, the main text of the assessment states the reconstruction ``for every character
+ $\xi\in\mathcal X$'' and its glossary states it for the selected phase; we use it for $\xi_*$ only. In E5,
+--- a/sec-construction.tex	2026-12-04 22:35:37.363082530 +0000
++++ b/sec-construction.tex	2026-12-04 22:35:37.374947119 +0000
+@@ -1,7 +1,7 @@
+ \section{Relative to the October 2026 construction}\label{s:rel}
+ 
+ Throughout this section E1 and E4 to E8 of Section~\ref{ss:E} are assumed, with our reading~\eqref{e:J} of
+-E7. No statement here is unconditional.
++E7; Theorem~\ref{t:rel}(v) also uses E2. No statement here is unconditional.
+ 
+ \subsection{The setting}
+ Let $\cV_+$ be the space of Definition~\ref{d:schw} with words over the label space $\mathsf F$, and $B^s$
+--- a/sec-intro.tex	2026-12-04 22:35:37.363096725 +0000
++++ b/sec-intro.tex	2026-12-04 22:35:37.375118616 +0000
+@@ -74,7 +74,7 @@
+ 
+ \begin{maintheorem}[relative to the October 2026 construction; Theorem~\ref{t:rel}]\label{t:B}
+ Assume the statements \textup{E1} and \textup{E4--E8} that the assessment~\cite{YMG} makes about that
+-construction. Let
++construction (and \textup{E2} for part~(v)). Let
+ $\xi_*$ be its selected phase, $H^{\xi_*}$ the Hamiltonian of the Hilbert space built from the Euclidean
+ correlation functions of that phase, and $m>0$.
+ \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em]
