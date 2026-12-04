@@ -64,7 +64,9 @@ Osterwalder and Schrader~\cite{OS1,OS2} proved that Euclidean correlation functi
 that are (E0$'$) tempered with a linear growth condition in the number of points, (E1) invariant under the
 Euclidean group, (E2) reflection positive and (E3) symmetric are the analytic continuations of the Wightman
 functions of a unique relativistic theory satisfying the axioms of~\cite{SW} except possibly uniqueness of
-the vacuum, and that the cluster property (E4) is equivalent to uniqueness of the vacuum. In that theory the
+the vacuum, and that the cluster property (E4) is equivalent to uniqueness of the vacuum. (The labels
+E0$'$ to E4 in this paragraph are those of~\cite{OS1,OS2}; the labels E1 to E9 of Section~\ref{ss:E} are
+ours and are unrelated.) In that theory the
 Hilbert space is the one obtained from reflection positivity, and the Hamiltonian is the generator of the
 semigroup of Euclidean time translations. The test functions are those vanishing with all derivatives at
 coinciding points, so Schwinger functions need be defined only away from coincidences. We use this theorem
@@ -107,11 +109,13 @@ a mass gap. G5 is context; no proof here uses it.
 \subsection{The conditional given E: the October 2026 construction}\label{ss:E}
 The statements below are transcribed from the assessment~\cite{YMG} (release of 10 November 2026), with the
 place in that document. We write ``the construction'' for the submission~\cite{OAI}. \emph{Standing:} the
-assessment reports that the formal proof was rebuilt and checked by the Lean kernel and by an independent
-comparison of the public statement, that an independent verification of the Osterwalder--Schrader axioms was
-carried out for the correlation functions of one field only (the centred trace of the stress tensor), and
-that its authors do not yet claim to understand the proof fully. We take E1 to E9 as hypotheses. We did not
-build or read the formal sources.
+assessment reports that the formal proof was rebuilt and checked by the Lean kernel; that the public
+statement originally submitted for comparison ``omitted some of the connections to the lattice construction
+established by its proof'', so that the assessors rest their review on a stronger combined statement of
+their own; that an independent verification of the Osterwalder--Schrader axioms was carried out for the
+correlation functions of one field in one phase only (the centred trace of the stress tensor in the selected
+phase); and that its authors do not yet claim to understand the proof fully. We take E1 to E9 as hypotheses.
+We did not build or read the formal sources.
 
 Throughout, $G\subset\U(m)$ is a closed matrix group whose Lie algebra $\mathfrak g$ is simple and
 non-abelian; every compact simple Lie group has such a realisation.
@@ -139,8 +143,10 @@ independent of the subsequence.
 
 \item[E3. Coupling \textup{(Theorem~4.1, eq.~(7); \S7.4, Theorem~7.2)}]
 $\lim_{N}\sup_p\bigl|\beta_{N,p}/\log(a_N^{-1})-11C_{\mathfrak g}/(24\pi^2)\bigr|=0$, which
-is~\eqref{e:af}; and an effective coupling $g_W(r)$ defined from the construction satisfies
-$\log(1/r)\,g_W(r)^2\to1/(2b_0)$ as $r\downarrow0$.
+is~\eqref{e:af}; and an effective coupling $g_W(r)$, defined from the construction after the ultraviolet
+limit and a subsequential infinite-volume limit, satisfies $\log(1/r)\,g_W(r)^2\to1/(2b_0)$ as
+$r\downarrow0$ for ``any selected subsequential infinite-volume limit''. The assessment notes that $g_W(r)$
+is not proved to be independent of that limit.
 
 \item[E4. Decomposition into phases \textup{(\S6.1, eq.~(12); glossary entries \emph{Character},
 \emph{phaseMeasure}, \emph{mixture}, \emph{characterContinuity}, \emph{fullSupport})}]
@@ -151,6 +157,11 @@ $\nu$-integrable and
 \begin{equation}\label{e:mixture}
 S^{\mix}(v;f)=\int_{\mathcal X}S^\xi(v;f)\,d\nu(\xi).
 \end{equation}
+\emph{Our reading.} The assessment states~\eqref{e:mixture} ``for $\nu$ a probability measure on a compact
+metric space $\mathcal X$, and any list of labels $v$ and allowed test function $f$''. It defines ``allowed''
+in finite volume; in infinite volume we take it to mean $f\in C_c^\infty(\R^{4k}_{\ne})$, the class of its
+Theorem~5.1. That $\nu$ is a Borel measure and that the integrand is measurable and integrable are implied
+by the displayed formula and are written out by us.
 
 \item[E5. Euclidean structure \textup{(\S6, \S6.1, \S6.3)}]
 For $s=\mix$ and every $s=\xi$, the correlation functions $S^s$ are invariant under the Euclidean group and
@@ -159,8 +170,11 @@ translations with $H^s\ge0$. In the terms of Section~\ref{s:forms}: the form $B^
 Definition~\ref{d:schw} is a reflection-positive form in the sense of Definition~\ref{d:osform}.
 
 \item[E6. The selected phase \textup{(glossary entry \emph{selected})}]
-There is a Borel set $E\subset\mathcal X$ with $\nu(E)=1$ such that the space of ground states of each phase
+There is a set $E\subset\mathcal X$ with $\nu(E)=1$ such that the space of ground states of each phase
 $\xi\in E$ is one-dimensional: $\ker H^\xi=\C\,\Omega^\xi$. The construction selects a phase $\xi_*\in E$.
+(The set $E$ of the assessment is cut out by a second condition as well, the vanishing of a rescaled
+two-point function of the stress-tensor trace along a chosen sequence of distances; we do not use it. We
+take $E$ to be $\nu$-measurable, which the statement $\nu(E)=1$ presupposes.)
 
 \item[E7. The relativistic theory of the selected phase \textup{(\S6.1, Theorem~6.1; glossary entry
 \emph{axioms})}]
@@ -169,7 +183,8 @@ orthochronous Poincar\'e group whose translations have their joint spectrum in t
 unit vector $\Omega_W$ such that every translation-invariant vector is a multiple of it, and fields
 $\Phi_v(f)$, $v\in\mathsf F$, $f\in\cS(\R^4)$, on a common invariant domain spanned by the field words
 applied to $\Omega_W$, covariant and locally commuting, whose vacuum expectation values are the boundary
-values of the analytic continuation of the $S^{\xi_*}$. Moreover there is an isometric map
+values of the analytic continuation of the $S^{\xi_*}$. (Theorem~6.1 of the assessment lists further
+properties, among them regularity of the fields and their adjoints; we transcribe those we use.) Moreover there is an isometric map
 $J\colon\cH_W\to\cH^{\xi_*}$ into the Euclidean Hilbert space of the selected phase with
 $J\Omega_W=\Omega^{\xi_*}$ which ``intertwines translations''.
 
@@ -181,8 +196,9 @@ where $H_W\ge0$ generates the time translations of $U$. The assessment uses the 
 ``nonnegative energy in the OS Hilbert space'' to the relativistic side. It does not say that $J$ is onto.
 
 \item[E8. A non-zero field \textup{(\S7.2, eqs.~(14)--(16), Theorem~7.1)}]
-There is a label $\Theta=\Theta^*$, the trace of the stress tensor minus its expectation in the selected
-phase (the stress tensor is ``fixed by field conjugation'', \S7.1), with $S^{\xi_*}(\Theta;x)=0$ and
+There is a label $\Theta$, the trace of the stress tensor minus its expectation in the selected
+phase, with $\Theta=\Theta^*$ (our inference: the stress tensor is ``fixed by field conjugation'', \S7.1, and
+the subtracted expectation is real), $S^{\xi_*}(\Theta;x)=0$ and
 \begin{equation}\label{e:trace}
 \lim_{r\downarrow0}\ r^8\log^2(1/r)\;S^{\xi_*}\bigl(\Theta,\Theta;-\tfrac r2e_0,\tfrac r2e_0\bigr)
 =\frac{3\dim_\R\mathfrak g}{\pi^4},\qquad e_0=(1,0,0,0),
@@ -191,13 +207,14 @@ and some smeared field $\Phi_\Theta(f)$ is not zero.
 
 \item[E9. Further short-distance structure \textup{(\S7.1, \S7.3--7.5)}]
 A conserved stress tensor with a Ward identity; an operator product expansion with bounds on the remainder;
-convergence, along a sequence of scales, of rescaled stress-tensor correlations to those of
-$\dim\mathfrak g$ free Maxwell fields; and the exclusion of a specified class of free-field descriptions of
+convergence, for the mixed theory and along one sequence of scales, of rescaled averaged stress-tensor
+correlations to those of $\dim\mathfrak g$ independent free Maxwell fields; and the exclusion of a specified class of free-field descriptions of
 the two-point function in~\eqref{e:trace}. The assessment adds: ``Perturbative agreement to all orders
 remains unproved.''
 \end{description}
 
-Theorem~\ref{t:B} uses E1 and E4 to E8. E2, E3 and E9 are not used in any proof; they enter the ledger of
+Theorem~\ref{t:B} uses E1 and E4 to E8, and its part~(v) uses in addition the convergence stated in E2. E3
+and E9 are not used in any proof; they enter the ledger of
 Section~\ref{s:status} and the discussion of Section~\ref{ss:scaling}. Two points of the transcription
 deserve notice. In E7, the main text of the assessment states the reconstruction ``for every character
 $\xi\in\mathcal X$'' and its glossary states it for the selected phase; we use it for $\xi_*$ only. In E5,

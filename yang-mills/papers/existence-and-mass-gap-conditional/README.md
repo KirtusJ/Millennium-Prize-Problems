@@ -13,7 +13,7 @@ The paper does not solve the Yang–Mills problem and proves no mass gap. It sor
 | Result | Hypotheses | Statement |
 |---|---|---|
 | Theorem A | lattice states, lattice fields, convergence of their correlation functions away from coinciding points (L1–L3); then a gap uniform in physical units (L4), non-triviality (L5), rotation invariance and regularity (L6, L7) | Hilbert space, vacuum and Hamiltonian of the limit; unique vacuum and no spectrum in (0, m); finite mass with upper bounds; Wightman theory with the relativistic form of the gap |
-| Theorem B | statements E1 and E4–E8 taken from the assessment of the October 2026 construction; the stipulation Σ(m) | Σ(m) is equivalent to a gap of the selected phase's Euclidean Hamiltonian and implies the relativistic gap and a finite mass; the gap of the mixed limit is the gap of almost every phase; clustering of the mixed limit leaves one phase |
+| Theorem B | statements E1 and E4–E8 (and E2 for part (v)) taken from the assessment of the October 2026 construction; the stipulation Σ(m) | Σ(m) is equivalent to a gap of the selected phase's Euclidean Hamiltonian and implies the relativistic gap and a finite mass; the gap of the mixed limit is the gap of almost every phase; clustering of the mixed limit leaves one phase |
 | Theorem C | L1–L3 | the lattice gap in lattice units is at most (Δ + o(1)) times the lattice spacing; a bound uniform in lattice units forces a trivial limit |
 
 Every hypothesis marked "stipulation" in the paper is unproved. The construction of October 2026 is not verified here.
