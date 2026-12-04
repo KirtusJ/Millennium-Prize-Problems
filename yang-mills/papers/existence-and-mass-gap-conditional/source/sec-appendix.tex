@@ -1,0 +1,105 @@
+\section{Machine-checked statements}\label{app:lean}
+Three elementary steps are formalised in Lean~4 (version 4.12.0, with Mathlib v4.12.0) in the file
+\texttt{supplement/lean/YmGs.lean} of~\cite{Supp}. The file compiles with exit code~$0$; each theorem
+depends only on the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}; it contains
+no \texttt{sorry}. Its SHA-256 digest is
+\texttt{60ef995f\allowbreak 91328a07\allowbreak 32ab3d46\allowbreak 82f7168a\allowbreak 09143eac\allowbreak
+82f4b284\allowbreak c42f9719\allowbreak 9764a4e6}. The statements, in the notation of the file:
+
+\smallskip\noindent\emph{Step (a) of Theorem~\ref{t:quant}, bounded case.}
+{\small\begin{verbatim}
+theorem contraction_of_doubling_general (x : N -> R) (c M : R) (hc : 0 <= c)
+    (hM : forall k, x k <= M) (h : forall k, x k ^ 2 <= c * x (k + 1)) :
+    x 0 <= c
+\end{verbatim}}
+With $x_k=B(\tau_{2^kt}f,\tau_{2^kt}f)^{1/2}$ and $c=B(f,f)^{1/2}$ this is Theorem~\ref{t:quant}(a) when
+(P3) holds with $p_f=0$, which is the case on the lattice and in Lemma~\ref{l:inherit}. The formal proof is
+by the linear bound $x_k\ge c+(k+1)(x_0-c)$ and does not use $x_k\ge0$. The polynomially bounded case
+$p_f>0$ is proved in the text only.
+
+\smallskip\noindent\emph{The boost in Lemma~\ref{l:boost}.}
+{\small\begin{verbatim}
+theorem boost_energy_below (E p m : R) (hE : 0 < E) (hp : |p| <= E)
+    (hm : 0 < m) (hmass : E ^ 2 - p ^ 2 < m ^ 2) :
+    exists v : R, -1 < v /\ v < 1 /\
+      0 < (E - v * p) / Real.sqrt (1 - v ^ 2) /\
+      (E - v * p) / Real.sqrt (1 - v ^ 2) < m
+\end{verbatim}}
+
+\smallskip\noindent\emph{The inequality of Proposition~\ref{p:mass}(b) for finitely many atoms.}
+{\small\begin{verbatim}
+theorem tilt_bound {I : Type*} [Fintype I] (w e : I -> R) (D s t : R)
+    (hw : forall i, 0 <= w i) (he : forall i, D <= e i) (ht : 0 <= t) :
+    Sum i, w i * Real.exp (-(s + t) * e i)
+      <= Real.exp (-t * D) * Sum i, w i * Real.exp (-s * e i)
+\end{verbatim}}
+(Here \texttt{N}, \texttt{R}, \texttt{forall}, \texttt{exists}, \texttt{Sum} and the comparison signs stand
+for the corresponding Unicode symbols of the source.) The file was written by the assisting model; it was
+compiled twice, in separate runs, with identical output. The reduction of the general statements to these
+steps (the spectral theorem, the passage from finitely many atoms to a measure, the covariance of the
+spectral measure) is not formalised.
+
+\section{Numerical checks on finite models}\label{app:prog}
+The program \texttt{supplement/checks/ym\_gs\_checks\_v2.py} of~\cite{Supp} tests the formulas of
+Section~\ref{s:forms} and the mechanism of Theorem~\ref{t:nogo} on finite models: diagonal Hamiltonians,
+direct sums of them for mixtures, and a one-dimensional Gaussian chain. Its predicates were written in the
+header before the first run, the seed is fixed, and the result file is not overwritten. These are checks of
+formulas against errors of sign, normalisation and quantifier. They prove nothing, and the mixture check in
+particular computes both sides from the same model.
+
+\emph{Outcome.} The first version failed two of its fourteen predicates, both concerning step~(a) of
+Theorem~\ref{t:quant}, through defects of the program: an orbit bound was computed with a map whose part
+inside the null space of the form had large powers, so that rounding dominated; and a control that should
+have violated the contraction used random vectors only and missed the one direction in which the
+violation occurs. The failed result file and the first version are kept in the supplement. In the second
+version, with these two defects repaired and the other predicates unchanged, all fourteen predicates hold,
+and two runs in fresh directories gave identical result files (SHA-256
+\texttt{6e0db40e\allowbreak e412bdb3\allowbreak d7c6fffa\allowbreak a4b5ee31\allowbreak c807feb0\allowbreak
+3961110b\allowbreak 30412862\allowbreak ad187708}). Table~\ref{tab:checks} lists them.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lp{0.50\textwidth}p{0.32\textwidth}@{}}
+\toprule
+ & Predicate & Outcome (version 2)\\
+\midrule
+P0 & control: effective masses of $2e^{-3t}+5e^{-7t}$ exceed $3$ and tend to $3$ & minimum $3+2.6\times10^{-9}$; holds\\
+P1 & contraction for a form with null space and a symmetric map of Euclidean norm $18.5$ with bounded
+orbits & worst ratio $0.9409$; holds\\
+P1c & control with an eigenvalue $1.05$ must violate the contraction & ratio $1.1025$ found; holds\\
+P2 & inequality (B2) on $300$ vectors, seven times & holds\\
+P2c & a level below $m$ is detected from a spanning set & ratio $1.8\times10^{6}$; holds\\
+P2d & degenerate vacuum: the limit is $\|(E_0-P_\Omega)u\|^2>0$ & holds\\
+P3 & effective masses bound the lowest level from above & smallest excess $0.022$; holds\\
+P4 & mixture of four phases, one of weight zero: variance identity; mass is the least mass among phases of
+positive weight; three vacua; one vacuum if the phases coincide & holds (four predicates)\\
+P5 & boost: energy brought into $(0,m)$ below the mass shell, never from above it & $2000+2000$ points; holds\\
+P6 & Gaussian chain: fixed gap in lattice units gives a vanishing limit away from coincidences; scaling
+gap gives the continuum correlation & $3.9\times10^{-85}$ at $n=10$; holds (two predicates)\\
+\bottomrule
+\end{tabular}
+\caption{Numerical checks. ``Holds'' means the predicate fixed in advance was satisfied.}\label{tab:checks}
+\end{table}
+
+\section{Index of hypotheses}\label{app:index}
+\begin{center}\small
+\begin{tabular}{@{}p{0.14\textwidth}p{0.50\textwidth}p{0.30\textwidth}@{}}
+\toprule
+Label & Content & Standing\\
+\midrule
+G1 & Wilson lattice measure; reflection positivity; lattice states & proved (Lemmas~\ref{l:rp}, \ref{l:states})\\
+G2 & reconstruction theorem of Osterwalder and Schrader & published\\
+G3 & exponential clustering at fixed strong coupling & published\\
+G4 & one-loop asymptotic freedom & published (perturbative)\\
+G5 & ultraviolet stability results before 2026 & published; context only\\
+E1--E9 & the October 2026 construction as assessed & conditional given\\
+L1, L2 & sequence of lattice states; lattice fields & choices\\
+L3 & convergence of lattice correlation functions & stipulation\\
+L4, L4w & gap uniform in physical units & stipulation\\
+L5 & non-triviality of the limit & stipulation\\
+L6, L7 & rotation invariance; regularity & stipulations\\
+L8 & identification with Yang--Mills fields; all groups & stipulation\\
+$\lgap$, $\lgap_{\mix}$, $\lgap_{\mathrm{vol}}$ & exponential clustering of the selected phase, of the mixed
+limit, in finite volume & stipulations\\
+\bottomrule
+\end{tabular}
+\end{center}

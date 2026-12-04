@@ -1,0 +1,135 @@
+\section{The gap stipulation: forms, record, obstructions, evidence}\label{s:gap}
+
+\subsection{The forms and their relations}
+Table~\ref{tab:forms} collects the forms of the gap hypothesis used in this paper. Each line is a
+hypothesis on correlation functions; the last column says what has been proved from it here.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}p{0.13\textwidth}p{0.40\textwidth}p{0.40\textwidth}@{}}
+\toprule
+Form & Statement & Consequence proved here\\
+\midrule
+L4 & lattice gap in physical units: $\liminf\gamma_n/a_n\ge m$ & unique vacuum and gap $m$ of the limit
+(Prop.~\ref{p:transfer})\\
+L4w & clustering of the chosen lattice fields at rate $m$, error vanishing with $n$ & the same
+(Prop.~\ref{p:persist})\\
+$\lgap_{\mathrm{vol}}(m)$ & clustering in finite volume at rate $m$, error vanishing with the volume &
+$\lgap_{\mix}(m)$ (Thm.~\ref{t:rel}(v))\\
+$\lgap_{\mix}(m)$ & clustering of the mixed limit at rate $m$ & all phases equal the mixed limit;
+$\lgap(m)$ (Thm.~\ref{t:rel}(iv))\\
+$\lgap(m)$ & clustering of the selected phase at rate $m$ & equivalent to
+$\spec H^{\xi_*}\subset\{0\}\cup[m,\infty)$; implies the relativistic gap and
+$m\le\Delta_W<\infty$ (Thm.~\ref{t:rel}(i),(ii))\\
+a.e.\ phase & no spectrum of $H^\xi$ in $(0,m)$ for $\nu$-almost every $\xi$ & equivalent to no spectrum of
+$H^{\mix}$ in $(0,m)$ (Thm.~\ref{t:rel}(iii))\\
+\bottomrule
+\end{tabular}
+\caption{Forms of the gap hypothesis.}\label{tab:forms}
+\end{table}
+
+\subsection{The scaling window and asymptotic freedom}\label{ss:scaling}
+Corollary~\ref{c:window} confines the lattice gap in lattice units to the window
+$(m-\varepsilon)a_n\le\gamma_n\le(\Delta+\varepsilon)a_n$. If the couplings of the sequence obey the
+asymptotic-freedom relation~\eqref{e:af}, $\beta_n/\log(1/a_n)\to2b_0$, this becomes a statement about the
+dependence of the lattice gap on the bare coupling.
+\begin{corollary}\label{c:af}
+Assume \textup{L1--L3}, \textup{L5} and~\eqref{e:af} for the sequence $(a_n,\beta_n)$. Then
+\[
+\limsup_{n\to\infty}\frac{\log\gamma_n}{\beta_n}\ \le\ -\frac1{2b_0}=-\frac{24\pi^2}{11\,C_{\mathfrak g}} .
+\]
+If also \textup{L4} holds, the limit exists and equals $-1/(2b_0)$.
+\end{corollary}
+\begin{proof}
+By Corollary~\ref{c:window}, $\log\gamma_n\le\log a_n+O(1)$, and under L4 also
+$\log\gamma_n\ge\log a_n-O(1)$; and $\log a_n=-\beta_n(1+o(1))/(2b_0)$ by~\eqref{e:af}.
+\end{proof}
+So along an asymptotically free sequence the stipulation L4 asserts that the lattice gap vanishes like
+$\exp(-\beta(1+o(1))/(2b_0))$, an essential singularity at $\beta=\infty$ whose exponent is fixed by the
+one-loop coefficient, and the corollary shows that it cannot vanish more slowly if the limit is
+non-trivial. No expansion in powers of $1/\beta$ or of $\beta$ sees such a quantity. This is the form in
+which the statement of~\cite[\S6]{JW}, that ``no present ideas point the direction'', appears in the present
+framework: the upper half of the window is a theorem, and the lower half asks for a non-perturbatively small
+lower bound.
+
+Two cautions. First, the constants in~\eqref{e:af} are in the normalisation of~\cite{YMG} and the relation is
+asserted there for the sequence of the construction~E (E3). Second, that sequence is not of the form
+L1 to L3: it is an iterated limit on tori (E2). Theorem~\ref{t:C} is proved here for lattice states on
+$\Z^4$ and a joint limit; we have not proved the corresponding statement for transfer operators on tori.
+
+\subsection{Theorems of record that bear on the stipulation}\label{ss:record}
+\emph{Strong coupling.} By G3 the lattice theory at fixed small $\beta$ has exponentially decaying
+correlations of local functions, hence $\gamma(\beta)>0$ by Remark~\ref{r:discrete}. By
+Theorem~\ref{t:nogo} this regime cannot contain a sequence with a non-trivial continuum limit: such a
+sequence must leave every region of couplings on which $\gamma$ is bounded below.
+
+\emph{Finite gauge groups.} For finite groups in four dimensions Adhikari and Cao~\cite{AC} prove
+exponential decay of correlations at all sufficiently weak couplings, at a rate per lattice step that
+grows with $\beta$ (their Theorem~1.1, as located in the source by an assistant). In the terms of
+Theorem~\ref{t:nogo}, $\gamma_n\to\infty$ as $\beta_n\to\infty$, and every limit of the form L1 to L3 along
+such a sequence is trivial. A lattice gap at weak coupling is therefore not by itself evidence of a
+continuum mass gap; what matters is its size in units of $a_n$.
+
+\emph{The group $\U(1)$.} The Wilson theory with $G=\U(1)$ in four dimensions is reflection positive
+(Lemma~\ref{l:rp} holds for every compact group) and, by the strong-coupling
+expansions~\cite{OS78,Sei82}, which we have not reread, clusters exponentially at strong coupling as a
+simple group does. At weak coupling it has a phase
+without confinement: Guth~\cite{Gu80} proved a Coulomb-type lower bound for the Wilson loop in the Villain
+form of the theory, and Fr\"ohlich and Spencer~\cite{FS82} proved ``a deconfining transition to a massless
+(QED) phase in the four-dimensional $\U(1)$ lattice gauge theory''. Driver~\cite{Dr87} showed that a
+scaling limit of the four-dimensional $\U(1)$ lattice theory is the free electromagnetic field, which has
+no mass gap. We have read the abstracts of the first two and rely on an assistant's reading of the third.
+To the extent that the massless phase has a gauge-invariant local correlation that decays more slowly than
+every exponential, which is what the word means, \eqref{e:latdecay} gives $\gamma(\beta)=0$ there, and the
+analogue of L4 for $\U(1)$ fails along every sequence $\beta_n\to\infty$.
+
+The consequence is a test that costs nothing to apply. Theorems~\ref{t:A} and~\ref{t:C} do not use the
+group and hold word for word for $G=\U(1)$. Along a sequence with $\beta_n$ bounded, L4 can hold for any
+group, with a trivial limit (Theorem~\ref{t:nogo}); the stipulation has content along sequences with
+$\beta_n\to\infty$, which~\eqref{e:af} requires, and there it fails for $\U(1)$. Hence \emph{a proof of L4
+along a sequence with $\beta_n\to\infty$, or of\/ $\lgap$ in any of its forms, must use a property of the
+gauge group that $\U(1)$ does not have, and an argument that goes through unchanged for $\U(1)$ contains an
+error.} The official statement asks for compact simple groups, and this is why.
+
+\emph{The ultraviolet side.} The results recalled in G5, and the construction~E if it stands, control the
+theory at short distances by renormalisation-group methods that rest on weak coupling at small scales. The
+gap is a statement at large distances in units of $1/\Delta$, where the effective coupling is not small.
+The assessment says of~E that it ``provides no evidence for or against a mass gap''~\cite{YMG}.
+
+\emph{A companion manuscript.} Criteria for a gap of the transfer operator in a fixed spatial box, and
+conditional infrared estimates, are studied in~\cite{JuSC}. Nothing in it is uniform in the volume or in
+the lattice spacing, and it is not used here. It would bear on $\lgap_{\mathrm{vol}}$ only together with
+such uniformity.
+
+\subsection{Numerical evidence}
+Monte Carlo computations in lattice gauge theory estimate the quantities that L4 and L5 concern. For
+$\SU(2)$ with the Wilson action, Teper's review~\cite{Te98} tabulates the string tension in lattice units
+decreasing with $\beta$ (from $a\sqrt\sigma=0.467(10)$ at $\beta=2.2$ to $0.1326(30)$ at $\beta=2.6$) and a
+continuum-extrapolated lightest glueball mass of $3.74(12)\sqrt\sigma$; Lucini, Teper and
+Wenger~\cite{LTW} give $m(0^{++})/\sqrt\sigma=3.78(7)$ for $\SU(2)$. In the language of this paper these
+are estimates, by effective masses as in~\eqref{e:effmass}, of the lattice gap in units of another physical
+scale, on finite lattices at several couplings, extrapolated to $a\to0$. They support the expectation that
+$\gamma_n/a_n$ has a finite non-zero limit. They are evidence and not proof: the volumes and spacings are
+finite, the extrapolations are fits, and effective masses bound the mass from above only
+(Proposition~\ref{p:mass}).
+
+\subsection{What would refute the stipulation}
+The stipulations are stated so that each has a definite refutation.
+\begin{enumerate}[leftmargin=2em]
+\item \emph{Of\/ $\lgap$.} A single cluster $f\in\cV_+$ for which
+$B^{\xi_*}(f,\tau_tf)-|B^{\xi_*}(\one,f)|^2$ is not bounded by any exponential. By
+Theorem~\ref{t:crit} this is equivalent to spectrum of $H^{\xi_*}$ accumulating at zero; a massless
+particle coupled to gauge-invariant local fields would produce it.
+\item \emph{Of L4.} A proof that $\gamma_n/a_n\to0$ along the sequence, that is, that the correlation length
+in lattice units grows faster than $1/a_n$.
+\item \emph{Of a proposed proof.} Applicability of the argument, unchanged, to $\U(1)$
+(Section~\ref{ss:record}); or a lower bound on $\gamma_n$ uniform in $n$, which by
+Theorem~\ref{t:nogo} proves triviality instead.
+\item \emph{Of the framework of Section~\ref{s:rel}, as distinct from $\lgap$.} Failure of any of E1 and
+E4 to E8 in the final assessment of the construction, or of our reading~\eqref{e:J}.
+\end{enumerate}
+
+\subsection{What is not addressed}
+The extensions named in~\cite[\S5]{JW}, an isolated one-particle state, confinement, matter fields, other
+four-manifolds, are outside this paper, as are the open questions of~\cite[\S8]{YMG} other than the gap:
+uniqueness of the infinite-volume limit, a measure for the continuum theory, Wilson loops and the area law,
+and particle states.

@@ -1,0 +1,70 @@
+\section{The problem and its requirements}\label{s:problem}
+
+All quotations in this section are from the official problem description~\cite{JW}; section numbers are
+those of that text. We number the requirements R1 to R8 for use in the ledger of Section~\ref{s:status}.
+
+\begin{description}[leftmargin=2.2em,style=nextline]
+\item[R1. The group]
+``\,\ldots\ for any compact simple gauge group $G$\,\ldots'' (\S4). The statement is required for every such
+group, not for one.
+
+\item[R2. The axioms]
+``Existence includes establishing axiomatic properties at least as strong as those cited in [45, 35]''
+(\S4), where [45] is the book of Streater and Wightman~\cite{SW} and [35] is the pair of papers of
+Osterwalder and Schrader~\cite{OS1,OS2}. Section~3 of the text describes them: a Hilbert space carrying a
+representation of the Poincar\'e group with positive energy, ``$0\le H$, and a vacuum vector
+$\Omega\in\mathcal H$ that is unique up to a phase'', and commuting of field operators in regions ``that
+cannot be connected by a light signal''. A Euclidean construction is admitted through the equivalence of
+the two schemes.
+
+\item[R3. The local fields]
+``\,\ldots\ one should define a quantum field theory (in the above sense) with local quantum field operators
+in correspondence with the gauge-invariant local polynomials in the curvature $F$ and its covariant
+derivatives, such as $\Tr F_{ij}F_{kl}(x)$'' (\S4).
+
+\item[R4. Short distances]
+``Correlation functions of the quantum field operators should agree at short distances with the predictions
+of asymptotic freedom and perturbative renormalization theory, as described in textbooks. Those predictions
+include among other things the existence of a stress tensor and an operator product expansion, having
+prescribed local singularities predicted by asymptotic freedom'' (\S4).
+
+\item[R5. Non-triviality]
+``\,\ldots\ a non-trivial quantum Yang--Mills theory\,\ldots'' (\S4).
+
+\item[R6. The gap]
+``A quantum field theory has a mass gap $\Delta$ if $H$ has no spectrum in the interval $(0,\Delta)$ for
+some $\Delta>0$'' (\S4).
+
+\item[R7. The mass is finite]
+``The supremum of such $\Delta$ is the mass $m$, and we require $m<\infty$'' (\S4).
+
+\item[R8. Properties of the limit]
+``We specifically exclude weak-existence (compactness) as the solution to the existence part of the
+Millennium problem, unless one also uses other techniques to establish properties of the limit (such as the
+existence of a mass gap and the axioms)'' (footnote~2).
+\end{description}
+
+Three remarks of the same text are not requirements but bear on the stipulations chosen below.
+
+\emph{Clustering.} ``An important consequence of the existence of a mass gap is clustering'' (\S5): for
+$C<\Delta$ and a local operator $\mathcal O$ with $\langle\Omega,\mathcal O\Omega\rangle=0$,
+$|\langle\Omega,\mathcal O(\mathbf{x})\mathcal O(\mathbf{y})\Omega\rangle|\le\exp(-C|\mathbf{x}-\mathbf{y}|)$
+for large separation. The stipulation $\lgap$ of this paper is the converse direction along the Euclidean
+time axis, where it is an equivalence (Theorem~\ref{t:crit}).
+
+\emph{Uniformity.} ``In addition the existence of a uniform gap for finite-volume approximations may play a
+fundamental role in the proof of existence of the infinite-volume limit'' (\S5), and ``no present ideas
+point the direction to establish the existence of a mass gap that is uniform in the volume'' (\S6). The
+stipulations L4 and $\lgap_{\mathrm{vol}}$ below are statements of this kind, and
+Propositions~\ref{p:persist} and~\ref{p:transfer} say what each buys.
+
+\emph{The lattice.} ``Reflection positivity holds for the Wilson approximation [36], a major advantage;
+\ldots\ Establishing a quantum mechanical Hilbert space is part of the solution to this Millennium problem''
+(\S6). This is given G1, and Theorem~\ref{t:A}(i) is its consequence in the limit.
+
+\subsection*{The finiteness of the mass}
+R7 is easily overlooked. With the convention $\inf\emptyset=+\infty$, the mass is
+$\inf(\spec H\setminus\{0\})$, so it is finite exactly when $H\ne0$. When the vacuum is unique this means
+that the Hilbert space is not one-dimensional (Proposition~\ref{p:mass}). A theory whose only state is the
+vacuum has no spectrum in $(0,\Delta)$ for every $\Delta$ and fails R7; Theorem~\ref{t:C} shows that this is
+what a lattice gap bounded below in lattice units produces.

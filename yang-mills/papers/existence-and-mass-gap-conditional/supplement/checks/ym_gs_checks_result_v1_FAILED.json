@@ -1,0 +1,79 @@
+{
+ "P0": {
+  "far_minus_3": 0.0,
+  "min_eff": 3.0000000025755775,
+  "pass": true
+ },
+ "P1": {
+  "euclid_norm_M": 20.810178589176502,
+  "hypothesis_ok": false,
+  "orbit_sup_k60": 1.781708503720105e+71,
+  "pass": false,
+  "sym_defect": 2.1171758192951088e-14,
+  "violations": 0,
+  "worst_ratio": 0.8773026082138488
+ },
+ "P1c_control_must_violate": {
+  "euclid_norm_M": 21.3668194308704,
+  "orbit_sup_k60": 2.8465572650075895e+93,
+  "pass": false,
+  "sym_defect": 1.0984393701082433e-14,
+  "violations": 0,
+  "worst_ratio": 0.7884200095918086
+ },
+ "P2": {
+  "B2_worst_excess": -2.9642784676891486e-09,
+  "degenerate_expected": 0.2681664952665114,
+  "degenerate_limit": 0.26816649526651126,
+  "detector_ratio": 2118915.885176865,
+  "pass_B2": true,
+  "pass_degenerate": true,
+  "pass_detector": true
+ },
+ "P3": {
+  "min_eff_minus_Delta": 0.022278380489993976,
+  "pass": true,
+  "single_atom_defect": 0.0
+ },
+ "P4": {
+  "dim_ker": 3,
+  "dim_ker_identical_phases": 1,
+  "mixture_mass": 0.9,
+  "pass_a": true,
+  "pass_b": true,
+  "pass_c": true,
+  "pass_d": true,
+  "variance_identity_defect": 1.3322676295501878e-15
+ },
+ "P5": {
+  "failures": 0,
+  "lightlike": 500,
+  "min_ratio_above_shell": 1.000017477258482,
+  "pass": true,
+  "timelike": 1500
+ },
+ "P6": {
+  "fixed_rho_sequence_n4_to_n10": [
+   3.8350256891894267e-07,
+   1.2794955700787195e-08,
+   1.0199336299815334e-11,
+   1.3549022544149303e-17,
+   2.3637266384215656e-28,
+   3.9027055256218834e-48,
+   3.909584031185907e-85
+  ],
+  "gamma_over_a": 2.999999999999993,
+  "pass_a": true,
+  "pass_b": true,
+  "scaling_lattice": 5.994994377465417e-07,
+  "scaling_reference": 5.994994377465417e-07
+ },
+ "all_pass": false,
+ "failed": [
+  "P1.pass",
+  "P1c_control_must_violate.pass"
+ ],
+ "numpy": "2.5.3",
+ "seed": 20261204,
+ "tolerance": 1e-09
+}

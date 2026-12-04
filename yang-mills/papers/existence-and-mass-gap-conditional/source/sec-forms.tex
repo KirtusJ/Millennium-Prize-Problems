@@ -1,0 +1,273 @@
+\section{Reflection-positive forms}\label{s:forms}
+
+This section contains the general results. Nothing in it refers to gauge theory.
+
+\subsection{Definition and the Hilbert space}
+\begin{definition}\label{d:osform}
+A \emph{reflection-positive form} consists of a complex vector space $\cV$, a vector $\one\in\cV$, a
+semigroup $(\tau_t)_{t\in\mathbb T}$ of linear maps of $\cV$ with $\tau_0=\mathrm{id}$,
+$\tau_s\tau_t=\tau_{s+t}$ and $\tau_t\one=\one$, where $\mathbb T=[0,\infty)$ (continuous time) or
+$\mathbb T=a\N_0$ for some $a>0$ (discrete time), and a sesquilinear form $B$ on $\cV$, conjugate-linear in
+the first argument, such that for all $f,g\in\cV$ and $t\in\mathbb T$:
+\begin{enumerate}[label=\textup{(P\arabic*)},leftmargin=3em]
+\item $B(f,f)\ge0$ and $B(\one,\one)=1$;
+\item $B(f,\tau_tg)=B(\tau_tf,g)$;
+\item there are $C_f<\infty$ and $p_f\ge0$ with $B(\tau_tf,\tau_tf)\le C_f(1+t)^{p_f}$ for all $t\in\mathbb T$;
+\item in continuous time, $t\mapsto B(f,\tau_tg)$ is continuous on $[0,\infty)$.
+\end{enumerate}
+\end{definition}
+A sesquilinear form with $B(f,f)$ real for all $f$ is Hermitian, by polarisation, and a non-negative
+Hermitian form satisfies the Cauchy--Schwarz inequality $|B(f,g)|^2\le B(f,f)\,B(g,g)$.
+
+\begin{theorem}[the Hilbert space and the Hamiltonian]\label{t:quant}
+Let $(\cV,\one,\tau,B)$ be a reflection-positive form, $\cN=\{f:B(f,f)=0\}$, $\cH$ the completion of
+$\cV/\cN$ in the norm $\|[f]\|^2=B(f,f)$, and $\Omega=[\one]$. Then:
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.4em]
+\item $B(\tau_tf,\tau_tf)\le B(f,f)$ for all $f\in\cV$ and $t\in\mathbb T$;
+\item there are unique bounded operators $P_t$ on $\cH$ with $P_t[f]=[\tau_tf]$; they are self-adjoint
+contractions, $P_sP_t=P_{s+t}$, and $P_t\Omega=\Omega$;
+\item in continuous time there is a unique self-adjoint operator $H\ge0$ with $P_t=e^{-tH}$ for all
+$t\ge0$, and $H\Omega=0$; in discrete time $P_{ka}=T^k$ with $T=P_a$ a self-adjoint contraction.
+\end{enumerate}
+In particular $B(f,\tau_tg)=\langle[f],e^{-tH}[g]\rangle$ in continuous time.
+\end{theorem}
+\begin{proof}
+(a) Fix $f$ and $t$, and put $c=B(f,f)^{1/2}$ and $x_k=B(\tau_{2^kt}f,\tau_{2^kt}f)^{1/2}$. By (P2) and the
+Cauchy--Schwarz inequality, $x_k^2=B(f,\tau_{2^{k+1}t}f)\le c\,x_{k+1}$. If $c=0$ then $x_0=0$. If $c>0$,
+induction gives $x_0\le c^{1-2^{-k}}x_k^{2^{-k}}$ for every $k$, and by (P3)
+$x_k^{2^{-k}}\le\bigl(C_f(1+2^kt)^{p_f}\bigr)^{2^{-k-1}}\to1$. Hence $x_0\le c$.
+
+(b) By (a), $\tau_t\cN\subset\cN$, so $\tau_t$ induces a map of $\cV/\cN$ of norm at most one, which extends
+uniquely to $\cH$. Symmetry on the dense subspace is (P2), the semigroup law is inherited, and
+$P_t\Omega=[\tau_t\one]=\Omega$.
+
+(c) In discrete time there is nothing more to prove. In continuous time, $t\mapsto\langle u,P_tv\rangle$ is
+continuous for $u,v$ in the dense subspace by (P4), hence for all $u,v$ since $\|P_t\|\le1$; and
+$\|P_tu-P_su\|^2=\langle u,P_{2t}u\rangle-2\langle u,P_{t+s}u\rangle+\langle u,P_{2s}u\rangle\to0$ as
+$s\to t$. So the semigroup is strongly continuous. Each $P_t=P_{t/2}^2$ is non-negative. It is injective: if
+$P_tu=0$ then $\|P_{t/2}u\|^2=\langle u,P_tu\rangle=0$, so $P_{t2^{-k}}u=0$ for all $k$, and
+$u=\lim_kP_{t2^{-k}}u=0$. Let $H=-\log P_1$, defined by the spectral theorem; it is self-adjoint and
+non-negative because $0\le P_1\le1$ is injective. The operators $e^{-2^{-k}H}$ and $P_{2^{-k}}$ are
+non-negative $2^k$-th roots of $P_1$, and such roots are unique; so $e^{-tH}=P_t$ for dyadic rational $t$ and,
+by strong continuity, for all $t\ge0$. Uniqueness of $H$ follows from $H=-\log P_1$. Finally $P_1\Omega=\Omega$
+gives $H\Omega=0$.
+\end{proof}
+The argument is the classical one; see~\cite[\S6.1]{GJ} and~\cite{OS1}. Hypothesis (P3) asks only for
+polynomial growth, which is what temperedness supplies in the continuum; on a lattice the functions are
+bounded and $p_f=0$. The case $p_f=0$ of step~(a) is machine-checked (Appendix~\ref{app:lean}).
+
+\subsection{Spectral measures of diagonal correlations}
+Let the time be continuous, let $E_H$ be the spectral measure of $H$, $E_0=E_H(\{0\})$ the projection onto
+$\ker H$ and $P_\Omega$ the projection onto $\C\Omega$. For $f\in\cV$ and $u=[f]$ let
+$\mu_f(A)=\langle u,E_H(A)u\rangle$, a finite positive measure on $[0,\infty)$. Then
+\begin{equation}\label{e:laplace}
+B(f,\tau_tf)=\int_{[0,\infty)}e^{-t\lambda}\,d\mu_f(\lambda),
+\end{equation}
+which is non-increasing and convex in $t$, with limit $L(f)=\mu_f(\{0\})=\|E_0u\|^2$ as $t\to\infty$. We put
+\begin{equation}\label{e:D}
+D_f(t)=B(f,\tau_tf)-L(f)=\int_{(0,\infty)}e^{-t\lambda}\,d\mu_f(\lambda)\ \ge0 .
+\end{equation}
+Since $\Omega\in\ker H$, the operator $E_0-P_\Omega$ is a projection and
+\begin{equation}\label{e:split}
+B(f,\tau_tf)-|B(\one,f)|^2=\bigl\|(E_0-P_\Omega)u\bigr\|^2+D_f(t),
+\end{equation}
+a sum of two non-negative terms of which the first does not depend on $t$.
+
+\begin{theorem}[spectral criterion]\label{t:crit}
+Let $(\cV,\one,\tau,B)$ be a reflection-positive form in continuous time, $\cV_0\subset\cV$ a set whose
+classes span a dense subspace of $\cH$, $m>0$, and $(t_j)$ any sequence with $t_j\to\infty$.
+\begin{enumerate}[label=\textup{(\Alph*)},leftmargin=2.4em]
+\item The following are equivalent:
+\begin{enumerate}[label=\textup{(A\arabic*)}]
+\item $\spec H\cap(0,m)=\emptyset$;
+\item $D_f(t)\le e^{-mt}D_f(0)$ for all $f\in\cV$ and $t\ge0$;
+\item for every $f\in\cV_0$ there is $K_f<\infty$ with $D_f(t_j)\le K_fe^{-mt_j}$ for all $j$.
+\end{enumerate}
+\item The following are equivalent:
+\begin{enumerate}[label=\textup{(B\arabic*)}]
+\item $\ker H=\C\Omega$ and $\spec H\cap(0,m)=\emptyset$;
+\item $B(f,\tau_tf)-|B(\one,f)|^2\le e^{-mt}\bigl(B(f,f)-|B(\one,f)|^2\bigr)$ for all $f\in\cV$ and $t\ge0$;
+\item for every $f\in\cV_0$ there is $K_f<\infty$ with $B(f,\tau_{t_j}f)-|B(\one,f)|^2\le K_fe^{-mt_j}$ for
+all $j$.
+\end{enumerate}
+\item If \textup{(B1)} holds, then for all $f,g\in\cV$ and $t\ge0$
+\[
+\bigl|B(f,\tau_tg)-\overline{B(\one,f)}\,B(\one,g)\bigr|\le e^{-mt}
+\bigl(B(f,f)-|B(\one,f)|^2\bigr)^{1/2}\bigl(B(g,g)-|B(\one,g)|^2\bigr)^{1/2}.
+\]
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(A1)$\Rightarrow$(A2): $\mu_f((0,m))=0$, so by~\eqref{e:D}
+$D_f(t)=\int_{[m,\infty)}e^{-t\lambda}d\mu_f\le e^{-mt}\mu_f((0,\infty))=e^{-mt}D_f(0)$.
+(A2)$\Rightarrow$(A3) is trivial. (A3)$\Rightarrow$(A1): let $f\in\cV_0$ and $0<s<m$. Then
+\[
+e^{-t_js}\,\mu_f((0,s])\le\int_{(0,s]}e^{-t_j\lambda}\,d\mu_f(\lambda)\le D_f(t_j)\le K_fe^{-mt_j},
+\]
+so $\mu_f((0,s])\le K_fe^{-(m-s)t_j}\to0$. Thus $E_H((0,s])[f]=0$ for all $s<m$, hence
+$E_H((0,m))[f]=0$, for every $f\in\cV_0$. The operator $E_H((0,m))$ is linear and bounded and vanishes on a
+set with dense span, so it is zero.
+
+(B1)$\Rightarrow$(B2): by~\eqref{e:split} with $E_0=P_\Omega$, the left side is $D_f(t)$ and
+$D_f(0)=B(f,f)-|B(\one,f)|^2$; apply (A2). (B2)$\Rightarrow$(B3) is trivial. (B3)$\Rightarrow$(B1): in
+\eqref{e:split} both terms are non-negative, so $\|(E_0-P_\Omega)[f]\|^2\le K_fe^{-mt_j}\to0$ and
+$D_f(t_j)\le K_fe^{-mt_j}$ for $f\in\cV_0$. The first gives $E_0=P_\Omega$ by density, the second gives (A1).
+
+(C) With $u^\perp=(1-P_\Omega)[f]$ and $w^\perp=(1-P_\Omega)[g]$, the left side is
+$|\langle u^\perp,e^{-tH}w^\perp\rangle|$, and under (B1) the restriction of $e^{-tH}$ to $\Omega^\perp$ has
+norm at most $e^{-mt}$.
+\end{proof}
+
+Three features of the criterion are used later. Only the diagonal correlations $B(f,\tau_tf)$ enter. The
+constants $K_f$ are arbitrary, and (A2), (B2) show that if constants exist at all they can be taken to be the
+value at $t=0$. And the set $\cV_0$ need only have dense span: the bound for $f$ and for $g$ separately
+implies it for $f+g$, with no hypothesis on cross terms, because the conclusion $E_H((0,m))[f]=0$ is linear.
+
+\begin{remark}[discrete time]\label{r:discrete}
+In discrete time write $\|T|_{\Omega^\perp}\|=e^{-\gamma}$, $\gamma\in[0,\infty]$. For $u=[f]$ and
+$u^\perp=(1-P_\Omega)u$,
+\begin{equation}\label{e:latdecay}
+B(f,\tau_{ka}f)-|B(\one,f)|^2=\langle u^\perp,T^ku^\perp\rangle\le
+e^{-\gamma k}\bigl(B(f,f)-|B(\one,f)|^2\bigr)\qquad(k\in\N_0).
+\end{equation}
+Conversely, if for every $f$ in a set whose classes span a dense subspace there is $K_f$ with
+$B(f,\tau_{2ka}f)-|B(\one,f)|^2\le K_fe^{-2ck}$ for all $k$, then $\gamma\ge c$: the spectral measure of $T$
+in the vector $u^\perp$ lives on $[-1,1]$, its even moments are the left side, and the argument of
+(A3)$\Rightarrow$(A1) applies to $\lambda^{2k}$.
+\end{remark}
+
+\subsection{The mass}
+\begin{proposition}[finiteness of the mass and bounds from above]\label{p:mass}
+Let $\Delta=\inf(\spec H\setminus\{0\})\in[0,\infty]$.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.4em]
+\item $\Delta<\infty$ if and only if\/ $\cH\ne\ker H$. If\/ $\ker H=\C\Omega$, this holds if and only if
+there is $f\in\cV$ with $B(f,f)>|B(\one,f)|^2$.
+\item Let $f\in\cV$ with $D_f(0)>0$. Then $D_f(t)>0$ for all $t\ge0$, and for all $s\ge0$ and $t>0$
+\begin{equation}\label{e:effmass}
+\Delta\ \le\ \frac1t\,\log\frac{D_f(s)}{D_f(s+t)} .
+\end{equation}
+Moreover $-t^{-1}\log D_f(t)\to\Delta_f:=\inf\supp\bigl(\mu_f|_{(0,\infty)}\bigr)$ as $t\to\infty$, and
+$\Delta=\inf_{f\in\cV_0}\Delta_f$ for every $\cV_0$ whose classes span a dense subspace.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $\spec H\setminus\{0\}=\emptyset$ exactly when $H=0$, that is, when $\cH=\ker H$. If $\ker H=\C\Omega$,
+then $\cH\ne\C\Omega$ means that some class $[f]$ is not a multiple of $\Omega$, which is
+$B(f,f)>|\langle\Omega,[f]\rangle|^2$.
+
+(b) The measure $\mu_f$ restricted to $(0,\infty)$ has total mass $D_f(0)>0$ and is carried by
+$[\Delta,\infty)$, and $e^{-t\lambda}>0$; so $D_f(t)>0$, and
+$D_f(s+t)=\int_{[\Delta,\infty)}e^{-t\lambda}e^{-s\lambda}d\mu_f\le e^{-t\Delta}D_f(s)$. For the limit,
+$D_f(t)\le e^{-t\Delta_f}D_f(0)$, and for every $\varepsilon>0$,
+$D_f(t)\ge e^{-t(\Delta_f+\varepsilon)}\mu_f((0,\Delta_f+\varepsilon])$ with a positive last factor. If
+$\Delta<s$ then $E_H((0,s))\ne0$, so $E_H((0,s))[f]\ne0$ for some $f\in\cV_0$, and $\Delta_f<s$.
+\end{proof}
+For measures with finitely many atoms the inequality in~(b) is machine-checked (Appendix~\ref{app:lean}).
+The right side of~\eqref{e:effmass} is what lattice practice calls an effective mass; the proposition says
+that every effective mass of every diagonal correlation, at every pair of times, bounds the mass from
+above, and that the mass is the infimum of their limits.
+
+\subsection{Limits}
+\begin{proposition}[the criterion needs only limits of numbers]\label{p:persist}
+Let $(\cV,\one,\tau,B)$, $\cV_0$, $m$ and $(t_j)$ be as in Theorem~\ref{t:crit}. Suppose that for every
+$f\in\cV_0$ there are $K_f<\infty$ and real numbers $b_n(f,j)$, $c_n(f)$ with
+\begin{gather*}
+\lim_{n\to\infty}b_n(f,j)=B(f,\tau_{t_j}f),\qquad\lim_{n\to\infty}c_n(f)=|B(\one,f)|^2,\\
+\limsup_{n\to\infty}\bigl(b_n(f,j)-c_n(f)\bigr)\le K_fe^{-mt_j}
+\end{gather*}
+for every $j$. Then $\ker H=\C\Omega$ and\/ $\spec H\subset\{0\}\cup[m,\infty)$.
+\end{proposition}
+\begin{proof}
+The hypotheses give (B3).
+\end{proof}
+The statement is immediate, and its use is in what it does not ask. The approximating numbers need not come
+from reflection-positive forms, nor from theories on the same space or with the same symmetry; the error
+may depend on $t_j$ without uniformity; and nothing is asked off the diagonal. A finite-volume theory, whose
+correlations at time separation $t$ carry corrections of order $e^{-m(L-t)}$, is covered.
+
+\subsection{Mixtures}
+\begin{definition}\label{d:mixture}
+Let $(\mathcal X,\nu)$ be a probability space and, for each $\xi\in\mathcal X$, let $(\cV,\one,\tau,B^\xi)$
+be a reflection-positive form in continuous time, with the same $\cV$, $\one$ and $\tau$, such that
+$\xi\mapsto B^\xi(f,g)$ is measurable and $\xi\mapsto B^\xi(f,f)$ is integrable for all $f,g$. The
+\emph{mixture} is $B^\nu(f,g)=\int B^\xi(f,g)\,d\nu(\xi)$. Objects built from $B^\xi$ or $B^\nu$ carry the
+superscript.
+\end{definition}
+
+\begin{lemma}\label{l:mix}
+The mixture is a reflection-positive form, and for every $f\in\cV$ and $t\ge0$
+\[
+L^\nu(f)=\int L^\xi(f)\,d\nu(\xi),\qquad D^\nu_f(t)=\int D^\xi_f(t)\,d\nu(\xi).
+\]
+\end{lemma}
+\begin{proof}
+(P1) and (P2) integrate. By Theorem~\ref{t:quant}(a), $B^\xi(\tau_tf,\tau_tf)\le B^\xi(f,f)$, which integrates
+to (P3) with $p_f=0$. For (P4), $|B^\xi(f,\tau_tg)|\le\frac12\bigl(B^\xi(f,f)+B^\xi(g,g)\bigr)$ is an
+integrable bound and dominated convergence applies. By~\eqref{e:laplace}, $B^\xi(f,\tau_tf)$ decreases to
+$L^\xi(f)$ as $t\to\infty$ and is dominated by $B^\xi(f,f)$; hence $L^\xi(f)$ is measurable and
+$L^\nu(f)=\lim_tB^\nu(f,\tau_tf)=\int L^\xi(f)\,d\nu$. Subtracting gives the formula for $D^\nu_f$.
+\end{proof}
+
+\begin{proposition}[the gap of a mixture]\label{p:mix}
+In the setting of Definition~\ref{d:mixture}, suppose there is a countable set $\cV_0\subset\cV$ whose
+classes span a dense subspace of\/ $\cH^\xi$ for every $\xi$. Let $m>0$. Then
+\[
+\spec H^\nu\cap(0,m)=\emptyset\quad\Longleftrightarrow\quad\spec H^\xi\cap(0,m)=\emptyset
+\ \text{ for $\nu$-almost every }\xi .
+\]
+Equivalently, the mass of the mixture is the essential infimum of the masses of its components.
+\end{proposition}
+\begin{proof}
+$(\Leftarrow)$ For almost every $\xi$ and every $f\in\cV$, (A2) gives $D^\xi_f(t)\le e^{-mt}D^\xi_f(0)$.
+Integrating with Lemma~\ref{l:mix}, $D^\nu_f(t)\le e^{-mt}D^\nu_f(0)$ for all $f\in\cV$, which is (A3) for the
+mixture with $\cV_0=\cV$.
+
+$(\Rightarrow)$ Fix $f\in\cV_0$ and a rational $s\in(0,m)$, and put $g_j(\xi)=e^{js}D^\xi_f(j)$ for
+$j\in\N$. As in the proof of Theorem~\ref{t:crit}, $g_j(\xi)\ge\mu^\xi_f((0,s])\ge0$. By
+Lemma~\ref{l:mix} and (A2) for the mixture,
+$\int g_j\,d\nu=e^{js}D^\nu_f(j)\le e^{-(m-s)j}D^\nu_f(0)$, which is summable in $j$. Hence
+$\sum_jg_j<\infty$ almost everywhere, so $g_j(\xi)\to0$ and $\mu^\xi_f((0,s])=0$ for almost every $\xi$. The
+pairs $(f,s)$ are countably many, so for almost every $\xi$ one has $E_{H^\xi}((0,m))[f]=0$ for all
+$f\in\cV_0$, and therefore $E_{H^\xi}((0,m))=0$.
+\end{proof}
+
+\begin{proposition}[the vacuum of a mixture]\label{p:single}
+In the setting of Definition~\ref{d:mixture}, suppose $\ker H^\xi=\C\Omega^\xi$ for $\nu$-almost every
+$\xi$. Then for every $f\in\cV$
+\begin{equation}\label{e:variance}
+L^\nu(f)-\bigl|B^\nu(\one,f)\bigr|^2=\int\bigl|B^\xi(\one,f)-B^\nu(\one,f)\bigr|^2\,d\nu(\xi).
+\end{equation}
+Consequently $\ker H^\nu=\C\Omega^\nu$ if and only if, for every $f\in\cV$, $B^\xi(\one,f)=B^\nu(\one,f)$
+for $\nu$-almost every $\xi$.
+\end{proposition}
+\begin{proof}
+For almost every $\xi$, $L^\xi(f)=\|P_{\Omega^\xi}[f]\|^2=|B^\xi(\one,f)|^2$. By Lemma~\ref{l:mix} the left
+side of~\eqref{e:variance} is $\int|X|^2d\nu-|\int X\,d\nu|^2$ with $X(\xi)=B^\xi(\one,f)$, which is the
+variance on the right. By~\eqref{e:split}, $\ker H^\nu=\C\Omega^\nu$ exactly when
+$L^\nu(f)=|B^\nu(\one,f)|^2$ for all $f\in\cV$.
+\end{proof}
+The identity~\eqref{e:variance} is the ``short calculation'' referred to in~\cite[\S6.2]{YMG}. It says that
+the degeneracy of the vacuum of a mixture is the variance of the correlation functions across its
+components: a mixture of distinct clustering theories never clusters, and a mixture that clusters is not a
+mixture.
+
+\subsection{The relativistic form of the gap}
+\begin{lemma}\label{l:boost}
+Let $U$ be a strongly continuous unitary representation of the proper orthochronous Poincar\'e group on a
+Hilbert space, $E$ the joint spectral measure of its translations, with support in the closed forward cone
+$\overline V_+=\{p:\ p^0\ge|\mathbf p|\}$, and $H_W$ the generator of time translations. For $m>0$,
+\[
+\spec H_W\cap(0,m)=\emptyset\quad\Longleftrightarrow\quad
+\supp E\subset\{0\}\cup\{p\in\overline V_+:\ (p^0)^2-|\mathbf p|^2\ge m^2\}.
+\]
+\end{lemma}
+\begin{proof}
+$(\Leftarrow)$ On the set on the right, $p^0=0$ or $p^0\ge m$. $(\Rightarrow)$ Covariance,
+$U(\Lambda)E(A)U(\Lambda)^{-1}=E(\Lambda A)$, makes $\supp E$ invariant under Lorentz transformations.
+Suppose $p\in\supp E$, $p\ne0$ and $(p^0)^2-|\mathbf p|^2<m^2$. Then $p^0>0$, and after a rotation
+$\mathbf p=(|\mathbf p|,0,0)$. A boost of velocity $v\in(-1,1)$ along the first axis sends $p$ to $q$ with
+$q^0=(p^0-v|\mathbf p|)/\sqrt{1-v^2}$, and $v$ can be chosen with $0<q^0<m$: the rest frame if $p$ is
+timelike, a velocity close to $1$ if it is lightlike (machine-checked, Appendix~\ref{app:lean}). Since
+$q\in\supp E$, every slab $\{p':|p'^0-q^0|<\varepsilon\}$ has non-zero $E$-measure, which is the spectral
+measure of $H_W$ on $(q^0-\varepsilon,q^0+\varepsilon)$. So $q^0\in\spec H_W\cap(0,m)$.
+\end{proof}
