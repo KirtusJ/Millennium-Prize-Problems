@@ -75,7 +75,8 @@ a sum of two non-negative terms of which the first does not depend on $t$.
 
 \begin{theorem}[spectral criterion]\label{t:crit}
 Let $(\cV,\one,\tau,B)$ be a reflection-positive form in continuous time, $\cV_0\subset\cV$ a set whose
-classes span a dense subspace of $\cH$, $m>0$, and $(t_j)$ any sequence with $t_j\to\infty$.
+classes span a dense subspace of $\cH$, $m>0$, and $(t_j)$ any sequence in $[0,\infty)$ with
+$t_j\to\infty$.
 \begin{enumerate}[label=\textup{(\Alph*)},leftmargin=2.4em]
 \item The following are equivalent:
 \begin{enumerate}[label=\textup{(A\arabic*)}]
@@ -118,7 +119,10 @@ $|\langle u^\perp,e^{-tH}w^\perp\rangle|$, and under (B1) the restriction of $e^
 norm at most $e^{-mt}$.
 \end{proof}
 
-Three features of the criterion are used later. Only the diagonal correlations $B(f,\tau_tf)$ enter. The
+Three features of the criterion are used later. Only the diagonal correlations $B(f,\tau_tf)$ enter,
+together with the numbers $B(\one,f)$ in part~(B); these cannot be dropped, since two forms can have the same
+diagonal correlations on $\cV_0$ while only one of them has a unique vacuum (on $\C^2$ with $\tau_t=\mathrm{id}$
+and $\cV_0=\{e_1,e_2\}$: the standard form, and $\overline{(f_1+f_2)}(g_1+g_2)$). The
 constants $K_f$ are arbitrary, and (A2), (B2) show that if constants exist at all they can be taken to be the
 value at $t=0$. And the set $\cV_0$ need only have dense span: the bound for $f$ and for $g$ separately
 implies it for $f+g$, with no hypothesis on cross terms, because the conclusion $E_H((0,m))[f]=0$ is linear.
@@ -128,8 +132,9 @@ In discrete time write $\|T|_{\Omega^\perp}\|=e^{-\gamma}$, $\gamma\in[0,\infty]
 $u^\perp=(1-P_\Omega)u$,
 \begin{equation}\label{e:latdecay}
 B(f,\tau_{ka}f)-|B(\one,f)|^2=\langle u^\perp,T^ku^\perp\rangle\le
-e^{-\gamma k}\bigl(B(f,f)-|B(\one,f)|^2\bigr)\qquad(k\in\N_0).
+e^{-\gamma k}\bigl(B(f,f)-|B(\one,f)|^2\bigr)\qquad(k\in\N_0),
 \end{equation}
+where $e^{-\gamma k}$ is read as $1$ for $k=0$ and as $0$ for $k\ge1$ if $\gamma=\infty$.
 Conversely, if for every $f$ in a set whose classes span a dense subspace there is $K_f$ with
 $B(f,\tau_{2ka}f)-|B(\one,f)|^2\le K_fe^{-2ck}$ for all $k$, then $\gamma\ge c$: the spectral measure of $T$
 in the vector $u^\perp$ lives on $[-1,1]$, its even moments are the left side, and the argument of
@@ -138,7 +143,8 @@ in the vector $u^\perp$ lives on $[-1,1]$, its even moments are the left side, a
 
 \subsection{The mass}
 \begin{proposition}[finiteness of the mass and bounds from above]\label{p:mass}
-Let $\Delta=\inf(\spec H\setminus\{0\})\in[0,\infty]$.
+Let the time be continuous and $\Delta=\inf(\spec H\setminus\{0\})\in[0,\infty]$, with $\inf\emptyset=\infty$
+here and below (so $\Delta_f=\infty$ in~(b) when $D_f(0)=0$).
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.4em]
 \item $\Delta<\infty$ if and only if\/ $\cH\ne\ker H$. If\/ $\ker H=\C\Omega$, this holds if and only if
 there is $f\in\cV$ with $B(f,f)>|B(\one,f)|^2$.
@@ -164,8 +170,15 @@ $\Delta<s$ then $E_H((0,s))\ne0$, so $E_H((0,s))[f]\ne0$ for some $f\in\cV_0$, a
 \end{proof}
 For measures with finitely many atoms the inequality in~(b) is machine-checked (Appendix~\ref{app:lean}).
 The right side of~\eqref{e:effmass} is what lattice practice calls an effective mass; the proposition says
-that every effective mass of every diagonal correlation, at every pair of times, bounds the mass from
-above, and that the mass is the infimum of their limits.
+that every effective mass of every subtracted diagonal correlation $D_f$, at every pair of times, bounds the
+mass from above, and that the mass is the infimum of their limits. The subtraction is of $L(f)$, which equals
+$|B(\one,f)|^2$ only when the vacuum is unique; for the unsubtracted correlation, or for
+$B(f,\tau_tf)-|B(\one,f)|^2$ with a degenerate vacuum, the effective masses tend to zero as $s\to\infty$
+whenever the constant term of the correlation is not zero, and then they do not bound $\Delta$. The
+proposition is for continuous time. In discrete time, with $D(k)=\langle u^\perp,T^ku^\perp\rangle$ and
+$\gamma$ as in Remark~\ref{r:discrete}, the same argument gives $\gamma\le t^{-1}\log(D(s)/D(s+t))$ for even
+$s$ whenever $D(s+t)>0$, and for all $s$ if $T\ge0$; for odd $s$ it can fail when $T$ has negative spectrum
+(on $\Omega^\perp$ take $T=\mathrm{diag}(\tfrac12,-\tfrac25)$ and $u^\perp=(1,1)$: $D(1)/D(2)=10/41<1$).
 
 \subsection{Limits}
 \begin{proposition}[the criterion needs only limits of numbers]\label{p:persist}
@@ -215,7 +228,8 @@ classes span a dense subspace of\/ $\cH^\xi$ for every $\xi$. Let $m>0$. Then
 \spec H^\nu\cap(0,m)=\emptyset\quad\Longleftrightarrow\quad\spec H^\xi\cap(0,m)=\emptyset
 \ \text{ for $\nu$-almost every }\xi .
 \]
-Equivalently, the mass of the mixture is the essential infimum of the masses of its components.
+Equivalently, the mass of the mixture is the essential infimum of the masses of its components, that is,
+the largest $m\in[0,\infty]$ with $\Delta^\xi\ge m$ for $\nu$-almost every $\xi$.
 \end{proposition}
 \begin{proof}
 $(\Leftarrow)$ For almost every $\xi$ and every $f\in\cV$, (A2) gives $D^\xi_f(t)\le e^{-mt}D^\xi_f(0)$.
@@ -246,19 +260,32 @@ side of~\eqref{e:variance} is $\int|X|^2d\nu-|\int X\,d\nu|^2$ with $X(\xi)=B^\x
 variance on the right. By~\eqref{e:split}, $\ker H^\nu=\C\Omega^\nu$ exactly when
 $L^\nu(f)=|B^\nu(\one,f)|^2$ for all $f\in\cV$.
 \end{proof}
-The identity~\eqref{e:variance} is the ``short calculation'' referred to in~\cite[\S6.2]{YMG}. It says that
-the degeneracy of the vacuum of a mixture is the variance of the correlation functions across its
-components. When the form is determined by its expectations $B(\one,\cdot)$, as it is for correlation
-functions (Definition~\ref{d:schw}; this is used in Theorem~\ref{t:rel}(iv)), a mixture of distinct
-clustering theories never clusters, and a mixture that clusters is not a mixture. For abstract forms the
-proposition says no more than it states: on $\cV=\C^3$ with $\one=e_0$, $\tau_t=e^{-tH}$, $H=\mathrm{diag}(0,2,3)$,
-the forms with matrices $\mathrm{diag}(1,1,0)$ and $\mathrm{diag}(1,0,1)$ are different, have the same
-expectations, and their equal mixture has a unique vacuum.
+The identity~\eqref{e:variance} is the ``short calculation'' referred to in~\cite[\S6.2]{YMG}. It says that,
+when almost every component has a unique vacuum, the degeneracy of the vacuum of the mixture is the variance
+of the numbers $B^\xi(\one,f)$ across its components: the mixture has a unique vacuum if and only if, for
+each $f$, these numbers agree for almost every $\xi$. Two cautions on what this does not say.
+
+First, the exceptional null set may depend on $f$. Take $\mathcal X=[0,1]$ with Lebesgue measure,
+$\cV=\C\one\oplus\mathrm{span}\{p_x:x\in[0,1]\}$, $\tau_t=\mathrm{id}$ and
+$B^\xi(f,g)=\overline{\varphi_\xi(f)}\,\varphi_\xi(g)$ with $\varphi_\xi(\one)=1$,
+$\varphi_\xi(p_x)=\delta_{x\xi}$. Every component has a unique vacuum, any two components differ
+($B^\xi(\one,p_\xi)=1\ne0=B^{\xi'}(\one,p_\xi)$), and the mixture, $B^\nu(f,g)=\overline{f_\one}\,g_\one$ with
+$f_\one$ the coefficient of $\one$, has a unique vacuum.
+
+Second, the statement concerns the functionals $B^\xi(\one,\cdot)$ only, and forms on an abstract $\cV$ can
+differ while these agree: on $\cV=\C^3$ with $\one=e_0$, $\tau_t=e^{-tH}$, $H=\mathrm{diag}(0,2,3)$, the forms
+with matrices $\mathrm{diag}(1,1,0)$ and $\mathrm{diag}(1,0,1)$ are different, have the same expectations, and
+their equal mixture has a unique vacuum and mass~$2$.
+
+The conclusion that the components of a clustering mixture coincide therefore needs more: a countable
+determining set of $f$, continuity in $\xi$ with full support of $\nu$, and forms determined by their
+expectations, as correlation functions are (Definition~\ref{d:schw}). These are supplied in
+Theorem~\ref{t:rel}(iv), and with them a mixture of distinct clustering theories never clusters.
 
 \subsection{The relativistic form of the gap}
 \begin{lemma}\label{l:boost}
-Let $U$ be a strongly continuous unitary representation of the proper orthochronous Poincar\'e group on a
-Hilbert space, $E$ the joint spectral measure of its translations, with support in the closed forward cone
+Let $U$ be a strongly continuous unitary representation of the proper orthochronous Poincar\'e group of
+$\R^{1+3}$ on a Hilbert space, $E$ the joint spectral measure of its translations, with support in the closed forward cone
 $\overline V_+=\{p:\ p^0\ge|\mathbf p|\}$, and $H_W$ the generator of time translations. For $m>0$,
 \[
 \spec H_W\cap(0,m)=\emptyset\quad\Longleftrightarrow\quad
