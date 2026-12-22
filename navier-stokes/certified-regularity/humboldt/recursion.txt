@@ -1,0 +1,40 @@
+# Runs the error recursion of a certificate table in 64-bit integers, rounding up.
+# line 1: steps, initial distance, eta, X, nu  (units 2^-53)
+# then for each step: growth (2^-40)  residual (2^-80)  jump (2^-80)
+# Slots of h: 0 steps, 1 E, 2 eta, 3 X, 4 nu, 5 position, 6 count, 7 bad
+fn main(text) {
+    h = bytes(64)
+    for i in 0 .. 5 { set8(h, i * 8, next(text, h)) }
+    while get8(h, 40) < len(text) {
+        q = factor(next(text, h))
+        r = next(text, h)
+        c = next(text, h)
+        if q < 0 or r < 0 or c < 0 { set8(h, 56, 1) }
+        set8(h, 8, step(h, q, (r >> 27) + 1, (c >> 27) + 1))
+        set8(h, 48, get8(h, 48) + 1)
+    }
+    e = get8(h, 8)
+    put("steps ", decimal(get8(h, 48)), " final error bound ", decimal(e), " / 2^53\n")
+    if get8(h, 56) == 0 and get8(h, 48) == get8(h, 0) and e <= get8(h, 16) and get8(h, 24) + e < get8(h, 32) { put("CLOSES\n") return 0 }
+    put("DOES NOT CLOSE\n")
+    return 1
+}
+# exp(g / 2^40) <= factor / 2^20 for g <= 2^40, by 1 + a + a^2/2 + a^3 with a rounded up to 2^-20
+fn factor(g) {
+    if g < 0 or g > (1 << 40) { return -1 }
+    a = (g >> 20) + 1
+    return (1 << 20) + a + a * a / 2097152 + 1 + (a * a / 1048576 + 1) * a / 1048576 + 1
+}
+fn step(h, q, r, c) {
+    e = get8(h, 8) + r
+    if e > (1 << 41) and e > (1 << 62) / q { set8(h, 56, 1) return e }
+    return e * q / 1048576 + 1 + c
+}
+fn next(b, h) {
+    i = get8(h, 40)
+    v = number(b[i : len(b)])
+    while i < len(b) and b[i] > 32 { i += 1 }
+    while i < len(b) and b[i] <= 32 { i += 1 }
+    set8(h, 40, i)
+    return v
+}

@@ -1,0 +1,161 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,xcolor,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Certified global regularity for explicit periodic Navier-Stokes data and critical estimates uniform in the truncation},pdfauthor={Kirtus Justus}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\T}{\mathbb T}\newcommand{\PP}{\mathbb P}
+\newcommand{\n}[2]{\lvert #1\rvert_{#2}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{Certified global regularity for explicit periodic\\ Navier--Stokes data, and critical estimates\\ uniform in the truncation}
+\author{Kirtus Justus\\[2pt]\small Theoretical Physicist, Port Coquitlam, British Columbia, Canada}
+\date{22 December 2026\\[2pt]\small Research draft}
+\emergencystretch=2em
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent We consider the unforced incompressible Navier--Stokes equations on the torus $(\R/2\pi\Z)^3$. An a-posteriori criterion with constants equal to one is stated and proved in the norm $\sum_{k\ne0}|k|^{-1}|\hat u_k|$. Verified with directed rounding, it yields global smooth solutions for the Taylor--Green datum at viscosity $\nu=5/64$ and for the Kida--Murakami datum at $\nu=3/16$, together with every smooth mean-zero divergence-free datum in an explicit neighbourhood of each. In terms of $R=1/\nu$ these are $R=64/5$ and $R=16/3$. The thresholds published by Morosi, Pernici and Pizzocchero are $R\le 2.8$ and $R\le0.61$. For Galerkin truncations the critical estimate and the a-posteriori estimate are proved in Lean~4 with constants that do not depend on the truncation. The scalar enstrophy--energy dichotomy and its sharp threshold are also proved in Lean. The results concern particular data at particular viscosities. They do not decide global regularity for general smooth data.
+\end{abstract}
+
+\section{Setting and results}
+Let $\T^3=(\R/2\pi\Z)^3$. All fields have mean zero. For $u(x)=\sum_{k\neq0}\hat u_k e^{ik\cdot x}$, $\hat u_k\in\C^3$, put
+\[\n us=\sum_{k\in\Z^3\setminus\{0\}}|k|^s|\hat u_k| .\]
+The equations are $\partial_tu+\PP\,\mathrm{div}(u\otimes u)=\nu\Delta u$, $\mathrm{div}\,u=0$, with $\PP$ the Leray projection, $\PP_k=I-|k|^{-2}k\otimes k$. The norm $\n u{-1}$ is invariant under the scaling of the equations. Lei and Lin proved global existence on $\R^3$ for data that are small compared with $\nu$ in the corresponding norm \cite{LeiLin}; the periodic case is treated in \cite{Ambrose}. A-posteriori criteria of this kind go back to \cite{CCRT} and were developed with explicit constants in \cite{MPP}; certified families of periodic flows at $\nu=1$ appear in \cite{Silva}. The two data are
+\begin{align*}
+u^{TG}&=(\sin x\cos y\cos z,\,-\cos x\sin y\cos z,\,0),\\
+u^{KM}&=\bigl(\sin x(\cos3y\cos z-\cos y\cos3z),\ \text{and cyclic permutations}\bigr),
+\end{align*}
+with $\n{u^{TG}}{-1}=\sqrt{2/3}\approx0.8165$ and $\n{u^{KM}}{-1}=\sqrt{18/11}\approx1.2792$.
+
+\begin{theorem}\label{thm:data}
+The solution with datum $u^{TG}$ is smooth for all $t\ge0$ at $\nu=3/32$ (radius $2^{-24}$) and $\nu=5/64$ (radius $2^{-31}$). The solution with datum $u^{KM}$ is smooth for all $t\ge0$ at $\nu=1/4$ (radius $2^{-14}$) and $\nu=3/16$ (radius $2^{-17}$). At each of these viscosities the same holds for every smooth, divergence-free, mean-zero datum $u_0$ whose distance from the datum in the norm $\n\cdot{-1}$ is at most the stated radius.
+\end{theorem}
+
+The proof is Theorem~\ref{thm:crit} together with a finite computation (Section~\ref{sec:comp}). The perturbations in the neighbourhood need not have any symmetry of the datum. Regularity at one viscosity does not imply regularity at a larger one by this argument, so the theorem is a statement about the listed values of $\nu$ and not about an interval.
+
+\section{The criterion}
+For $j,m\in\Z^3$ with $m\ne0$, $j+m\neq0$ and $a\in\C^3$ with $a\cdot j=0$ let $A_{j,m}[a]:m^\perp\to\C^3$,
+\[A_{j,m}[a]\,w=\PP_{j+m}\bigl((a\cdot m)\,w+(w\cdot j)\,a\bigr),\]
+and for a divergence-free trigonometric polynomial $v$
+\begin{equation}\label{eq:C}
+C(m;v)=\sum_{j\ne -m}\frac{\norm{A_{j,m}[\hat v_j]}}{|j+m|},\qquad
+\lambda_\eta(v)=\sup_{m\neq0}|m|\bigl(C(m;v)-(\nu-2\eta)|m|\bigr).
+\end{equation}
+Here $\norm\cdot$ is the operator norm. $C(m;\cdot)$ is a seminorm, so it is convex.
+
+\begin{lemma}\label{lem:quad}
+For smooth divergence-free $v,w$ and $B(f,g)=\PP\,\mathrm{div}(f\otimes g)$,
+\[\n{B(w,w)}{-1}\le\n w0^2\le\n w{-1}\n w1,\qquad \n{B(v,w)+B(w,v)}{-1}\le\sum_{m\ne0}C(m;v)|\hat w_m| .\]
+\end{lemma}
+\begin{proof}
+The coefficient of $\mathrm{div}(w\otimes w)$ at $k$ is $i\sum_{j+l=k}(\hat w_j\cdot k)\hat w_l$, of modulus at most $|k|\sum|\hat w_j||\hat w_l|$. Dividing by $|k|$ and summing gives $\n w0^2$. The second inequality is Cauchy--Schwarz. For the linear terms the coefficient at $k=j+m$ is $i\sum\PP_k[(\hat v_j\cdot k)\hat w_m+(\hat w_m\cdot k)\hat v_j]$, and $\hat v_j\cdot k=\hat v_j\cdot m$, $\hat w_m\cdot k=\hat w_m\cdot j$ since $\hat v_j\cdot j=\hat w_m\cdot m=0$. The coefficient at $k=0$ vanishes. Sum over $j$ first.
+\end{proof}
+
+\begin{theorem}\label{thm:crit}
+Let $u_0$ be smooth, divergence-free, of mean zero. Let $0=t_0<\dots<t_M=T$, let $v$ be on each $[t_n,t_{n+1}]$ a $C^1$ curve of real divergence-free mean-zero trigonometric polynomials of bounded degree, with jump $J_{n}$ at $t_n$, $1\le n\le M$, measured in $\n\cdot{-1}$, and let
+$\mathcal R=\partial_tv-\nu\Delta v+\PP\,\mathrm{div}(v\otimes v)$ on each piece. Let $0<\eta<\nu/2$ and let $\rho_n,G_n,E_n\ge0$ satisfy
+\begin{gather*}\rho_n\ge\int_{t_n}^{t_{n+1}}\n{\mathcal R}{-1}dt,\qquad G_n\ge\int_{t_n}^{t_{n+1}}\max(\lambda_\eta(v),0)\,dt,\\ E_0\ge\n{u_0-v(0)}{-1},\qquad E_{n+1}\ge(E_n+\rho_n)e^{G_n}+J_{n+1}.\end{gather*}
+If $E_n\le\eta$ for all $n\le M$ and $\n{v(T)}{-1}+E_M<\nu$, then the solution with datum $u_0$ is smooth for all $t\ge0$, $\n{u(t)-v(t)}{-1}\le\eta$ on $[0,T]$, and $t\mapsto\n{u(t)}{-1}$ is nonincreasing on $[T,\infty)$.
+\end{theorem}
+\begin{proof}
+Let $[0,T^*)$ be the maximal interval of smooth existence. If $T^*<\infty$ then $\int_0^{T^*}\norm{\nabla u}_\infty dt=\infty$, because $\frac{d}{dt}\norm u_{H^s}^2\le C_s\norm{\nabla u}_\infty\norm u_{H^s}^2$ for $s\ge3$. Since $\norm{\nabla u}_\infty\le\n u1$, it is enough to bound $\int\n u1$.
+
+\emph{On $[0,T]$.} Let $w=u-v$ on a piece. Then $\hat w_k'=-\nu|k|^2\hat w_k-F_k$ with $F=B(v,w)+B(w,v)+B(w,w)+\mathcal R$. The function $|\hat w_k|$ is absolutely continuous and $|\hat w_k|'\le-\nu|k|^2|\hat w_k|+|F_k|$ almost everywhere. For $t<T^*$ the coefficients of $u$ decay faster than any power of $|k|$, uniformly on compact time intervals, so multiplication by $|k|^{-1}$ and summation are permitted under the integral. Writing $X(t)=\n{w(t)}{-1}$, Lemma~\ref{lem:quad} gives for $s<t$ in the piece
+\[X(t)\le X(s)+\int_s^t\Bigl(-\nu\n w1+\sum_mC(m;v)|\hat w_m|+X\n w1+\n{\mathcal R}{-1}\Bigr)d\tau .\]
+By \eqref{eq:C}, $\sum_mC(m;v)|\hat w_m|\le\lambda_\eta(v)X+(\nu-2\eta)\n w1$. Hence, as long as $X\le\eta$,
+\begin{equation}\label{eq:X}
+X(t)+\eta\int_s^t\n w1d\tau\le X(s)+\int_s^t\bigl(\lambda_\eta(v)X+\n{\mathcal R}{-1}\bigr)d\tau .
+\end{equation}
+Gronwall's lemma bounds $X$ on the piece by $(E_n+\rho_n)e^{G_n}\le E_{n+1}-J_{n+1}$. If $\eta$ is replaced by a slightly larger $\eta'$ in the condition $X\le\eta$ the coefficient of $\n w1$ stays positive, so by continuity of $X$ the bound $X\le\eta$ propagates through the piece; the jump adds at most $J_{n+1}$. By \eqref{eq:X} $\int\n w1$ is finite up to $\min(T,T^*)$, and $\int\n v1$ is finite. Therefore $T^*>T$.
+
+\emph{After $T$.} Now $\n{u(T)}{-1}\le\n{v(T)}{-1}+E_M<\nu$. The same computation with $v=0$, $\mathcal R=0$ gives
+$\n{u(t)}{-1}+\int_s^t(\nu-\n u{-1})\n u1d\tau\le\n{u(s)}{-1}$. Hence $\n u{-1}$ does not increase and $\int_T^{T^*}\n u1<\infty$, so $T^*=\infty$.
+\end{proof}
+
+\section{The computation}\label{sec:comp}
+\textbf{Approximate solution.} Both data are odd, with frequencies whose components have equal parity; these properties are preserved. We write $\hat u_k=ia_k$ with $a_k\in\R^3$ and
+\begin{equation}\label{eq:a}a_k'=-\nu|k|^2a_k+\PP_k\sum_{j+l=k}(a_j\cdot k)a_l .\end{equation}
+On each step of length $h$ the field is $v=\PP\tilde a$, $\tilde a(\tau)=\sum_{p\le12}c_p\tau^p$ with double-precision coefficients $c_p$ supported in $|k|\le N$. These coefficients are exact dyadic numbers. They are obtained from the Taylor recursion of \eqref{eq:a}, but the verification does not use how they were obtained. The viscosity, $h$, $\eta=\nu/512$ and the data are dyadic.
+
+\textbf{Residual.} For $p<12$ the coefficient of $\tau^p$ in $\mathcal R$ is enclosed for every frequency $|k|\le2N$. The convolution sums are accumulated from above and from below with rounding toward $+\infty$. The remaining orders are bounded by $\nu\n{c_{12}}1$ and by products $\n{c_q}0\n{c_{p-q}}0$. The replacement of $\tilde a$ by its projection contributes at most $2\n{\tilde a}0\n z0+\n z0^2$ with $z=\tilde a-\PP\tilde a$, since the linear terms are annihilated by $\PP_k$.
+
+\textbf{Growth rate.} By convexity of $C(m;\cdot)$ and $\tau^p\le h^{p-1}\tau$,
+\[C(m;v(\tau))\le(1-\tfrac\tau h)C(m;v(0))+\tfrac\tau hC(m;v(h))+\sum_{p\ge2}\kappa_ph^p\sum_j(1+2|j|)|c_{p,j}|,\]
+$\kappa_2=\frac14$, $\kappa_3=0.385$, $\kappa_p=1$ for $p\ge4$. The supremum over $m$ is evaluated for $|m|\le M_0$. For $|m|>M_0$ we use $C(m;v)\le\sum_j|\hat v_j|(1+|j|/\max(1,M_0-|j|))$, and $M_0$ is increased until this bound excludes the exterior.
+
+\textbf{Results.}
+\begin{center}\footnotesize\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule datum & $\nu$ & $R$ & $N$ & $h$ & steps & $T$ & $G$ & $\rho$ & $E$ & $\delta$\\\midrule Taylor--Green & $3/32$ & $10.67$ & 16 & $2^{-5}$ & 242 & 7.5625 & 7.558 & $6.18\times10^{-8}$ & $1.76\times10^{-6}$ & $2^{-24}$\\
+Taylor--Green & $5/64$ & $12.80$ & 18 & $2^{-4}$ & 155 & 9.6875 & 11.643 & $5.39\times10^{-8}$ & $1.76\times10^{-5}$ & $2^{-31}$\\
+Kida--Murakami & $1/4$ & $4.00$ & 20 & $2^{-5}$ & 20 & 0.6250 & 1.994 & $9.73\times10^{-8}$ & $2.32\times10^{-7}$ & $2^{-14}$\\
+Kida--Murakami & $3/16$ & $5.33$ & 22 & $2^{-5}$ & 32 & 1.0000 & 3.690 & $9.18\times10^{-8}$ & $5.29\times10^{-7}$ & $2^{-17}$\\\bottomrule\end{tabular}
+\end{center}
+Here $G$ is the total growth exponent, $\rho$ the total residual including jumps, $E$ the final error bound for the exact datum, and $\delta$ the radius of the admissible neighbourhood in $\n\cdot{-1}$. Every run ended with $\n{v(T)}{-1}+E<\nu$.
+
+\begin{center}\includegraphics[width=\linewidth]{fig_certificates.pdf}\end{center}
+\textbf{Comparison.} With $R=1/\nu$ and the same normalization of the data, Morosi, Pernici and Pizzocchero prove global existence for $R\le2.8$ (Taylor--Green) and $R\le0.61$ (Kida--Murakami) \cite{MPP}. The smallness condition $\n{u_0}{-1}<\nu$ alone gives $R<1.22$ and $R<0.78$. The largest values here are $R=12.80$ and $R=5.33$. The earlier results cover every $R$ below the threshold; the present ones cover the listed values. No larger published threshold for these two data was located; the search was not exhaustive.
+
+\textbf{Checks.} (i) For one step with $N=6$ the residual was recomputed in rational arithmetic by a separate program: the exact value is $5.42281856761707\times10^{-6}$ and the bound is $5.42281856766079\times10^{-6}$. At the same step $\lambda_\eta(v(0))$ evaluated with 60 digits is $2.9600059$; the bound used is $2.9633772$. (ii) A relative change of $10^{-3}$ in one Taylor coefficient raised the exact residual to $5.43301\times10^{-6}$ and the bound to $5.43522\times10^{-6}$. (iii) A pseudo-spectral simulation in rotational form with a different time integrator reproduces $\n{v}{-1}=0.659766$ at $t=1.25$ and $0.467289$ at $t=2.5$ for $\nu=3/32$. (iv) The recursion for $E_n$ was evaluated in the Lean kernel, in 64-bit integers by a Humboldt program and in 40-digit arithmetic. (v) If the sign of the quadratic term in \eqref{eq:a} were wrong, the computation would concern the datum $-u_0$. For both data $-u_0$ is a translate of $u_0$, so the theorem would be unaffected. (vi) Three runs with too few frequencies violated $E_n\le\eta$ and are kept with the records: Taylor--Green, $\nu=3/32$, $N=12$, at $t=5.81$; Kida--Murakami, $N=12$, at $t=0.19$ for $\nu=1/4$ and at $t=0.13$ for $\nu=3/16$.
+
+The verifier is a compiled program. Its correctness rests on inspection and on the checks above, on IEEE~754 directed rounding of the processor, and on a relative error below $10^{-12}$ for the library exponential.
+
+\section{Estimates proved in Lean}
+\begin{theorem}[uniform critical bound]\label{thm:gal}
+Let $S$ be a finite set of nonzero frequencies and let $(a_k)_{k\in S}$ solve on $[0,T]$ the Galerkin system
+$a_k'=-\nu|k|^2a_k-\PP_k\sum_{j\in S}i(k\cdot a_j)a_{k-j}$, $a_k=0$ for $k\notin S$. If $\sum_{k\in S}|k|^{-1}|a_k(0)|<\nu$, then $\sum_{k\in S}|k|^{-1}|a_k(t)|\le\sum_{k\in S}|k|^{-1}|a_k(0)|$ for $0\le t\le T$.
+\end{theorem}
+The formal statement allows any complex inner product space of amplitudes, any additive group of frequencies and any map to wave vectors. The bound does not depend on $S$; passage to $S\uparrow\Z^3\setminus\{0\}$ is the classical compactness argument and is not formalized.
+
+\begin{theorem}[a-posteriori bound for truncations]\label{thm:gapo}
+Let $a$ solve the system of Theorem~\ref{thm:gal} on $[0,T]$ and let $v$ be supported in $S$ and satisfy the same system up to a residual $\mathcal R$. Suppose that the linear terms obey $\sum_k|k|^{-1}|L_k|\le\sum_mC_m|a_m-v_m|$ with $C_m\le\lambda|m|^{-1}+(\nu-\eta)|m|$, and that $\sum_k|k|^{-1}|\mathcal R_k|\le\rho$. If $\beta$ satisfies $\beta'>\lambda\beta+\rho$, $\beta\le\eta$ on $[0,T]$ and $\beta(0)\ge\sum|k|^{-1}|a_k(0)-v_k(0)|$, then $\sum_k|k|^{-1}|a_k-v_k|\le\beta$ on $[0,T]$.
+\end{theorem}
+This is the estimate at the centre of Theorem~\ref{thm:crit}, for each truncation and with constants that do not depend on it. That the hypotheses of Theorem~\ref{thm:gal} hold for nonzero solutions is also checked in Lean (\texttt{NonVacuity}).
+
+\begin{proposition}[scalar dichotomy]\label{prop:scalar}
+Let $e'=-\nu y$, $y'\le Ky^3$, $y>0$, $e\ge0$ on $[0,T)$. If $Ke(0)y(0)<\nu$ then $y(t)\le y(0)\,(1-Ke(0)y(0)/\nu)^{-1}$. For every $K,\nu,y_0>0$ there is a pair with $y(0)=y_0$ and $Ke(0)y(0)=\nu$ that satisfies both relations with equality and has $y\to\infty$ as $t\uparrow(2Ky_0^2)^{-1}$. If $y$ is unbounded on $[0,T)$ then $2K(T-t)y(t)^2\ge1$ for all $t\in[0,T)$.
+\end{proposition}
+For a smooth solution these relations hold with $e=\frac12\norm u_2^2$, $y=\norm{\nabla u}_2^2$ and $K=3/(128\pi^2\nu^3)$ (Appendix~\ref{app:K}). The second statement shows that no argument that uses only these two relations can prove regularity beyond the first statement. It does not construct a solution of the equations. The third is Leray's lower bound \cite{Leray} with an explicit constant: at a singular time $T$, $\norm{\nabla u(t)}_2^4\ge\frac{64\pi^2}3\nu^3(T-t)^{-1}$.
+
+\begin{center}\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llp{54mm}@{}}\toprule
+Lean declaration & file & content\\\midrule
+\texttt{galerkin\_critical\_norm\_le} & \texttt{CriticalGalerkin} & Theorem~\ref{thm:gal}\\
+\texttt{torus\_galerkin\_critical\_norm\_le} & \texttt{Torus} & the same on $\Z^3$ with amplitudes in $\C^3$\\
+\texttt{galerkin\_aposteriori} & \texttt{APosteriori} & Theorem~\ref{thm:gapo}\\
+\texttt{enstrophy\_bounded\_of\_small} & \texttt{EnstrophyBarrier} & Proposition~\ref{prop:scalar}, first part\\
+\texttt{scalar\_pair\_sharp} & \texttt{EnstrophyBarrier} & Proposition~\ref{prop:scalar}, second part\\
+\texttt{leray\_rate} & \texttt{EnstrophyBarrier} & Proposition~\ref{prop:scalar}, third part\\
+\texttt{foldl\_bound} & \texttt{CertificateRecursion} & integer majorant of the recursion for $E_n$\\
+\texttt{TaylorGreen\_3\_32.closes} and three more & \texttt{Certificates} & kernel evaluation of each table\\\bottomrule
+\end{tabular}
+\end{center}
+The passage from truncations to the equations, the local theory and the verifier are not formalized. All declarations compile with Lean 4.33.1 and Mathlib revision \texttt{0df444a3} and depend only on \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The kernel evaluation takes the tabulated bounds for $\rho_n$, $G_n$ and $J_n$ as inputs.
+
+\section{Scope}
+Theorem~\ref{thm:data} covers particular data and open neighbourhoods of them, at particular viscosities. For smaller viscosity the exponent $G$ increases and the required accuracy with it; the method gives no information when it fails. The statement for all smooth data is not approached by accumulating such cases, because the neighbourhoods have no uniform lower bound.
+
+\appendix
+\section{The constant $K$}\label{app:K}
+Let $A=\norm{\nabla u}_2^2$, $B=\norm{\Delta u}_2^2$ on $\R^3$. For a unit vector $e$, $e\cdot u(x)=(2\pi)^{-3}\int \PP_\xi e\cdot\hat u(\xi)e^{ix\cdot\xi}d\xi$, and the mean of $|\PP_\xi e|^2$ over directions is $\frac23$. Cauchy--Schwarz with the weight $\alpha|\xi|^2+\beta|\xi|^4$ and $\int\frac{d\xi}{\alpha|\xi|^2+\beta|\xi|^4}=\frac{2\pi^2}{\sqrt{\alpha\beta}}$ give, after optimization, $\norm u_\infty^2\le\frac1{3\pi}\sqrt{AB}$. On the torus the integral is replaced by the lattice sum $\sum_{k\ne0}|k|^{-2}(\sigma^2+|k|^2)^{-1}$, $\sigma\ge1$; it was found numerically to be below $2\pi^2/\sigma$ for $\sigma\in\{1,1.5,2,4,8\}$, and the constant is used on the torus only for comparison. Therefore $\frac12A'=-\nu B+\int(u\cdot\nabla u)\cdot\Delta u\le-\nu B+(3\pi)^{-1/2}A^{3/4}B^{3/4}$. By Young's inequality in the form $sq^3\le q^4+\frac{27}{256}s^4$, which is
+\[256q^4+27s^4-256sq^3=2\bigl[(3s-4q)s\bigr]^2+\bigl[(3s-4q)(s+4q)\bigr]^2\ge0,\]
+we obtain $A'\le\frac{3}{128\pi^2\nu^3}A^3$. By Proposition~\ref{prop:scalar} a singularity requires $\norm{u_0}_2\norm{\nabla u_0}_2\ge16\pi\nu^2/\sqrt3\approx29.02\,\nu^2$.
+
+\section*{Contributions}
+Kirtus Justus set the research direction and holds responsibility for the claims. Claude (Anthropic; model Claude Opus 5.6) derived the statements, wrote the proofs, the verifier, the simulation and the Lean files, and carried out the checks. No independent human review has taken place. All programs used in the checks were written by the same system.
+
+\begin{thebibliography}{9}\small
+\bibitem{Ambrose} D.~M.~Ambrose, M.~C.~Lopes Filho, H.~J.~Nussenzveig Lopes, Existence and analyticity of the Lei--Lin solution of the Navier--Stokes equations on the torus, \emph{Proc. Amer. Math. Soc.} 152 (2024) 781--795.
+\bibitem{CCRT} S.~I.~Chernyshenko, P.~Constantin, J.~C.~Robinson, E.~S.~Titi, A posteriori regularity of the three-dimensional Navier--Stokes equations from numerical computations, arXiv:math/0607181.
+\bibitem{LeiLin} Z.~Lei, F.-H.~Lin, Global mild solutions of Navier--Stokes equations, \emph{Comm. Pure Appl. Math.} 64 (2011) 1297--1304.
+\bibitem{Leray} J.~Leray, Sur le mouvement d'un liquide visqueux emplissant l'espace, \emph{Acta Math.} 63 (1934) 193--248.
+\bibitem{MPP} C.~Morosi, M.~Pernici, L.~Pizzocchero, Large order Reynolds expansions for the Navier--Stokes equations, arXiv:1402.0487.
+\bibitem{Silva} J.~L.~L.~de Jesus Silva, Computer-assisted global regularity across nonlinear families of three-dimensional periodic Navier--Stokes flows, arXiv:2609.16157.
+\end{thebibliography}
+\end{document}
