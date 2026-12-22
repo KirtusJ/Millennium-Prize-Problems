@@ -1,0 +1,36 @@
+A1. Fejer sums: max |sum|b|^2 - m^2|, max (sum|b|^4 - m^4)
+  m= 1: 0.0e+00, 0.000e+00 (<= 0 required)
+  m= 2: 2.2e-15, -7.139e-06 (<= 0 required)
+  m= 4: 1.8e-14, -3.927e-04 (<= 0 required)
+  m= 8: 1.4e-13, -5.860e-01 (<= 0 required)
+  m=16: 1.5e-12, -1.551e-02 (<= 0 required)
+  m=32: 8.3e-12, -2.534e+01 (<= 0 required)
+  m=64: 4.1e-11, -4.122e+02 (<= 0 required)
+
+A2. Theorem A: bound 1/(N^2 sin^2(pi/2N)) + sum_{i<n-1} 4^-i  vs computed max Gamma_{n-1}
+  N=  4: max Gamma = 1.375000 <= bound 1.426777: True;  floor >= 0.700881
+  N=  8: max Gamma = 1.593750 <= bound 1.660533: True;  floor >= 0.602216
+  N= 16: max Gamma = 1.648437 <= bound 1.719089: True;  floor >= 0.581703
+  N= 32: max Gamma = 1.662109 <= bound 1.733735: True;  floor >= 0.576789
+  N= 64: max Gamma = 1.665527 <= bound 1.737397: True;  floor >= 0.575574
+  N=128: max Gamma = 1.666382 <= bound 1.738313: True;  floor >= 0.575270
+  N=256: max Gamma = 1.666595 <= bound 1.738542: True;  floor >= 0.575195
+  uniform: bound <= 1/(16 sin^2(pi/8)) + 4/3 = 1.760110, floor >= 0.568146
+
+B1. Step-1 operator: lambda_min on a twisted 4^4 lattice, real space vs fibre matrices
+  colour 1 mu 0: real space 0.796231773408, fibre 0.796231773408, diff 1.3e-14
+  colour 1 mu 1: real space 0.796231773408, fibre 0.796231773408, diff 1.3e-14
+  colour 1 mu 2: real space 0.767556551630, fibre 0.767556551630, diff 1.4e-14
+  colour 1 mu 3: real space 0.796231773408, fibre 0.796231773408, diff 7.4e-15
+  colour 2 mu 0: real space 1.349345543894, fibre 1.349345543894, diff 1.9e-14
+  colour 2 mu 1: real space 1.349345543894, fibre 1.349345543894, diff 1.4e-14
+  colour 2 mu 2: real space 1.325220658216, fibre 1.325220658216, diff 5.3e-15
+  colour 2 mu 3: real space 1.325220658216, fibre 1.325220658216, diff 1.3e-14
+  colour 3 mu 0: real space 0.796231773408, fibre 0.796231773408, diff 4.9e-15
+  colour 3 mu 1: real space 0.796231773408, fibre 0.796231773408, diff 4.9e-15
+  colour 3 mu 2: real space 0.796231773408, fibre 0.796231773408, diff 2.2e-15
+  colour 3 mu 3: real space 0.767556551630, fibre 0.767556551630, diff 6.4e-15
+
+B2. Lipschitz check: max over random pairs of |dlam| / sum|dP| (bound used: 1.25)
+  mu=0: max ratio 0.9771
+  mu=2: max ratio 0.9854
